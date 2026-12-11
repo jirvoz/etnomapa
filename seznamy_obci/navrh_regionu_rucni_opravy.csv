@@ -1,0 +1,6 @@
+# Ruční opravy pracovního návrhu regionů (čte skripty/navrh_regionu.py).
+# Sloupce: KOD;region;podoblast;poznamka;sporne   (region "-" = vyřadit ze Slovácka)
+KOD;region;podoblast;poznamka;sporne
+669661;Kyjovsko;;Koryčany: u Niederleho hejtmanství Kyjov, u Boháče krajní obec okresu kyjovského;bez krojového typu – přiřazeno podle někdejšího okresu Kyjov
+669652;Kyjovsko;;Blišice: jako Koryčany;bez krojového typu – přiřazeno podle někdejšího okresu Kyjov
+684881;Kyjovsko;;Lískovec: jako Koryčany;bez krojového typu – přiřazeno podle někdejšího okresu Kyjov
