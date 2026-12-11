@@ -1,0 +1,55 @@
+- File:Czech dialects.PNG
+  autor: User:Pajast
+  licence: Public domain
+  popis: Dialects of the Czech language:
+
+1 – Bohemian group
+1a – North-East Bohemian subgroup
+1b – Central Bohemian subgroup
+1c – South-West Bohemian subgroup
+1d – Bohemia-Moravian subgroup
+2 – Central Moravi
+  url: https://commons.wikimedia.org/wiki/File:Czech_dialects.PNG
+- File:Gwary morawskie.png
+  autor: Radegast
+  licence: Public domain
+  popis: Moravian dialects of the czech language
+  url: https://commons.wikimedia.org/wiki/File:Gwary_morawskie.png
+- File:Hana region map.png
+  autor: Mapy.cz
+  licence: CC BY-SA 4.0
+  popis: Haná, map of the region in Central Moravia
+  url: https://commons.wikimedia.org/wiki/File:Hana_region_map.png
+- File:Map of Moravian dialects.png
+  autor: Gwary morawskie.png: Radegast
+Flag-map of Moravia.png: Magairlin, Kirk
+Derivative work: Määriläinen (talk)
+  licence: CC BY-SA 3.0
+  popis: Map of major Moravian dialect groups in the Czech Republic and southeastern Poland.
+  url: https://commons.wikimedia.org/wiki/File:Map_of_Moravian_dialects.png
+- File:Moravian dialects.png
+  autor: Modifications by User:Quintucket to original by de:w:Benutzer:Radegast
+  licence: CC BY-SA 3.0
+  popis: Derivative work of freely-licensed (for any purpose but not public domain, if I understand the wording) work available at German Wikipedia de:w:Datei:Maehrisch.png, translating names to English.  Map 
+  url: https://commons.wikimedia.org/wiki/File:Moravian_dialects.png
+- File:Moravská nářečí.png
+  autor: Gwary_morawskie.png: Radegast
+derivative work: Magairlin (talk)
+  licence: Public domain
+  popis: Moravian dialects of the Czech language
+  url: https://commons.wikimedia.org/wiki/File:Moravsk%C3%A1_n%C3%A1%C5%99e%C4%8D%C3%AD.png
+- File:Regions of Moravia by Zureks.svg
+  autor: Zureks, Jiří Plocek
+  licence: CC BY-SA 4.0
+  popis: Map of ethnographical regions of Moravia, based on Plocek, Jiří: Hudba středovýchodní Evropy, p. 43. Torst 2003
+  url: https://commons.wikimedia.org/wiki/File:Regions_of_Moravia_by_Zureks.svg
+- File:Slovácko mapa.jpg
+  autor: Franta Siemens
+  licence: CC BY-SA 4.0
+  popis: Schématická mapa etnografické oblasti Slovácko
+  url: https://commons.wikimedia.org/wiki/File:Slov%C3%A1cko_mapa.jpg
+- File:Území MAS Východní Slovácko.tif
+  autor: Surmvo
+  licence: CC BY-SA 4.0
+  popis: Map of local action group MAS Východní Slovácko
+  url: https://commons.wikimedia.org/wiki/File:%C3%9Azem%C3%AD_MAS_V%C3%BDchodn%C3%AD_Slov%C3%A1cko.tif
