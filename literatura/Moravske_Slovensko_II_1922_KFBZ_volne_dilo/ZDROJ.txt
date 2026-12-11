@@ -1,0 +1,17 @@
+L. Niederle (ed.): Moravské Slovensko, svazek II (Národopis lidu českoslovanského I/2), Praha 1922.
+Exemplář Krajské knihovny Františka Bartoše ve Zlíně, v Krameriu označený licencí „public“ (volné dílo):
+  II/1: https://www.digitalniknihovna.cz/kfbz/uuid/uuid:e5c53ef5-4e28-4a03-b0d2-bada300c5213   (s. 401–664)
+  II/2: https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7   (s. 665–888)
+Obrázky stran 1500 px na šířku, OCR_text.txt = strojové čtení (neopravené).
+Staženy jen kapitoly důležité pro mapu:
+  kap_XI  – A. Boháč: Statistika a demografie (s. 800–822). Na s. 800–801 PŘESNÝ SLOVNÍ POPIS VNĚJŠÍ HRANICE
+            Moravského Slovenska „podle určení prof. Niederla a řed. Klvani“ s výčtem krajních obcí
+            (přepsáno do seznamy_obci/doplnky_seznamy_obci.csv, zdroj Bohac1922_hranice_MS). Rozloha 2649 km², 241 obcí.
+  kap_XIII – J. Klvaňa: Moravští Hrvati (s. 837–843).
+  kap_VII – J. Folprecht: Slovenské nářečí (s. 537–548) – přechodné obce na hranici nářečí.
+  kap_VIII – J. Klvaňa, F. Kretz: Výtvarné umění lidu slovenského (s. 549–594) – výšivky podle obvodů
+            (uh.-hradišťský, uh.-brodský, ostrožský, kyjovský, velecký, lanžhotský); zdroj ornamentů.
+  seznamy_tabulek_obrazku_obsah – seznam 60 barevných tabulek, obrázků a obsah obou svazků.
+Barevné tabulky ze svazku II/1 jsou v ornamenty_a_fotky/Moravske_Slovensko_II_1922_barevne_tabulky_PD/.
+POZOR: svazek I (1918/1923; Niederle – Hranice Mor. Slovenska, Klvaňa – Lidové kroje se seznamy obcí, s. 97–250)
+je v Krameriu jen pod licencí DNNT/onsite (MZK, NK, ÚZEI) – volně ke stažení není.

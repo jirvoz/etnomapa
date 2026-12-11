@@ -1,0 +1,13 @@
+Komenského mapa Moravy (1627), public domain, https://commons.wikimedia.org/wiki/File:Komensk%C3%A9ho_mapa_Moravy.jpg – zachycuje mj. názvy Zálesí (Zálesý), Podluží aj.
+
+--- doplněno 2026-12-11 (volná díla z Krameria Moravské zemské knihovny, staženo přes IIIF api.kramerius.mzk.cz, delší strana 9000 px) ---
+1881_Sembera_Mapa_zeme_Moravske_MZK_PD_list1..4_HR.jpg – A. V. Šembera: Mapa země Moravské s částmi pohraničnými Slezska, Čech,
+  Rakous i Uher, Vídeň 1881, 1 : 288 000, 4 listy (originál skenu 15344 × 11602 px na list). list1 = SZ (titul), list2 = SV (legenda),
+  list3 = JZ, list4 = JV (SLOVÁCKO). https://www.digitalniknihovna.cz/mzk/uuid/uuid:04f156c1-3b5f-469b-83b9-54d331e984ec
+  Zda mapa kreslí i jazykové/nářeční hranice, je třeba ověřit v legendě na listu 2.
+1907_Chytil_Narodnostni_mapa_Moravy_MZK_PD_list1..5_HR.jpg – A. Chytil: Národnostní mapa Moravy [1907]; list1 = mapa
+  (originál 23923 × 18503 px, zde 9000 px), list2–5 = textové přílohy. Česko-německá národnostní hranice po obcích.
+  https://www.digitalniknihovna.cz/mzk/uuid/uuid:85de9983-2456-41c0-9441-8e9f049f29db
+1854_Lepac_Perna_Narodopisna_mapka_Moravy_MZK_PD_list1..2_HR.jpg – J. Lepař: Národopisná mapka Moravy [1854]; navzdory názvu
+  jen česká × německá oblast (dva exempláře/varianty). https://www.digitalniknihovna.cz/mzk/uuid/uuid:30a8f15c-dda6-4992-91a5-aa9b226c2703
+Plné rozlišení: v Krameriu MZK, nebo IIIF …/items/<uuid strany>/image/iiif/full/max/0/default.jpg po dlaždicích.

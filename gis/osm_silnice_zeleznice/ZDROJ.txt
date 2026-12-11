@@ -1,0 +1,3 @@
+Zdroj: OpenStreetMap (Overpass API), staženo 2026-12-11.
+Licence: © přispěvatelé OpenStreetMap, ODbL 1.0 – na mapě uvést „© OpenStreetMap contributors“.
+Dotaz: viz dotaz_overpass.txt

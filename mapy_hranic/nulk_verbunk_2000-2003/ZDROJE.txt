@@ -1,0 +1,8 @@
+Schematické mapky regionů slováckého verbuňku z řady NÚLK „Lidové tance z Čech, Moravy a Slezska.
+Řada druhá: Mužské taneční projevy“, díly I–VI (Ústav lidové kultury ve Strážnici 2000–2003;
+autoři textů J. M. Krist, K. Pavlištík ad.). Vyrenderováno 300 dpi ze stran PDF.
+PDF celé brožury: literatura/lidovakultura_cz_regiony/*.pdf
+Zdroj: https://www.lidovakultura.cz/wp-content/uploads/2026/02/{kyjovsko,podluzi,hanacke-slovacko,
+  straznicko-veselsko-a-uherskoostrozsko,uherskohradistsko-a-uherskobrodsko,hornacko}.pdf
+Licence: © Národní ústav lidové kultury – chráněno autorským právem, pouze studijní podklad
+(nepřebírat do plakátu; hranice z nich lze odvodit, výčet obcí je přepsán v seznamy_obci/doplnky_seznamy_obci.csv).

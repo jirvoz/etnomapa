@@ -1,0 +1,9 @@
+NÚLK Strážnice, web https://www.lidovakultura.cz (sekce Lidové tance):
+ Lidové tance z Čech, Moravy a Slezska, řada druhá: Mužské taneční projevy (slovácký verbuňk), díly I–VI, ÚLK Strážnice 2000–2003:
+  kyjovsko.pdf (I), podluzi.pdf (II), hanacke-slovacko.pdf (III), straznicko-veselsko-a-uherskoostrozsko.pdf (IV),
+  uherskohradistsko-a-uherskobrodsko.pdf (V), hornacko.pdf (VI)  – https://www.lidovakultura.cz/wp-content/uploads/2026/02/<název>.pdf
+  Každý díl má kapitolu „Územní vymezení“ s výčtem obcí a schematickou mapku (vyrenderováno v mapy_hranic/nulk_verbunk_2000-2003/).
+ Slovacko3_2019.pdf – Lidové tance z Čech, Moravy a Slezska, díl VII, část 3: Hanácké Slovácko, Podluží a tance moravských Chorvatů (popisy tanců)
+  https://www.lidovakultura.cz/wp-content/uploads/2019/07/Slovacko3.pdf
+ Texty webových stránek k 10 tanečním oblastem Slovácka (Z. Jelínková): seznamy_obci/doplnky/lidovakultura_*.txt
+© Národní ústav lidové kultury – studijní podklad.

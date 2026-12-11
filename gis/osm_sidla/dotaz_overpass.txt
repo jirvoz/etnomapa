@@ -1,0 +1,6 @@
+[out:json][timeout:120];
+(
+  node["place"~"^(city|town|village)$"](48.45,16.30,49.45,18.40);
+  node["natural"="peak"]["name"]["ele"](48.60,16.70,49.25,18.20);
+);
+out;
