@@ -1,175 +1,180 @@
-KOD,NAZEV,OBEC,OKRES,navrh,Plocek2002,Plocek2002_podil,Jerabek,Jerabek_podil,MalachValka2015,MalachValka2015_podil
-617130,Bystřice pod Lopeníkem,Bystřice pod Lopeníkem,Uherské Hradiště,Uherskobrodsko,Moravské Kopanice,0.51,v oblasti,0.94,Slovácko (bez podoblasti),0.99
-750611,Slopné,Slopné,Zlín,Luhačovské Zálesí,Valašsko,0.96,v oblasti,1.0,Slovácko – Luhačovické Zálesí,0.7
-764230,Šumice u Uherského Brodu,Šumice,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.64,v oblasti,0.93,Slovácko (bez podoblasti),0.87
-636959,Haluzice,Haluzice,Zlín,,Valašsko,0.94,mimo vybarvení,0.55,Valašsko,1.0
-639907,Hluk,Hluk,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.7,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-755001,Starý Hrozenkov,Starý Hrozenkov,Uherské Hradiště,Moravské Kopanice,Moravské Kopanice,0.79,v oblasti (jádro),0.97,Slovácko – Kopanice,0.81
-650684,Charvátská Nová Ves,Břeclav,Břeclav,Podluží,Podluží,0.98,v oblasti,0.9,býv. německá oblast (dosídlená) – Charváti / zčásti Slovácko,0.46
-663034,Kaňovice u Luhačovic,Kaňovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.77
-716201,Ostrožská Nová Ves,Ostrožská Nová Ves,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.67,v oblasti,0.91,Slovácko (bez podoblasti),1.0
-704415,Nezdenice,Nezdenice,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.79,v oblasti,0.89,Slovácko (bez podoblasti),0.87
-734195,Přečkovice,Bojkovice,Uherské Hradiště,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Valašsko / zčásti Slovácko,0.77
-692638,Medlovice u Uherského Hradiště,Medlovice,Uherské Hradiště,Uherskohradišťsko,Kyjovsko,0.82,v oblasti,0.84,Slovácko (bez podoblasti),1.0
-669695,Korytná,Korytná,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.71,v oblasti,0.95,Slovácko (bez podoblasti),1.0
-783277,Vlachovice,Vlachovice,Zlín,,Valašsko,0.92,mimo vybarvení,0.88,Valašsko,1.0
-674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.55,mimo vybarvení,0.55,Valašsko,0.97
-649163,Hřivínův Újezd,Hřivínův Újezd,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
-755168,Starý Poddvorov,Starý Poddvorov,Hodonín,Podluží,Podluží,0.6,v oblasti,1.0,Slovácko – Podluží,0.94
-604780,Biskupice u Luhačovic,Biskupice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.78
-737461,Radějov u Strážnice,Radějov,Hodonín,Strážnicko,Strážnicko,0.85,v oblasti,0.93,Slovácko (bez podoblasti),1.0
-773131,Uherský Ostroh,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.59,v oblasti,0.98,Slovácko (bez podoblasti),1.0
-775932,Vacenovice u Kyjova,Vacenovice,Hodonín,Kyjovsko,Kyjovsko,0.75,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-675211,Krumvíř,Krumvíř,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.65,v oblasti (jádro),1.0,Slovácko – Hanácké Slovácko,0.83
-716731,Otrokovice,Otrokovice,Zlín,,Haná,0.68,mimo vybarvení,0.73,Haná / zčásti Slovácko,0.6
-684589,Lipová u Slavičína,Lipová,Zlín,Luhačovské Zálesí,Valašsko,0.99,mimo vybarvení,0.65,Valašsko,0.96
-739901,Ratíškovice,Ratíškovice,Hodonín,Kyjovsko,Kyjovsko,0.84,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-704369,Nevšová,Slavičín,Zlín,Luhačovské Zálesí,Valašsko,0.86,mimo vybarvení,0.8,Valašsko,0.94
-754871,Starovice,Starovice,Břeclav,,mimo (bílá),0.42,mimo vybarvení,1.0,býv. německá oblast (dosídlená),0.97
-765872,Těmice u Hodonína,Těmice,Hodonín,Kyjovsko,Kyjovsko,0.75,v oblasti,0.98,Slovácko (bez podoblasti),1.0
-649864,Hustopeče u Brna,Hustopeče,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.75,mimo vybarvení,0.96,býv. německá oblast (dosídlená),0.71
-716766,Kvítkovice u Otrokovic,Otrokovice,Zlín,,mimo (bílá),0.75,mimo vybarvení,1.0,Slovácko (bez podoblasti),0.64
-639435,Hlohovec,Hlohovec,Břeclav,Podluží,Podluží,0.68,mimo vybarvení,0.9,býv. německá oblast (dosídlená) – Charváti,0.78
-707856,Nový Poddvorov,Nový Poddvorov,Hodonín,Hanácké Slovácko,Hanácké Slovácko,0.67,v oblasti,1.0,Slovácko – Podluží,0.95
-796425,Žeravice u Kyjova,Žeravice,Hodonín,Kyjovsko,Kyjovsko,0.82,v oblasti,0.93,Slovácko (bez podoblasti),1.0
-688444,Ludkovice,Ludkovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.84
-607118,Boleradice,Boleradice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.79,v oblasti,0.92,Slovácko – Hanácké Slovácko,0.94
-704555,Nikolčice,Nikolčice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.83,v oblasti,0.58,Slovácko – Hanácké Slovácko,0.85
-684082,Křekov,Křekov,Zlín,,Valašsko,0.93,mimo vybarvení,0.74,Valašsko,1.0
-747106,Sehradice,Sehradice,Zlín,Luhačovské Zálesí,Valašsko,0.79,v oblasti,0.92,Slovácko – Luhačovické Zálesí,0.84
-614700,Březová u Uherského Brodu,Březová,Uherské Hradiště,Moravské Kopanice,Uherskobrodsko,0.71,v oblasti,0.76,Slovácko (bez podoblasti),0.99
-726885,Pozlovice,Pozlovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.83
-762067,Šarovy,Šarovy,Zlín,Uherskohradišťsko,mimo (bílá),0.69,mimo vybarvení,0.96,Slovácko – Hanácké Slovácko,0.72
-633585,Dubňany,Dubňany,Hodonín,Kyjovsko,Kyjovsko,0.84,v oblasti,0.93,Slovácko (bez podoblasti),1.0
-604518,Bílovice u Uherského Hradiště,Bílovice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.72,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-668711,Komárov u Napajedel,Komárov,Zlín,Uherskohradišťsko,Uherskohradišťsko,0.54,v oblasti,0.83,Slovácko (bez podoblasti),0.81
-700444,Mutěnice,Mutěnice,Hodonín,Kyjovsko,Kyjovsko,0.61,v oblasti,0.97,Slovácko (bez podoblasti),0.98
-736325,Nové Mlýny,Přítluky,Břeclav,,mimo (bílá),0.89,mimo vybarvení,0.78,býv. německá oblast (dosídlená),0.94
-636908,Halenkovice,Halenkovice,Zlín,Uherskohradišťsko,Haná,0.43,mimo vybarvení,0.74,Slovácko (bez podoblasti),1.0
-771988,Tvarožná Lhota,Tvarožná Lhota,Hodonín,Strážnicko,Strážnicko,0.91,v oblasti,0.95,Slovácko (bez podoblasti),1.0
-619001,Čejkovice,Čejkovice,Hodonín,Hanácké Slovácko,Hanácké Slovácko,0.74,v oblasti,0.55,Slovácko (bez podoblasti),0.91
-745341,Řetechov,Luhačovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.82
-616168,Bulhary,Bulhary,Břeclav,Podluží,mimo (bílá),0.91,mimo vybarvení,0.92,býv. německá oblast (dosídlená),0.96
-754404,Staré Hutě na Moravě,Staré Hutě,Uherské Hradiště,Uherskohradišťsko,Haná,0.93,mimo vybarvení,0.86,Slovácko (bez podoblasti),1.0
-666408,Klobouky u Brna,Klobouky u Brna,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.77,v oblasti,0.94,Slovácko – Hanácké Slovácko,0.88
-669661,Koryčany,Koryčany,Kroměříž,Kyjovsko,Haná,0.63,mimo vybarvení,0.78,Slovácko (bez podoblasti),0.97
-789836,Záhorovice,Záhorovice,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.6,mimo vybarvení,0.54,Slovácko (bez podoblasti),0.92
-740381,Rohatec,Rohatec,Hodonín,Strážnicko,Kyjovsko,0.5,v oblasti,0.98,Slovácko (bez podoblasti),0.96
-614831,Březůvky,Březůvky,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,0.99,Slovácko – Luhačovické Zálesí,0.87
-646377,Hovorany,Hovorany,Hodonín,Kyjovsko,Kyjovsko,0.8,v oblasti,0.7,Slovácko (bez podoblasti),0.99
-776688,Úvaly u Valtic,Valtice,Břeclav,Podluží,mimo (bílá),0.99,mimo vybarvení,0.99,býv. německá oblast (dosídlená),0.91
-780723,Veselí nad Moravou,Veselí nad Moravou,Hodonín,Strážnicko,Uherskohradišťsko,0.32,v oblasti,0.88,Slovácko (bez podoblasti),0.99
-794961,Ždánice,Ždánice,Hodonín,Hanácké Slovácko,Haná,0.77,mimo vybarvení,0.72,Slovácko – Hanácké Slovácko,0.81
-628701,Dolní Bojanovice,Dolní Bojanovice,Hodonín,Podluží,Podluží,0.98,v oblasti,0.99,Slovácko – Podluží,0.89
-756652,Strážnice na Moravě,Strážnice,Hodonín,Strážnicko,Strážnicko,0.72,v oblasti,0.96,Slovácko (bez podoblasti),0.89
-614599,Březolupy,Březolupy,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.7,v oblasti,0.81,Slovácko (bez podoblasti),1.0
-774057,Újezdec u Osvětiman,Újezdec,Uherské Hradiště,Uherskohradišťsko,Kyjovsko,0.82,v oblasti,0.9,Slovácko (bez podoblasti),1.0
-659053,Jestřabice,Koryčany,Kroměříž,Kyjovsko,Haná,0.44,mimo vybarvení,0.97,Slovácko (bez podoblasti),1.0
-797723,Žlutava,Žlutava,Zlín,Uherskohradišťsko,Haná,0.95,v oblasti,0.68,Slovácko (bez podoblasti),1.0
-659509,Ježov,Ježov,Hodonín,Kyjovsko,Kyjovsko,0.84,v oblasti,0.95,Slovácko (bez podoblasti),1.0
-618942,Čejč,Čejč,Hodonín,Kyjovsko,Hanácké Slovácko,0.53,v oblasti,0.79,Slovácko (bez podoblasti),0.96
-613584,Břeclav,Břeclav,Břeclav,Podluží,Podluží,1.0,v oblasti,0.95,Slovácko – Podluží,0.81
-617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště,Uherskobrodsko,Moravské Kopanice,0.46,v oblasti,0.97,Valašsko / zčásti Slovácko,0.49
-716171,Ostrožská Lhota,Ostrožská Lhota,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.83,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-716189,Chylice,Ostrožská Nová Ves,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.59,v oblasti,0.77,Slovácko (bez podoblasti),0.93
-606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,,Valašsko,0.89,mimo vybarvení,1.0,Valašsko,0.95
-663263,Karlín na Moravě,Karlín,Hodonín,Kyjovsko,Hanácké Slovácko,0.99,mimo vybarvení,0.7,Slovácko – Hanácké Slovácko,0.93
-784206,Vnorovy,Vnorovy,Hodonín,Strážnicko,Strážnicko,0.7,v oblasti,0.95,Slovácko (bez podoblasti),0.87
-780804,Zarazice,Veselí nad Moravou,Hodonín,Strážnicko,Strážnicko,0.75,v oblasti,0.9,Slovácko (bez podoblasti),0.97
-615625,Buchlovice,Buchlovice,Uherské Hradiště,Uherskohradišťsko,Haná,0.55,v oblasti,0.7,Slovácko (bez podoblasti),1.0
-658995,Kochavec,Rokytnice,Zlín,,Uherskobrodsko,1.0,mimo vybarvení,1.0,Valašsko,1.0
-750085,Slavičín,Slavičín,Zlín,Luhačovské Zálesí,Valašsko,0.88,mimo vybarvení,1.0,Valašsko,0.92
-679836,Nejdek u Lednice,Lednice,Břeclav,Podluží,mimo (bílá),0.94,mimo vybarvení,0.93,býv. německá oblast (dosídlená),0.94
-684881,Lískovec,Koryčany,Kroměříž,Kyjovsko,Haná,0.95,mimo vybarvení,0.61,Slovácko (bez podoblasti),0.81
-756113,Strání,Strání,Uherské Hradiště,Moravské Kopanice,Uherskobrodsko,0.64,v oblasti,0.91,Slovácko (bez podoblasti),0.94
-721158,Pitín,Pitín,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.62,mimo vybarvení,0.96,Valašsko,0.9
-699250,Moravský Žižkov,Moravský Žižkov,Břeclav,Podluží,Podluží,0.85,v oblasti,0.92,Slovácko – Podluží,0.88
-797243,Žítková,Žítková,Uherské Hradiště,Moravské Kopanice,Moravské Kopanice,0.91,v oblasti,0.63,Slovácko – Kopanice,0.75
-688576,Luhačovice,Luhačovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.98,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.84
-790346,Zaječí,Zaječí,Břeclav,,Hanácké Slovácko,0.6,mimo vybarvení,0.74,býv. německá oblast (dosídlená) / zčásti Slovácko,0.57
-780731,Veselí-Předměstí,Veselí nad Moravou,Hodonín,Strážnicko,Strážnicko,0.64,v oblasti,0.87,Slovácko (bez podoblasti),0.97
-695157,Milotice u Kyjova,Milotice,Hodonín,Kyjovsko,Kyjovsko,0.85,v oblasti,0.97,Slovácko (bez podoblasti),1.0
-754889,Starovičky,Starovičky,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.76,v oblasti,0.82,Slovácko – Hanácké Slovácko,0.94
-699233,Moravský Písek,Moravský Písek,Hodonín,Kyjovsko,Uherskohradišťsko,0.71,v oblasti,0.98,Slovácko (bez podoblasti),1.0
-648540,Hroznová Lhota,Hroznová Lhota,Hodonín,Strážnicko,Strážnicko,0.73,v oblasti,0.88,Slovácko (bez podoblasti),1.0
-606570,Bohuslavice u Zlína,Bohuslavice u Zlína,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Valašsko,0.81
-733938,Provodov na Moravě,Provodov,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,0.77,Slovácko – Luhačovické Zálesí,0.76
-778672,Velké Bílovice,Velké Bílovice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.72,mimo vybarvení,0.52,Slovácko (bez podoblasti),1.0
-608157,Bořetice u Hustopečí,Bořetice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.74,v oblasti,0.87,Slovácko – Hanácké Slovácko,0.93
-743275,Rudimov,Rudimov,Zlín,Luhačovské Zálesí,Uherskobrodsko,0.44,mimo vybarvení,1.0,Valašsko,0.94
-701572,Napajedla,Napajedla,Zlín,Uherskohradišťsko,Uherskohradišťsko,0.45,v oblasti,0.73,Slovácko (bez podoblasti),0.87
-776696,Valtice,Valtice,Břeclav,Podluží,Podluží,0.65,mimo vybarvení,0.86,býv. německá oblast (dosídlená) – Charváti,0.9
-671959,Kozojídky,Kozojídky,Hodonín,Strážnicko,Strážnicko,0.75,v oblasti,0.67,Slovácko (bez podoblasti),1.0
-716359,Osvětimany,Osvětimany,Uherské Hradiště,Uherskohradišťsko,Kyjovsko,0.75,v oblasti,0.82,Slovácko (bez podoblasti),1.0
-773123,Ostrožské Předměstí,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.64,v oblasti,0.89,Slovácko (bez podoblasti),0.98
-783269,Vlachova Lhota,Vlachova Lhota,Zlín,,Valašsko,0.95,v oblasti,0.54,Valašsko,1.0
-726877,Podhradí u Luhačovic,Podhradí,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.81
-773115,Kvačice,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.87,v oblasti,0.92,Slovácko (bez podoblasti),0.97
-766542,Terezín u Čejče,Terezín,Hodonín,Kyjovsko,Hanácké Slovácko,0.74,v oblasti,0.6,Slovácko – Hanácké Slovácko,0.95
-645656,Hostějov,Hostějov,Uherské Hradiště,Uherskohradišťsko,Kyjovsko,0.95,v oblasti,0.84,Slovácko (bez podoblasti),1.0
-734021,Prušánky,Prušánky,Hodonín,Podluží,Podluží,0.79,v oblasti,0.99,Slovácko – Podluží,0.84
-736333,Přítluky,Přítluky,Břeclav,Hanácké Slovácko,mimo (bílá),0.64,mimo vybarvení,0.98,býv. německá oblast (dosídlená),0.84
-678872,Ladná,Ladná,Břeclav,Podluží,Podluží,1.0,v oblasti,0.91,Slovácko – Podluží,0.91
-702137,Nedachlebice,Nedachlebice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.5,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-640417,Hodonín,Hodonín,Hodonín,Podluží,Podluží,0.47,v oblasti,0.93,Slovácko (bez podoblasti),0.95
-631396,Doubravy,Doubravy,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.83
-666840,Kněždub,Kněždub,Hodonín,Strážnicko,Strážnicko,0.76,v oblasti,0.94,Slovácko (bez podoblasti),1.0
-694142,Mikulčice,Mikulčice,Hodonín,Podluží,Podluží,0.97,v oblasti,0.87,Slovácko – Podluží,0.88
-643289,Horní Lhota u Luhačovic,Horní Lhota,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.57,v oblasti,0.57,Slovácko – Luhačovické Zálesí,0.84
-624632,Dambořice,Dambořice,Hodonín,Hanácké Slovácko,Hanácké Slovácko,0.44,v oblasti,0.67,Slovácko – Hanácké Slovácko,0.9
-627275,Dobrkovice,Dobrkovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.86
-752860,Spytihněv,Spytihněv,Zlín,Uherskohradišťsko,Uherskohradišťsko,0.57,v oblasti,1.0,Slovácko (bez podoblasti),0.95
-712655,Ořechov u Uherského Hradiště,Ořechov,Uherské Hradiště,Uherskohradišťsko,Kyjovsko,0.59,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-606979,Bojkovice,Bojkovice,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.59,mimo vybarvení,0.87,Valašsko,0.78
-761966,Šanov,Šanov,Zlín,Luhačovské Zálesí,Uherskobrodsko,0.73,mimo vybarvení,1.0,Valašsko,0.95
-725251,Polešovice,Polešovice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.88,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-626139,Diváky,Diváky,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.84,v oblasti,0.84,Slovácko – Hanácké Slovácko,0.94
-783285,Vrbětice,Vlachovice,Zlín,,Valašsko,0.99,mimo vybarvení,1.0,Valašsko,0.94
-788856,Vyškovec,Vyškovec,Uherské Hradiště,Moravské Kopanice,Moravské Kopanice,0.9,v oblasti,0.89,Slovácko – Kopanice,0.82
-765091,Tasov nad Veličkou,Tasov,Hodonín,Strážnicko,Horňácko,0.67,v oblasti,0.89,Slovácko (bez podoblasti),0.98
-668800,Komňa,Komňa,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.61,v oblasti,0.91,Slovácko (bez podoblasti),0.98
-720399,Petrůvka u Slavičína,Petrůvka,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,0.95,mimo vybarvení,1.0,Valašsko / zčásti Slovácko,0.78
-762059,Šardice,Šardice,Hodonín,Kyjovsko,Kyjovsko,0.74,v oblasti,0.65,Slovácko (bez podoblasti),0.99
-726346,Poštorná,Břeclav,Břeclav,Podluží,Podluží,0.99,v oblasti,0.88,Slovácko – Podluží / zčásti býv. německá oblast,0.51
-777293,Vážany u Uherského Hradiště,Vážany,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.62,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-776882,Vápenice u Starého Hrozenkova,Vápenice,Uherské Hradiště,Moravské Kopanice,Moravské Kopanice,0.93,v oblasti,0.97,Slovácko – Kopanice,0.79
-761915,Šakvice,Šakvice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.41,mimo vybarvení,1.0,Slovácko – Hanácké Slovácko,0.74
-719773,Petrov u Hodonína,Petrov,Hodonín,Strážnicko,Strážnicko,0.75,v oblasti,0.97,Slovácko (bez podoblasti),0.96
-677591,Kurdějov,Kurdějov,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.81,mimo vybarvení,0.83,Slovácko – Hanácké Slovácko / zčásti býv. německá oblast,0.61
-750077,Hrádek na Vlárské dráze,Slavičín,Zlín,Luhačovské Zálesí,Valašsko,0.81,mimo vybarvení,1.0,Valašsko,1.0
-779245,Velké Pavlovice,Velké Pavlovice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.8,v oblasti,0.76,Slovácko – Hanácké Slovácko,0.95
-721131,Hostětín,Hostětín,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.67,mimo vybarvení,1.0,Valašsko,0.84
-723835,Podivín,Podivín,Břeclav,Podluží,Podluží,0.57,mimo vybarvení,0.64,Slovácko (bez podoblasti),0.99
-604526,Včelary,Bílovice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,1.0,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-686832,Lopeník,Lopeník,Uherské Hradiště,Moravské Kopanice,Moravské Kopanice,0.92,v oblasti,0.91,Slovácko (bez podoblasti),0.94
-629537,Dolní Lhota u Luhačovic,Dolní Lhota,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.87
-617270,Bzenec,Bzenec,Hodonín,Kyjovsko,Strážnicko,0.46,v oblasti,0.87,Slovácko (bez podoblasti),0.97
-661490,Josefov u Hodonína,Josefov,Hodonín,Podluží,Podluží,1.0,v oblasti,0.87,Slovácko – Podluží,0.87
-606383,Bohumilice,Klobouky u Brna,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.73,v oblasti,0.9,Slovácko – Hanácké Slovácko,0.88
-761842,Syrovín,Syrovín,Hodonín,Kyjovsko,Kyjovsko,0.61,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-767778,Topolná,Topolná,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.86,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-796450,Žeraviny,Žeraviny,Hodonín,Strážnicko,Strážnicko,0.82,v oblasti,1.0,Slovácko (bez podoblasti),1.0
-796018,Želetice u Kyjova,Želetice,Hodonín,Hanácké Slovácko,Hanácké Slovácko,0.77,v oblasti,0.86,Slovácko – Hanácké Slovácko,0.94
-779679,Velký Ořechov,Velký Ořechov,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.87
-758612,Stupava,Stupava,Uherské Hradiště,Uherskohradišťsko,Haná,0.83,mimo vybarvení,1.0,Slovácko (bez podoblasti),0.92
-689343,Lužice u Hodonína,Lužice,Hodonín,Podluží,Podluží,0.95,v oblasti,0.82,Slovácko – Podluží,0.92
-757730,Stříbrnice u Uherského Hradiště,Stříbrnice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.41,v oblasti,0.86,Slovácko (bez podoblasti),1.0
-605344,Blatnička,Blatnička,Hodonín,Uherskohradišťsko,Uherskohradišťsko,0.37,v oblasti,0.93,Slovácko (bez podoblasti),1.0
-780791,Milokošť,Veselí nad Moravou,Hodonín,Strážnicko,Uherskohradišťsko,0.54,v oblasti,0.9,Slovácko (bez podoblasti),0.95
-750069,Divnice,Slavičín,Zlín,Luhačovské Zálesí,Valašsko,0.98,mimo vybarvení,1.0,Valašsko,0.94
-679828,Lednice na Moravě,Lednice,Břeclav,Podluží,Podluží,0.48,mimo vybarvení,0.83,býv. německá oblast (dosídlená) – Charváti / zčásti Slovácko,0.49
-758817,Sudoměřice,Sudoměřice,Hodonín,Strážnicko,Strážnicko,0.63,v oblasti,0.8,Slovácko (bez podoblasti),1.0
-739201,Rakvice,Rakvice,Břeclav,Hanácké Slovácko,Hanácké Slovácko,0.68,mimo vybarvení,0.91,Slovácko (bez podoblasti),0.98
-740888,Rokytnice u Slavičína,Rokytnice,Zlín,Luhačovské Zálesí,Valašsko,0.44,mimo vybarvení,1.0,Valašsko,1.0
-664944,Kladná Žilín,Luhačovice,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
-794627,Žarošice,Žarošice,Hodonín,Hanácké Slovácko,Brněnsko,0.34,v oblasti,0.61,Slovácko – Hanácké Slovácko,0.94
-600407,Archlebov,Archlebov,Hodonín,Hanácké Slovácko,Hanácké Slovácko,0.43,v oblasti,0.72,Slovácko – Hanácké Slovácko,0.9
-679119,Lanžhot,Lanžhot,Břeclav,Podluží,Podluží,0.95,v oblasti,0.85,Slovácko – Podluží,0.78
-664782,Kelníky,Kelníky,Zlín,Luhačovské Zálesí,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
-669652,Blišice,Koryčany,Kroměříž,Kyjovsko,Haná,1.0,v oblasti,0.9,Slovácko (bez podoblasti),0.86
-605310,Blatnice pod Svatým Antonínkem,Blatnice pod Svatým Antonínkem,Hodonín,Uherskohradišťsko,Uherskohradišťsko,0.69,v oblasti,0.92,Slovácko (bez podoblasti),1.0
-696072,Javorovec,Mistřice,Uherské Hradiště,Uherskohradišťsko,Uherskohradišťsko,0.7,v oblasti,0.7,Slovácko – Hanácké Slovácko,0.71
-630608,Domanín,Domanín,Hodonín,Kyjovsko,Kyjovsko,0.74,v oblasti,0.97,Slovácko (bez podoblasti),1.0
-784192,Lidéřovice na Moravě,Vnorovy,Hodonín,Strážnicko,Strážnicko,0.87,v oblasti,0.83,Slovácko – Hanácké Slovácko,0.94
-643599,Horní Němčí,Horní Němčí,Uherské Hradiště,Uherskobrodsko,Uherskobrodsko,0.66,v oblasti,0.96,Slovácko (bez podoblasti),1.0
-724882,Pohořelice u Napajedel,Pohořelice,Zlín,Uherskohradišťsko,mimo (bílá),0.4,v oblasti,0.6,Slovácko (bez podoblasti),1.0
+# Strojové čtení tří cizích map po katastrech (skripty/cti_mapy.py): J. Plocek, Folklorní mapa Moravy (Gnosis Brno 2002);
+# R. Jeřábek, K. Zpěvák, Národopisné oblasti Moravy a Slezska (NÚLK); R. Malach, M. Válka, Etnografická rajonizace
+# Moravy a Slezska (MU 2015). Jen katastry, které přehled a web ukazují u sporných bodů; plné čtení zůstává u autora.
+# Orientační: přesnost překryvu 150–400 m, sloupce *_podil = podíl převažující barvy v katastru.
+# Nejsou to údaje autorů map; licence projektu se na tyto sloupce nevztahuje.
+KOD,NAZEV,OBEC,OKRES,Plocek2002,Plocek2002_podil,Jerabek,Jerabek_podil,MalachValka2015,MalachValka2015_podil
+600407,Archlebov,Archlebov,Hodonín,Hanácké Slovácko,0.43,v oblasti,0.72,Slovácko – Hanácké Slovácko,0.9
+604518,Bílovice u Uherského Hradiště,Bílovice,Uherské Hradiště,Uherskohradišťsko,0.72,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+604526,Včelary,Bílovice,Uherské Hradiště,Uherskohradišťsko,1.0,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+604780,Biskupice u Luhačovic,Biskupice,Zlín,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.78
+605310,Blatnice pod Svatým Antonínkem,Blatnice pod Svatým Antonínkem,Hodonín,Uherskohradišťsko,0.69,v oblasti,0.92,Slovácko (bez podoblasti),1.0
+605344,Blatnička,Blatnička,Hodonín,Uherskohradišťsko,0.37,v oblasti,0.93,Slovácko (bez podoblasti),1.0
+606383,Bohumilice,Klobouky u Brna,Břeclav,Hanácké Slovácko,0.73,v oblasti,0.9,Slovácko – Hanácké Slovácko,0.88
+606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,Valašsko,0.89,mimo vybarvení,1.0,Valašsko,0.95
+606570,Bohuslavice u Zlína,Bohuslavice u Zlína,Zlín,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Valašsko,0.81
+606979,Bojkovice,Bojkovice,Uherské Hradiště,Uherskobrodsko,0.59,mimo vybarvení,0.87,Valašsko,0.78
+607118,Boleradice,Boleradice,Břeclav,Hanácké Slovácko,0.79,v oblasti,0.92,Slovácko – Hanácké Slovácko,0.94
+608157,Bořetice u Hustopečí,Bořetice,Břeclav,Hanácké Slovácko,0.74,v oblasti,0.87,Slovácko – Hanácké Slovácko,0.93
+613584,Břeclav,Břeclav,Břeclav,Podluží,1.0,v oblasti,0.95,Slovácko – Podluží,0.81
+614599,Březolupy,Březolupy,Uherské Hradiště,Uherskohradišťsko,0.7,v oblasti,0.81,Slovácko (bez podoblasti),1.0
+614700,Březová u Uherského Brodu,Březová,Uherské Hradiště,Uherskobrodsko,0.71,v oblasti,0.76,Slovácko (bez podoblasti),0.99
+614831,Březůvky,Březůvky,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,0.99,Slovácko – Luhačovické Zálesí,0.87
+615625,Buchlovice,Buchlovice,Uherské Hradiště,Haná,0.55,v oblasti,0.7,Slovácko (bez podoblasti),1.0
+616168,Bulhary,Bulhary,Břeclav,mimo (bílá),0.91,mimo vybarvení,0.92,býv. německá oblast (dosídlená),0.96
+617130,Bystřice pod Lopeníkem,Bystřice pod Lopeníkem,Uherské Hradiště,Moravské Kopanice,0.51,v oblasti,0.94,Slovácko (bez podoblasti),0.99
+617270,Bzenec,Bzenec,Hodonín,Strážnicko,0.46,v oblasti,0.87,Slovácko (bez podoblasti),0.97
+617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště,Moravské Kopanice,0.46,v oblasti,0.97,Valašsko / zčásti Slovácko,0.49
+618942,Čejč,Čejč,Hodonín,Hanácké Slovácko,0.53,v oblasti,0.79,Slovácko (bez podoblasti),0.96
+619001,Čejkovice,Čejkovice,Hodonín,Hanácké Slovácko,0.74,v oblasti,0.55,Slovácko (bez podoblasti),0.91
+624632,Dambořice,Dambořice,Hodonín,Hanácké Slovácko,0.44,v oblasti,0.67,Slovácko – Hanácké Slovácko,0.9
+626139,Diváky,Diváky,Břeclav,Hanácké Slovácko,0.84,v oblasti,0.84,Slovácko – Hanácké Slovácko,0.94
+627275,Dobrkovice,Dobrkovice,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.86
+628701,Dolní Bojanovice,Dolní Bojanovice,Hodonín,Podluží,0.98,v oblasti,0.99,Slovácko – Podluží,0.89
+629537,Dolní Lhota u Luhačovic,Dolní Lhota,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.87
+630608,Domanín,Domanín,Hodonín,Kyjovsko,0.74,v oblasti,0.97,Slovácko (bez podoblasti),1.0
+631396,Doubravy,Doubravy,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.83
+633585,Dubňany,Dubňany,Hodonín,Kyjovsko,0.84,v oblasti,0.93,Slovácko (bez podoblasti),1.0
+636908,Halenkovice,Halenkovice,Zlín,Haná,0.43,mimo vybarvení,0.74,Slovácko (bez podoblasti),1.0
+636959,Haluzice,Haluzice,Zlín,Valašsko,0.94,mimo vybarvení,0.55,Valašsko,1.0
+639435,Hlohovec,Hlohovec,Břeclav,Podluží,0.68,mimo vybarvení,0.9,býv. německá oblast (dosídlená) – Charváti,0.78
+639907,Hluk,Hluk,Uherské Hradiště,Uherskohradišťsko,0.7,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+640417,Hodonín,Hodonín,Hodonín,Podluží,0.47,v oblasti,0.93,Slovácko (bez podoblasti),0.95
+643289,Horní Lhota u Luhačovic,Horní Lhota,Zlín,Luhačovské Zálesí,0.57,v oblasti,0.57,Slovácko – Luhačovické Zálesí,0.84
+643599,Horní Němčí,Horní Němčí,Uherské Hradiště,Uherskobrodsko,0.66,v oblasti,0.96,Slovácko (bez podoblasti),1.0
+645656,Hostějov,Hostějov,Uherské Hradiště,Kyjovsko,0.95,v oblasti,0.84,Slovácko (bez podoblasti),1.0
+646377,Hovorany,Hovorany,Hodonín,Kyjovsko,0.8,v oblasti,0.7,Slovácko (bez podoblasti),0.99
+648540,Hroznová Lhota,Hroznová Lhota,Hodonín,Strážnicko,0.73,v oblasti,0.88,Slovácko (bez podoblasti),1.0
+649163,Hřivínův Újezd,Hřivínův Újezd,Zlín,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
+649864,Hustopeče u Brna,Hustopeče,Břeclav,Hanácké Slovácko,0.75,mimo vybarvení,0.96,býv. německá oblast (dosídlená),0.71
+650684,Charvátská Nová Ves,Břeclav,Břeclav,Podluží,0.98,v oblasti,0.9,býv. německá oblast (dosídlená) – Charváti / zčásti Slovácko,0.46
+658995,Kochavec,Rokytnice,Zlín,Uherskobrodsko,1.0,mimo vybarvení,1.0,Valašsko,1.0
+659053,Jestřabice,Koryčany,Kroměříž,Haná,0.44,mimo vybarvení,0.97,Slovácko (bez podoblasti),1.0
+659509,Ježov,Ježov,Hodonín,Kyjovsko,0.84,v oblasti,0.95,Slovácko (bez podoblasti),1.0
+661490,Josefov u Hodonína,Josefov,Hodonín,Podluží,1.0,v oblasti,0.87,Slovácko – Podluží,0.87
+663034,Kaňovice u Luhačovic,Kaňovice,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.77
+663263,Karlín na Moravě,Karlín,Hodonín,Hanácké Slovácko,0.99,mimo vybarvení,0.7,Slovácko – Hanácké Slovácko,0.93
+664782,Kelníky,Kelníky,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
+664944,Kladná Žilín,Luhačovice,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.9
+666408,Klobouky u Brna,Klobouky u Brna,Břeclav,Hanácké Slovácko,0.77,v oblasti,0.94,Slovácko – Hanácké Slovácko,0.88
+666840,Kněždub,Kněždub,Hodonín,Strážnicko,0.76,v oblasti,0.94,Slovácko (bez podoblasti),1.0
+668711,Komárov u Napajedel,Komárov,Zlín,Uherskohradišťsko,0.54,v oblasti,0.83,Slovácko (bez podoblasti),0.81
+668800,Komňa,Komňa,Uherské Hradiště,Uherskobrodsko,0.61,v oblasti,0.91,Slovácko (bez podoblasti),0.98
+669652,Blišice,Koryčany,Kroměříž,Haná,1.0,v oblasti,0.9,Slovácko (bez podoblasti),0.86
+669661,Koryčany,Koryčany,Kroměříž,Haná,0.63,mimo vybarvení,0.78,Slovácko (bez podoblasti),0.97
+669695,Korytná,Korytná,Uherské Hradiště,Uherskobrodsko,0.71,v oblasti,0.95,Slovácko (bez podoblasti),1.0
+671959,Kozojídky,Kozojídky,Hodonín,Strážnicko,0.75,v oblasti,0.67,Slovácko (bez podoblasti),1.0
+674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,Uherskobrodsko,0.55,mimo vybarvení,0.55,Valašsko,0.97
+675211,Krumvíř,Krumvíř,Břeclav,Hanácké Slovácko,0.65,v oblasti (jádro),1.0,Slovácko – Hanácké Slovácko,0.83
+677591,Kurdějov,Kurdějov,Břeclav,Hanácké Slovácko,0.81,mimo vybarvení,0.83,Slovácko – Hanácké Slovácko / zčásti býv. německá oblast,0.61
+678872,Ladná,Ladná,Břeclav,Podluží,1.0,v oblasti,0.91,Slovácko – Podluží,0.91
+679119,Lanžhot,Lanžhot,Břeclav,Podluží,0.95,v oblasti,0.85,Slovácko – Podluží,0.78
+679828,Lednice na Moravě,Lednice,Břeclav,Podluží,0.48,mimo vybarvení,0.83,býv. německá oblast (dosídlená) – Charváti / zčásti Slovácko,0.49
+679836,Nejdek u Lednice,Lednice,Břeclav,mimo (bílá),0.94,mimo vybarvení,0.93,býv. německá oblast (dosídlená),0.94
+684082,Křekov,Křekov,Zlín,Valašsko,0.93,mimo vybarvení,0.74,Valašsko,1.0
+684589,Lipová u Slavičína,Lipová,Zlín,Valašsko,0.99,mimo vybarvení,0.65,Valašsko,0.96
+684881,Lískovec,Koryčany,Kroměříž,Haná,0.95,mimo vybarvení,0.61,Slovácko (bez podoblasti),0.81
+686832,Lopeník,Lopeník,Uherské Hradiště,Moravské Kopanice,0.92,v oblasti,0.91,Slovácko (bez podoblasti),0.94
+688444,Ludkovice,Ludkovice,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.84
+688576,Luhačovice,Luhačovice,Zlín,Luhačovské Zálesí,0.98,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.84
+689343,Lužice u Hodonína,Lužice,Hodonín,Podluží,0.95,v oblasti,0.82,Slovácko – Podluží,0.92
+692638,Medlovice u Uherského Hradiště,Medlovice,Uherské Hradiště,Kyjovsko,0.82,v oblasti,0.84,Slovácko (bez podoblasti),1.0
+694142,Mikulčice,Mikulčice,Hodonín,Podluží,0.97,v oblasti,0.87,Slovácko – Podluží,0.88
+695157,Milotice u Kyjova,Milotice,Hodonín,Kyjovsko,0.85,v oblasti,0.97,Slovácko (bez podoblasti),1.0
+696072,Javorovec,Mistřice,Uherské Hradiště,Uherskohradišťsko,0.7,v oblasti,0.7,Slovácko – Hanácké Slovácko,0.71
+699233,Moravský Písek,Moravský Písek,Hodonín,Uherskohradišťsko,0.71,v oblasti,0.98,Slovácko (bez podoblasti),1.0
+699250,Moravský Žižkov,Moravský Žižkov,Břeclav,Podluží,0.85,v oblasti,0.92,Slovácko – Podluží,0.88
+700444,Mutěnice,Mutěnice,Hodonín,Kyjovsko,0.61,v oblasti,0.97,Slovácko (bez podoblasti),0.98
+701572,Napajedla,Napajedla,Zlín,Uherskohradišťsko,0.45,v oblasti,0.73,Slovácko (bez podoblasti),0.87
+702137,Nedachlebice,Nedachlebice,Uherské Hradiště,Uherskohradišťsko,0.5,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+704369,Nevšová,Slavičín,Zlín,Valašsko,0.86,mimo vybarvení,0.8,Valašsko,0.94
+704415,Nezdenice,Nezdenice,Uherské Hradiště,Uherskobrodsko,0.79,v oblasti,0.89,Slovácko (bez podoblasti),0.87
+704555,Nikolčice,Nikolčice,Břeclav,Hanácké Slovácko,0.83,v oblasti,0.58,Slovácko – Hanácké Slovácko,0.85
+707856,Nový Poddvorov,Nový Poddvorov,Hodonín,Hanácké Slovácko,0.67,v oblasti,1.0,Slovácko – Podluží,0.95
+712655,Ořechov u Uherského Hradiště,Ořechov,Uherské Hradiště,Kyjovsko,0.59,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+716171,Ostrožská Lhota,Ostrožská Lhota,Uherské Hradiště,Uherskohradišťsko,0.83,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+716189,Chylice,Ostrožská Nová Ves,Uherské Hradiště,Uherskohradišťsko,0.59,v oblasti,0.77,Slovácko (bez podoblasti),0.93
+716201,Ostrožská Nová Ves,Ostrožská Nová Ves,Uherské Hradiště,Uherskohradišťsko,0.67,v oblasti,0.91,Slovácko (bez podoblasti),1.0
+716359,Osvětimany,Osvětimany,Uherské Hradiště,Kyjovsko,0.75,v oblasti,0.82,Slovácko (bez podoblasti),1.0
+716731,Otrokovice,Otrokovice,Zlín,Haná,0.68,mimo vybarvení,0.73,Haná / zčásti Slovácko,0.6
+716766,Kvítkovice u Otrokovic,Otrokovice,Zlín,mimo (bílá),0.75,mimo vybarvení,1.0,Slovácko (bez podoblasti),0.64
+719773,Petrov u Hodonína,Petrov,Hodonín,Strážnicko,0.75,v oblasti,0.97,Slovácko (bez podoblasti),0.96
+720399,Petrůvka u Slavičína,Petrůvka,Zlín,Luhačovské Zálesí,0.95,mimo vybarvení,1.0,Valašsko / zčásti Slovácko,0.78
+721131,Hostětín,Hostětín,Uherské Hradiště,Uherskobrodsko,0.67,mimo vybarvení,1.0,Valašsko,0.84
+721158,Pitín,Pitín,Uherské Hradiště,Uherskobrodsko,0.62,mimo vybarvení,0.96,Valašsko,0.9
+723835,Podivín,Podivín,Břeclav,Podluží,0.57,mimo vybarvení,0.64,Slovácko (bez podoblasti),0.99
+724882,Pohořelice u Napajedel,Pohořelice,Zlín,mimo (bílá),0.4,v oblasti,0.6,Slovácko (bez podoblasti),1.0
+725251,Polešovice,Polešovice,Uherské Hradiště,Uherskohradišťsko,0.88,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+726346,Poštorná,Břeclav,Břeclav,Podluží,0.99,v oblasti,0.88,Slovácko – Podluží / zčásti býv. německá oblast,0.51
+726877,Podhradí u Luhačovic,Podhradí,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.81
+726885,Pozlovice,Pozlovice,Zlín,Luhačovské Zálesí,0.99,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.83
+733938,Provodov na Moravě,Provodov,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,0.77,Slovácko – Luhačovické Zálesí,0.76
+734021,Prušánky,Prušánky,Hodonín,Podluží,0.79,v oblasti,0.99,Slovácko – Podluží,0.84
+734195,Přečkovice,Bojkovice,Uherské Hradiště,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Valašsko / zčásti Slovácko,0.77
+736325,Nové Mlýny,Přítluky,Břeclav,mimo (bílá),0.89,mimo vybarvení,0.78,býv. německá oblast (dosídlená),0.94
+736333,Přítluky,Přítluky,Břeclav,mimo (bílá),0.64,mimo vybarvení,0.98,býv. německá oblast (dosídlená),0.84
+737461,Radějov u Strážnice,Radějov,Hodonín,Strážnicko,0.85,v oblasti,0.93,Slovácko (bez podoblasti),1.0
+739201,Rakvice,Rakvice,Břeclav,Hanácké Slovácko,0.68,mimo vybarvení,0.91,Slovácko (bez podoblasti),0.98
+739901,Ratíškovice,Ratíškovice,Hodonín,Kyjovsko,0.84,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+740381,Rohatec,Rohatec,Hodonín,Kyjovsko,0.5,v oblasti,0.98,Slovácko (bez podoblasti),0.96
+740888,Rokytnice u Slavičína,Rokytnice,Zlín,Valašsko,0.44,mimo vybarvení,1.0,Valašsko,1.0
+743275,Rudimov,Rudimov,Zlín,Uherskobrodsko,0.44,mimo vybarvení,1.0,Valašsko,0.94
+745341,Řetechov,Luhačovice,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.82
+747106,Sehradice,Sehradice,Zlín,Valašsko,0.79,v oblasti,0.92,Slovácko – Luhačovické Zálesí,0.84
+750069,Divnice,Slavičín,Zlín,Valašsko,0.98,mimo vybarvení,1.0,Valašsko,0.94
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,Valašsko,0.81,mimo vybarvení,1.0,Valašsko,1.0
+750085,Slavičín,Slavičín,Zlín,Valašsko,0.88,mimo vybarvení,1.0,Valašsko,0.92
+750611,Slopné,Slopné,Zlín,Valašsko,0.96,v oblasti,1.0,Slovácko – Luhačovické Zálesí,0.7
+752860,Spytihněv,Spytihněv,Zlín,Uherskohradišťsko,0.57,v oblasti,1.0,Slovácko (bez podoblasti),0.95
+754404,Staré Hutě na Moravě,Staré Hutě,Uherské Hradiště,Haná,0.93,mimo vybarvení,0.86,Slovácko (bez podoblasti),1.0
+754871,Starovice,Starovice,Břeclav,mimo (bílá),0.42,mimo vybarvení,1.0,býv. německá oblast (dosídlená),0.97
+754889,Starovičky,Starovičky,Břeclav,Hanácké Slovácko,0.76,v oblasti,0.82,Slovácko – Hanácké Slovácko,0.94
+755001,Starý Hrozenkov,Starý Hrozenkov,Uherské Hradiště,Moravské Kopanice,0.79,v oblasti (jádro),0.97,Slovácko – Kopanice,0.81
+755168,Starý Poddvorov,Starý Poddvorov,Hodonín,Podluží,0.6,v oblasti,1.0,Slovácko – Podluží,0.94
+756113,Strání,Strání,Uherské Hradiště,Uherskobrodsko,0.64,v oblasti,0.91,Slovácko (bez podoblasti),0.94
+756652,Strážnice na Moravě,Strážnice,Hodonín,Strážnicko,0.72,v oblasti,0.96,Slovácko (bez podoblasti),0.89
+757730,Stříbrnice u Uherského Hradiště,Stříbrnice,Uherské Hradiště,Uherskohradišťsko,0.41,v oblasti,0.86,Slovácko (bez podoblasti),1.0
+758612,Stupava,Stupava,Uherské Hradiště,Haná,0.83,mimo vybarvení,1.0,Slovácko (bez podoblasti),0.92
+758817,Sudoměřice,Sudoměřice,Hodonín,Strážnicko,0.63,v oblasti,0.8,Slovácko (bez podoblasti),1.0
+761842,Syrovín,Syrovín,Hodonín,Kyjovsko,0.61,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+761915,Šakvice,Šakvice,Břeclav,Hanácké Slovácko,0.41,mimo vybarvení,1.0,Slovácko – Hanácké Slovácko,0.74
+761966,Šanov,Šanov,Zlín,Uherskobrodsko,0.73,mimo vybarvení,1.0,Valašsko,0.95
+762059,Šardice,Šardice,Hodonín,Kyjovsko,0.74,v oblasti,0.65,Slovácko (bez podoblasti),0.99
+762067,Šarovy,Šarovy,Zlín,mimo (bílá),0.69,mimo vybarvení,0.96,Slovácko – Hanácké Slovácko,0.72
+764230,Šumice u Uherského Brodu,Šumice,Uherské Hradiště,Uherskobrodsko,0.64,v oblasti,0.93,Slovácko (bez podoblasti),0.87
+765091,Tasov nad Veličkou,Tasov,Hodonín,Horňácko,0.67,v oblasti,0.89,Slovácko (bez podoblasti),0.98
+765872,Těmice u Hodonína,Těmice,Hodonín,Kyjovsko,0.75,v oblasti,0.98,Slovácko (bez podoblasti),1.0
+766542,Terezín u Čejče,Terezín,Hodonín,Hanácké Slovácko,0.74,v oblasti,0.6,Slovácko – Hanácké Slovácko,0.95
+767778,Topolná,Topolná,Uherské Hradiště,Uherskohradišťsko,0.86,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+771988,Tvarožná Lhota,Tvarožná Lhota,Hodonín,Strážnicko,0.91,v oblasti,0.95,Slovácko (bez podoblasti),1.0
+773115,Kvačice,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,0.87,v oblasti,0.92,Slovácko (bez podoblasti),0.97
+773123,Ostrožské Předměstí,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,0.64,v oblasti,0.89,Slovácko (bez podoblasti),0.98
+773131,Uherský Ostroh,Uherský Ostroh,Uherské Hradiště,Uherskohradišťsko,0.59,v oblasti,0.98,Slovácko (bez podoblasti),1.0
+774057,Újezdec u Osvětiman,Újezdec,Uherské Hradiště,Kyjovsko,0.82,v oblasti,0.9,Slovácko (bez podoblasti),1.0
+775932,Vacenovice u Kyjova,Vacenovice,Hodonín,Kyjovsko,0.75,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+776688,Úvaly u Valtic,Valtice,Břeclav,mimo (bílá),0.99,mimo vybarvení,0.99,býv. německá oblast (dosídlená),0.91
+776696,Valtice,Valtice,Břeclav,Podluží,0.65,mimo vybarvení,0.86,býv. německá oblast (dosídlená) – Charváti,0.9
+776882,Vápenice u Starého Hrozenkova,Vápenice,Uherské Hradiště,Moravské Kopanice,0.93,v oblasti,0.97,Slovácko – Kopanice,0.79
+777293,Vážany u Uherského Hradiště,Vážany,Uherské Hradiště,Uherskohradišťsko,0.62,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+778672,Velké Bílovice,Velké Bílovice,Břeclav,Hanácké Slovácko,0.72,mimo vybarvení,0.52,Slovácko (bez podoblasti),1.0
+779245,Velké Pavlovice,Velké Pavlovice,Břeclav,Hanácké Slovácko,0.8,v oblasti,0.76,Slovácko – Hanácké Slovácko,0.95
+779679,Velký Ořechov,Velký Ořechov,Zlín,Luhačovské Zálesí,1.0,mimo vybarvení,1.0,Slovácko – Luhačovické Zálesí,0.87
+780723,Veselí nad Moravou,Veselí nad Moravou,Hodonín,Uherskohradišťsko,0.32,v oblasti,0.88,Slovácko (bez podoblasti),0.99
+780731,Veselí-Předměstí,Veselí nad Moravou,Hodonín,Strážnicko,0.64,v oblasti,0.87,Slovácko (bez podoblasti),0.97
+780791,Milokošť,Veselí nad Moravou,Hodonín,Uherskohradišťsko,0.54,v oblasti,0.9,Slovácko (bez podoblasti),0.95
+780804,Zarazice,Veselí nad Moravou,Hodonín,Strážnicko,0.75,v oblasti,0.9,Slovácko (bez podoblasti),0.97
+783269,Vlachova Lhota,Vlachova Lhota,Zlín,Valašsko,0.95,v oblasti,0.54,Valašsko,1.0
+783277,Vlachovice,Vlachovice,Zlín,Valašsko,0.92,mimo vybarvení,0.88,Valašsko,1.0
+783285,Vrbětice,Vlachovice,Zlín,Valašsko,0.99,mimo vybarvení,1.0,Valašsko,0.94
+784192,Lidéřovice na Moravě,Vnorovy,Hodonín,Strážnicko,0.87,v oblasti,0.83,Slovácko – Hanácké Slovácko,0.94
+784206,Vnorovy,Vnorovy,Hodonín,Strážnicko,0.7,v oblasti,0.95,Slovácko (bez podoblasti),0.87
+788856,Vyškovec,Vyškovec,Uherské Hradiště,Moravské Kopanice,0.9,v oblasti,0.89,Slovácko – Kopanice,0.82
+789836,Záhorovice,Záhorovice,Uherské Hradiště,Uherskobrodsko,0.6,mimo vybarvení,0.54,Slovácko (bez podoblasti),0.92
+790346,Zaječí,Zaječí,Břeclav,Hanácké Slovácko,0.6,mimo vybarvení,0.74,býv. německá oblast (dosídlená) / zčásti Slovácko,0.57
+794627,Žarošice,Žarošice,Hodonín,Brněnsko,0.34,v oblasti,0.61,Slovácko – Hanácké Slovácko,0.94
+794961,Ždánice,Ždánice,Hodonín,Haná,0.77,mimo vybarvení,0.72,Slovácko – Hanácké Slovácko,0.81
+796018,Želetice u Kyjova,Želetice,Hodonín,Hanácké Slovácko,0.77,v oblasti,0.86,Slovácko – Hanácké Slovácko,0.94
+796425,Žeravice u Kyjova,Žeravice,Hodonín,Kyjovsko,0.82,v oblasti,0.93,Slovácko (bez podoblasti),1.0
+796450,Žeraviny,Žeraviny,Hodonín,Strážnicko,0.82,v oblasti,1.0,Slovácko (bez podoblasti),1.0
+797243,Žítková,Žítková,Uherské Hradiště,Moravské Kopanice,0.91,v oblasti,0.63,Slovácko – Kopanice,0.75
+797723,Žlutava,Žlutava,Zlín,Haná,0.95,v oblasti,0.68,Slovácko (bez podoblasti),1.0

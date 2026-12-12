@@ -264,8 +264,9 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
 
 Pomocné skripty ke sporným bodům:
 - `seznamy_obci/doplnky/mkcsv_klvana1899.py` – doplní do seznamu pramenů Klvaňu 1899 a nominaci verbuňku 2004 (pak spustit krok 1).
-- `cti_mapy.py` – strojově přečte georeferencované mapy po katastrech → `seznamy_obci/cteni_map_KU.csv`
-  (georeference je v `gis/georeference_zdrojovych_map.json`, přesnost 150–400 m).
+- `cti_mapy.py` – strojově přečte georeferencované mapy po katastrech → `seznamy_obci/cteni_map_KU_vse.csv`
+  (plné čtení, jen místně; georeference je v `gis/georeference_zdrojovych_map.json`, přesnost 150–400 m).
+  Z něj `sporne_prehled.py` zapíše zúženou `cteni_map_KU.csv` (jen katastry, které ukazuje web).
 - `sporne_mapy.py [bod …]` – detailní mapy a překryvy do `sporne_body/mapy/`.
 - `sporne_prehled.py` – souhrn `sporne_body/PREHLED.md` a `index.html`.
 
@@ -370,7 +371,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 2. **Rozhodnout sporné body** podle `sporne_body/index.html` (rozhodovací list nahoře); rozhodnutí a opravy
    z oddílu „Opravy, které doporučuji bez ohledu na rozhodnutí“ zapsat do `navrh_regionu_rucni_opravy.csv`,
    spustit skripty 2–5 a opravit texty v `web.py`.
-3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU.csv`). V knihovně zbývá ověřit
+3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
    Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
 4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků a ornamentů (`skripty/vysivky.py`),
    legenda, tiráž; export PDF pro tiskárnu (CMYK).
@@ -382,6 +383,7 @@ a DIBAVOD byly nahrazeny). Jednotný
 text je `ZDROJE` v `skripty/koncepty_spolecne.py`. U převzatých
 obrázků z Commons viz `ZDROJE_licence.txt`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (bod 2). Kresbu, rozvržení, titul ani barvy z ní nepřebírat.
+Sloupce se čtením cizích map v `seznamy_obci/cteni_map_KU.csv` (Plocek 2002, Jeřábek, Malach–Válka 2015) jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 
 ---
 
@@ -398,7 +400,10 @@ Mimo git (viz `.gitignore`):
 - **vykreslené výstupy** – `koncepty/`, `web/`, `sporne_body/mapy/`, `sporne_body/index.html`,
   výřezy `ornamenty_a_fotky/predlohy_motivu/*.jpg`, obtahy výšivek `ornamenty_a_fotky/obtazene/` (JSON, jdou
   znovu vytvořit ze stažených předloh);
-- **odvozená binární GIS data** – `gis/*.gpkg`, `gis/relief_TM.npz`.
+- **odvozená binární GIS data** – `gis/*.gpkg`, `gis/relief_TM.npz`;
+- **plné strojové čtení chráněných map** – `seznamy_obci/cteni_map_KU_vse.csv`; v gitu je jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web.
+
+Repozitář se zveřejňuje jen přes `git push` nebo z čistého klonu, nikdy kopií složky: ve složce leží i skeny map, plné čtení map a další místní soubory. Před zveřejněním projít `git ls-files`.
 
 Obnova na novém stroji: stáhnout podklady podle záznamů o zdrojích, `python3 -m venv .venv &&
 .venv/bin/pip install -r requirements.txt`, pak skripty v pořadí podle oddílu `skripty/` výše

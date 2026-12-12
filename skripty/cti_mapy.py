@@ -2,7 +2,8 @@
 """Strojové čtení čtyř georeferencovaných zdrojových map po katastrech.
 
 Pro každé KÚ v okně spočítá, jakou barvou (vzorem) je na které mapě vybarveno, a zapíše
-seznamy_obci/cteni_map_KU.csv. Je to pomůcka: mapy jsou generalizované a překryv má přesnost
+seznamy_obci/cteni_map_KU_vse.csv (plné čtení, jen místně, mimo git; potřebuje skeny map, které v gitu nejsou;
+zúženou cteni_map_KU.csv pro git zapisuje sporne_prehled.py). Je to pomůcka: mapy jsou generalizované a překryv má přesnost
 150-400 m, takže u katastrů na hranici barev rozhoduje sloupec *_podil (podíl převažující třídy).
 
 Spuštění z kořene projektu:  .venv/bin/python -I skripty/cti_mapy.py [--ladeni]
@@ -204,7 +205,7 @@ if LADENI:
         if nn in lad:
             print(f"  M–V {nn:22s}", lad[nn])
 
-vys.to_csv(ROOT / "seznamy_obci/cteni_map_KU.csv", index=False)
+vys.to_csv(ROOT / "seznamy_obci/cteni_map_KU_vse.csv", index=False)
 sl = vys[vys["navrh"] != ""]
 print("zapsáno", len(vys), "KÚ; ve Slovácku", len(sl))
 for s in ["Plocek2002", "MalachValka2015", "Jerabek"]:

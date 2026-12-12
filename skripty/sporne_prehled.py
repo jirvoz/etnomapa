@@ -3,7 +3,8 @@
 
 Texty (otázka, varianty, hlavní důkazy, doporučení) jsou psané ručně níže; tabulky po katastrech
 se skládají z matice pramenů (seznamy_obci/matice_KU_x_zdroje.csv), z pracovního návrhu
-(seznamy_obci/navrh_prirazeni_KU.csv) a ze strojového čtení map (seznamy_obci/cteni_map_KU.csv).
+(seznamy_obci/navrh_prirazeni_KU.csv) a ze strojového čtení map: z plné seznamy_obci/cteni_map_KU_vse.csv, je-li po ruce (má ji jen autor),
+jinak ze zúžené cteni_map_KU.csv. Zúženou (jen katastry, které ukazuje přehled a web) skript zapisuje.
 Zároveň sloučí čtyři tabulky důkazů do sporne_body/dukazy_vse.csv a vypíše je po obcích
 do sporne_body/dukazy_po_obcich.md.
 
@@ -28,6 +29,17 @@ SM = importlib.util.module_from_spec(sp)
 sp.loader.exec_module(SM)
 
 DATUM = "11. 12. 2026"
+CTENI_VSE = ROOT / "seznamy_obci/cteni_map_KU_vse.csv"  # plne cteni map z cti_mapy.py, jen mistne (mimo git)
+CTENI = ROOT / "seznamy_obci/cteni_map_KU.csv"  # jen katastry, ktere ukazuje prehled a web (v gitu)
+CTENI_SLOUPCE = ["KOD", "NAZEV", "OBEC", "OKRES", "Plocek2002", "Plocek2002_podil", "Jerabek", "Jerabek_podil",
+                 "MalachValka2015", "MalachValka2015_podil"]
+CTENI_HLAVICKA = [
+    "# Strojové čtení tří cizích map po katastrech (skripty/cti_mapy.py): J. Plocek, Folklorní mapa Moravy (Gnosis Brno 2002);",
+    "# R. Jeřábek, K. Zpěvák, Národopisné oblasti Moravy a Slezska (NÚLK); R. Malach, M. Válka, Etnografická rajonizace",
+    "# Moravy a Slezska (MU 2015). Jen katastry, které přehled a web ukazují u sporných bodů; plné čtení zůstává u autora.",
+    "# Orientační: přesnost překryvu 150–400 m, sloupce *_podil = podíl převažující barvy v katastru.",
+    "# Nejsou to údaje autorů map; licence projektu se na tyto sloupce nevztahuje.",
+]
 
 # ---------------------------------------------------------------------------------------------
 # Ruční texty. Každý bod: kod (= předpona souborů map), nazev, podklady (soubor, kotva), otazka,
@@ -606,11 +618,45 @@ def md2html(t):
     return t
 
 
+def kody_na_webu(nav):
+    """Katastry, u kterych prehled a web ukazuji cteni map: okna spornych bodu a automaticky doplnene."""
+    kody = set(nav.loc[nav["sporne"].str.contains("automaticky"), "KOD"])
+    for b in BODY:
+        _, obce, okraj = SM.BODY[b["kod"]]
+        kody |= SM.okno(obce, okraj)[1]
+    return kody
+
+
+def cteni_map(nav):
+    """Cteni map jen pro katastry z kody_na_webu(). Plnou tabulku ma jen autor (cte skeny map);
+    bez ni se pouzije zuzena z gitu. Chybejici katastry vypise."""
+    kody = kody_na_webu(nav)
+    zdroj = CTENI_VSE if CTENI_VSE.exists() else CTENI
+    cm = pd.read_csv(zdroj, dtype=str, comment="#").fillna("")
+    cm = cm[cm["KOD"].isin(kody)]
+    chybi = sorted(kody - set(cm["KOD"]))
+    if chybi:
+        kde = ("spusťte znovu skripty/cti_mapy.py" if zdroj == CTENI_VSE else
+               "plné čtení map (cteni_map_KU_vse.csv) má jen autor projektu")
+        print(f"   ! čtení map chybí u {len(chybi)} katastrů ({', '.join(chybi[:5])}{' …' if len(chybi) > 5 else ''}); "
+              f"sloupce map budou prázdné – {kde}")
+    return cm
+
+
+def zapis_cteni_map(cm):
+    """Zuzena tabulka cteni map pro git: jen katastry z kody_na_webu(), s hlavickou o puvodu."""
+    with open(CTENI, "w", encoding="utf-8", newline="") as f:
+        f.write("".join(r + "\n" for r in CTENI_HLAVICKA))
+        cm[CTENI_SLOUPCE].sort_values("KOD").to_csv(f, index=False, lineterminator="\n")
+
+
 def main():
     # ---------- data ----------
     nav = pd.read_csv(ROOT / "seznamy_obci/navrh_prirazeni_KU.csv", dtype=str).fillna("")
     mat = pd.read_csv(ROOT / "seznamy_obci/matice_KU_x_zdroje.csv", dtype=str).fillna("")
-    cm = pd.read_csv(ROOT / "seznamy_obci/cteni_map_KU.csv", dtype=str).fillna("")
+    cm = cteni_map(nav)
+    if CTENI_VSE.exists():
+        zapis_cteni_map(cm)
     data = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
 
@@ -730,7 +776,7 @@ def main():
            "- `podklady_D.md` – Podchřibí, města bez krojového typu, Kyjovsko / Podluží, severní okraj",
            "- `dukazy_vse.csv`, `dukazy_po_obcich.md` – všechny důkazy po obcích",
            "- `mapy/` – detail návrhu a překryvy čtyř zdrojových map pro každé sporné místo (jen pro vlastní studium)",
-           "- `../seznamy_obci/cteni_map_KU.csv` – strojové čtení map po katastrech",
+           "- `../seznamy_obci/cteni_map_KU.csv` – strojové čtení tří map u katastrů z tohoto přehledu (plné čtení jen u autora)",
            "- `../seznamy_obci/matice_KU_x_zdroje.csv` – matice katastrů a 12 pramenů (nově Klvaňa 1899 a nominace verbuňku 2004)",
            "- `../literatura/sporne_body/` – stažené prameny k jednotlivým bodům (`dalsi/` = další prameny); "
            "`../literatura/stare_tisky_volna_dila/Klvana_kroje/` – Klvaňa 1899",

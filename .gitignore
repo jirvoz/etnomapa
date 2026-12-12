@@ -31,6 +31,8 @@ __pycache__/
 /seznamy_obci/wikipedie/
 /seznamy_obci/doplnky/*.txt
 /seznamy_obci/Niederle1923_*.txt
+# plné strojové čtení tří chráněných map (cti_mapy.py); v gitu je jen zúžená cteni_map_KU.csv (sporne_prehled.py)
+/seznamy_obci/cteni_map_KU_vse.csv
 
 # ... kromě vlastních záznamů o tom, odkud a jak se podklady stáhly
 !/literatura/**/

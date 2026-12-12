@@ -444,7 +444,7 @@ def stav_ku(kod, sporne):
 def sporne_html():
     nav = pd.read_csv(ROOT / "seznamy_obci/navrh_prirazeni_KU.csv", dtype=str).fillna("")
     mat = pd.read_csv(ROOT / "seznamy_obci/matice_KU_x_zdroje.csv", dtype=str).fillna("")
-    cm = pd.read_csv(ROOT / "seznamy_obci/cteni_map_KU.csv", dtype=str).fillna("")
+    cm = SP.cteni_map(nav)
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
     duk = pd.read_csv(ROOT / "sporne_body/dukazy_vse.csv", sep=";", dtype=str).fillna("")

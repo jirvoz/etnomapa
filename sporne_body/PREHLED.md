@@ -793,7 +793,7 @@ Nezískáno: práce o kroji ve Velkých Bílovicích (theses.cz/id/mpmwo3) nemá
 - `podklady_D.md` – Podchřibí, města bez krojového typu, Kyjovsko / Podluží, severní okraj
 - `dukazy_vse.csv`, `dukazy_po_obcich.md` – všechny důkazy po obcích
 - `mapy/` – detail návrhu a překryvy čtyř zdrojových map pro každé sporné místo (jen pro vlastní studium)
-- `../seznamy_obci/cteni_map_KU.csv` – strojové čtení map po katastrech
+- `../seznamy_obci/cteni_map_KU.csv` – strojové čtení tří map u katastrů z tohoto přehledu (plné čtení jen u autora)
 - `../seznamy_obci/matice_KU_x_zdroje.csv` – matice katastrů a 12 pramenů (nově Klvaňa 1899 a nominace verbuňku 2004)
 - `../literatura/sporne_body/` – stažené prameny k jednotlivým bodům (`dalsi/` = další prameny); `../literatura/stare_tisky_volna_dila/Klvana_kroje/` – Klvaňa 1899
 - `../mapy_hranic/atlas_krajiny_CR/` – mapa Národopisné regiony z Atlasu krajiny ČR (2009)

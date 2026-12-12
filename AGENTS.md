@@ -54,9 +54,9 @@ Všechno se spouští z kořene projektu:
 
 Ke sporným bodům patří ještě tyto skripty:
 
-- `cti_mapy.py` – strojové čtení georeferencovaných map podle `gis/georeference_zdrojovych_map.json`;
+- `cti_mapy.py` – strojové čtení georeferencovaných map podle `gis/georeference_zdrojovych_map.json` do `seznamy_obci/cteni_map_KU_vse.csv` (jen místně; potřebuje skeny map, které v gitu nejsou);
 - `sporne_mapy.py` – detailní mapy a překryvy do `sporne_body/mapy/`;
-- `sporne_prehled.py` – vytvoří `sporne_body/PREHLED.md` a `index.html`;
+- `sporne_prehled.py` – vytvoří `sporne_body/PREHLED.md`, `index.html` a zúženou `seznamy_obci/cteni_map_KU.csv` (jen katastry, které ukazuje web);
 - `seznamy_obci/doplnky/mkcsv_*.py` – doplní prameny do seznamu obcí.
 
 Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černobílé snímky z Niederleho) čte krok 4.
@@ -118,7 +118,8 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
    - skeny a výřezy cizích map (`mapy_hranic/`, včetně Plockovy mapy `mapy_hranic/plocek_2002_folklorni_mapa_moravy/`;
      `sporne_body/mapy/*_1..4_*.png`, `sporne_body/index.html`);
    - PDF z literatury;
-   - fotografie z muzeí.
+   - fotografie z muzeí;
+   - plné strojové čtení map (`seznamy_obci/cteni_map_KU_vse.csv`); v gitu smí být jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web (zužuje ji `sporne_prehled.py`, ručně ji nerozšiřovat).
 
    Plockova mapa byla podnětem a slouží k porovnání hranic; převzaté je z ní jen zařazení Strání a Březové
    (sporný bod 2). Kresbu, rozvržení, titul, barevné schéma ani jiné prvky vzhledu z ní nepřebírat.
@@ -140,7 +141,7 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
    - Ochranu proti robotům (CAPTCHA) ani přihlášení neobcházet.
    - Materiály za přihlášením (například knihovna MZK) obstará autor sám; seznam je v `README.md`, oddíl 4.
 5. **Ruční rozhodnutí patří do vstupních tabulek, ne do výstupů.** Ručně se nesmí upravovat
-   `navrh_prirazeni_KU.csv`, `matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv`, `cteni_map_KU.csv`,
+   `navrh_prirazeni_KU.csv`, `matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv`, `cteni_map_KU.csv`, `cteni_map_KU_vse.csv`,
    `sporne_body/dukazy_vse.csv`, `PREHLED.md`, `dukazy_po_obcich.md` ani `VZORY_VYSIVEK.md`.
    Všechny tyhle soubory vytváří skript.
 6. **Git.** Pravidla jsou v `.gitignore` a v `README.md`, oddíl 6.
@@ -148,6 +149,7 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
    - Textové výstupy (CSV, přehledy) přegenerujte a commitněte spolu se změnou, která je vyvolala.
      V rozdílech je pak vidět, které katastry změnily region.
    - Obrázky, PDF, HTML a stažené podklady se necommitují.
+   - Repozitář se zveřejňuje jen přes `git push` nebo z čistého klonu, nikdy kopií složky (leží v ní i skeny map, plné čtení map a další místní soubory); předem projít `git ls-files`.
 7. **Nasazení webu** dělá jen správce stránky a jen na jeho pokyn: nejdřív zkušební běh
    `rsync -n --itemize-changes`, pak ostrý. Příkaz je v `README.md` u složky `web/`. Na web patří jen obsah
    složky `web/`, kterou vytváří `web.py`.
