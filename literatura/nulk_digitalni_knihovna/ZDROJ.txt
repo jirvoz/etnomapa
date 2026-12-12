@@ -1,0 +1,10 @@
+Staženo 2026-12-11 přes veřejné API České digitální knihovny z digitální knihovny NÚLK (licence „public“).
+2000_Lidova_kultura_na_Morave_Vlastiveda_moravska_10_OCR.txt
+   J. Jančář a kol.: Lidová kultura na Moravě (Vlastivěda moravská, Země a lid, nová řada, sv. 10; ÚLK Strážnice a MVS Brno 2000),
+   OCR text všech 381 stran; kapitola R. Jeřábka „Etnické a etnografické skupiny a oblasti“ je na s. 9–29.
+   uuid:a74c1a3d-3c67-463a-97fa-28061e2b19d8
+Pajer_1973/
+   J. Pajer: Zvláštnosti lidové kultury strážnického Dolňácka (K bližší etnografické diferenciaci na Slovácku),
+   Národopisné aktuality 10, 1973, č. 4, s. 265–280; skeny stran a OCR (OCR je nekvalitní, německé resumé na s. 280 je čitelné).
+   číslo: uuid:b435a3ad-ae18-4449-bf6b-c69bc7918aa8
+© autoři a NÚLK; pro vlastní studium.

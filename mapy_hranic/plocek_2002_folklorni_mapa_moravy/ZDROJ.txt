@@ -1,0 +1,9 @@
+J. Plocek: Folklorní mapa Moravy. Gnosis Brno 2002.
+Podnět k projektu a jedna ze čtyř map, se kterými se porovnávají hranice; podle ní je zařazení Strání a Březové
+k Uherskobrodsku (sporný bod 2). Kresba, rozvržení, titul ani barvy se z ní nepřebírají.
+Původ: soubor dodal autor projektu (do 11. 12. 2026 ležel v kořeni projektu jako `mapa moravy.png`).
+Soubory:
+  mapa moravy.png   celá mapa, 3000 × 2223 px
+Použití ve skriptech: gis/georeference_zdrojovych_map.json (klíč „plocek“) → skripty/cti_mapy.py a skripty/sporne_mapy.py.
+Licence: © J. Plocek / Gnosis Brno; chráněné autorským právem, jen pro vlastní studium a porovnání hranic.
+Nepublikovat ani výřezy, nedávat do gitu.

@@ -1,0 +1,16 @@
+Podklady rešerše D (sporné body: Podchřibí; Hodonín, Bzenec, Koryčany; přechod Kyjovsko / Podluží / Hanácké Slovácko; severní okraj Uherskohradišťska). Staženo 2026-12-11.
+soubor · URL · licence / poznámka
+
+ORP_Kyjov_analyza_DSO_SMOCR.pdf · https://smocr.cz/shared/clanky/5339/ORP%20Kyjov%20-%20anal%C3%BDza%20DSO.pdf · © SMO ČR, veřejný dokument projektu meziobecní spolupráce (cca 2014); členství obcí v DSO (Hovoransko, Nový Dvůr, Bzenecko, Podchřibí, Moštěnka, Babí lom, Mutěnka)
+ZLK_krajsky_seznam_Hody_s_pravem.pdf · https://zlinskykraj.cz/file/641c23b454915632a60d88e2 · © Zlínský kraj, veřejný dokument (výtah z návrhového listu statku „Hody s právem na Uherskohradišťsku“)
+ParkRochus_Blahusek_Uherskohradistske_Dolnacko_rozvrzeni_sidla_wayback2021.txt · http://web.archive.org/web/20210507192856/https://www.parkrochus.cz/doc/172/ · © Park Rochus, o.p.s.; textový výpis archivované stránky (původní adresa http://www.parkrochus.cz/doc/172/ už text nevrací)
+Verbunk_nominace_UNESCO_2004_seznam_obci_vypis.txt · výpis z lokálního literatura/verbunk_UNESCO/Verbunk_nominace_CZ.pdf (s. 5, pozn. 8) · seznam obcí Slovácka, kde se verbuňk tančí (141) a kde se nedochoval (51); strojový výpis, ověřit proti PDF
+web_vypisy/Mikroregion_Buchlov_obce.txt · https://buchlov.cz/obce-mikroregionu/ · textový výpis stránky (zkráceno)
+web_vypisy/Slavnosti_vina_UH_mikroregiony.txt · https://www.slavnostivinauh.cz/mikroregiony · textový výpis stránky (zkráceno)
+web_vypisy/MAS_Kyjovske_Slovacko_region.txt · https://www.kyjovske-slovacko.com/cs/region · textový výpis stránky
+web_vypisy/MAS_Jizni_Slovacko_clenove.txt · https://www.jiznislovacko.cz/o-spolku/organy-spolku/valna-hromada/seznam-clenu · textový výpis stránky (zkráceno)
+web_vypisy/MAS_Jizni_Slovacko_pujcovna_kroju.txt · https://www.jiznislovacko.cz/nase-uspechy/pujcovna-kroju-na-podluzi · textový výpis stránky (zkráceno)
+web_vypisy/Wikipedie_Mikroregion_Hodoninsko.txt · https://cs.wikipedia.org/wiki/Mikroregion_Hodon%C3%ADnsko · CC BY-SA 4.0
+wikipedie_vypisy/*.txt · https://cs.wikipedia.org/wiki/<název> (API extracts) · CC BY-SA 4.0; Hodonín, Napajedla, Otrokovice, Šardice, Žeravice, Dolňácko, Koryčany, Halenkovice, Vracov
+
+Pozn.: staré doménové jméno mas-dolnimorava.cz dnes obsahuje cizí (reklamní) odkazy – nepoužívat; MAS se přejmenovala na MAS Jižní Slovácko (jiznislovacko.cz).

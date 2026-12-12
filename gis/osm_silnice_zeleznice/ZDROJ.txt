@@ -1,3 +1,5 @@
-Zdroj: OpenStreetMap (Overpass API), staženo 2026-12-11.
-Licence: © přispěvatelé OpenStreetMap, ODbL 1.0 – na mapě uvést „© OpenStreetMap contributors“.
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-11.
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).
+Podle ODbL čl. 4.6 jsou odvozená data a postup zveřejněné na https://etnomapa.kosarky.cz/data/ (vytváří skripty/web.py).
 Dotaz: viz dotaz_overpass.txt

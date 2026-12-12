@@ -1,0 +1,10 @@
+ZABAGED® – Základní báze geografických dat ČR, ČÚZK: vodní toky s názvem (vrstva 93 „Vodní tok“) a vodní plochy
+nad 0,1 km² (vrstva 132 „Vodní plocha“) v okně mapy (Slovácko + 47 km), S-JTSK (EPSG:5514), GeoJSON.
+URL: https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer (dotaz query po 2 000 prvcích;
+     celá ZABAGED je i ke stažení jako GPKG, 5,8 GB: https://atom.cuzk.gov.cz/ZABAGED-GPKG/ZABAGED-GPKG.xml)
+Staženo: 2026-12-12 skriptem skripty/stahni_podklady.py (zabaged): 22 751 úseků toků, 291 ploch.
+Licence: CC BY 4.0 (otevřená data ČÚZK, https://cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-prostorovych-dat-CUZK.aspx);
+komerční užití dovoleno. Na mapách uvádět „ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: …)“.
+Nahrazuje DIBAVOD (VÚV TGM), jehož licence nebyla nikde uvedena.
+Zpracování: skripty/priprav_podklad.py (úseky se slučují podle idvt; toky kratší než 9 km v okně se vynechávají;
+z vodních ploch se vynechávají dlouhé úzké „ostatní vodní plochy“ bez názvu, tj. koryta řek).

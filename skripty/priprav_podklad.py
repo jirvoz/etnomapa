@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 import geopandas as gpd
 from shapely.geometry import LineString, Point, box
-from shapely.ops import linemerge
+from shapely.ops import linemerge, polygonize, unary_union
 
 ROOT = Path(__file__).resolve().parent.parent
 TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs"
@@ -24,6 +24,36 @@ RUIAN = ROOT / "gis/cuzk_ruian_cr_shp/rozbaleno/1"
 def uloz(gdf, vrstva):
     gdf.to_file(OUT, layer=vrstva, driver="GPKG")
     print(f"  {vrstva}: {len(gdf)}")
+
+
+def staty(ram):
+    """Státy v rámu: ČR přesně z RÚIAN; zbytek rámu rozdělí hranice SK–AT z OSM (prodloužená o 2 km do ČR,
+    aby přetnula českou hranici i při drobném nesouladu trojmezí). Strana se pozná podle kontrolních bodů."""
+    cz = gpd.read_file(RUIAN / "STATY_P.shp").to_crs(TM).geometry.union_all().intersection(ram)
+    zbytek = ram.difference(cz)
+    js = json.load(open(ROOT / "gis/osm_hranice_statu/osm_hranice_sk_at.json"))
+    cary = [LineString([(p["lon"], p["lat"]) for p in e["geometry"]]) for e in js["elements"] if e["type"] == "way"]
+    hr = gpd.GeoSeries([linemerge(cary)], crs=4326).to_crs(TM).iloc[0]
+    if hr.geom_type != "LineString":
+        raise SystemExit(f"hranice SK–AT z OSM se nespojila do jedné linie ({hr.geom_type})")
+    k = list(hr.coords)
+    if Point(k[-1]).distance(cz) < Point(k[0]).distance(cz):
+        k = k[::-1]
+    (x0, y0), (x1, y1) = k[0], k[1]
+    d = np.hypot(x1 - x0, y1 - y0)
+    k = [(x0 - (x1 - x0) / d * 2000, y0 - (y1 - y0) / d * 2000)] + k
+    plochy = [g for g in polygonize(unary_union([zbytek.boundary, LineString(k)]))
+              if zbytek.contains(g.representative_point())]
+    kontrola = {"SK": Point(17.37, 48.68), "AT": Point(16.70, 48.45)}  # Senica, Weinviertel (WGS84)
+    kontrola = {kod: gpd.GeoSeries([p], crs=4326).to_crs(TM).iloc[0] for kod, p in kontrola.items()}
+    hlavni = {kod: next(g for g in plochy if g.contains(p)) for kod, p in kontrola.items()}
+    casti = {"SK": [], "AT": []}
+    for g in plochy:
+        kod = min(hlavni, key=lambda c: hlavni[c].distance(g) if not hlavni[c].equals(g) else -1)
+        casti[kod].append(g)
+    nazvy = {"CZ": "Česko", "SK": "Slovensko", "AT": "Rakousko"}
+    radky = [("CZ", cz)] + [(kod, unary_union(gg)) for kod, gg in casti.items()]
+    return gpd.GeoDataFrame([{"kod": kod, "nazev": nazvy[kod], "geometry": g} for kod, g in radky], crs=TM)
 
 
 def main():
@@ -67,44 +97,38 @@ def main():
     okresy = gpd.read_file(RUIAN / "OKRESY_P.shp", bbox=tuple(okno_5514)).to_crs(TM)
     uloz(okresy[["KOD", "NAZEV", "geometry"]], "okresy")
 
-    # --- státy (GISCO) oříznuté oknem
-    st = gpd.read_file(ROOT / "gis/gisco_eurostat_hranice/CNTR_RG_01M_2024_4326.geojson",
-                       bbox=tuple(okno_4326)).to_crs(TM)
-    st = st[["CNTR_ID", "NAME_ENGL", "geometry"]].copy()
-    st["geometry"] = st.geometry.intersection(okno.buffer(20000))
-    # přesnou českou hranici bereme z RÚIAN
-    cz = gpd.read_file(RUIAN / "STATY_P.shp").to_crs(TM)
-    czg = cz.geometry.union_all().intersection(okno.buffer(20000))
-    st.loc[st["CNTR_ID"] == "CZ", "geometry"] = czg
-    for i in st.index:
-        if st.loc[i, "CNTR_ID"] != "CZ":
-            st.loc[i, "geometry"] = st.loc[i, "geometry"].difference(czg)
-    # případné škvíry mezi GISCO a RÚIAN přidělit sousedům není nutné – kreslí se pod ČR
+    # --- státy: ČR z RÚIAN, zbytek okna rozdělený hranicí Slovensko–Rakousko z OSM
+    #     (gis/osm_hranice_statu/, stahuje skripty/stahni_podklady.py); dřív Eurostat GISCO, ten nedovoluje komerční užití
+    st = staty(okno.buffer(20000))
     uloz(st, "staty")
 
-    # --- vodstvo
-    rp = ROOT / "gis/dibavod_vodstvo/dib_A02_Vodni_tok_JU/A02_Vodni_tok_JU.shp"
-    r0 = gpd.read_file(rp, rows=1)
-    okno_r = okno_g.to_crs(r0.crs).total_bounds
-    reky = gpd.read_file(rp, bbox=tuple(okno_r), columns=["NAZ_TOK", "TOK_ID"]).to_crs(TM)
-    reky = reky[reky.geometry.notna()].copy()
+    # --- vodstvo ze ZABAGED® (ČÚZK, CC BY 4.0; gis/zabaged_vodstvo/, stahuje skripty/stahni_podklady.py)
+    reky = gpd.read_file(ROOT / "gis/zabaged_vodstvo/zabaged_vodni_tok.geojson").to_crs(TM)
+    reky = reky[reky.geometry.notna()].rename(columns={"jmeno": "nazev"})
+    reky["idvt"] = reky["idvt"].fillna("")
+    reky.loc[reky["idvt"] == "", "idvt"] = "n:" + reky["nazev"]
     reky["geometry"] = reky.geometry.intersection(okno)
-    reky = reky[~reky.geometry.is_empty]
+    reky = reky[~reky.geometry.is_empty].copy()
     reky["d"] = reky.length
-    delky = reky.groupby("TOK_ID")["d"].sum()
-    reky["delka_km"] = reky["TOK_ID"].map(delky) / 1000
+    delky = reky.groupby("idvt")["d"].sum()
+    reky["delka_km"] = reky["idvt"].map(delky) / 1000
     reky = reky[reky["delka_km"] >= 9]
-    rd = reky.dissolve("TOK_ID", as_index=False, aggfunc={"NAZ_TOK": "first", "delka_km": "first"})
+    rd = reky.dissolve("idvt", as_index=False, aggfunc={"nazev": "first", "delka_km": "first"})
+    # ZABAGED uvádí i druhé jméno v závorce, např. „Kyjovka (Stupava)“; na mapě stačí první
+    rd["nazev_cely"] = rd["nazev"]
+    rd["nazev"] = rd["nazev"].str.split(" (", regex=False).str[0]
     rd["geometry"] = rd.geometry.apply(lambda g: linemerge(g) if g.geom_type == "MultiLineString" else g)
     hlavni = {"Morava": 5, "Dyje": 5, "Svratka": 4, "Olšava": 3, "Bečva": 4, "Jihlava": 4, "Dřevnice": 3,
               "Kyjovka": 3, "Velička": 3, "Vlára": 3, "Trkmanka": 3, "Litava": 3, "Haná": 3}
-    rd["trida"] = rd.apply(lambda r: hlavni.get(r["NAZ_TOK"], 2 if r["delka_km"] > 18 else 1), axis=1)
-    uloz(rd, "reky")
-    npth = ROOT / "gis/dibavod_vodstvo/dib_A05_Vodni_nadrze/A05_Vodni_nadrze.shp"
-    nad = gpd.read_file(npth, bbox=tuple(okno_g.to_crs(gpd.read_file(npth, rows=1).crs).total_bounds),
-                        columns=["NAZ_NA", "PLOCHA_M2"]).to_crs(TM)
-    nad = nad[nad.area > 120000]
-    uloz(nad[["NAZ_NA", "geometry"]], "nadrze")
+    rd["trida"] = rd.apply(lambda r: hlavni.get(r["nazev"], 2 if r["delka_km"] > 18 else 1), axis=1)
+    uloz(rd[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]], "reky")
+    nad = gpd.read_file(ROOT / "gis/zabaged_vodstvo/zabaged_vodni_plocha.geojson").to_crs(TM)
+    nad = nad.rename(columns={"jmeno": "nazev"})
+    # „ostatní vodní plocha“ bez názvu jsou většinou koryta řek (dlouhé úzké plochy) – ty vynechat
+    kompakt = 4 * np.pi * nad.area / nad.length ** 2
+    nad = nad[(nad.area > 120000) & ~((nad["typ_vp_p"] == "ostatní vodní plocha") & (kompakt < 0.03))]
+    nad = nad[nad.intersects(okno)]
+    uloz(nad[["nazev", "typ_vp_p", "geometry"]], "nadrze")
 
     # --- OSM silnice a železnice
     js = json.load(open(ROOT / "gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json"))
@@ -153,8 +177,9 @@ def main():
                 v_rows.append({"nazev": t["name"], "vyska": ele, "geometry": g})
         sid = gpd.GeoDataFrame(s_rows, crs=4326).to_crs(TM)
         sid = sid[sid.within(okno)].copy()
-        staty_j = gpd.sjoin(sid, st[["CNTR_ID", "geometry"]], how="left", predicate="within")
-        sid["stat"] = staty_j["CNTR_ID"].reindex(sid.index).fillna("")
+        staty_j = gpd.sjoin(sid, st[["kod", "geometry"]], how="left", predicate="within")
+        staty_j = staty_j[~staty_j.index.duplicated()]
+        sid["stat"] = staty_j["kod"].reindex(sid.index).fillna("")
         # region podle KÚ
         j = gpd.sjoin(sid, ku[["region", "podoblast", "geometry"]], how="left", predicate="within")
         j = j[~j.index.duplicated()]

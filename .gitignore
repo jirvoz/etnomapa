@@ -1,0 +1,43 @@
+# Etnomapa – v gitu je vlastní práce: skripty, tabulky obcí a katastrů, rozhodnutí, poznámky.
+# Mimo git zůstávají stažené podklady a všechno, co skripty vykreslí (obrázky, PDF, HTML,
+# binární GIS mezivýsledky). Textové výstupy (CSV, přehledy .md) v gitu jsou: v rozdílech
+# je vidět, co se změnilo. Jak co znovu vytvořit, popisuje README.md (oddíl Verzování).
+
+# --- Prostředí Pythonu (balíčky: requirements.txt) ---
+/.venv/
+__pycache__/
+*.py[cod]
+
+# --- Vykreslené výstupy ---
+# koncepty.py a vysivky.py
+/koncepty/
+# web.py
+/web/
+# sporne_mapy.py (obsahuje i výřezy chráněných map, nesmí na web)
+/sporne_body/mapy/
+# sporne_prehled.py
+/sporne_body/index.html
+# predlohy_motivu.py (výřezy ze stažených volných děl)
+/ornamenty_a_fotky/predlohy_motivu/*.jpg
+# sparuj_obce.py, navrh_regionu.py, priprav_podklad.py (ze stažených dat RÚIAN, ZABAGED, DEM, OSM)
+/gis/*.gpkg
+/gis/*.npz
+
+# --- Stažené podklady ---
+/literatura/**
+/mapy_hranic/**
+/gis/*/**
+/ornamenty_a_fotky/*/**
+/seznamy_obci/wikipedie/
+/seznamy_obci/doplnky/*.txt
+/seznamy_obci/Niederle1923_*.txt
+
+# ... kromě vlastních záznamů o tom, odkud a jak se podklady stáhly
+!/literatura/**/
+!/mapy_hranic/**/
+!/gis/*/**/
+!/ornamenty_a_fotky/*/**/
+!/**/ZDROJ*.txt
+!/**/ZDROJ*.md
+!/**/README.md
+!/gis/*/dotaz_*.txt

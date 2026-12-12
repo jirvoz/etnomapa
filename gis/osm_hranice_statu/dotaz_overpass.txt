@@ -1,0 +1,9 @@
+[out:json][timeout:180];
+relation(14296)->.sk;
+relation(16239)->.at;
+.sk out tags;
+.at out tags;
+way(r.sk)->.a;
+way(r.at)->.b;
+way.a.b;
+out geom;

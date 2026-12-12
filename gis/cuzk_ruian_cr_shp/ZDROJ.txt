@@ -1,0 +1,8 @@
+ČÚZK – Vybrané údaje RÚIAN ve formátu SHP, celá ČR (stát, kraje, okresy, ORP, obce, katastrální území, ZSJ), S-JTSK (EPSG:5514).
+URL: https://services.cuzk.gov.cz/shp/stat/epsg-5514/1.zip (rozbaleno do rozbaleno/1/)
+Staženo: 2026-12-10 (aktuálnost dat 2026).
+Licence: otevřená data ČÚZK, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Podmínky ČÚZK: https://cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-prostorovych-dat-CUZK.aspx
+Povinné uvedení zdroje na tiskových výstupech: „ČÚZK, 2026“ + odkaz na licenci a podmínky + popis úprav
+(v projektu: výběr území, generalizace, převod do lokálního příčného Mercatoru, spojení katastrů do regionů).
+ZIP neobsahuje metadata ani licenční soubor.

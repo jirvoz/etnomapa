@@ -1,0 +1,86 @@
+{
+ "plocek": {
+  "soubor": "mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png",
+  "nazev": "J. Plocek: Folklorní mapa Moravy (Gnosis Brno 2002)",
+  "M": [
+   [
+    0.009355396674742176,
+    -0.00030763211740029474
+   ],
+   [
+    -0.0003061203360630871,
+    -0.009464941040702113
+   ],
+   [
+    1943.1712734695936,
+    1743.5378536114338
+   ]
+  ],
+  "px_na_km": 9.36,
+  "rms_m": 264,
+  "pocet_bodu": 44
+ },
+ "malach_valka": {
+  "soubor": "mapy_hranic/malach_valka_2015/vyrez_Slovacko.png",
+  "nazev": "R. Malach, M. Válka: Etnografická rajonizace Moravy a Slezska (MU 2015)",
+  "M": [
+   [
+    0.026101155152265704,
+    0.0022862568198910743
+   ],
+   [
+    0.0023631014932771546,
+    -0.02539813831089576
+   ],
+   [
+    1884.1419658878317,
+    1228.960226913843
+   ]
+  ],
+  "px_na_km": 26.201,
+  "rms_m": 378,
+  "pocet_bodu": 20
+ },
+ "jmk": {
+  "soubor": "mapy_hranic/jmk_tematicky_atlas_2017/JMK_atlas_narodopisne_oblasti_mapa_600dpi.png",
+  "nazev": "Tematický atlas Jihomoravského kraje (2017), Národopisné oblasti 1 : 900 000",
+  "M": [
+   [
+    0.026240429682850498,
+    -0.00026097894617266326
+   ],
+   [
+    -0.00034581806163758166,
+    -0.026076215711658968
+   ],
+   [
+    3864.676778246586,
+    2099.446064786057
+   ]
+  ],
+  "px_na_km": 26.242,
+  "rms_m": 148,
+  "pocet_bodu": 23
+ },
+ "jerabek": {
+  "soubor": "mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_morava.jpg",
+  "nazev": "R. Jeřábek, K. Zpěvák: Národopisné oblasti Moravy a Slezska (NÚLK)",
+  "M": [
+   [
+    0.016017703250165296,
+    0.00011285278325624992
+   ],
+   [
+    0.00014116688047582926,
+    -0.016007225707802886
+   ],
+   [
+    2988.003740889228,
+    2750.8112485899574
+   ]
+  ],
+  "px_na_km": 16.018,
+  "rms_m": 329,
+  "pocet_bodu": 29
+ }
+}

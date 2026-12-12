@@ -1,0 +1,30 @@
+Podklady rešerše B (východ Slovácka) – staženo 2026-12-11.
+soubor · URL · licence/poznámka
+
+ZLK_krajsky_seznam_641c23b454915632a60d88cc.pdf · https://zlinskykraj.cz/file/641c23b454915632a60d88cc · veřejný dokument Zlínského kraje („Masopustní mečové tance z Uherskobrodska“, zápis 10. 5. 2021)
+slovacko-2008-04.pdf · https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2008-04.pdf · © Slovácké muzeum; B. Petráková: Luhačovice a folklorismus (Slovácko L, 2008)
+slovacko-2014-02.pdf · https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2014-02.pdf · © Slovácké muzeum; L. Havlíková: Ženské soukenné obřadní sukně z Dolňácka a Podluží (okrajově)
+SMOCR_ORP_Luhacovice_analyza_DSO.pdf · https://www.smocr.cz/shared/clanky/5347/ORP Luhačovice - analýza DSO.pdf · veřejný dokument SMO ČR (cca 2014–15); členové DSO Luhačovské Zálesí, Jižní Valašsko
+SMOCR_ORP_Uhersky_Brod_analyza_DSO.pdf · https://smocr.cz/shared/clanky/5421/ORP Uherský Brod - analýza DSO.pdf · veřejný dokument SMO ČR; členové DSO Bojkovsko, Bílé Karpaty, Východní Slovácko
+MAS_Luhacovske_Zalesi_SCLLD_2014.pdf · https://www.mmr.cz/getmedia/c90e471f-a38c-407e-acd8-f40564a10f94/LZ_SCLLD_OPTP_2014_08_31.pdf · veřejný dokument (strategie MAS 2014–2020)
+MAS_Bojkovska_SCLLD_2014.pdf · https://mmr.cz/getmedia/23e112c4-284e-4f70-b856-d7b2d682713e/MAS-Bojkovska_SCLLD_2014.pdf · veřejný dokument (strategie MAS 2014–2020)
+
+web/ – kopie HTML stránek (texty © jejich provozovatelé, jen pro studijní citaci):
+luhacovskezalesi_o-mikroregionu.html · https://luhacovskezalesi.cz/o-mikroregionu/ · oddíl „Etnografie“ s výčtem obcí podle A. Václavíka
+luhacovskezalesi_obce.html · https://luhacovskezalesi.cz/aktuality-mikroregionu/obce/ · 24 členských obcí mikroregionu
+luhacovskezalesi_jizni-valassko.html · https://luhacovskezalesi.cz/cestovni-ruch/jizni-valassko/ · destinace „Jižní Valašsko“ zahrnuje i Luhačovské Zálesí
+bile-karpaty_mikroregion.html · http://www.bile-karpaty.cz/mikroregion · 9 obcí Mikroregionu Bílé Karpaty
+obecbrezova_mikroregiony.html · https://www.obecbrezova.cz/obec/informace-o-obci/mikroregiony/
+vlachovice_vlachovske-kroje.html, vlachovice_tradice-a-remesla.html · https://www.vlachovice.cz/obec/vlachovske-kroje/ , …/tradice-a-remesla/
+pitin_soubor-pitinanek.html · https://www.pitin.cz/organizace/detsky-folklorni-soubor-pitinanek/-predstavujeme-se/
+komna_soubor-podsable.html · https://www.komna.cz/organizace/spolky-a-kluby/soubor-podsable/
+folklorweb_*_id1226xx.html · https://malirstvi-stika.cz/encyklopedie/objekty1.phtml?id=122645 (…122646, 122654, 122642) · zrcadlo hesel FolklorWeb.cz / infosystem „Národopisné regiony Čech a Moravy“ (původní web FolklorWeb.cz jsem nenačítal)
+malezalesi_o-regionu.html · https://www.malezalesi.cz/o-regionu/
+proglas_folklorni-okenko_Luhacovicke_Zalesi.html · https://hudba.proglas.cz/folklor/folklor-a-dechovka/folklorni-okenko-predstavujeme-luhacovicke-zalesi/ · text B. Petrákové pro FolklorWeb
+kudyznudy_*.html · https://www.kudyznudy.cz/aktivity/moravske-kopanice-v-bilych-karpatech , …/aktivity/muzeum-lidove-kultury-a-tradic-vlachovska , …/akce/fasank-strani-festival-masopustnich-tradic-na-slov
+info-kopanice_webnode.html · https://info-kopanice.webnode.cz/kopanice/ · Informační středisko pro rozvoj Moravských Kopanic
+risy_MAS_13.html, _21, _74 · https://risy.cz/cs/vyhledavace/mistni-akcni-skupiny?id=13 (Luhačovské Zálesí), id=21 (MAS Bojkovska), id=74 (MAS Ploština) · registr MMR
+wikipedie_*.txt · https://cs.wikipedia.org/wiki/Moravské_Kopanice , …/Luhačovské_Zálesí , …/Slavičín · CC BY-SA 4.0 (výtah textu přes API)
+
+Perinka_1905_Val-Klobucky_okres/s017.txt, s018.txt, s042.txt, s063.txt, s206.txt · https://www.digitalniknihovna.cz/ (root uuid:37ad7ed9-d1c8-4e24-8af9-ee70451a087e; OCR stran) · F. V. Peřinka: Vlastivěda moravská – Val.-Klobucký okres (1905), veřejně přístupné (volné dílo); s. 17–18 Národnost, nářečí a kroj
+(Klvaňa 1899 leží v literatura/stare_tisky_volna_dila/Klvana_kroje/.)

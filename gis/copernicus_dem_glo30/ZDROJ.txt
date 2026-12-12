@@ -1,0 +1,11 @@
+Copernicus DEM GLO-30 (digitální model povrchu 30 m), 6 dlaždic N48–49 / E016–018 (Cloud Optimized GeoTIFF).
+URL: https://copernicus-dem-30m.s3.amazonaws.com/ (readme: https://copernicus-dem-30m.s3.amazonaws.com/readme.html),
+     soubory Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM/Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM.tif
+Staženo: 2026-12-11.
+Licence: licence Copernicus DEM (bezplatná, dovoluje šíření i úpravy). Povinné:
+  čl. 6(b) u upravených dat (stínovaný reliéf, převod souřadnic) doslova:
+  „produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided
+  under COPERNICUS by the European Union and ESA; all rights reserved“
+  čl. 6(c) věta o vyloučení odpovědnosti (smí být přeložená): „Organizace odpovědné za program Copernicus nenesou
+  odpovědnost za jakékoli užití Copernicus WorldDEM-30.“
+  čl. 6(d) nevzbuzovat dojem oficiální podpory.

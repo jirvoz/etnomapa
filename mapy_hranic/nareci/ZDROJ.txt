@@ -1,0 +1,11 @@
+Mapy moravských nářečí z Wikimedia Commons (licence ověřena přes API Commons 2026-12-12):
+  Czech_dialects.PNG          – volné dílo (User:Pajast)  https://commons.wikimedia.org/wiki/File:Czech_dialects.PNG
+  Gwary_morawskie.png         – volné dílo (pl:Radegast)  https://commons.wikimedia.org/wiki/File:Gwary_morawskie.png
+  Moravská_nářečí.png         – volné dílo (podle Gwary_morawskie.png)
+                                https://commons.wikimedia.org/wiki/File:Moravsk%C3%A1_n%C3%A1%C5%99e%C4%8D%C3%AD.png
+  Map_of_Moravian_dialects.png – CC BY-SA 3.0 (podle Gwary_morawskie.png)
+                                https://commons.wikimedia.org/wiki/File:Map_of_Moravian_dialects.png
+  Moravian_dialects.png       – CC BY-SA 3.0 (úpravy User:Quintucket)
+                                https://commons.wikimedia.org/wiki/File:Moravian_dialects.png
+Staženo: 2026-12-11. Slouží jen k porovnání hranic; v mapách se nepoužívají. U CC BY-SA by užití v plakátu
+vyžadovalo sdílet plakát pod stejnou licencí.

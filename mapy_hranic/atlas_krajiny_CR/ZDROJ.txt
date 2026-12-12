@@ -1,0 +1,12 @@
+Atlas krajiny České republiky (MŽP ČR a VÚKOZ, Praha–Průhonice 2009), oddíl 6 Krajina jako dědictví, 6.2 Ochrana kulturního dědictví,
+mapa 122 „Národopisné regiony“ 1 : 1 500 000 (R. Jeřábek, J. Vařeka, J. Woitsch), s. 249.
+Staženo 2026-12-11 ze studijních materiálů MU:
+  https://is.muni.cz/el/sci/podzim2017/Z0131/um/atlas_krajiny/o6.pdf   (celý oddíl, 282 MB – uložena jen dvoustrana 248–249)
+  https://is.muni.cz/el/sci/podzim2017/Z0131/um/atlas_krajiny/start.pdf (titul a obsah atlasu)
+Soubory:
+  Atlas_krajiny_CR_2009_s25_Narodopisne_regiony.pdf               dvoustrana 248–249 (vektorové PDF)
+  Atlas_krajiny_CR_2009_Narodopisne_regiony_cela_mapa_300dpi.png  mapa 122 celá
+  Atlas_krajiny_CR_2009_Narodopisne_regiony_vyrez_Slovacko_600dpi.png  výřez jihovýchodní Moravy
+  Atlas_krajiny_CR_obsah_start.pdf                                titulní listy a obsah
+Licence: © MŽP ČR / VÚKOZ a autoři; jen pro vlastní studium, nepublikovat.
+Poznámka: oddíly 1 a 2 (o1.pdf, o2.pdf) národopisnou mapu neobsahují, proto nejsou uloženy.
