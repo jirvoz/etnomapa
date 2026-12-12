@@ -13,7 +13,7 @@ Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem
 
 **Systém:** Linux, Python 3 (vyvíjeno na 3.14), poppler (`pdftoppm`) a ImageMagick 7 (`magick`).
 
-**Písma:** Open Sans, Noto Serif, Liberation Sans Narrow, Kalam, Lobster a URW base35 (P052, Z003, C059, URW Gothic,
+**Písma:** Open Sans, Noto Serif, Montserrat, Kalam, Lobster a URW base35 (P052, Z003, C059, URW Gothic,
 Nimbus Sans Narrow).
 Když nějaké písmo chybí, matplotlib použije náhradní a vypíše varování; koncept pak vypadá jinak.
 
