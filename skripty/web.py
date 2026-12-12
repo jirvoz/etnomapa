@@ -63,6 +63,27 @@ KONCEPTY = [
      "s hvězdičkou z Vlčnova, stromečkem ze Starého Hrozenkova, háčkem z Veselí a srdéčky z hradišťské úvodnice.",
      "Originální a tematická; šla by podle ní opravdu vyšít.",
      "Hrubé rozlišení – hranice jsou jen přibližné a vejde se málo popisků."),
+    ("G", "koncept_G_s_rejstrikem", "S rejstříkem",
+     "Formát na výšku: nahoře mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík všech měst a dědin "
+     "Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě.",
+     "Nejpraktičtější: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
+     "Rejstřík je čitelný i na menším formátu.",
+     "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
+     "Výtvarně střízlivá, bez výšivek."),
+    ("H", "koncept_H_plynule_prechody", "Plynulé přechody",
+     "Podregiony jako barevné skvrny bez ostrých hranic: jádra jsou sytá, v přechodných a sporných pásmech se barvy "
+     "sousedů prolínají a na okraji k Valašsku a Hané barva bledne. Dědiny v těchto pásmech jsou vypsané jménem, "
+     "pracovní hranice je jen tečkovaná.",
+     "Nejvěrněji ukazuje, že národopisné hranice nejsou čáry. Sporná místa jsou vidět na první pohled "
+     "a mapa působí jako akvarel.",
+     "Nedá se z ní přesně vyčíst, kam která obec patří. Míra prolnutí je schematická (pevné poměry podle toho, "
+     "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
+    ("I", "koncept_I_modrobila", "Modrobílá",
+     "Jediná barva bez polotónů: bílá kresba na indigu, barevností připomíná modrotisk. Podregiony se liší rastrem "
+     "(tečky, linky, mřížka), ne barvou; dole pruh obtažených výšivek převedených do jedné barvy.",
+     "Dá se tisknout jednou barvou: sítotisk, textil (taška, utěrka), razítko nebo gravírování. Z dálky výrazná.",
+     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Rastry jsou technické, nejsou to "
+     "modrotiskové vzory. Výšivky v jedné barvě ztrácejí původní barevnost."),
 ]
 
 BARVY = {"Podluží": "#de7565", "Hanácké Slovácko": "#62b3a4", "Kyjovsko": "#9cc565", "Strážnicko": "#7aa0d8",
@@ -301,7 +322,7 @@ Postup vzniku: dotazy Overpass API (instance overpass-api.de) v souborech
 dotaz_overpass_silnice_zeleznice.txt, dotaz_overpass_sidla_vrcholy.txt (staženo 2026-12-11)
 a dotaz_overpass_hranice_sk_at.txt (staženo 2026-12-12), zpracování ve skriptu priprav_podklad.py
 (výřez kolem Slovácka, převod do lokálního příčného Mercatoru, sloučení a zjednodušení linií, připojení atributů).
-Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–F, PNG a PDF).
+Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–I, PNG a PDF).
 Kontakt: {KONTAKT}
 """, encoding="utf-8")
 
@@ -609,7 +630,7 @@ def stranka(stat, reg, sp):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Etnomapa Slovácka – národopisné regiony (pracovní verze)</title>
-<meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: šest návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
+<meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: devět návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -626,7 +647,7 @@ def stranka(stat, reg, sp):
 <h1>Etnomapa Slovácka</h1>
 <p class="lead">Chystáme velkou tištěnou mapu národopisných regionů Slovácka: Dolňácka s Uherskohradišťskem,
 Uherskobrodskem, Strážnickem a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic
-a Luhačovského Zálesí. Tady je šest návrhů, jak by mohla vypadat, pár zajímavostí a místa,
+a Luhačovského Zálesí. Tady je devět návrhů, jak by mohla vypadat, pár zajímavostí a místa,
 kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
 <p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou předběžné a ještě se můžou měnit.</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.

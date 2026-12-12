@@ -113,9 +113,29 @@ def _cesty_obtahu(klic):
     return [(b, _cesta(g)) for b, g in o["geom"]]
 
 
-def pas_obtah(ax, x0, y0, w, h, klic, vnejsi="nahore", z=6, posun=0.0):
+@lru_cache(maxsize=None)
+def kresba_obtahu(klic):
+    """Pro jednobarevný tisk: rozdělí vrstvy obtahu podle jasu na dvě třídy (Otsuovo dělení vážené plochou)
+    a u každé vrstvy vrátí, zda patří do jiné třídy než podklad, tedy zda je to kresba (True), nebo podklad (False)."""
+    o = obtah(klic)
+    j = np.array([0.299 * r + 0.587 * g + 0.114 * b for r, g, b in (to_rgb(c) for c, _ in o["geom"])])
+    a = np.array([g.area for _, g in o["geom"]])
+    nej, prah = -1.0, j.min()
+    for t in sorted(set(j.tolist()))[:-1]:
+        m = j <= t
+        w0, w1 = a[m].sum(), a[~m].sum()
+        v = w0 * w1 * ((j[m] * a[m]).sum() / w0 - (j[~m] * a[~m]).sum() / w1) ** 2
+        if v > nej:
+            nej, prah = v, t
+    tmava = j <= prah
+    return tuple(bool(x) for x in (tmava != tmava[0]))
+
+
+def pas_obtah(ax, x0, y0, w, h, klic, vnejsi="nahore", z=6, posun=0.0, jedna_barva=None, podklad=None):
     """Obtažený pás v obdélníku (x0, y0, w, h) mm: výška předlohy = tloušťka pásu, podél se opakuje.
-    Horní okraj předlohy je vnější okraj pásu. posun (0–1) posune začátek o část délky předlohy."""
+    Horní okraj předlohy je vnější okraj pásu. posun (0–1) posune začátek o část délky předlohy.
+    S `jedna_barva` se pás kreslí jen dvěma barvami (jednobarevný tisk): vrstvy, které se jasem liší od podkladu,
+    barvou `jedna_barva`, ostatní barvou `podklad`; tvary a pořadí vrstev zůstávají."""
     o = obtah(klic)
     T, L, t = transformace_pasu(x0, y0, w, h, vnejsi)
     TT = T + ax.transData
@@ -123,13 +143,15 @@ def pas_obtah(ax, x0, y0, w, h, klic, vnejsi="nahore", z=6, posun=0.0):
     delka = o["sirka"] * sc
     klip = Rectangle((0, 0), L, t, transform=TT, fc="none", ec="none")
     ax.add_patch(klip)
-    _kresli_geom(ax, box(0, 0, L, t), T, o["geom"][0][0], z)
+    _kresli_geom(ax, box(0, 0, L, t), T, podklad or o["geom"][0][0], z)
     u = -(posun % 1.0) * delka
     while u < L:
         A = Affine2D().scale(sc, -sc).translate(u, t)
-        for b, cesta in _cesty_obtahu(klic)[1:]:
+        for (b, cesta), kresba in zip(_cesty_obtahu(klic)[1:], kresba_obtahu(klic)[1:]):
             if cesta is None:
                 continue
+            if jedna_barva:
+                b = jedna_barva if kresba else podklad
             p = PathPatch(cesta, fc=b, ec="none", lw=0, transform=A + TT, zorder=z + 0.01)
             ax.add_patch(p)
             p.set_clip_path(klip)

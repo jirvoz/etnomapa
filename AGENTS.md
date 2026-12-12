@@ -6,14 +6,15 @@ Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*
 (J. Plocek, Gnosis Brno 2002), kresba i rozvržení jsou ale vlastní.
-Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–F
+Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–I
 (PNG, PDF, SVG) a statická stránka https://etnomapa.kosarky.cz.
 
 ## 1. Rychlý start
 
 **Systém:** Linux, Python 3 (vyvíjeno na 3.14), poppler (`pdftoppm`) a ImageMagick 7 (`magick`).
 
-**Písma:** Open Sans, Noto Serif, Liberation Sans Narrow, Kalam, Lobster a URW base35 (P052, Z003).
+**Písma:** Open Sans, Noto Serif, Liberation Sans Narrow, Kalam, Lobster a URW base35 (P052, Z003, C059, URW Gothic,
+Nimbus Sans Narrow).
 Když nějaké písmo chybí, matplotlib použije náhradní a vypíše varování; koncept pak vypadá jinak.
 
 ```sh
@@ -47,7 +48,7 @@ Všechno se spouští z kořene projektu:
 | 2 | `navrh_regionu.py` | krok 1 + `seznamy_obci/navrh_regionu_rucni_opravy.csv` | `gis/slovacko_regiony_navrh.gpkg`, `seznamy_obci/navrh_prirazeni_KU.csv` |
 | 3 | `priprav_podklad.py` | krok 2 + stažená GIS data (vodstvo a hranici SK–AT předtím stáhne `stahni_podklady.py`) | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | 4 | `obtahni_vysivky.py [klíč …]` | předlohy výšivek (Wanklová 1890, tabulky Niederle 1922, fotografie z eSbírek, výřezy z `predlohy_motivu.py`) | `ornamenty_a_fotky/obtazene/*.json` a náhledy předloha × obtah |
-| 5 | `koncepty.py [A B …]` | kroky 3 a 4 | `koncepty/koncept_*.png/pdf/svg` (25–40 s na koncept) |
+| 5 | `koncepty.py [A B …]` | kroky 3 a 4 | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
 | 6 | `vysivky.py` | krok 4 | `koncepty/vzornik_vysivek.*`, `ornamenty_a_fotky/VZORY_VYSIVEK.md` |
 | 7 | `web.py` | koncepty, `sporne_body/`, tabulky | `web/` |
 
@@ -74,7 +75,8 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
 | šrafu přechodného pásma, popisek okrsku | v téže tabulce sloupce `prechod` a `okrsek` |
 | prameny, ze kterých se hranice odvozují | `seznamy_obci/zdrojove_seznamy_obci.csv`; pravidla a jejich pořadí jsou v `skripty/navrh_regionu.py`; pak kroky 1–4 |
 | názvy a pořadí podregionů | `REGIONY` (v `navrh_regionu.py` i `koncepty_spolecne.py`, musí se shodovat) a `LEGENDA` (pořadí v legendě) |
-| barvy podregionů | slovníky `BARVY_A` … `BARVY_E` v `skripty/koncepty.py` (F přebírá `BARVY_D`, barvy nití lemu jsou ve funkci `koncept_F`) |
+| barvy podregionů | slovníky `BARVY_A` … `BARVY_E`, `BARVY_G`, `BARVY_H` v `skripty/koncepty.py` (F přebírá `BARVY_D`, barvy nití lemu jsou ve funkci `koncept_F`; I je jednobarevný, rastry podregionů jsou v `RASTRY_I`) |
+| jak silně se v konceptu H prolínají barvy v přechodných a sporných pásmech | funkce `clenstvi_H` v `skripty/koncepty.py` (váhy podle sloupců `prechod` a `sporne`) |
 | formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (D je na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
 | písma | parametry `family=` / `font=` ve funkcích konceptů |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |
@@ -92,7 +94,7 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
 - Automatické testy nejsou. Kontrola je vizuální: po každé změně vykreslete dotčený koncept a podívejte
   se na `koncepty/*.png`, u detailů i na výřez ve velkém rozlišení.
 - Neškodná hlášení, která se objevují:
-  - E vypisuje `popisek okolí se nevešel: MIKULOVSKO`;
+  - E a G vypisují `popisek okolí se nevešel: MIKULOVSKO`;
   - C vypisuje varování k písmu Z003.
 
 ## 4. Pravidla projektu
@@ -122,6 +124,8 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
    (sporný bod 2). Kresbu, rozvržení, titul, barevné schéma ani jiné prvky vzhledu z ní nepřebírat.
 2. **Ornamenty jen ze Slovácka a bez stylizace.** Každý ornament je vektorový obtah doložené slovácké výšivky
    s uvedenou obcí a pramenem, v jejích původních barvách a tvarech (přání autora 11. 12. 2026), ne vlastní kresba.
+   Jediná odchylka je jednobarevný koncept I: pruh výšivek v něm má původní tvary, ale jen jednu barvu
+   (`pas_obtah(…, jedna_barva=…)`); jestli tam zůstane, rozhodne autor.
    Předlohy: volná díla (vzorníky Wanklová 1890; Klvaňa a Kretz 1922) nebo staré muzejní předměty z fotografií
    s volnou licencí (např. koutní plachta z Kobylí, asi 1845, Národní muzeum). Obecné „lidové“ motivy a motivy,
    u kterých pramen neuvádí obec, nepoužívat. Z fotografií předmětů se smí jen obtah motivu,

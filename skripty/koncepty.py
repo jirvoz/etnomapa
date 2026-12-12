@@ -3,7 +3,7 @@
 
 Spuštění z kořene projektu:
     .venv/bin/python -I skripty/koncepty.py            # všechny
-    .venv/bin/python -I skripty/koncepty.py A C        # jen vybrané
+    .venv/bin/python -I skripty/koncepty.py A C        # jen vybrané (A–I)
 
 Hranice podregionů jsou PRACOVNÍ (viz skripty/navrh_regionu.py); koncepty slouží k výběru vzhledu.
 """
@@ -25,7 +25,7 @@ from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad,
                                Popisovac, HALO, zkrat, stred_regionu, uhel_regionu, meritko_graficke, ruzice,
                                papir, uloz, mm, LL2TM, REGIONY, LEGENDA, DOLNACKO,
                                OKOLI, STATY_POPIS, popisy_okrsku, sirka_mm, POPISY_NUTNE, PRECHODNE_REGIONY,
-                               ZDROJE, blok)
+                               ZDROJE, blok, zalom)
 from vysivky import (VZORY, EMBLEMY, PASY_OBTAH, motiv, mono, dynko, znak, pas_obtah,
                      pas_krizky_obtah, popis_ornamentu)
 
@@ -973,7 +973,555 @@ def koncept_F(D):
     uloz(fig, "koncept_F_vysivana")
 
 
-KONCEPTY = {"A": koncept_A, "B": koncept_B, "C": koncept_C, "D": koncept_D, "E": koncept_E, "F": koncept_F}
+# =====================================================================================
+# G – „S rejstříkem“: na výšku, mapa se sítí 10 × 10 km a pod ní abecední rejstřík všech měst a dědin
+#     s barvou podregionu a čtvercem sítě (kdo hledá svou dědinu, najde ji i její podregion)
+# =====================================================================================
+BARVY_G = {"Podluží": "#ee9d94", "Hanácké Slovácko": "#9ed2be", "Kyjovsko": "#f3d67c", "Strážnicko": "#a8c3ec",
+           "Uherskohradišťsko": "#c5dc8c", "Uherskobrodsko": "#f2b37c", "Horňácko": "#c6a8e0",
+           "Moravské Kopanice": "#c9b29b", "Luhačovské Zálesí": "#f0a8c8"}
+SIT_KM = 10
+SIT_PISMENA = "ABCDEFGHIJKLMN"
+_CZ_ZAKLAD = {"á": "a", "ď": "d", "é": "e", "ě": "e", "í": "i", "ň": "n", "ó": "o", "ť": "t", "ú": "u", "ů": "u", "ý": "y"}
+_CZ_ABECEDA = " abcčdefgh\x00ijklmnopqrřsštuvwxyzž"
+
+
+def cesky_klic(s):
+    """Klíč pro české abecední řazení (č, ř, š, ž a ch jsou samostatná písmena, čárky a kroužky až druhotně)."""
+    t = s.lower().replace("ch", "\x00")
+    return [_CZ_ABECEDA.find(_CZ_ZAKLAD.get(c, c)) for c in t if _CZ_ZAKLAD.get(c, c) in _CZ_ABECEDA], t
+
+
+def prvni_pismeno(s):
+    t = s.upper()
+    if t.startswith("CH"):
+        return "Ch"
+    return _CZ_ZAKLAD.get(t[0].lower(), t[0].lower()).upper()
+
+
+def koncept_G(D):
+    W, H = A3[1], A3[0]
+    fig = plt.figure(figsize=(mm(W), mm(H)))
+    fig.patch.set_facecolor("white")
+    okr, tit, pis = 8, 21, 3.6            # okraj stránky, titulní blok, proužek s písmeny sítě (mm)
+    M = 350000
+    mw, mh = W - 2 * okr, 200.0
+    ym = H - okr - tit - pis - mh
+    b = D["obrys"].bounds
+    sm, vm = mw / 1000 * M, mh / 1000 * M
+    x0, y1 = (b[0] + b[2]) / 2 - sm / 2 - 300, (b[1] + b[3]) / 2 + vm / 2
+    ax = osy_mapy(fig, (okr, ym, mw, mh), (x0 + sm / 2, y1 - vm / 2), M, ramecek={"lw": 0.6, "barva": "#333"})
+    ax.set_facecolor("#e7e6e2")
+    ok = okno(ax)
+    font, fnad = "Nimbus Sans Narrow", "URW Gothic"
+    ob = D["obce"]
+    kresli(D["cz"], ax, fc="#f7f6f2", ec="none", zorder=1)
+    kresli(ob[ob["region"] == ""].boundary, ax, color="#e4e2dc", lw=0.25, zorder=1.1)
+    ku = D["ku"][D["ku"]["region"] != ""]
+    kresli(ku, ax, color=[BARVY_G[r] for r in ku["region"]], ec="none", lw=0, zorder=2)
+    kresli(D["prechod_pas"], ax, fc="none", ec="white", hatch="////", lw=0, alpha=0.8, zorder=2.2)
+    kresli(D["nove45"], ax, fc="none", ec="white", hatch="....", lw=0, alpha=0.9, zorder=2.2)
+    kresli(ob[ob["region"] != ""].boundary, ax, color="white", lw=0.35, zorder=2.4)
+    kresli(D["nadrze"], ax, fc="#bcdcf3", ec="#5b9bd5", lw=0.2, zorder=3)
+    for t, lw in ((2, 0.3), (3, 0.5), (4, 0.7), (5, 1.1)):
+        kresli(D["reky"][D["reky"]["trida"] == t], ax, color="#4a90d0", lw=lw, zorder=3, capstyle="round")
+    sil = D["silnice"].set_index("typ")
+    for typ, barva, lw in (("secondary", "#b9b2aa", 0.3), ("primary", "#8f8780", 0.45)):
+        if typ in sil.index:
+            kresli(gpd.GeoSeries([sil.loc[typ, "geometry"]]), ax, color=barva, lw=lw, zorder=3.2)
+    for typ in ("trunk", "motorway"):
+        if typ in sil.index:
+            kresli(gpd.GeoSeries([sil.loc[typ, "geometry"]]), ax, color="#7d746c", lw=1.1, zorder=3.3)
+            kresli(gpd.GeoSeries([sil.loc[typ, "geometry"]]), ax, color="#fff3c9", lw=0.4, zorder=3.4)
+    reg = D["regiony"].set_index("region")
+    for r in REGIONY:
+        kresli(reg.loc[r, "geometry"].boundary, ax, color=ztmav(BARVY_G[r], 0.5), lw=0.9, zorder=4)
+    kresli(D["obrys"].boundary, ax, color="#222", lw=1.2, zorder=4.2)
+    kresli(D["cz"].boundary.intersection(ok.buffer(-10)), ax, color="#222", lw=0.6, ls=(0, (6, 2, 1, 2)), zorder=4.3)
+    # síť 10 × 10 km od levého horního rohu mapy
+    krok = SIT_KM * 1000
+    nx, ny = math.ceil(sm / krok - 1e-6), math.ceil(vm / krok - 1e-6)
+    for i in range(1, nx):
+        ax.plot([x0 + i * krok] * 2, [y1 - vm, y1], color="#444", lw=0.3, alpha=0.55, zorder=6)
+    for j in range(1, ny):
+        ax.plot([x0, x0 + sm], [y1 - j * krok] * 2, color="#444", lw=0.3, alpha=0.55, zorder=6)
+
+    def ctverec(x, y):
+        return f"{SIT_PISMENA[int((x - x0) // krok)]}{int((y1 - y) // krok) + 1}"
+
+    P = Popisovac(ax, pad=0.25)
+    for r in REGIONY:
+        nazev_regionu(P, ax, reg.loc[r, "geometry"], DVA_RADKY.get(r, r.upper()), M, font=fnad,
+                      barva=ztmav(BARVY_G[r], 0.42), max_fs=15, min_fs=4.6, weight="demibold", alpha=0.34, zorder=5,
+                      zabrat=False)
+    s = sidla_vyber(D, ax)
+    rejstrik, nouzove = [], 0
+    for _, r in s.iterrows():
+        x, y = r.geometry.x, r.geometry.y
+        uvnitr = r["region"] != ""
+        if r["rad"] == 3:
+            ms, fs, wt = 2.6, 6.2, "bold"
+        elif r["rad"] == 2:
+            ms, fs, wt = 2.0, 4.7, "bold"
+        else:
+            if not uvnitr:
+                continue
+            ms, fs, wt = 1.0, 3.05, "normal"
+        kw = dict(fontsize=fs, family=font, weight=wt, color="#111" if uvnitr else "#8a8a8a", zorder=10,
+                  path_effects=HALO("white", 0.8, 0.8) if uvnitr else None)
+        o = ms * 0.75 + 0.3
+        t = P.u_bodu(x, y, r["nazev"], odstup=o, **kw)
+        if t is None and uvnitr:          # v rejstříku musí být každé sídlo: zkusit dál od značky, pak i přes jiný popisek
+            t = P.u_bodu(x, y, r["nazev"], odstup=o * 2.6, **kw)
+            if t is None:
+                t = P.u_bodu(x, y, r["nazev"], odstup=o, nutny=True, **kw)
+                nouzove += t is not None
+        if t is not None:
+            ax.plot(x, y, "o", ms=ms, mfc="#111" if uvnitr else "#999", mec="white", mew=0.25, zorder=9)
+            P.zaber_bod(x, y, ms / 2)
+        if uvnitr:
+            rejstrik.append((r["nazev"], r["region"], ctverec(x, y), r["rad"] >= 2, t is not None))
+    print(f"   rejstřík: {len(rejstrik)} sídel, popisek přes jiný: {nouzove}, bez popisku: "
+          f"{sum(not p[4] for p in rejstrik)}")
+    okoli_popisky(P, ax, fnad, barva="#a2a2a2", fs=7.5, weight="demibold", zorder=5, jen_kdyz_volno=True, hledat=14000,
+                  mimo=D["obrys"].buffer(600), cr=D["cz"])
+
+    axv = osy_volne(fig)
+    # titul
+    yt = H - okr - tit / 2 + 1.5
+    tt = axv.text(okr, yt, "SLOVÁCKO", ha="left", va="center", fontsize=33, family=fnad, weight="demibold",
+                  color="#1b1b1b")
+    xp = okr + sirka_mm(axv, tt) + 7
+    axv.text(xp, yt + 3.4, "národopisné podregiony", ha="left", va="center", fontsize=12.5, family=fnad,
+             color="#1b1b1b")
+    axv.text(xp, yt - 3.6, "mapa s rejstříkem měst a dědin", ha="left", va="center", fontsize=9.5, family=fnad,
+             color="#555")
+    axv.text(W - okr, yt, "pracovní návrh\nprosinec 2026", ha="right", va="center", fontsize=8, family=fnad,
+             color="#555", linespacing=1.25)
+    # označení sítě: písmena nad a pod mapou, čísla po stranách
+    for i in range(nx):
+        xa, xb = i * krok, min((i + 1) * krok, sm)
+        xm = okr + (xa + xb) / 2 / M * 1000
+        for yy in (ym + mh + pis / 2 - 0.1, ym - pis / 2 - 0.1):
+            axv.text(xm, yy, SIT_PISMENA[i], ha="center", va="center", fontsize=6.6, family=fnad, weight="demibold",
+                     color="#333")
+    for j in range(ny):
+        ya, yb = j * krok, min((j + 1) * krok, vm)
+        yy = ym + mh - (ya + yb) / 2 / M * 1000
+        for xx in (okr - 3.3, W - okr + 3.3):
+            axv.text(xx, yy, str(j + 1), ha="center", va="center", fontsize=6.6, family=fnad, weight="demibold",
+                     color="#333")
+    # legenda: řádek podregionů a řádek značek
+    yl = ym - pis - 5.0
+    dw = mw / len(REGIONY)
+    pocty = s[s["region"] != ""]["region"].value_counts()
+    for i, r in enumerate(REGIONY):
+        x = okr + i * dw
+        axv.add_patch(Rectangle((x, yl - 1.9), 4.6, 3.8, fc=BARVY_G[r], ec=ztmav(BARVY_G[r], 0.5), lw=0.5))
+        axv.text(x + 5.8, yl + 0.1, r, ha="left", va="center", fontsize=5.9, family=font, weight="bold", color="#111")
+    yz = yl - 5.6
+    axv.add_patch(Rectangle((okr, yz - 1.5), 4.6, 3.0, fc="#c8c8c8", ec="#888", hatch="//////", lw=0.3))
+    axv.text(okr + 5.8, yz, "přechodné pásmo", ha="left", va="center", fontsize=5.2, family=font)
+    axv.add_patch(Rectangle((okr + 34, yz - 1.5), 4.6, 3.0, fc="#c8c8c8", ec="#888", hatch="......", lw=0.3))
+    axv.text(okr + 39.8, yz, "tradice přenesená nebo obnovená po roce 1945", ha="left", va="center", fontsize=5.2,
+             family=font)
+    axv.text(okr + 112, yz, f"čtverec sítě = {SIT_KM} × {SIT_KM} km", ha="left", va="center", fontsize=5.2, family=font)
+    axv.text(okr + 152, yz, "v rejstříku: barva podregionu · název · čtverec sítě; města tučně", ha="left",
+             va="center", fontsize=5.2, family=font)
+    # rejstřík: abecedně, sloupce shora dolů
+    rejstrik.sort(key=lambda p: cesky_klic(p[0]))
+    radky, pism = [], None
+    for p in rejstrik:
+        pp = prvni_pismeno(p[0])
+        if pp != pism:
+            radky.append(pp)
+            pism = pp
+        radky.append(p)
+    sloupcu = 6
+    yi1, yi0 = yz - 4.6, okr + 15.5
+    axv.plot([okr, W - okr], [yi1 + 1.6, yi1 + 1.6], color="#333", lw=0.5)
+    axv.plot([okr, W - okr], [yi0 - 0.6, yi0 - 0.6], color="#333", lw=0.5)
+    na_sloupec = math.ceil((len(radky) + 6) / sloupcu)
+    rv = (yi1 - yi0) / na_sloupec
+    fs = rv / 0.3528 / 1.42
+    sw = mw / sloupcu
+    sl, k = 0, 0
+    for p in radky:
+        if isinstance(p, str) and k == na_sloupec - 1:      # písmeno nesmí zůstat samo na konci sloupce
+            sl, k = sl + 1, 0
+        if k >= na_sloupec:
+            sl, k = sl + 1, 0
+        x, y = okr + sl * sw, yi1 - (k + 0.5) * rv
+        if isinstance(p, str):
+            axv.text(x + 0.2, y - 0.1, p, ha="left", va="center", fontsize=fs * 1.25, family=fnad, weight="demibold",
+                     color="#111")
+            axv.plot([x + 5.2, x + sw - 3.5], [y - 0.1, y - 0.1], color="#999", lw=0.3)
+        else:
+            nazev, r, ct, mesto, _ = p
+            axv.add_patch(Rectangle((x + 0.2, y - rv * 0.3), rv * 0.6, rv * 0.6, fc=BARVY_G[r],
+                                    ec=ztmav(BARVY_G[r], 0.5), lw=0.3))
+            axv.text(x + rv * 0.6 + 1.3, y - 0.05, nazev, ha="left", va="center", fontsize=fs, family=font,
+                     weight="bold" if mesto else "normal", color="#111")
+            axv.text(x + sw - 3.5, y - 0.05, ct, ha="right", va="center", fontsize=fs, family=font, weight="bold",
+                     color="#444")
+        k += 1
+    # měřítko a tiráž
+    meritko_graficke(axv, okr + 0.3, okr + 7.2, M, km=(0, 5, 10, 20), font=font, fs=5, popis_meritka=False)
+    axv.text(okr, okr + 4.2, "KONCEPT G – „s rejstříkem“", fontsize=6.2, family=font, weight="bold", va="center")
+    axv.text(okr, okr + 1.2, "PRACOVNÍ NÁVRH · hranice jsou předběžné", fontsize=3.8, family=font, color="#333",
+             va="center")
+    blok(axv, okr + 74, okr + 12.4, ZDROJE, W - 2 * okr - 74, 2.8, va="top", family=font, color="#555", lh=1.25)
+    uloz(fig, "koncept_G_s_rejstrikem")
+
+
+# =====================================================================================
+# H – „Plynulé přechody“: podregiony jako barevné skvrny bez ostrých hranic. Jádra jsou sytá, v přechodných
+#     a sporných pásmech se barvy sousedů prolínají, na okraji k Valašsku a Hané barva bledne.
+# =====================================================================================
+BARVY_H = {"Podluží": "#c9473d", "Hanácké Slovácko": "#3c9b88", "Kyjovsko": "#e3ab35", "Strážnicko": "#4877c2",
+           "Uherskohradišťsko": "#86ad45", "Uherskobrodsko": "#dc7a3a", "Horňácko": "#8259ad",
+           "Moravské Kopanice": "#8b6449", "Luhačovské Zálesí": "#d8689b"}
+PAPIR_H = "#f8f4ea"
+# kmeny názvů podregionů, podle kterých se v poznámce o sporu pozná druhý podregion
+KMENY_H = {"podluží": "Podluží", "hanáck": "Hanácké Slovácko", "kyjovsk": "Kyjovsko", "strážnick": "Strážnicko",
+           "uherskohradišťsk": "Uherskohradišťsko", "uherskobrodsk": "Uherskobrodsko", "horňáck": "Horňácko",
+           "kopanic": "Moravské Kopanice", "zálesí": "Luhačovské Zálesí"}
+
+
+def clenstvi_H(region, prechod, sporne):
+    """Váhy podregionů v katastru (součet < 1 = barva bledne do papíru).
+    přechodné pásmo k jinému podregionu 55 : 45, spor mezi dvěma podregiony 65 : 35, přechod ven ze Slovácka
+    nebo tradice přenesená po roce 1945 polovina, jiná nejistota 70 %."""
+    if prechod in REGIONY and prechod != region:
+        return {region: 0.55, prechod: 0.45}
+    if prechod == "po roce 1945":
+        return {region: 0.5}
+    if prechod:
+        return {region: 0.55}
+    if sporne:
+        t = sporne.lower()
+        dalsi = [r for k, r in KMENY_H.items() if k in t and r != region]
+        if dalsi:
+            return {region: 0.65, **{r: 0.35 / len(dalsi) for r in dalsi}}
+        return {region: 0.7}
+    return {region: 1.0}
+
+
+def koncept_H(D):
+    from scipy.ndimage import gaussian_filter
+    from rasterio import features
+    from rasterio.transform import from_origin
+    W, H = A3
+    fig = plt.figure(figsize=(mm(W), mm(H)))
+    fig.patch.set_facecolor(PAPIR_H)
+    okr, pata = 8, 11                    # okraj stránky, tiráž pod mapou (mm)
+    M = 275000
+    b = D["obrys"].bounds
+    ax = osy_mapy(fig, (okr, okr + pata, W - 2 * okr, H - 2 * okr - pata),
+                  ((b[0] + b[2]) / 2 + 800, (b[1] + b[3]) / 2 - 300), M, ramecek={"lw": 0.5, "barva": "#8a8275"})
+    ax.set_facecolor("#ebe6da")
+    ok = okno(ax)
+    font, fnad = "Nimbus Sans Narrow", "C059"
+    hs, _ = stinovani(D, podvzorek=3, prevyseni=7, vyhlazeni=1.0)
+    kresli(D["cz"], ax, fc=PAPIR_H, ec="none", zorder=1)
+    ax.imshow(stin_rgba(hs, 0.15, 0.10, (0.36, 0.31, 0.24)), extent=D["dem_extent"], origin="upper",
+              interpolation="bilinear", zorder=1.2)
+    # --- barevné pole: váhy podregionů po katastrech, rozostřené, složené do jedné vrstvy
+    krok = 120.0
+    (xa, xb), (ya, yb) = ax.get_xlim(), ax.get_ylim()
+    nx, ny = int(round((xb - xa) / krok)), int(round((yb - ya) / krok))
+    ku = D["ku"].reset_index(drop=True)
+    idx = features.rasterize(((g, i + 1) for i, g in enumerate(ku.geometry) if g is not None and not g.is_empty),
+                             out_shape=(ny, nx), transform=from_origin(xa, yb, krok, krok), fill=0, dtype="int32")
+    vahy = np.zeros((len(ku) + 1, len(REGIONY)), dtype="float32")
+    nejiste = np.zeros(len(ku), dtype=bool)
+    for i, r in enumerate(ku.itertuples()):
+        if not r.region:
+            continue
+        cl = clenstvi_H(r.region, r.prechod, r.sporne)
+        nejiste[i] = len(cl) > 1 or cl[r.region] < 1
+        for reg_, w in cl.items():
+            vahy[i + 1, REGIONY.index(reg_)] = w
+    pole = vahy[idx]                                        # (ny, nx, 9)
+    sigma = 1100 / krok
+    pole = np.stack([gaussian_filter(pole[..., k], sigma) for k in range(len(REGIONY))], -1)
+    soucet = pole.sum(-1)
+    barvy = np.array([to_rgb(BARVY_H[r]) for r in REGIONY], dtype="float32")
+    rgba = np.zeros((ny, nx, 4), dtype="float32")
+    rgba[..., :3] = (pole @ barvy) / np.maximum(soucet, 1e-6)[..., None]
+    rgba[..., 3] = np.clip(soucet, 0, 1) * 0.93
+    ax.imshow(rgba, extent=(xa, xb, ya, yb), origin="upper", interpolation="bilinear", zorder=2)
+    ax.imshow(stin_rgba(hs, 0.13, 0.07, (0.20, 0.16, 0.12)), extent=D["dem_extent"], origin="upper",
+              interpolation="bilinear", zorder=2.2)
+    # --- vodstvo, hranice
+    kresli(D["nadrze"], ax, fc="#b4d0e4", ec="#5886b0", lw=0.2, zorder=3)
+    for t, lw in ((2, 0.3), (3, 0.5), (4, 0.75), (5, 1.1)):
+        kresli(D["reky"][D["reky"]["trida"] == t], ax, color="#4f7fae", lw=lw, zorder=3, capstyle="round")
+    reg = D["regiony"].set_index("region")
+    hranice = shapely.union_all([reg.loc[r, "geometry"].boundary for r in REGIONY])
+    kresli(hranice, ax, color=PAPIR_H, lw=1.3, alpha=0.45, zorder=3.4)
+    kresli(hranice, ax, color="#3b352d", lw=0.5, ls=(0, (0.9, 2.4)), zorder=3.5, capstyle="round")
+    hr = D["cz"].boundary.intersection(ok.buffer(-10))
+    kresli(hr, ax, color="#d8cdb6", lw=3.0, alpha=0.8, zorder=3.6, capstyle="round")
+    kresli(hr, ax, color="#6b6052", lw=0.6, ls=(0, (6, 2, 1, 2)), zorder=3.7)
+
+    axv = osy_volne(fig)
+    P = Popisovac(ax, pad=0.5)
+    Lw, Lh = 128, 66
+    lx, ly = W - okr - Lw - 2.5, okr + pata + 2.5
+    P.zaber_mm(axv, lx, ly, Lw, Lh)                                   # legenda
+    P.zaber_mm(axv, okr + 2, H - okr - 31, 150, 29)                   # titul
+    # --- popisky: názvy podregionů v jádrech, města, a dědiny v přechodných a sporných pásmech jmenovitě
+    s = sidla_vyber(D, ax)
+    mesta = shapely.union_all([g.buffer(3500) for g in s[(s["rad"] == 3) & (s["stat"] == "CZ")].geometry]
+                              + [g.buffer(2300) for g in s[(s["rad"] == 2) & (s["region"] != "")].geometry])
+    pasma = ku[nejiste].geometry.buffer(1).union_all().buffer(-1)
+    for r in REGIONY:
+        jadro = reg.loc[r, "geometry"].difference(pasma.buffer(300)).difference(mesta)
+        if jadro.is_empty:
+            jadro = reg.loc[r, "geometry"]
+        nazev_regionu(P, ax, jadro, DVA_RADKY.get(r, r.upper()), M, font=fnad, barva=ztmav(BARVY_H[r], 0.42),
+                      max_fs=12.5, min_fs=5.0, weight="bold", zorder=10, sirka_znaku=0.74,
+                      path_effects=HALO(PAPIR_H, 1.4, 0.45))
+    popisy_okrsku(P, ax, D, font=fnad, barva=lambda r: ztmav(BARVY_H[r], 0.38), fs=5.2, zorder=9,
+                  path_effects=HALO(PAPIR_H, 1.0, 0.5))
+    v_pasmu = shapely.contains_xy(pasma, s.geometry.x.values, s.geometry.y.values)
+    for (_, r), vp in zip(s.iterrows(), v_pasmu):
+        x, y = r.geometry.x, r.geometry.y
+        cz = r["stat"] == "CZ"
+        if r["rad"] == 3:
+            ms, fs, wt, txt = 3.0, 7.6, "bold", zkrat(r["nazev"])
+        elif r["rad"] == 2:
+            ms, fs, wt, txt = 2.3, 5.8, "bold", zkrat(r["nazev"])
+        elif vp:
+            ms, fs, wt, txt = 1.3, 3.9, "normal", zkrat(r["nazev"])
+        else:
+            continue
+        barva = "#2a241d" if cz else "#7c7264"
+        t = P.u_bodu(x, y, txt, odstup=ms * 0.75 + 0.4, nutny=(r["rad"] == 3 and cz), fontsize=fs * (1 if cz else 0.9),
+                     family=font, weight=wt, color=barva, zorder=9, path_effects=HALO(PAPIR_H, 1.0, 0.75))
+        if t is not None:
+            ax.plot(x, y, "o", ms=ms, mfc=PAPIR_H, mec=barva, mew=0.5 if r["rad"] > 1 else 0.35, zorder=8)
+            P.zaber_bod(x, y, ms / 2)
+    for nazev, frac in (("Morava", 0.30), ("Dyje", 0.5), ("Olšava", 0.55), ("Kyjovka", 0.45), ("Velička", 0.5)):
+        popis_reky(P, ax, D, nazev, frac, fontsize=4.6, family=fnad, style="italic", color="#3f6f9e",
+                   jen_kdyz_volno=True, zorder=7)
+    okoli_popisky(P, ax, fnad, barva="#a09480", fs=8, weight="bold", zorder=4, jen_kdyz_volno=True,
+                  path_effects=HALO(PAPIR_H, 1.0, 0.6), **VALASSKO_HLEDAT(D))
+
+    # --- titul vlevo nahoře
+    axv.text(okr + 6, H - okr - 12.5, "Slovácko", ha="left", va="center", fontsize=40, family=fnad, weight="bold",
+             color="#2a241d", zorder=8, path_effects=HALO(PAPIR_H, 2.5, 0.7))
+    axv.text(okr + 6.6, H - okr - 25.5, "národopisné podregiony bez ostrých hranic", ha="left", va="center",
+             fontsize=11.5, family=fnad, style="italic", color="#4a4136", zorder=8, path_effects=HALO(PAPIR_H, 2.0, 0.7))
+
+    # --- legenda vpravo dole
+    axv.add_patch(FancyBboxPatch((lx, ly), Lw, Lh, boxstyle="round,pad=0,rounding_size=2", fc=PAPIR_H, ec="#8a8275",
+                                 lw=0.6, alpha=0.95, zorder=7))
+    axv.text(lx + 4, ly + Lh - 5, "Jak mapu číst", ha="left", va="center", fontsize=9, family=fnad, weight="bold",
+             color="#2a241d", zorder=8)
+
+    def prechod_vz(x, y, w, h, c1, c2):
+        t = np.linspace(0, 1, 60)[None, :, None]
+        t = np.clip((t - 0.25) / 0.5, 0, 1)
+        t = t * t * (3 - 2 * t)
+        img = np.array(to_rgb(c1))[None, None, :] * (1 - t) + np.array(to_rgb(c2))[None, None, :] * t
+        axv.imshow(np.repeat(img, 2, 0), extent=(x, x + w, y, y + h), interpolation="bilinear", aspect="auto", zorder=8)
+        axv.add_patch(Rectangle((x, y), w, h, fc="none", ec="#8a8275", lw=0.3, zorder=8.1))
+
+    yv = ly + Lh - 12.5
+    vz_w, vz_h = 17, 5
+    radky = [(BARVY_H["Kyjovsko"], BARVY_H["Kyjovsko"], "sytá barva: jádro podregionu, kde prameny spor nezaznamenávají"),
+             (BARVY_H["Strážnicko"], BARVY_H["Uherskohradišťsko"],
+              "barvy se prolínají: přechodné nebo sporné pásmo mezi dvěma podregiony; dědiny v něm jsou vypsané"),
+             (BARVY_H["Luhačovské Zálesí"], PAPIR_H,
+              "barva bledne: přechod k Valašsku a Hané, slabě doložený okraj nebo tradice přenesená po roce 1945")]
+    for c1, c2, text in radky:
+        prechod_vz(lx + 4, yv - vz_h / 2, vz_w, vz_h, c1, c2)
+        radky_t = zalom(axv, text, Lw - vz_w - 11, 5.6, family=font)
+        axv.text(lx + vz_w + 6.5, yv, "\n".join(radky_t), ha="left", va="center", fontsize=5.6, family=font,
+                 color="#2a241d", zorder=8, linespacing=1.15)
+        yv -= 8.2
+    axv.plot([lx + 4, lx + 4 + vz_w], [yv + 1.2, yv + 1.2], color="#3b352d", lw=0.6, ls=(0, (0.9, 2.4)), zorder=8,
+             solid_capstyle="round")
+    axv.text(lx + vz_w + 6.5, yv + 1.2, "tečkovaně: kudy vede hranici pracovní návrh · kurzívou krojové okrsky",
+             ha="left", va="center", fontsize=5.6, family=font, color="#2a241d", zorder=8)
+    yv -= 6.6
+    for i, r in enumerate(REGIONY):
+        x, y = lx + 4 + (i % 3) * 41, yv - (i // 3) * 7.4
+        znak(axv, r, x + 3, y, 5.6, z=8.5, barva=BARVY_H[r], tmava=ztmav(BARVY_H[r], 0.42))
+        axv.text(x + 7.2, y, r, ha="left", va="center", fontsize=6.4, family=font, weight="bold", color="#2a241d",
+                 zorder=8)
+    meritko_graficke(axv, lx - 62, ly + 2.8, M, km=(0, 5, 10, 15), font=font, fs=5.2, barva="#3b352d", svetla=PAPIR_H,
+                     popis_meritka=False)
+    # --- tiráž pod mapou
+    axv.text(okr, okr + pata - 3.2, "KONCEPT H – „plynulé přechody“", fontsize=6.2, family=font, weight="bold",
+             va="center", color="#2a241d")
+    axv.text(okr + 47, okr + pata - 3.2, "PRACOVNÍ NÁVRH (prosinec 2026) · hranice jsou předběžné · " + popis_ornamentu(),
+             fontsize=3.6, family=font, color="#4a4136", va="center")
+    blok(axv, okr, okr + pata - 5.6, ZDROJE, (W - 2 * okr) * 0.94, 2.8, va="top", family=font, color="#555", lh=1.25)
+    uloz(fig, "koncept_H_plynule_prechody")
+
+
+# =====================================================================================
+# I – „Modrobílá“: jediná barva bez polotónů (bílá kresba na indigu). Podregiony se liší rastrem, ne barvou,
+#     takže mapa jde tisknout jednou barvou: sítotisk, textil, razítko, gravírování, domácí tiskárna.
+# =====================================================================================
+MODRA, BILA = "#1b2f6e", "#fbf8f0"
+# rastry: (druh, rozteč v metrech, velikost značky nebo síla linky v bodech[, úhel]) – technické rastry, ne ornamenty
+RASTRY_I = {"Podluží": ("tecky", 430, 0.75), "Hanácké Slovácko": ("linky", 470, 0.36, 0),
+            "Kyjovsko": ("linky", 470, 0.36, 45), "Strážnicko": ("tecky_stridave", 760, 1.5),
+            "Uherskohradišťsko": ("linky", 470, 0.36, 90), "Uherskobrodsko": ("linky", 470, 0.36, -45),
+            "Horňácko": ("mrizka", 700, 0.3, 45), "Moravské Kopanice": ("krizky", 640, 1.7),
+            "Luhačovské Zálesí": ("krouzky", 800, 1.7)}
+
+
+def _rastr_linky(geom, roztec, uhel):
+    from shapely.geometry import MultiLineString
+    from shapely import affinity
+    b = geom.bounds
+    cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    R = math.hypot(b[2] - b[0], b[3] - b[1]) / 2 + roztec
+    n = int(R / roztec) + 1
+    # posun podle společného počátku, aby rastr navazoval nezávisle na tvaru plochy
+    ar = math.radians(uhel)
+    posun = (-(cx * -math.sin(ar) + cy * math.cos(ar))) % roztec
+    ml = MultiLineString([[(cx - R, cy + k * roztec + posun), (cx + R, cy + k * roztec + posun)] for k in range(-n, n + 1)])
+    return affinity.rotate(ml, uhel, origin=(cx, cy)).intersection(geom)
+
+
+def _rastr_body(geom, roztec, stridave=False):
+    b = geom.bounds
+    dy = roztec * (0.866 if stridave else 1.0)
+    xs = np.arange(math.floor(b[0] / roztec) * roztec, b[2] + roztec, roztec)
+    ys = np.arange(math.floor(b[1] / dy) * dy, b[3] + dy, dy)
+    X, Y = np.meshgrid(xs, ys)
+    if stridave:
+        X[(np.round(ys / dy).astype(int) % 2) == 1] += roztec / 2
+    m = shapely.contains_xy(geom, X.ravel(), Y.ravel())
+    return X.ravel()[m], Y.ravel()[m]
+
+
+def rastr_I(ax, geom, vzor, k=1.0, z=3, barva=BILA):
+    """Vyplní plochu rastrem; k převádí metry na jednotky os (v mapě 1, ve vzorku legendy 1000 / měřítko)."""
+    druh, roztec, vel = vzor[0], vzor[1] * k, vzor[2]
+    if geom.is_empty:
+        return
+    if druh in ("linky", "mrizka"):
+        for uhel in ((vzor[3], vzor[3] + 90) if druh == "mrizka" else (vzor[3],)):
+            kresli(_rastr_linky(geom, roztec, uhel), ax, color=barva, lw=vel, zorder=z, capstyle="butt")
+        return
+    x, y = _rastr_body(geom, roztec, stridave=(druh == "tecky_stridave"))
+    if druh == "krizky":
+        ax.plot(x, y, "+", ms=vel, mec=barva, mew=0.32, ls="none", zorder=z)
+    elif druh == "krouzky":
+        ax.plot(x, y, "o", ms=vel, mfc="none", mec=barva, mew=0.3, ls="none", zorder=z)
+    else:
+        ax.plot(x, y, "o", ms=vel, mfc=barva, mec="none", ls="none", zorder=z)
+
+
+def koncept_I(D):
+    W, H = A3
+    fig = plt.figure(figsize=(mm(W), mm(H)))
+    fig.patch.set_facecolor(MODRA)
+    okr, pata, pruh = 8, 6.5, 8.5          # okraj stránky, tiráž, pruh výšivek (mm)
+    M = 275000
+    b = D["obrys"].bounds
+    ym = okr + pata + pruh + 1.6
+    ax = osy_mapy(fig, (okr, ym, W - 2 * okr, H - okr - ym), ((b[0] + b[2]) / 2 + 800, (b[1] + b[3]) / 2 - 300), M)
+    ax.set_facecolor(MODRA)
+    ok = okno(ax)
+    font, fnad = "Nimbus Sans Narrow", "URW Gothic"
+    obrys_tah = [pe.withStroke(linewidth=2.4, foreground=MODRA)]
+    # okolí: jen řeky a státní hranice
+    for t, lw in ((3, 0.35), (4, 0.6), (5, 0.9)):
+        kresli(D["reky"][D["reky"]["trida"] == t], ax, color=BILA, lw=lw, zorder=2, capstyle="round")
+    kresli(D["cz"].boundary.intersection(ok.buffer(-10)), ax, color=BILA, lw=0.7, ls=(0, (7, 2.2, 1.2, 2.2)), zorder=2.2)
+    # podregiony: plocha vyříznutá z okolí, rastr končí kousek před hranicí
+    reg = D["regiony"].set_index("region")
+    kresli(D["obrys"], ax, fc=MODRA, ec="none", zorder=2.5)
+    for r in REGIONY:
+        rastr_I(ax, reg.loc[r, "geometry"].buffer(-420), RASTRY_I[r], z=3)
+    for t, lw in ((4, 1.5), (5, 1.9)):                      # hlavní řeky uvnitř: modrý průsek v rastru
+        kresli(D["reky"][D["reky"]["trida"] == t].intersection(D["obrys"]), ax, color=MODRA, lw=lw + 1.3, zorder=3.2,
+               capstyle="round")
+        kresli(D["reky"][D["reky"]["trida"] == t].intersection(D["obrys"]), ax, color=BILA, lw=lw * 0.5, zorder=3.3,
+               capstyle="round")
+    for r in REGIONY:
+        kresli(reg.loc[r, "geometry"].boundary, ax, color=BILA, lw=0.9, zorder=4, joinstyle="round")
+    kresli(D["obrys"].boundary, ax, color=MODRA, lw=4.2, zorder=4.1, joinstyle="round")
+    kresli(D["obrys"].boundary, ax, color=BILA, lw=2.0, zorder=4.2, joinstyle="round")
+
+    axv = osy_volne(fig)
+    P = Popisovac(ax, pad=0.5)
+    Lw, Lh = 118, 47
+    lx, ly = W - okr - Lw - 3, ym + 3
+    P.zaber_mm(axv, lx, ly, Lw, Lh)                                   # legenda
+    P.zaber_mm(axv, okr + 2, H - okr - 33, 138, 31)                   # titul
+    s = sidla_vyber(D, ax)
+    mesta = shapely.union_all([g.buffer(3500) for g in s[(s["rad"] == 3) & (s["stat"] == "CZ")].geometry]
+                              + [g.buffer(2300) for g in s[(s["rad"] == 2) & (s["region"] != "")].geometry])
+    for r in REGIONY:
+        nazev_regionu(P, ax, reg.loc[r, "geometry"].difference(mesta), DVA_RADKY.get(r, r.upper()), M, font=fnad,
+                      barva=BILA, max_fs=13, min_fs=5.2, weight="demibold", zorder=10, sirka_znaku=0.74,
+                      path_effects=[pe.withStroke(linewidth=3.4, foreground=MODRA)])
+    for _, r in s.iterrows():
+        x, y = r.geometry.x, r.geometry.y
+        cz, uvnitr = r["stat"] == "CZ", r["region"] != ""
+        if r["rad"] == 3:
+            ms, fs, wt, txt = 3.4, 7.8, "bold", zkrat(r["nazev"])
+        elif r["rad"] == 2 and (uvnitr or not cz):
+            ms, fs, wt, txt = 2.5, 5.9, "bold", zkrat(r["nazev"])
+        elif r["rad"] == 2:
+            ms, fs, wt, txt = 2.2, 5.2, "normal", zkrat(r["nazev"])
+        else:
+            continue
+        t = P.u_bodu(x, y, txt, odstup=ms * 0.75 + 0.5, nutny=(r["rad"] == 3 and cz), fontsize=fs, family=font,
+                     weight=wt, color=BILA, zorder=9, path_effects=obrys_tah)
+        if t is not None:
+            ax.plot(x, y, "o", ms=ms, mfc=BILA if uvnitr else MODRA, mec=MODRA if uvnitr else BILA,
+                    mew=0.9 if uvnitr else 0.6, zorder=8)
+            P.zaber_bod(x, y, ms / 2)
+    okoli_popisky(P, ax, fnad, barva=BILA, fs=7.5, zorder=5, jen_kdyz_volno=True, path_effects=obrys_tah,
+                  **VALASSKO_HLEDAT(D))
+
+    # --- titul vlevo nahoře (na čisté ploše)
+    axv.add_patch(Rectangle((okr + 2, H - okr - 33), 138, 31, fc=MODRA, ec="none", zorder=7))
+    axv.text(okr + 6, H - okr - 13, "SLOVÁCKO", ha="left", va="center", fontsize=41, family=fnad, weight="demibold",
+             color=BILA, zorder=8)
+    axv.text(okr + 6.5, H - okr - 26.5, "národopisné podregiony · jednobarevný tisk", ha="left", va="center",
+             fontsize=10.5, family=fnad, color=BILA, zorder=8)
+    # --- legenda vpravo dole: vzorek rastru a název
+    axv.add_patch(Rectangle((lx, ly), Lw, Lh, fc=MODRA, ec=BILA, lw=0.9, zorder=7))
+    axv.add_patch(Rectangle((lx + 1.1, ly + 1.1), Lw - 2.2, Lh - 2.2, fc="none", ec=BILA, lw=0.3, zorder=7.1))
+    axv.text(lx + 5, ly + Lh - 6, "PODREGIONY SE LIŠÍ RASTREM", ha="left", va="center", fontsize=7.4, family=fnad,
+             weight="demibold", color=BILA, zorder=8)
+    vw, vh = 11, 6.2
+    for i, r in enumerate(REGIONY):
+        x, y = lx + 5 + (i % 3) * 37.5, ly + Lh - 16.5 - (i // 3) * 9.4
+        rastr_I(axv, box(x, y - vh / 2, x + vw, y + vh / 2), RASTRY_I[r], k=1000 / M, z=8)
+        axv.add_patch(Rectangle((x, y - vh / 2), vw, vh, fc="none", ec=BILA, lw=0.6, zorder=8.2))
+        axv.text(x + vw + 1.6, y, NAZVY_KARET.get(r, r), ha="left", va="center", fontsize=6.0, family=font,
+                 weight="bold", color=BILA, zorder=8, linespacing=1.0)
+    meritko_graficke(axv, lx + 5, ly + 3.2, M, km=(0, 5, 10, 15), font=font, fs=5.2, barva=BILA, svetla=MODRA,
+                     popis_meritka=False, vyska=1.3)
+    axv.text(lx + Lw - 5, ly + 4.4, "KONCEPT I – „modrobílá“", ha="right", va="center", fontsize=6, family=font,
+             weight="bold", color=BILA, zorder=8)
+    # --- pruh obtažených výšivek (jednou barvou) od západu k východu a tiráž
+    yp = okr + pata
+    dw = (W - 2 * okr) / len(PRUH_A)
+    for i, r in enumerate(PRUH_A):
+        pas_obtah(axv, okr + i * dw, yp, dw, pruh, PASY_OBTAH[r][0], vnejsi="nahore", z=7, posun=0.13 * i,
+                  jedna_barva=BILA, podklad=MODRA)
+        axv.add_patch(Rectangle((okr + i * dw, yp), dw, pruh, fc="none", ec=BILA, lw=0.6, zorder=7.2))
+    blok(axv, okr, okr + pata - 1.4, "PRACOVNÍ NÁVRH (prosinec 2026), hranice jsou předběžné · " + popis_ornamentu()
+         + " (zde jednou barvou) · " + ZDROJE, (W - 2 * okr) * 0.94, 2.6, va="top", family=font, color=BILA, lh=1.2)
+    for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):
+        axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=BILA, lw=lw, zorder=9))
+    uloz(fig, "koncept_I_modrobila")
+
+
+KONCEPTY = {"A": koncept_A, "B": koncept_B, "C": koncept_C, "D": koncept_D, "E": koncept_E, "F": koncept_F, "G": koncept_G, "H": koncept_H, "I": koncept_I}
 
 
 def main():

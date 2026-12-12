@@ -4,8 +4,8 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav ke 2026-12-11: do mapy jsou zapracované předběžné návrhy ke sporným bodům (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`) a koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **šest konceptů
-vzhledu mapy** (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
+Stav ke 2026-12-11: do mapy jsou zapracované předběžné návrhy ke sporným bodům (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`) a koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **devět konceptů
+vzhledu mapy** (A–F z 11. 12., G–I z 12. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
 a spornými body. Vzhled zatím rozhodnutý není; finální mapa nakreslená není. Ze sporných bodů je rozhodnutý bod 1
 (Veselsko a Ostrožsko: ponechat, jak je zapracováno); body s vysokou jistotou návrhu (9b, 11 a části bodů 3, 4 a 7)
 jsou označené jako vyřešené (`STAV` a `VYRESENE_KU` ve `skripty/sporne_prehled.py`). Popis a doklady zůstávají
@@ -111,7 +111,7 @@ Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN 
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – šest návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
+### `koncepty/` – devět návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
 | soubor | pojetí |
 |---|---|
 | `koncept_A_krojova` | barvy krojových nití, plochy prošité stehem, titulní pás s pruhem obtažených výšivek, legenda jako karty se znaky |
@@ -120,6 +120,9 @@ Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN 
 | `koncept_D_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů s ornamentem |
 | `koncept_E_vsechny_dediny` | každý katastr, krojové okrsky odstínem, šrafa na sporných místech |
 | `koncept_F_vysivana` | mapa z křížkových stehů (1 křížek = 900 m), lem z počítaných slováckých motivů |
+| `koncept_G_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
+| `koncept_H_plynule_prechody` | podregiony bez ostrých hranic: sytá jádra, v přechodných a sporných pásmech se barvy prolínají (váhy v `clenstvi_H`), na okraji blednou |
+| `koncept_I_modrobila` | jedna barva bez polotónů (bílá na indigu), podregiony odlišené rastrem; pro sítotisk, textil, gravírování; pruh výšivek jednou barvou |
 | `vzornik_vysivek` | vzorník ornamentů: každý motiv s obcí, předmětem a předlohou |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
@@ -362,7 +365,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 ---
 
 ## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–F) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
+1. **Vybrat koncept vzhledu** (A–I) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
    (jen města, nebo všechny dědiny; jen 9 podregionů, nebo i krojové okrsky).
 2. **Rozhodnout sporné body** podle `sporne_body/index.html` (rozhodovací list nahoře); rozhodnutí a opravy
    z oddílu „Opravy, které doporučuji bez ohledu na rozhodnutí“ zapsat do `navrh_regionu_rucni_opravy.csv`,
