@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vzory modrotisku pro koncept I („modrobílá“).
+"""Vzory modrotisku pro koncept I („modrotisková“).
 
 Každý vzor je vektorová kresba jedné opakující se buňky (raportu) modrotisku podle fotografie skutečné
 součásti kroje ze Slovácka (sukně, zástěra) ve veřejné sbírce s otevřenou licencí. Velké vzory (květy,
@@ -14,7 +14,8 @@ Spuštění z kořene projektu:
     .venv/bin/python -I skripty/modrotisk.py radejov_kvety
 
 Fotografie se stáhnou do literatura/modrotisk/ (mimo git), kresba se uloží do skripty/modrotisk_vzory.json
-(v gitu) a náhled všech vzorů do koncepty/modrotisk_vzory.png.
+(v gitu), náhled všech vzorů do koncepty/modrotisk_vzory.png a ukázka postupu u každého vzoru (fotografie
+s nalezenými otisky, buňka, převod na křivky, výsledek) do literatura/modrotisk/postup/index.html.
 """
 import sys
 import json
@@ -34,6 +35,7 @@ KOREN = Path(__file__).resolve().parent.parent
 FOTKY = KOREN / "literatura" / "modrotisk"
 VYSTUP = Path(__file__).resolve().parent / "modrotisk_vzory.json"
 NAHLED = KOREN / "koncepty" / "modrotisk_vzory.png"
+POSTUP = FOTKY / "postup"                 # ukázka postupu u každého vzoru (výřezy fotografií, mimo git)
 ESB = "https://www.esbirky.cz/predmet/"
 MEDIA = "https://media.esbirky.cz/predmet/"
 
@@ -170,11 +172,12 @@ def krivky(Z, prah, zvetseni=4, sigma=0.0):
     return out
 
 
-def vektorizuj(klic, v):
+def vektorizuj(klic, v, mezi=None):
     """Dva postupy. Buňka (výchozí): vektorizuje celou opakující se buňku mřížky otisků; tvar patří buňce,
     ve které má těžiště, nebo se u souvislých pruhů buňkou ořízne. Motiv (motiv=True): zprůměruje všechny
     nalezené otisky jednoho drobného motivu (puntík, čárka, kolečko) a rozmístí ho v mřížce změřené na
-    fotografii (a, b v pixelech, mrizka_pevna=True je bez zpřesnění)."""
+    fotografii (a, b v pixelech, mrizka_pevna=True je bez zpřesnění). Do slovníku mezi uloží mezivýsledky
+    pro ukázku postupu."""
     soubor = FOTKY / f"{v['sbirka'].replace('Ú', 'U')}_{v['inv'].replace(' ', '')}_{v['foto'][-36:-28]}.jpg"
     stahni(v["foto"], soubor)
     K = kanal(soubor, v["kanal"])
@@ -220,6 +223,9 @@ def vektorizuj(klic, v):
         u, w = np.linalg.solve(M, np.array(g.centroid.coords[0]))
         if 0 <= u < 1 and 0 <= w < 1:                         # tvar patří buňce, ve které má těžiště
             tvary.append(g)
+    if mezi is not None:
+        mezi.update(soubor=soubor, P=P, a=a.copy(), b=b.copy(), Z=Z, lx=lx, ly=ly, n=len(vyrezy),
+                    tvary=list(tvary), stred=stred if v.get("motiv") else np.zeros(2))
     if v.get("svisle"):                                       # fotografie je pootočená: b srovnat do svislice
         uhel = np.degrees(np.arctan2(b[0], b[1]))
         rot = lambda x: affinity.rotate(x, uhel, origin=(0, 0))
@@ -332,13 +338,107 @@ def nahled(vzory):
     print("náhled", NAHLED.relative_to(KOREN))
 
 
+def kresli_postup(klic, v, vzor, m):
+    """Jeden obrázek na vzor: 1 fotografie s nalezenými otisky, 2 buňka nebo otisk na fotografii,
+    3 průměr otisků (nebo jeden otisk) s křivkami, 4 výsledná kresba zvětšená."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import Rectangle, Polygon as MPoly
+    foto = np.asarray(Image.open(m["soubor"]).convert("RGB"))
+    x0, y0, x1, y1 = v["sablona"]
+    o0 = np.array([x0, y0], float)
+    fig, ax = plt.subplots(1, 4, figsize=(16, 4.6), gridspec_kw=dict(wspace=0.08))
+    fig.patch.set_facecolor("white")
+    # 1 fotografie, hledaná rovná část, šablona a nalezené otisky
+    ax[0].imshow(foto)
+    hx0, hy0, hx1, hy1 = v["hledat"]
+    ax[0].add_patch(Rectangle((hx0, hy0), hx1 - hx0, hy1 - hy0, fc="none", ec="#ffd000", lw=1.2, ls="--"))
+    ax[0].plot(m["P"][:, 0] + (x1 - x0) / 2, m["P"][:, 1] + (y1 - y0) / 2, "o", ms=2.2, mfc="none", mec="#00e5ff",
+               mew=0.6)
+    ax[0].add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, fc="none", ec="red", lw=1.2))
+    ax[0].set_title(f"1  fotografie: hledá se v rovné části (žlutě),\nnalezeno {len(m['P'])} otisků (modře)", fontsize=8)
+    # 2 detail: buňka mřížky nebo jeden otisk na fotografii
+    lx, ly, Z = m["lx"], m["ly"], m["Z"]
+    h, w = Z.shape
+    vx, vy = int(x0 + lx), int(y0 + ly)
+    ax[1].imshow(foto[max(vy, 0):vy + h, max(vx, 0):vx + w], extent=(lx, lx + w, ly + h, ly))
+    if v.get("motiv"):
+        ax[1].add_patch(Rectangle((0, 0), x1 - x0, y1 - y0, fc="none", ec="red", lw=1.2))
+        ax[1].set_title("2  jeden otisk drobného motivu (červeně)", fontsize=8)
+    else:
+        a, b = m["a"], m["b"]
+        ax[1].add_patch(MPoly([(0, 0), tuple(a), tuple(a + b), tuple(b)], closed=True, fc="none", ec="red", lw=1.2))
+        ax[1].set_title(f"2  opakující se buňka vzoru (červeně):\n{np.hypot(*a):.0f} × {np.hypot(*b):.0f} px", fontsize=8)
+    # 3 průměr (nebo jeden otisk) a převod na křivky
+    ax[2].imshow(Z, cmap="gray", extent=(lx, lx + w, ly + h, ly), vmin=0, vmax=1)
+    st = m["stred"]
+    for g in m["tvary"]:
+        for k in [g.exterior] + list(g.interiors):
+            c = np.asarray(k.coords) + st
+            ax[2].plot(c[:, 0], c[:, 1], color="red", lw=0.6)
+    co = f"průměr {m['n']} otisků" if m["n"] > 1 else "jeden otisk"
+    ax[2].set_title(f"3  {co}, jas nad {v['prah']:.2f} → křivky\n({len(m['tvary'])} tvarů, červeně)", fontsize=8)
+    # 4 výsledek: buňky vedle sebe, bílá na modré
+    zv = 3.0
+    ax[3].set_facecolor("#1b2f6e")
+    ax[3].set_xlim(0, 40); ax[3].set_ylim(0, 40); ax[3].set_aspect("equal")
+    vetsi = dict(vzor, a=[q * zv for q in vzor["a"]], b=[q * zv for q in vzor["b"]],
+                 tvary=[[[[x * zv, y * zv] for x, y in kruh] for kruh in t] for t in vzor["tvary"]])
+    fig.canvas.draw()                                         # rozměr os po rozvržení: kolik jednotek je 1 mm
+    sirka_mm = ax[3].get_window_extent().width / fig.dpi * 25.4
+    vypln(ax[3], box(0, 0, 40, 40), vetsi, 40 / sirka_mm, "#fbf8f0")
+    ax[3].set_title(f"4  výsledek ({zv:.0f}× zvětšeno; buňka v mapě\n"
+                    f"{np.hypot(*vzor['a']):.1f} × {np.hypot(*vzor['b']):.1f} mm)", fontsize=8)
+    for q in ax:
+        q.set_xticks([]); q.set_yticks([])
+    fig.suptitle(f"{klic}: {v['region']} – vzor podle předmětu {v['predmet']}, {v['obec']}, {SBIRKY[v['sbirka']]}, "
+                 f"inv. č. {v['inv']} ({LICENCE[v['sbirka']]})", fontsize=10, y=1.0)
+    POSTUP.mkdir(parents=True, exist_ok=True)
+    fig.savefig(POSTUP / f"{klic}.png", dpi=110, bbox_inches="tight")
+    plt.close(fig)
+
+
+def postup_html(vzory):
+    radky = []
+    for klic, v in vzory.items():
+        z = VZORY[klic]
+        pozn = "" if z_regionu(v) else f" Kus je z podregionu {v['region_obce']}; vlastní kus se nenašel."
+        druh = ("drobný motiv: zprůměrované otisky, rozmístění v mřížce změřené na fotografii" if z.get("motiv")
+                else "celá buňka vzoru z jednoho místa, kde látka leží rovně")
+        radky.append(f"""<h2>{v['region']}: {v['predmet']}, {v['obec']}</h2>
+<p>{SBIRKY[v['sbirka']]}, inv. č. {v['inv']}, licence {v['licence']},
+<a href="{v['stranka']}">stránka předmětu v eSbírkách</a>. Postup: {druh}.{pozn}</p>
+<p><img src="{klic}.png" alt="{klic}"></p>""")
+    (POSTUP / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Jak vznikly vzory modrotisku</title>
+<style>body{{font-family:sans-serif;max-width:1800px;margin:2em auto;padding:0 1em;color:#222}}
+img{{max-width:100%;border:1px solid #ccc}} h2{{margin-top:2em}}</style></head><body>
+<h1>Jak vznikly vzory modrotisku v konceptu I</h1>
+<p>Každý vzor je kresba podle fotografie modrotiskové sukně nebo zástěry ze sbírky NÚLK (eSbírky).
+Na fotografii se v rovné části látky vyhledají všechny otisky téhož vzoru (modrotisk se tiskl stále
+stejnou formou). Z jejich polohy vyjde velikost opakující se buňky. U velkých vzorů se na křivky převede jedna celá
+buňka, u drobných motivů průměr všech otisků; za vzor se považuje všechno, co je světlejší než zvolený práh.
+Výsledná buňka se v mapě opakuje jako dlaždice. Fotografie a výřezy z nich zůstávají jen místně.</p>
+<p>Celá mapa: <a href="../../../koncepty/koncept_I_modrotiskova.png">koncept_I_modrotiskova.png</a>,
+všechny vzory vedle sebe: <a href="../../../koncepty/modrotisk_vzory.png">modrotisk_vzory.png</a>,
+seznam fotografií: <a href="../ZDROJE.md">ZDROJE.md</a>, postup v kódu: skripty/modrotisk.py.</p>
+{''.join(radky)}
+</body></html>
+""", encoding="utf-8")
+    print("postup", (POSTUP / "index.html").relative_to(KOREN))
+
+
 def main():
     vzory = json.loads(VYSTUP.read_text(encoding="utf-8")) if VYSTUP.exists() else {}
     for klic in sys.argv[1:] or list(VZORY):
-        vzory[klic] = vektorizuj(klic, VZORY[klic])
+        mezi = {}
+        vzory[klic] = vektorizuj(klic, VZORY[klic], mezi)
+        kresli_postup(klic, VZORY[klic], vzory[klic], mezi)
     vzory = {k: vzory[k] for k in VZORY if k in vzory}
     VYSTUP.write_text(json.dumps(vzory, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     nahled(vzory)
+    postup_html(vzory)
 
 
 if __name__ == "__main__":

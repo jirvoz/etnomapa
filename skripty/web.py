@@ -72,7 +72,7 @@ KONCEPTY = [
      "a mapa působí jako akvarel.",
      "Nedá se z ní přesně vyčíst, kam která obec patří. Míra prolnutí je schematická (pevné poměry podle toho, "
      "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
-    ("I", "koncept_I_modrobila", "Modrobílá",
+    ("I", "koncept_I_modrotiskova", "Modrotisková",
      "Bílá kresba na indigu jako modrotisk. Každý podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry "
      "ze Slovácka: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury "
      "(Radějov, Sudoměřice, Syrovín, Buchlovice, Strání, Louka, Lipov). U každého vzoru je v legendě obec a součást kroje.",
@@ -82,10 +82,25 @@ KONCEPTY = [
      "Kopanice a Luhačovské Zálesí se ve sbírkách s otevřenou licencí modrotiskový kus nenašel; mají vzor z jiné "
      "obce Slovácka (uvedené v legendě)."),
     ("J", "koncept_J_cernobila", "Černobílá",
-     "Tatáž mapa jako modrobílá, ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
+     "Tatáž mapa jako modrotisková, ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
      "mřížka, křížky, kroužky), ne barvou ani polotónem.",
      "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
+    ("K", "koncept_K_ze_jmen", "Ze jmen",
+     "Typografická mapa: každý katastr vyplňuje jméno jeho dědiny nebo města, tvar katastru určuje velikost a sklon "
+     "písma, barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél toku, kurzívou jsou "
+     "přechodná pásma a tradice přenesená po roce 1945.",
+     "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
+     "Velikost jména se řídí velikostí katastru, ne významem obce (Hluk nebo Strání jsou větší než Uherské Hradiště). "
+     "Na A3 jsou nejmenší jména drobná, koncept počítá s formátem A1 až A0. Krojové okrsky neukazuje."),
+    ("L", "koncept_L_skladacka", "Skládačka",
+     "Devět podregionů rozložených od sebe jako dílky skládačky, všechny ve stejném měřítku. Ve spárách je délka "
+     "společné hranice, uvnitř dílků krojové okrsky odstínem, přechodná pásma šrafou, města a dědiny. Tabulka uvádí "
+     "rozlohu, počet obcí, katastrů a sousedů a délku hranice se sousedy a vnější.",
+     "Názorně ukazuje, kdo s kým sousedí a jak velké podregiony jsou. Hodí se do školy, k souboru nebo do muzejního "
+     "programu; dílky se dají vystřihnout a složit.",
+     "Rozložené dílky neukazují souvislou krajinu. Spáry jsou různě široké a délky hranic jsou počítané ze "
+     "zjednodušených hranic, takže jsou přibližné."),
 ]
 
 POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct"}[len(KONCEPTY)]

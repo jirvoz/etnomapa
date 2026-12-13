@@ -6,7 +6,7 @@ Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*
 (J. Plocek, Gnosis Brno 2002), kresba i rozvržení jsou ale vlastní.
-Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–J
+Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–L
 (PNG, PDF, SVG) a statická stránka https://etnomapa.kosarky.cz.
 
 ## 1. Rychlý start
@@ -14,7 +14,7 @@ Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem
 **Systém:** Linux, Python 3 (vyvíjeno na 3.14) a ImageMagick 7 (`magick`).
 
 **Písma:** Open Sans, Noto Serif, Montserrat, Kalam, Lobster a URW base35 (P052, Z003, C059, URW Gothic,
-Nimbus Sans Narrow).
+URW Bookman, Nimbus Sans Narrow).
 Když nějaké písmo chybí, matplotlib použije náhradní a vypíše varování; koncept pak vypadá jinak.
 
 ```sh
