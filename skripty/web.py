@@ -7,9 +7,11 @@ Spuštění z kořene projektu:  .venv/bin/python -I skripty/web.py
 from pathlib import Path
 import html
 import importlib.util
+import json
 import re
 import shutil
 import subprocess
+import zipfile
 import numpy as np
 import pandas as pd
 import geopandas as gpd
@@ -274,8 +276,9 @@ Výšivky z Hanáckého Slovácka, Kopanic a Luhačovského Zálesí jsou obtaž
 Národního muzea a Národního ústavu lidové kultury v eSbírkách (CC BY 4.0); samotné fotografie se nezveřejňují.</p>
 <p>Znak regionu v legendách má tvar vyšívaného <strong>dýnka čepce</strong> se zubatým černým lemem, jak je známe
 z Kunovic, Vlčnova a Hroznové Lhoty. Pruh pod titulem konceptu A je složený z obtažených pásů po regionech, lem konceptu F
-je z týchž pásů převedených na křížkový steh.</p>
-<div class="odkazy"><a href="img/vzornik_vysivek.jpg">Velký vzorník</a><a href="pdf/vzornik_vysivek.pdf">PDF</a></div>
+je z týchž pásů převedených na křížkový steh.
+Vektorové obtahy jsou <a href="data/obtahy_vysivek.zip">ke stažení</a> (JSON v ZIP, licence CC BY-NC 4.0, s popisem předloh).</p>
+<div class="odkazy"><a href="img/vzornik_vysivek.jpg">Velký vzorník</a><a href="pdf/vzornik_vysivek.pdf">PDF</a><a href="data/obtahy_vysivek.zip">Obtahy ke stažení (JSON)</a></div>
 </div></div>
 <div class="tab"><table>
 <thead><tr><th>Podregion</th><th>Použití</th><th>Obec</th><th>Předmět</th><th>Předloha</th></tr></thead>
@@ -325,6 +328,64 @@ a dotaz_overpass_hranice_sk_at.txt (staženo 2026-12-12), zpracování ve skript
 Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–I, PNG a PDF).
 Kontakt: {KONTAKT}
 """, encoding="utf-8")
+
+
+def data_obtahy():
+    """Vektorové obtahy výšivek (ornamenty_a_fotky/obtazene/*.json) v jednom ZIPu ke stažení; bez cest z tohoto počítače,
+    výstup je deterministický (pevné časy, seřazené položky)."""
+    d = WEB / "data"
+    d.mkdir(parents=True, exist_ok=True)
+    cil = d / "obtahy_vysivek.zip"
+    predpona = str(ROOT) + "/"
+    soubory = []
+    radky = []
+    for f in sorted(vysivky.OBTAZENE.glob("*.json")):
+        o = json.loads(f.read_text(encoding="utf-8"))
+        if str(o.get("zdroj", "")).startswith(predpona):
+            o["zdroj"] = o["zdroj"][len(predpona):]
+        soubory.append((f"{o['klic']}.json", json.dumps(o, ensure_ascii=False, indent=0)))
+        radky.append(f"{o['klic']} – {o['region']} – {o['obec']} – {o['predmet']} – {o['pramen']}")
+    readme = f"""Etnomapa Slovácka – vektorové obtahy slováckých výšivek (stav {DATUM})
+
+Jsou to vektorové obtahy, podle kterých se v mapách kreslí ornamenty: znaky podregionů v legendách, pásy výšivek,
+lem konceptu F a rohy konceptu C. Každý soubor je jeden obtah jedné doložené výšivky.
+
+Použití: rozbalte do složky ornamenty_a_fotky/obtazene/ v repozitáři projektu; bez nich skripty vykreslí mapy bez ornamentů.
+
+Formát (JSON):
+  klic      – název souboru bez přípony
+  typ       – pas = pás, motiv = samostatný motiv
+  region, obec, predmet, pramen – podregion, obec, předmět a pramen předlohy
+  zdroj     – ('W', n) = strana n PDF vzorníku Wanklové, jinak cesta k předloze v projektu
+  vyrez     – výřez předlohy v pixelech (x0, y0, x1, y1)
+  sirka, vyska – rozměr obtahu v pixelech
+  vrstvy    – seznam barevných ploch {{barva, wkt}}, souřadnice v pixelech výřezu, osa y dolů,
+              první vrstva je podklad
+
+Soubory (klíč – region – obec – předmět – pramen):
+{chr(10).join(radky)}
+
+Licence:
+Obtahy: © 2026 Etnomapa Slovácka, licence CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/
+Předlohy: volná díla (M. Wanklová, Moravské ornamenty II, 1890; J. Klvaňa a F. Kretz in L. Niederle, Moravské Slovensko II, 1922)
+a fotografie předmětů Národního muzea a NÚLK v eSbírkách pod CC BY 4.0. Autor a odkaz jsou u každého souboru v poli pramen.
+Úprava: vektorový obtah, zjednodušení na plochy barev. Fotografie samy v balíku nejsou.
+Kontakt: {KONTAKT}
+"""
+    soubory.append(("README.txt", readme))
+    soubory.sort()
+    with zipfile.ZipFile(cil, "w", zipfile.ZIP_DEFLATED) as z:
+        for jmeno, text in soubory:
+            zi = zipfile.ZipInfo(jmeno, date_time=(1980, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.external_attr = 0o644 << 16
+            z.writestr(zi, text.encode("utf-8"))
+    with zipfile.ZipFile(cil) as z:
+        for jmeno in z.namelist():
+            data = z.read(jmeno).decode("utf-8")
+            for cizi in (str(ROOT), str(Path.home())):
+                if cizi in data:
+                    raise RuntimeError(f"{cil.name}: {jmeno} obsahuje cestu {cizi}")
 
 
 def licence_html():
@@ -741,10 +802,15 @@ návrhy a dotazy: <a href="mailto:{KONTAKT}">{KONTAKT}</a></div></footer>
 
 
 def main():
+    chybi = [k for k in list(vysivky.EMBLEMY.values()) + [b for pp in vysivky.PASY_OBTAH.values() for b in pp]
+             if not vysivky.ma_obtah(k)]
+    if chybi:
+        sys.exit("web.py potřebuje obtahy výšivek v ornamenty_a_fotky/obtazene/ (viz README)")
     obrazky()
     obrazky_sporne()
     favicon()
     data_osm()
+    data_obtahy()
     stat, reg, sp = data()
     (WEB / "index.html").write_text(stranka(stat, reg, sp), encoding="utf-8")
     (WEB / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")

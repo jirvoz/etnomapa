@@ -133,6 +133,9 @@ Obtahy dělá `skripty/obtahni_vysivky.py` do `ornamenty_a_fotky/obtazene/` (JSO
 kreslí je `skripty/vysivky.py`. Předlohy: Wanklová, Moravské ornamenty II (1890), Klvaňa–Kretz in Niederle, Moravské
 Slovensko II (1922), a fotografie starých předmětů Národního muzea a NÚLK v eSbírkách (CC BY 4.0) pro Hanácké Slovácko,
 Kopanice a Zálesí. Soupis s předlohami: `ornamenty_a_fotky/VZORY_VYSIVEK.md`; vzorník: `.venv/bin/python -I skripty/vysivky.py`.
+Obtahy nejsou v gitu; hotové jsou ke stažení na https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip (rozbalit do
+`ornamenty_a_fotky/obtazene/`). Bez nich se koncepty vykreslí bez ornamentů (znaky regionů v legendách B, E a H zůstanou
+jako barevná dýnka bez motivu, vypíše se varování `! chybí obtah …`) a `vysivky.py` skončí s hlášením, nic nezapíše.
 
 ### `web/` – statická stránka https://etnomapa.kosarky.cz
 Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporné body a doklady“ se skládá
@@ -140,7 +143,7 @@ z textů ve `skripty/sporne_prehled.py` (varianty, doklady, předběžný návrh
 `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Favicon (vyšívaný kvítek) je jako SVG
 přímo ve `web.py`. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
 (CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
-Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
+Overpass a skript `priprav_podklad.py`, a `web/data/obtahy_vysivek.zip` s vektorovými obtahy výšivek (JSON, CC BY-NC 4.0). Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
 nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).
 Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 
@@ -399,7 +402,7 @@ Mimo git (viz `.gitignore`):
   odkud jsou (`ZDROJ*.txt`, `ZDROJE*`, dotazy Overpass `dotaz_overpass.txt`);
 - **vykreslené výstupy** – `koncepty/`, `web/`, `sporne_body/mapy/`, `sporne_body/index.html`,
   výřezy `ornamenty_a_fotky/predlohy_motivu/*.jpg`, obtahy výšivek `ornamenty_a_fotky/obtazene/` (JSON, jdou
-  znovu vytvořit ze stažených předloh);
+  znovu vytvořit ze stažených předloh nebo stáhnout hotové z webu);
 - **odvozená binární GIS data** – `gis/*.gpkg`, `gis/relief_TM.npz`;
 - **plné strojové čtení chráněných map** – `seznamy_obci/cteni_map_KU_vse.csv`; v gitu je jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web.
 
@@ -409,3 +412,8 @@ Obnova na novém stroji: stáhnout podklady podle záznamů o zdrojích, `python
 .venv/bin/pip install -r requirements.txt`, pak skripty v pořadí podle oddílu `skripty/` výše
 (`sparuj_obce.py` → `navrh_regionu.py` → `stahni_podklady.py` → `priprav_podklad.py` → `sporne_mapy.py` → `sporne_prehled.py` →
 `predlohy_motivu.py` → `obtahni_vysivky.py` → `koncepty.py` → `vysivky.py` → `web.py`). `web.py` potřebuje ImageMagick (`magick`).
+Místo `predlohy_motivu.py` → `obtahni_vysivky.py` lze obtahy výšivek stáhnout hotové:
+```
+curl -fLO https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip
+unzip -o obtahy_vysivek.zip -d ornamenty_a_fotky/obtazene/
+```

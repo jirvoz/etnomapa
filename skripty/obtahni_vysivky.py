@@ -298,9 +298,19 @@ def obtahni(klic, p):
         g = shapely.set_precision(g.simplify(0.45), 0.1)
         vrstvy.append(dict(barva=barvy[i], podil=round(plochy[i] / lab.size, 4), wkt=g.wkt))
     vystup = dict(klic=klic, sirka=sirka, vyska=vyska, typ=p["typ"],
-                  **{x: p[x] for x in ("region", "obec", "predmet", "pramen")}, zdroj=str(p["zdroj"]),
+                  **{x: p[x] for x in ("region", "obec", "predmet", "pramen")}, zdroj=_zdroj_text(p["zdroj"]),
                   vyrez=list(p["vyrez"]), vrstvy=vrstvy)
     return vystup, im
+
+
+def _zdroj_text(z):
+    """Zdroj do JSON: cesta k předloze relativně ke kořeni projektu (bez domovské složky), ostatní hodnoty jako text."""
+    if isinstance(z, Path):
+        try:
+            return z.resolve().relative_to(ROOT).as_posix()
+        except ValueError:
+            pass
+    return str(z)
 
 
 def nahled(v, im, cil):

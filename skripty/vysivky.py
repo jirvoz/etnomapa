@@ -8,6 +8,9 @@ a lem z křížkových stehů (pas_krizky_obtah). Předlohy a jejich licence: or
 
 Spuštěním vznikne vzorník (koncepty/vzornik_vysivek.*) a soupis ornamenty_a_fotky/VZORY_VYSIVEK.md:
     .venv/bin/python -I skripty/vysivky.py
+
+Obtahy (ornamenty_a_fotky/obtazene/*.json) nejsou v gitu. Bez nich se mapy vykreslí bez ornamentů a skripty
+vypíšou varování; hotové obtahy jsou ke stažení na URL_OBTAHU.
 """
 import math
 from functools import lru_cache
@@ -42,6 +45,23 @@ VZORY = {}   # klíč → popis a kresba motivu; plní ho _registruj_obtazene()
 # ale tvary a barvy přímo z předlohy (bez textury nití).
 
 OBTAZENE = ROOT / "ornamenty_a_fotky/obtazene"
+URL_OBTAHU = "https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip"
+_HLASENO = set()   # klíče chybějících obtahů, které už se vypsaly
+
+
+def ma_obtah(klic):
+    return (OBTAZENE / f"{klic}.json").exists()
+
+
+def _chybi(klic):
+    """Jednou za běh vypíše, že obtah chybí (a při prvním chybějícím i kde ho vzít); ornament se vynechá."""
+    if klic in _HLASENO:
+        return
+    if not _HLASENO:
+        print(f"! obtahy výšivek chybí v ornamenty_a_fotky/obtazene/ – ornamenty se vynechají; hotové obtahy: {URL_OBTAHU} "
+              "(rozbalit do té složky, viz README)")
+    _HLASENO.add(klic)
+    print(f"! chybí obtah {klic}.json – ornament se vynechá")
 
 
 @lru_cache(maxsize=None)
@@ -136,6 +156,12 @@ def pas_obtah(ax, x0, y0, w, h, klic, vnejsi="nahore", z=6, posun=0.0, jedna_bar
     Horní okraj předlohy je vnější okraj pásu. posun (0–1) posune začátek o část délky předlohy.
     S `jedna_barva` se pás kreslí jen dvěma barvami (jednobarevný tisk): vrstvy, které se jasem liší od podkladu,
     barvou `jedna_barva`, ostatní barvou `podklad`; tvary a pořadí vrstev zůstávají."""
+    if not ma_obtah(klic):
+        _chybi(klic)
+        if podklad:
+            T, L, t = transformace_pasu(x0, y0, w, h, vnejsi)
+            _kresli_geom(ax, box(0, 0, L, t), T, podklad, z)
+        return
     o = obtah(klic)
     T, L, t = transformace_pasu(x0, y0, w, h, vnejsi)
     TT = T + ax.transData
@@ -176,6 +202,12 @@ def krizky_obtahu(klic, radku):
 
 def pas_krizky_obtah(ax, x0, y0, w, h, klice, vnejsi="nahore", z=6, lw=1.0, radku=24):
     """Lem z obtažených pásů vyšitý křížkovým stehem v jejich původních barvách; pásy se střídají za sebou."""
+    chybejici = [k for k in klice if not ma_obtah(k)]
+    for k in chybejici:
+        _chybi(k)
+    klice = [k for k in klice if k not in chybejici]
+    if not klice:
+        return
     T, L, t = transformace_pasu(x0, y0, w, h, vnejsi)
     c = t / radku
     segs, cols = [], []
@@ -222,6 +254,8 @@ def _kresli_geom(ax, g, T, barva, z, alpha=None):
 
 def mono(klic, c1, c2=None):
     """Barvy motivu převedené do jedné (dvou) barev: hlavní role → c1, ostatní → c2 (None = vynechat)."""
+    if klic not in VZORY:
+        return {}
     v = VZORY[klic]
     if "mono" in v:   # role → 1 (hlavní barva), 2 (druhá), 0 (vynechat – prosvítá podklad)
         return {r: (None, c1, c2)[i] for r, i in v["mono"].items()}
@@ -230,6 +264,9 @@ def mono(klic, c1, c2=None):
 
 def motiv(ax, klic, x, y, s, rot=0, barvy=None, z=6, zaklad=None, podklad=False):
     """Motiv se středem (x, y) a velikostí s (mm); zaklad = Affine2D místních souřadnic (např. otočený pás)."""
+    if klic not in VZORY:
+        _chybi(klic)
+        return
     pal = dict(VZORY[klic]["barvy"])
     if barvy:
         pal.update(barvy)
@@ -252,8 +289,16 @@ def zuby_geom(x0, x1, y, vyska, pocet, smer=1):
 
 def dynko(ax, klic, x, y, s, z=6, podklad=None, lem="#1e1a17", barvy=None, zuby=True, rot=0):
     """Znak ve tvaru dýnka čepce: čtverec se zubatým černým lemem (podle dýnek z Kunovic, Vlčnova,
-    Hroznové Lhoty – Wanklová 1890, tab. V) a motivem uvnitř. (x, y) střed, s strana v mm."""
-    pal = dict(VZORY[klic]["barvy"])
+    Hroznové Lhoty – Wanklová 1890, tab. V) a motivem uvnitř. (x, y) střed, s strana v mm.
+    Bez obtahu motivu se kreslí jen lem a podklad (podklad je pak povinný, jinak se nekreslí nic)."""
+    bez_motivu = klic not in VZORY
+    if bez_motivu:
+        _chybi(klic)
+        if podklad is None:
+            return
+        pal = {}
+    else:
+        pal = dict(VZORY[klic]["barvy"])
     if barvy:
         pal.update(barvy)
     T = Affine2D().scale(s / 2).rotate_deg(rot).translate(x, y)
@@ -266,6 +311,8 @@ def dynko(ax, klic, x, y, s, z=6, podklad=None, lem="#1e1a17", barvy=None, zuby=
     okraj = shapely.union_all([box(-vnit - 0.06, -vnit - 0.06, vnit + 0.06, vnit + 0.06)] + zub)
     _kresli_geom(ax, okraj, T, lem, z)
     _kresli_geom(ax, box(-vnit + 0.04, -vnit + 0.04, vnit - 0.04, vnit - 0.04), T, podklad or pal["podklad"], z + 0.01)
+    if bez_motivu:
+        return
     motiv(ax, klic, x, y, s * ((vnit - 0.06) if VZORY[klic].get("obtah") else 0.60), rot=rot, barvy=barvy, z=z + 0.02)
 
 
@@ -296,6 +343,8 @@ def znak(ax, region, x, y, s, z=6, barva=None, tmava=None):
 def obce_ornamentu():
     obce = []
     for k in list(EMBLEMY.values()) + [b for pp in PASY_OBTAH.values() for b in pp]:
+        if not ma_obtah(k):
+            continue
         o = obtah(k)["obec"].split(" (")[0]
         if o not in obce:
             obce.append(o)
@@ -303,6 +352,8 @@ def obce_ornamentu():
 
 
 def popis_ornamentu():
+    if not obce_ornamentu():
+        return "Bez ornamentů (obtahy výšivek nejsou k dispozici)"
     return ("Ornamenty: vektorové obtahy doložených výšivek z obcí " + ", ".join(obce_ornamentu()) +
             " (M. Wanklová 1890; J. Klvaňa a F. Kretz 1922; fotografie předmětů Národního muzea a NÚLK v eSbírkách, "
             "CC BY 4.0, upraveno: vektorový obtah)")
@@ -385,5 +436,10 @@ def soupis_md():
 if __name__ == "__main__":
     import sys
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    chybi = sorted({k for k in list(EMBLEMY.values()) + [b for pp in PASY_OBTAH.values() for b in pp] if not ma_obtah(k)})
+    if chybi:
+        print("! chybí obtahy výšivek: " + ", ".join(chybi))
+        print(f"  Hotové obtahy: {URL_OBTAHU} (rozbalit do ornamenty_a_fotky/obtazene/, viz README). Nic se nezapsalo.")
+        sys.exit(1)
     vzornik()
     soupis_md()

@@ -34,6 +34,15 @@ python3 -m venv .venv
 Ostatní podklady (literatura, skeny map, vzorníky) jsou potřeba jen pro rešerše, překryvy zdrojových
 map a předlohy ornamentů.
 
+**Ornamenty.** Obtahy výšivek (`ornamenty_a_fotky/obtazene/*.json`) nejsou v gitu. Hotové stáhněte a rozbalte:
+
+```sh
+curl -fLO https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip
+unzip -o obtahy_vysivek.zip -d ornamenty_a_fotky/obtazene/
+```
+
+Bez nich se mapy vykreslí bez ornamentů a skripty vypíšou varování `! chybí obtah …`; `vysivky.py` a `web.py` se zastaví.
+
 Všechno se spouští z kořene projektu:
 
 ```sh
@@ -47,8 +56,8 @@ Všechno se spouští z kořene projektu:
 | 1 | `sparuj_obce.py` | `seznamy_obci/zdrojove_seznamy_obci.csv`, RÚIAN | `gis/slovacko_KU_zdroje.gpkg`, `seznamy_obci/matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv` |
 | 2 | `navrh_regionu.py` | krok 1 + `seznamy_obci/navrh_regionu_rucni_opravy.csv` | `gis/slovacko_regiony_navrh.gpkg`, `seznamy_obci/navrh_prirazeni_KU.csv` |
 | 3 | `priprav_podklad.py` | krok 2 + stažená GIS data (vodstvo a hranici SK–AT předtím stáhne `stahni_podklady.py`) | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
-| 4 | `obtahni_vysivky.py [klíč …]` | předlohy výšivek (Wanklová 1890, tabulky Niederle 1922, fotografie z eSbírek, výřezy z `predlohy_motivu.py`) | `ornamenty_a_fotky/obtazene/*.json` a náhledy předloha × obtah |
-| 5 | `koncepty.py [A B …]` | kroky 3 a 4 | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
+| 4 | `obtahni_vysivky.py [klíč …]` | předlohy výšivek (Wanklová 1890, tabulky Niederle 1922, fotografie z eSbírek, výřezy z `predlohy_motivu.py`) | `ornamenty_a_fotky/obtazene/*.json` a náhledy předloha × obtah (nebo hotové z webu, viz Rychlý start) |
+| 5 | `koncepty.py [A B …]` | krok 3 a obtahy z kroku 4 (bez nich mapy bez ornamentů) | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
 | 6 | `vysivky.py` | krok 4 | `koncepty/vzornik_vysivek.*`, `ornamenty_a_fotky/VZORY_VYSIVEK.md` |
 | 7 | `web.py` | koncepty, `sporne_body/`, tabulky | `web/` |
 
@@ -95,7 +104,8 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
   se na `koncepty/*.png`, u detailů i na výřez ve velkém rozlišení.
 - Neškodná hlášení, která se objevují:
   - E a G vypisují `popisek okolí se nevešel: MIKULOVSKO`;
-  - C vypisuje varování k písmu Z003.
+  - C vypisuje varování k písmu Z003;
+  - bez obtahů výšivek se vypisuje `! chybí obtah …` (mapy se kreslí bez ornamentů).
 
 ## 4. Pravidla projektu
 

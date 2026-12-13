@@ -746,9 +746,10 @@ def koncept_D(D):
         if r in PRECHODNE_REGIONY:
             axv.text(cx + 31, cy + kh - 28.6, PRECHODNE_REGIONY[r][1], fontsize=4.5, family=F, weight="semibold",
                      color=ztmav(b, 0.7), va="center", zorder=7)
-        v = VZORY[kl]
-        axv.text(cx + 31, cy + 4.6, f"ornament: {v['nazev'].split(',')[0]} · {v['obec'].split(' (')[0]}", fontsize=3.8, family=F, color="#999",
-                 va="center", zorder=7)
+        if kl in VZORY:
+            v = VZORY[kl]
+            axv.text(cx + 31, cy + 4.6, f"ornament: {v['nazev'].split(',')[0]} · {v['obec'].split(' (')[0]}", fontsize=3.8, family=F, color="#999",
+                     va="center", zorder=7)
     meritko_graficke(axv, 17, 152.5, M, km=(0, 10, 20, 30), font=F, fs=5, barva="#555", svetla=krem, popis_meritka=False)
     y = 2.4 + blok(axv, W - 16, 2.4, ZDROJE, W - 32, 2.9, ha="right", family=F, color="#777") + 0.8
     y += blok(axv, W - 16, y, POZN + " · texty na kartách jsou jen ukázka rozvržení", W - 32, 3.3, ha="right", family=F,
