@@ -23,7 +23,8 @@ python3 -m venv .venv
 ```
 
 **Podklady nejsou v gitu.** Stáhněte je podle `README.md` (oddíl 2) a záznamů o zdroji (`ZDROJ*.txt`,
-`gis/osm_*/dotaz_overpass.txt`). Vodstvo a hranici SK–AT stáhne `skripty/stahni_podklady.py`. Pro vykreslení map stačí:
+`gis/osm_*/dotaz_overpass.txt`). Všechno kromě RÚIAN stáhne `skripty/stahni_podklady.py` (`--suchy` jen vypíše,
+co by stáhl). Pro vykreslení map stačí:
 
 - `gis/cuzk_ruian_cr_shp/rozbaleno/1/` – RÚIAN, hranice ČR (SHP v S-JTSK);
 - `gis/zabaged_vodstvo/` – řeky a vodní plochy ze ZABAGED (ČÚZK);
@@ -55,7 +56,7 @@ Všechno se spouští z kořene projektu:
 |---|---|---|---|
 | 1 | `sparuj_obce.py` | `seznamy_obci/zdrojove_seznamy_obci.csv`, RÚIAN | `gis/slovacko_KU_zdroje.gpkg`, `seznamy_obci/matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv` |
 | 2 | `navrh_regionu.py` | krok 1 + `seznamy_obci/navrh_regionu_rucni_opravy.csv` | `gis/slovacko_regiony_navrh.gpkg`, `seznamy_obci/navrh_prirazeni_KU.csv` |
-| 3 | `priprav_podklad.py` | krok 2 + stažená GIS data (vodstvo a hranici SK–AT předtím stáhne `stahni_podklady.py`) | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
+| 3 | `priprav_podklad.py` | krok 2 + stažená GIS data (kromě RÚIAN je předtím stáhne `stahni_podklady.py`) | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | 4 | `obtahni_vysivky.py [klíč …]` | předlohy výšivek (Wanklová 1890, tabulky Niederle 1922, fotografie z eSbírek, výřezy z `predlohy_motivu.py`) | `ornamenty_a_fotky/obtazene/*.json` a náhledy předloha × obtah (nebo hotové z webu, viz Rychlý start) |
 | 5 | `koncepty.py [A B …]` | krok 3 a obtahy z kroku 4 (bez nich mapy bez ornamentů) | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
 | 6 | `vysivky.py` | krok 4 | `koncepty/vzornik_vysivek.*`, `ornamenty_a_fotky/VZORY_VYSIVEK.md` |

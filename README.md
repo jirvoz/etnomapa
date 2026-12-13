@@ -62,15 +62,20 @@ a přechodových hranic.
 |---|---|---|
 | `cuzk_ruian_cr_shp/rozbaleno/1/` | hranice celé ČR v plném rozlišení, S-JTSK: `OBCE_P`, `KATUZE_P` (katastrální území), `OKRESY_P`, `ORP_P`, `VUSC_P` (kraje), `STATY_P`, `ZSJ_P` … | ČÚZK RÚIAN, https://services.cuzk.gov.cz/shp/stat/epsg-5514/1.zip, CC BY 4.0 |
 | `zabaged_vodstvo/` | vodní toky s názvem a vodní plochy nad 0,1 km² v okně mapy, S-JTSK, GeoJSON (stahuje `skripty/stahni_podklady.py`) | ČÚZK ZABAGED®, https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer, CC BY 4.0 |
-| `osm_hranice_statu/` | hranice Slovensko–Rakousko (cesty sdílené oběma státními relacemi); spolu s hranicí ČR z RÚIAN dává okolní státy | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
-| `copernicus_dem_glo30/` | digitální model povrchu 30 m, dlaždice N48–49 / E016–018, pokrývá i SK a AT; na stínovaný reliéf | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
+| `osm_hranice_statu/` | hranice Slovensko–Rakousko (cesty sdílené oběma státními relacemi); spolu s hranicí ČR z RÚIAN dává okolní státy (stahuje `skripty/stahni_podklady.py`) | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
+| `copernicus_dem_glo30/` | digitální model povrchu 30 m, dlaždice N48–49 / E016–018, pokrývá i SK a AT; na stínovaný reliéf (stahuje `skripty/stahni_podklady.py`) | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
 | `slovacko_KU_zdroje.gpkg` | **pracovní vrstva:** 850 KÚ v okresech HO, BV, UH, ZL, KM, VY, BO s atributy podle pramenů (viz kap. 3); otevřít v QGIS | vytvořeno skriptem `skripty/sparuj_obce.py` |
 | `slovacko_regiony_navrh.gpkg` | **pracovní návrh podregionů:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
 | `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ, obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
-| `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
+| `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy; dotazy v `dotaz_overpass.txt`, výsledky stahuje `skripty/stahni_podklady.py` | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
 
 Data200 (ČÚZK) se nepoužívají.
 Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN a ZABAGED je zastanou.
+
+`skripty/stahni_podklady.py` stáhne všechno kromě RÚIAN: vodstvo ze ZABAGED, hranici SK–AT, výsledky obou dotazů
+Overpass a šest dlaždic Copernicus DEM (z veřejného úložiště na AWS). Soubory, které už existují, přeskočí;
+`--suchy` jen vypíše, co by stáhl a kam. RÚIAN (SHP do `gis/cuzk_ruian_cr_shp/rozbaleno/1/`) se stahuje ručně
+z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže na tento skript.
 
 ### `mapy_hranic/` – obrazové podklady hranic (rastry k georeferenci / porovnání)
 - `plocek_2002_folklorni_mapa_moravy/` – **Folklorní mapa Moravy** J. Plocka (Gnosis Brno 2002, `mapa moravy.png`,
@@ -260,8 +265,8 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
 2. `navrh_regionu.py` – pravidla přiřazení KÚ → podregion; ruční rozhodnutí (region, šrafa přechodu `prechod`, popisek `okrsek`)
    čte z `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Dále: (pořadí: NÚLK verbuňk 2000–2003, NÚLK web, Niederle 1923,
    wiki a Jaborník), doplnění podle sousedů, ruční opravy → `gis/slovacko_regiony_navrh.gpkg`.
-3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Vodstvo ze ZABAGED a hranici
-   SK–AT z OSM předtím stáhne `stahni_podklady.py`.
+3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
+   stáhne `stahni_podklady.py`.
 4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 2 minuty.
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 

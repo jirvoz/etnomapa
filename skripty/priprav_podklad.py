@@ -56,7 +56,29 @@ def staty(ram):
     return gpd.GeoDataFrame([{"kod": kod, "nazev": nazvy[kod], "geometry": g} for kod, g in radky], crs=TM)
 
 
+VSTUPY_ZE_STAHNI = [
+    "gis/zabaged_vodstvo/zabaged_vodni_tok.geojson",
+    "gis/zabaged_vodstvo/zabaged_vodni_plocha.geojson",
+    "gis/osm_hranice_statu/osm_hranice_sk_at.json",
+    "gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json",
+]
+
+
+def zkontroluj_vstupy():
+    chybi = [v for v in VSTUPY_ZE_STAHNI if not (ROOT / v).exists()]
+    if not list((ROOT / "gis/copernicus_dem_glo30").glob("*.tif")):
+        chybi.append("gis/copernicus_dem_glo30/*.tif")
+    if chybi:
+        raise SystemExit("chybí podklady:\n  " + "\n  ".join(chybi) +
+                         "\nStáhněte je: .venv/bin/python -I skripty/stahni_podklady.py")
+    if not (RUIAN / "STATY_P.shp").exists():
+        raise SystemExit(f"chybí RÚIAN (SHP): {RUIAN.relative_to(ROOT)}/ – stáhněte ručně podle README.md, oddíl 2")
+    if not (ROOT / "gis/osm_sidla/osm_sidla_vrcholy.json").exists():
+        print("! chybí gis/osm_sidla/osm_sidla_vrcholy.json (stahni_podklady.py) – sídla se vezmou z bodů obcí, vrcholy budou chybět")
+
+
 def main():
+    zkontroluj_vstupy()
     if OUT.exists():
         OUT.unlink()
     navrh = ROOT / "gis/slovacko_regiony_navrh.gpkg"

@@ -8,7 +8,13 @@
   Hranice ČR se bere z RÚIAN, okolní státy vzniknou rozdělením zbytku okna touto hranicí
   (skripty/priprav_podklad.py).
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/stahni_podklady.py [zabaged] [osm]
+- gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json a gis/osm_sidla/osm_sidla_vrcholy.json: výsledky dotazů
+  Overpass; dotaz se bere ze sledovaného souboru dotaz_overpass.txt ve stejné složce;
+- gis/copernicus_dem_glo30/: 6 dlaždic Copernicus DEM GLO-30 z veřejného bucketu AWS (viz ZDROJ.txt).
+
+Existující soubory se přeskočí (smažte je, chcete-li je stáhnout znovu).
+Spuštění z kořene projektu:  .venv/bin/python -I skripty/stahni_podklady.py [--suchy] [zabaged] [osm] [overpass] [dem]
+(`--suchy` jen vypíše, co by se stáhlo a kam; bez názvu části se stáhne vše.) RÚIAN se stahuje ručně (README.md).
 """
 from pathlib import Path
 import json
@@ -21,7 +27,7 @@ import geopandas as gpd
 from shapely.geometry import box
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = {"User-Agent": "etnomapa-data/1.0", "Accept": "*/*"}
+UA = {"User-Agent": "etnomapa-skripty/1.0", "Accept": "*/*"}
 TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs"
 ZABAGED = "https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer"
 OVERPASS = "https://overpass-api.de/api/interpreter"
@@ -36,6 +42,14 @@ way(r.at)->.b;
 way.a.b;
 out geom;
 """
+# výsledky dotazů Overpass: složka v gis/ a název výstupu (dotaz je v <složka>/dotaz_overpass.txt)
+OVERPASS_DOTAZY = [
+    ("osm_silnice_zeleznice", "osm_silnice_zeleznice.json"),
+    ("osm_sidla", "osm_sidla_vrcholy.json"),
+]
+DEM_URL = "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_{n}_00_{e}_00_DEM/Copernicus_DSM_COG_10_{n}_00_{e}_00_DEM.tif"
+DEM_DLAZDICE = [(n, e) for n in ("N48", "N49") for e in ("E016", "E017", "E018")]
+SUCHY = False  # --suchy: jen vypsat, nic nestahovat
 
 
 def okno_5514():
@@ -80,17 +94,28 @@ def vrstva_zabaged(idv, where, pole, ven):
 
 def zabaged():
     d = ROOT / "gis/zabaged_vodstvo"
-    d.mkdir(exist_ok=True)
-    vrstva_zabaged(93, "jmeno IS NOT NULL", "jmeno,idvt,utokj_id,chp,typtoku_p", d / "zabaged_vodni_tok.geojson")
-    vrstva_zabaged(132, "Shape_Area > 100000", "jmeno,typ_vp_p,stojvoda", d / "zabaged_vodni_plocha.geojson")
+    for idv, where, pole, nazev in [(93, "jmeno IS NOT NULL", "jmeno,idvt,utokj_id,chp,typtoku_p", "zabaged_vodni_tok.geojson"),
+                                    (132, "Shape_Area > 100000", "jmeno,typ_vp_p,stojvoda", "zabaged_vodni_plocha.geojson")]:
+        ven = d / nazev
+        if ven.exists():
+            print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+        elif SUCHY:
+            print(f"  stáhl bych: {ZABAGED}/{idv}/query → {ven.relative_to(ROOT)}")
+        else:
+            d.mkdir(exist_ok=True)
+            vrstva_zabaged(idv, where, pole, ven)
 
 
 def osm():
     d = ROOT / "gis/osm_hranice_statu"
+    ven = d / "osm_hranice_sk_at.json"
+    if ven.exists():
+        return print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+    if SUCHY:
+        return print(f"  stáhl bych: POST {OVERPASS} (dotaz v kódu) → {ven.relative_to(ROOT)}")
     d.mkdir(exist_ok=True)
     (d / "dotaz_overpass.txt").write_text(DOTAZ_SK_AT, encoding="utf-8")
     raw = stahni(OVERPASS, urllib.parse.urlencode({"data": DOTAZ_SK_AT}).encode())
-    ven = d / "osm_hranice_sk_at.json"
     ven.write_bytes(raw)
     js = json.loads(raw)
     rel = [e["tags"].get("name:cs", e["tags"].get("name")) for e in js["elements"] if e["type"] == "relation"]
@@ -98,9 +123,48 @@ def osm():
           f"{ven.relative_to(ROOT)} ({len(raw) // 1024} kB)")
 
 
+def overpass():
+    for slozka, soubor in OVERPASS_DOTAZY:
+        d = ROOT / "gis" / slozka
+        ven, dotaz = d / soubor, d / "dotaz_overpass.txt"
+        if ven.exists():
+            print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+        elif SUCHY:
+            print(f"  stáhl bych: POST {OVERPASS} (dotaz {dotaz.relative_to(ROOT)}) → {ven.relative_to(ROOT)}")
+        else:
+            raw = stahni(OVERPASS, urllib.parse.urlencode({"data": dotaz.read_text(encoding="utf-8")}).encode())
+            json.loads(raw)  # kontrola, že je to JSON (ne chybová stránka)
+            ven.write_bytes(raw)
+            print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024} kB)")
+
+
+def dem():
+    d = ROOT / "gis/copernicus_dem_glo30"
+    for n, e in DEM_DLAZDICE:
+        url = DEM_URL.format(n=n, e=e)
+        ven = d / url.rsplit("/", 1)[1]
+        if ven.exists():
+            print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+        elif SUCHY:
+            print(f"  stáhl bych: {url} → {ven.relative_to(ROOT)}")
+        else:
+            d.mkdir(exist_ok=True)
+            raw = stahni(url)
+            tmp = ven.with_suffix(".tmp")
+            tmp.write_bytes(raw)
+            tmp.rename(ven)
+            print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024 // 1024} MB)")
+
+
 if __name__ == "__main__":
-    co = sys.argv[1:] or ["zabaged", "osm"]
+    arg = sys.argv[1:]
+    SUCHY = "--suchy" in arg
+    co = [a for a in arg if a != "--suchy"] or ["zabaged", "osm", "overpass", "dem"]
     if "zabaged" in co:
         zabaged()
     if "osm" in co:
         osm()
+    if "overpass" in co:
+        overpass()
+    if "dem" in co:
+        dem()
