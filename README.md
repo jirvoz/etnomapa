@@ -134,8 +134,8 @@ Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stač
 ### `web/` – statická stránka https://etnomapa.kosarky.cz
 Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporné body a doklady“ se skládá
 z textů ve `skripty/sporne_prehled.py` (varianty, doklady, předběžný návrh) a z vlastních detailních map
-`sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Favicon (kvítek) je jako SVG
-přímo ve `web.py`. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
+`sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK
+v eSbírkách, CC BY 4.0) je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
 (CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
 Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
 nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).

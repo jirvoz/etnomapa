@@ -205,18 +205,9 @@ PRAMENY = [
      "https://cs.wikipedia.org/wiki/Slov%C3%A1cko"),
 ]
 
-# favicon: kvítek na červeném poli (jednoduchá verze pro záložku, zdobnější pro velké ikony)
-_KVET = """<g transform="translate(32 32) scale({m})">
-<g fill="#f4c22b"><path id="z" d="M0-6C5.2-11 5-18 0-21.5C-5-18-5.2-11 0-6Z" transform="rotate(45)"/>
-<use href="#z" transform="rotate(90)"/><use href="#z" transform="rotate(180)"/><use href="#z" transform="rotate(270)"/></g>
-<g fill="#fff8e6"><path id="b" d="M0-5C8.5-10.5 8.5-21 0-25.5C-8.5-21-8.5-10.5 0-5Z"/>
-<use href="#b" transform="rotate(90)"/><use href="#b" transform="rotate(180)"/><use href="#b" transform="rotate(270)"/></g>
-<circle r="7.2" fill="#1f4f9e"/><circle r="2.8" fill="#f4c22b"/></g>"""
-FAVICON_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Etnografická mapa</title>'
-               '<rect width="64" height="64" rx="13" fill="#b5121b"/>' + _KVET.format(m="1.12") + "</svg>\n")
-IKONA_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="{rx}" fill="#b5121b"/>'
-             '<rect x="4.5" y="4.5" width="55" height="55" rx="9.5" fill="none" stroke="#fff4d6" stroke-width="1.6" '
-             'stroke-dasharray="2.6 2.6" opacity=".8"/>' + _KVET.format(m="1") + "</svg>\n")
+# ikona webu: vyšitý tulipán z Vápenice (vektorový obtah, původ v souboru a v oddílu Licence)
+IKONA = (ROOT / "skripty/web_ikona.svg").read_text(encoding="utf-8")
+FAVICON_SVG = IKONA.replace('viewBox="0 0 64 64">', 'viewBox="0 0 64 64"><title>Etnografická mapa</title>', 1)
 
 
 def e(s):
@@ -301,6 +292,10 @@ a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/slovacko_osm_od
 a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcholy</a>,
 <a href="data/dotaz_overpass_hranice_sk_at.txt">hranice Slovensko–Rakousko</a>) a
 <a href="data/priprav_podklad.py">skript zpracování</a>.</li>
+<li><strong>Ikona stránky:</strong> vyšitý tulipán z mužské vesty z Vápenice (Moravské Kopanice), vektorový obtah podle
+fotografie Národního ústavu lidové kultury, inv. č. 1518,
+<a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
+<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
@@ -322,7 +317,6 @@ def obrazky_sporne():
 
 def favicon():
     (WEB / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
-    tmp = WEB / "_ikona.svg"
     png = []
     for v in (16, 32, 48):
         f = WEB / f"_fav{v}.png"
@@ -330,14 +324,14 @@ def favicon():
                         str(f)], check=True)
         png.append(str(f))
     subprocess.run(["magick", *png, str(WEB / "favicon.ico")], check=True)
-    tmp.write_text(IKONA_SVG.format(rx="0"), encoding="utf-8")      # iOS si rohy zaoblí samo
-    subprocess.run(["magick", "-background", "#b5121b", "-density", "1200", str(tmp), "-resize", "180x180",
-                    str(WEB / "apple-touch-icon.png")], check=True)
-    tmp.write_text(IKONA_SVG.format(rx="13"), encoding="utf-8")
-    subprocess.run(["magick", "-background", "none", "-density", "1200", str(tmp), "-resize", "512x512",
+    pozadi = re.search(r'<rect width="64" height="64" rx="13" fill="(#[0-9a-f]{6})"', IKONA).group(1)
+    # iOS si rohy zaoblí samo: průhledné rohy se vyplní barvou pozadí ikony
+    subprocess.run(["magick", "-background", pozadi, "-density", "1200", str(WEB / "favicon.svg"), "-resize", "180x180",
+                    "-flatten", str(WEB / "apple-touch-icon.png")], check=True)
+    subprocess.run(["magick", "-background", "none", "-density", "1200", str(WEB / "favicon.svg"), "-resize", "512x512",
                     str(WEB / "icon-512.png")], check=True)
-    for f in [tmp] + [Path(x) for x in png]:
-        f.unlink()
+    for f in png:
+        Path(f).unlink()
 
 
 def web_text(t):
