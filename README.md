@@ -147,7 +147,7 @@ Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní
 |---|---|
 | `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; neztotožněné názvy a automaticky doplněné obce; co zbývá ověřit a co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
 | `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
-| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 800 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 183 pramenů |
+| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 813 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 190 pramenů |
 | `mapy/` | pro každé sporné místo detail návrhu a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
 | `dalsi_prameny.md` | další prameny a co z nich plyne |
 

@@ -133,7 +133,9 @@ BODY = [
               "čtyři obce.",
               "T. Gabrhelová (diplomová práce MU): Kopanice tvoří pět obcí (Starý Hrozenkov, Žítková, Lopeník, Vyškovec, "
               "Vápenice); Strání a Bystřici pod Lopeníkem k nim připisují jen někteří badatelé.",
-              "Lopeník je přechod: osídlením kopanice, krojem a tancem Březová."],
+              "Lopeník je přechod: osídlením kopanice, krojem a tancem Březová.",
+              "Straňanský soubor Javorina (web souboru, 2026) se nehlásí ke Kopanicím ani k Uherskobrodsku; k vlastním tancům "
+              "přibírá tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy."],
              ["Vyžaduje šrafu nebo odstín navíc."]),
         ],
         mapy=["**Plocek 2002:** Strání a Březová jsou v barvě Uherskobrodska, Lopeník a zčásti Bystřice pod "
@@ -210,14 +212,19 @@ BODY = [
               "„patřily jistě k této oblasti valašského charakteru“.",
               "A. Jeřábková (sborník Slovácko 1968–69, s. 21): na počátku 19. století patřily krojem k valašskému typu ještě "
               "Bojkovice, Komňa, Bzová, Krhov, Pitín a Hostětín; podle její mapky leží Záhorovice ještě uvnitř, Nezdenice "
-              "na hranici a Šumice už mimo."]),
+              "na hranici a Šumice už mimo.",
+              "Bojkovický soubor Světlovan (web souboru, 2026) jmenuje jako oblasti svého regionu Kopanice a Zálesí, "
+              "Uherskobrodsko jen na jedné ze dvou stránek. Bojkovský a komenský kroj nosí jako rekonstrukce z let 1975 a 1954."]),
             ("2", "Západní Slavičínsko jako přechod Zálesí / Valašsko (původní pracovní stav: šrafa)",
              ["A. Václavík (1930, s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je sídlem MAS "
               "Luhačovské Zálesí.",
-              "Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem."],
+              "Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem.",
+              "Slavičínská cimbálová muzika Slavičan (web muziky, 2026) hraje folklor „jihovýchodního Valašska a Luhačovského "
+              "Zálesí“, hlásí se tedy k oběma stranám přechodu; ke Slovácku ne."],
              ["Slavičín je zároveň členem Jižního Valašska, na seznamu z roku 2004 chybí a Plockova mapa i mapa Malach–Válka ho "
               "kladou k Valašsku.",
-              "Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku.",
+              "Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku. Zánik "
+              "přičítá zvěroklestičům („miškářům“); Peřinka (1905) k jejich osadám počítá i Slavičín a Hrádek.",
               "Václavík (1930, s. 9) ostatní Slavičínsko ze Zálesí výslovně vyjímá: obce na Slavičínsku a Bojkovsku "
               "„nepříslušejí do obvodu luhačovského Zálesí“. Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou.",
               "Jeřábková (1968–69) řadí kroj slavičínsko-bojkovický jako celek k valašskému typu; mezi hraničními obcemi "

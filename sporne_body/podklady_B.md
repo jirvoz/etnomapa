@@ -1,7 +1,7 @@
 # Podklady ke sporným bodům – východ Slovácka (část B)
 
-Stav 2026-12-11; 2026-12-13 doplněno podle originálů Václavíka (1930), Klvani (1918) a sborníku Slovácko 1968–69. Tři sporné body: Strání a Březová, Bojkovsko a Slavičínsko, Luhačovské Zálesí.
-Důkazy po obcích jsou strojově čitelně v `sporne_body/dukazy_B.csv` (462 řádků, 61 obcí), stažené prameny
+Stav 2026-12-11; 2026-12-13 doplněno podle originálů Václavíka (1930), Klvani (1918) a sborníku Slovácko 1968–69, dále podle webů folklorních souborů. Tři sporné body: Strání a Březová, Bojkovsko a Slavičínsko, Luhačovské Zálesí.
+Důkazy po obcích jsou strojově čitelně v `sporne_body/dukazy_B.csv` (475 řádků, 61 obcí), stažené prameny
 v `literatura/sporne_body/B/` (seznam v `ZDROJ.txt`). Mapy (Jeřábek, Malach–Válka, Plocek) se tu nečtou, porovnávají se
 zvlášť (`sporne_body/PREHLED.md`); kde se na mapu odvolávám, je to podle popisu v jiném prameni.
 
@@ -53,6 +53,7 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 | O. Floriánová, sborník Slovácko | 2007 | odborná literatura | Kopanice tvoří Starý Hrozenkov a vsi Žítková, Vyškovec, Vápenice a Lopeník. Strání ani Březovou nejmenuje. | `literatura/slovacko_sbornik_SM/slovacko-2007-01.pdf`, úvod |
 | T. Gabrhelová, BP UK | 2021 | odborná literatura | Čtyři obce; Lopeník se k nim počítal „dříve“. Suchou Loz a Bystřici p. L. nazývá „uherskobrodskými vesnicemi“. | `literatura/2021_Gabrhelova_…pdf`, úvod a kap. o nářečí |
 | Zlínský kraj, krajský seznam nemateriálních statků | 2021 | folklorní praxe | Statek se jmenuje „Masopustní mečové tance z Uherskobrodska“ a tvoří ho Strání, Komňa a Bystřice p. L. | B/ZLK_krajsky_seznam_641c23b454915632a60d88cc.pdf |
+| FS Javorina, Strání (web souboru) | 2026 | folklorní praxe | Soubor obnovený roku 1984 píše o „tradicích svého kraje“; Kopanice ani Uherskobrodsko nejmenuje. Vedle tanců ze Strání má tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy, dříve i „hlucké“ a „brezovou“. Za symbol místního folkloru má tanec Pod šable. | B/web/fsjavorina_uvod.html |
 | M. Šimša, přednášky Regionální typy lidového oděvu | 2025 | krojový typ | Snímky ze Strání (svatba 1950, fašančáři, rukávce, nohavice) jsou v přednášce „Uherskobrodské dolňácko“; přednáška o Kopanicích Strání neobsahuje. Nepřímý důkaz. | `literatura/muni_is_prednasky/13_…pdf`, `11_…pdf` |
 | Wikipedie (cs), Moravské Kopanice | 2026 | – | Hrozenkovské Kopanice + „obvykle“ Lopeník; „v širším smyslu“ i Březová a Strání. Bez citací. | B/web/wikipedie_Moravske_Kopanice.txt |
 | Mikroregion Bílé Karpaty (sídlo Strání) | 2007–2026 | svazky obcí a MAS | Strání-Květná, Březová, Lopeník, Starý Hrozenkov, Vápenice, Vyškovec + Dolní Němčí, Horní Němčí, Slavkov. Žítková členem není. | B/web/bile-karpaty_mikroregion.html; B/SMOCR_ORP_Uhersky_Brod_analyza_DSO.pdf |
@@ -92,6 +93,7 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 **c) Kopanice 4–5 obcí + vlastní horský okrsek Strání–Březová**
 - Nejlépe odpovídá tomu, že prameny mluví o „Kopanicích, Březové a Strání“ jako o třech věcech vedle sebe (Jelínková; FolklorWeb: tři centra, tři kroje, tři nářečí; Klvaňa 1899: tři samostatné krojové okrsky č. 22–24).
 - Klvaňa vysvětluje i proč: Strání je od Březové i od Brodu odděleno hřbety a má spád jen do Uher (Klv99, dok. s. 1).
+- Straňanský soubor Javorina se nehlásí ke Kopanicím ani k Uherskobrodsku; repertoár staví na vlastních tancích a přibírá sousedy z obou stran i ze Slovenska (Hrozenkov, Korytná, Dolní Němčí, Myjava).
 - Chloupek–Studnička 1955 (neověřeno): i nářečně stojí Strání zvlášť od Březovska a Hrozenkovska.
 - Lopeník je přechod mezi oběma: osídlením kopanice, krojem a tancem Březová.
 
@@ -130,6 +132,7 @@ Bohuslavice nad Vláří).
 | J. Klvaňa | 1896 | krojový typ | Hranice Slovácka končí u Rudic, Šumic, Bánova, Bystřice a Starého Hrozenkova. O Luhačovsku, Bojkovsku a Slavičínsku: „Úplně ráz valašský!“; kraj připojuje jen „kvůli úplnosti krojové“. | NR14, s. 174–175 |
 | **J. Klvaňa, Kroj lidu slovenského na Moravě** | 1899 (dokončení kolem 1909–10) | krojový typ | „K tomuto území možno přidružiti kraj Luhačovský a Slavičínsko i Bojkovsko, které … mají krojový charakter Valašský, ale řečí od sousedních Slováků se neliší.“ Okrsek slavicko-bojkovský (17 osad, „takměř zaniklý“) dělí na tři kroje: **komenský** (Komňa, Bzová, Krhov; „tíhl kroj mužský ke slováckému a ženský k valašskému“, prvky hrozenkovské), **bojkovský** (Bojkovice, Pitín) a **slavičínský** (ostatní; nejsevernější osady „nosily juž po valašsku červené korduly“). Kraj „na sever nepozorovaně přecházel v kroj valašský“, který začínal u Popova, Štítné a Bylnice. Ve výčtu jsou Vlachovice, Vrbětice, Bohuslavice a Hrádek; Křekov, Vlachova Lhota a Haluzice ne. | Klv99, s. 3 a 7; dok. s. 21–27 |
 | F. V. Peřinka, Vlastivěda moravská – Val.-Klobucký okres | 1905 | odborná literatura | Okres leží „na rozhraní nářečí valašského a slovenského“. Poslední valašské farnosti jsou podle Bartoše Štítná, Vlachovice a Horní Újezd; „patří tedy již celá farnost Slavičínská k Slovákům“, což dokládá i bývalý kroj. V Bojkovicích ale Klvaňa našel zbytky kroje valašského. | B/Perinka_1905_Val-Klobucky_okres/s017.txt (s. 17–18) |
+| J. Klvaňa 1899 (dokončení); F. V. Peřinka 1905 | 1899; 1905 | krojový typ | Proč kroj zanikl tak brzy: v okrsku slavicko-bojkovském a na východě luhačovského ho podle Klvani odstranili hlavně zvěrokleštitelé („miškáři“), kteří chodili po cizině a zavedli „ustrojení poloměstské“. Peřinka: Lipová, Nevšová a Rudimov jsou „úplně miškářské“, k zámožným osadám zvěroklestičů patří i Slavičín s Mladoticemi a Hrádek; ještě kolem roku 1890 měli miškáři vlastní kroj z manšestru. | Klv99, dok. s. 15–16; B/Perinka_1905_Val-Klobucky_okres/s018.txt, s206.txt |
 | J. Klvaňa in L. Niederle (red.), Moravské Slovensko I | 1918 | krojový typ | Skupina G „kroje valašsko-slovenské“: typ slavicko-bojkovský, „úplně už zaniklý“, v 19 obcích od Nevšové po Komňu (originál jmenuje i Hrádek, který přepis u Sečkové vynechává). Dělí se na kroj **komenský** (Komňa, Bzová, Krhov; ze všech nejblíž slovenskému), **bojkovský** (Bojkovice, Pitín; „jedním z městských krojů slovenských“) a **slavický** (Nevšová, Lipová, Vlachovice, Vrbětice, Bohuslavice nad Vláří, Hrádek, Slavičín, Mladotice, Rudimov, Rokytnice, Hostětín, Šanov; nenosí se asi od roku 1870). „Severní z osad těchto tíhly krojem k Valachům, jižní, hlavně Komna, ke Slovákům bánovsko-bystřickým.“ Podle Sečkové vede hranice *čistého* slovenského kroje západněji. | s. 107, 109, 229 a 234–238, výpisky `literatura/sporne_body/B/Klvana_1918_…_vypisky.md`; Seč, s. 26–27 |
 | L. Niederle (text) | 1918/1923 | odborná literatura | „Pravé Záhoří nebo Zálesí“ leží až za čarou Ořechov–Bojkovice–Hrozenkov a má přechodný ráz k Valašsku. Přesné rozhraničení pokládá za nemožné. | Seč, příloha 5 |
 | A. Boháč, Moravské Slovensko II | 1922 | odborná literatura | K Moravskému Slovensku počítá celý soudní okres bojkovský a 12 osad valašskoklobouckého. Krajní slovenské obce: Nevšová, Lipová, Haluzice, Vlachova Lhota, Křekov, Vlachovice, Vrbětice, Bohuslavice, Divnice, Rokytnice, Šanov. Hranici sám nazývá „toliko umělou“. | MS II, kap. XI, s. 801 |
@@ -151,6 +154,9 @@ Bohuslavice nad Vláří).
 | Obec Pitín (web), soubor Pitíňánek | 2015 | sebeidentifikace obce | Kroj rekonstruovala B. Petráková podle Klvani jako slavicko-bojkovský: blízký Zálesí, se staršími valašskými a novějšími slováckými prvky. | B/web/pitin_soubor-pitinanek.html |
 | Obec Komňa (web), soubor Podšable | 2026 | sebeidentifikace obce | Hlásí se ke Slovácku; debutoval na Kopaničářských slavnostech, chodí v průvodu Slováckých slavností vína. | B/web/komna_soubor-podsable.html |
 | Světlovánek z.s., Bojkovice | 2026 | folklorní praxe | Podle zápisu účelu spolku zpracovává písně a tance „z Kopanic, Luhačovického Zálesí a okolí Bojkovic“. Nepřímo, podle výsledku vyhledávání. | https://rejstrik-firem.kurzy.cz/26631130/ |
+| FS Světlovan, Bojkovice (web souboru) | 2026 | folklorní praxe, krojový typ | Repertoár „z národopisných oblastí svého regionu“: v oddíle O nás Luhačovické Zálesí, Moravské Kopanice a Uherskobrodsko, v oddíle Repertoár jen Kopanice a Zálesí. Kroje bojkovské, hrozenské, komenské a záleské. Komenský kroj je rekonstrukce z roku 1954 (J. Černík, M. Jašková), bojkovský z roku 1975 (V. Fridrichová, M. Ludvíková z Etnografického ústavu MZM); předtím soubor vystupoval ve vypůjčených havřických krojích. Pod souborem působí Pitíňánek (Pitín) a Dřinky (Šumice). Do Popova jel roku 2025 „směr Valašsko“. | B/web/svetlovan_o-nas.html, svetlovan_repertoar.html, svetlovan_2025-06-24_popovske-hudebni-slavnosti.html |
+| Světlovánek, Bojkovice (web souboru) | 2015 | folklorní praxe | Soubor založený roku 1976 uvádí repertoár z Moravských Kopanic, Strání, Luhačovicka a Uherskobrodska. | B/web/svetlovanek_o-souboru.html |
+| CM Slavičan, Slavičín (web muziky) | 2026 | folklorní praxe | Muzika hraje od roku 2000 folklor „jihovýchodního Valašska a Luhačovského Zálesí“; pořádá valašský bál a „valašskou zabijačku“ ve Vlachovicích. Slovácko neuvádí. | B/web/slavican_o-nas.html |
 | Kudy z nudy (CzechTourism) | 2026 | turistické členění | Bojkovice v oblasti Slovácko; Slavičín a Vlachovice v oblasti Zlínsko a Luhačovicko. | cesty URL portálu, viz CSV |
 | Wikipedie (cs), Slavičín | 2026 | – | Slavičín patří „do oblasti jižního Valašska, téměř na pomezí Slovácka“. | B/web/wikipedie_Slavicin.txt |
 | M. Němeček, mentální mapy | 2018 | sebeidentifikace | Respondenti kladou východní okraj Slovácka ke Slavičínu. | `literatura/2018_Nemecek_…pdf`, s. 54 |
@@ -183,11 +189,13 @@ Bohuslavice nad Vláří).
 **Bojkovsko jako vlastní přechodný okrsek (šrafou, v rámci Slovácka)**
 - Klvaňa 1899 i 1918 mu dává vlastní krojový okrsek ve skupině „valašsko-slováckých“, ne v uherskobrodské; uvnitř rozlišuje kroj komenský a bojkovský.
 - Kondrová 2004 vede „Slavičínsko-Bojkovicko“ jako samostatný krojový okrsek.
-- Místní soubory se neopírají o Uherskobrodsko, ale o Kopanice a Zálesí (Světlovánek, Pitíňánek); MAS mluví o „části Kopanic“.
+- Místní soubory se opírají hlavně o Kopanice a Zálesí (Světlovan, Světlovánek, Pitíňánek); Uherskobrodsko jmenují až vedle nich a ne vždy. Valašsko je pro Světlovan jiný kraj. MAS mluví o „části Kopanic“.
+- Bojkovský i komenský kroj, ve kterých soubory vystupují, jsou rekonstrukce z let 1954 a 1975; o dnešním zařazení vypovídají, o původním kroji jen zprostředkovaně.
 
 **Západní Slavičínsko k Luhačovskému Zálesí**
 - Václavík 1930 (s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku.
 - Slavičín je sídlem MAS Luhačovské Zálesí a členem stejnojmenného mikroregionu.
+- Slavičínská cimbálová muzika Slavičan jmenuje Zálesí jako druhou ze svých dvou oblastí.
 - Bartoš 1886: Slavičín je záhorská (slovenská) farnost. Peřinka 1905 to opakuje výslovně: celá slavičínská farnost patří ke Slovákům, i bývalým krojem.
 
 **Slavičínsko k Valašsku**
@@ -197,6 +205,8 @@ Bohuslavice nad Vláří).
 - Klvaňa 1899: nejsevernější osady slavičínského kroje se už nosily po valašsku; kroj se tu podle něj přestal nosit asi čtyřicet let před vydáním dokončení, tedy kolem roku 1870.
 - Václavík 1930 (s. 9) Slavičínsko a Bojkovsko ze Zálesí výslovně vyjímá; Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou.
 - Jeřábková (1968–69) řadí kroj slavičínsko-bojkovický na počátku 19. století k valašskému typu.
+- Dnešní slavičínská muzika (CM Slavičan) se hlásí nejdřív k jihovýchodnímu Valašsku a pořádá valašský bál; ke Slovácku se nehlásí.
+- Kroj tu zanikl dřív než jinde vinou zvěroklestičů (Klvaňa 1899, Peřinka 1905), takže o něm chybí pozdější doklady a dnešní kroje muzik a souborů jsou převzaté nebo rekonstruované.
 
 **Vlachovsko k Valašsku (silné)**
 - Bartoš 1886 výslovně: Vlachovice jsou pohraniční *valašská* farnost; Peřinka 1905 to přebírá („poslední valašské osady“).
@@ -213,7 +223,8 @@ označení jako přechodného okrsku, ne pro vyjmutí ze Slovácka, protože ná
 ### Co se nepodařilo získat
 
 - B. Petráková, Lidový kroj luhačovického Zálesí (MJVM Zlín 2007): jen tištěně.
-- Web souboru Světlovan a účel spolku v rejstříku: ověřit přímo.
+- Účel spolku Světlovánek ve spolkovém rejstříku: ověřit přímo.
+- Peřinka 1905, s. 207 (pokračování popisu miškářského kroje): nepřečteno.
 - Hesla jednotlivých obcí na Wikipedii: neprojitá.
 - Práce na theses.cz o Bojkovsku (rgktv2, ebc31g): nezkoušeno.
 

@@ -20,6 +20,10 @@ pitin_soubor-pitinanek.html · https://www.pitin.cz/organizace/detsky-folklorni-
 komna_soubor-podsable.html · https://www.komna.cz/organizace/spolky-a-kluby/soubor-podsable/
 folklorweb_*_id1226xx.html · https://malirstvi-stika.cz/encyklopedie/objekty1.phtml?id=122645 (…122646, 122654, 122642) · zrcadlo hesel FolklorWeb.cz / infosystem „Národopisné regiony Čech a Moravy“ (původní web FolklorWeb.cz jsem nenačítal)
 malezalesi_o-regionu.html · https://www.malezalesi.cz/o-regionu/
+svetlovan_o-nas.html, svetlovan_repertoar.html, svetlovan_2025-06-24_popovske-hudebni-slavnosti.html · https://svetlovan.cz/onas/ , …/repertoar/ , …/2025/06/24/popovske-hudebni-slavnosti/ · FS Světlovan, Bojkovice: oblasti repertoáru, rekonstrukce komenského (1954) a bojkovského (1975) kroje (staženo 2026-12-13)
+svetlovanek_o-souboru.html · https://svetlovanek.cz/o-souboru.html · soubor Světlovánek, Bojkovice: oblasti repertoáru (stránka je anglicky; staženo 2026-12-13)
+slavican_o-nas.html · https://www.slavican.cz/o-nas · CM Slavičan, Slavičín: „jihovýchodní Valašsko a Luhačovské Zálesí“ (staženo 2026-12-13)
+fsjavorina_uvod.html · https://www.fsjavorina.cz/ · FS Javorina, Strání: historie a repertoár souboru (staženo 2026-12-13)
 proglas_folklorni-okenko_Luhacovicke_Zalesi.html · https://hudba.proglas.cz/folklor/folklor-a-dechovka/folklorni-okenko-predstavujeme-luhacovicke-zalesi/ · text B. Petrákové pro FolklorWeb
 kudyznudy_*.html · https://www.kudyznudy.cz/aktivity/moravske-kopanice-v-bilych-karpatech , …/aktivity/muzeum-lidove-kultury-a-tradic-vlachovska , …/akce/fasank-strani-festival-masopustnich-tradic-na-slov
 info-kopanice_webnode.html · https://info-kopanice.webnode.cz/kopanice/ · Informační středisko pro rozvoj Moravských Kopanic

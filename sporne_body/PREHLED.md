@@ -1,6 +1,6 @@
 # Sporné body: přehled podkladů k rozhodnutí
 
-Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1800 řádků ze 183 pramenů).
+Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1813 řádků ze 190 pramenů).
 
 ## Rozhodovací list
 
@@ -135,6 +135,7 @@ Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) 
 - pro: R. Jeřábek (2000): etnografický okrsek Kopanice zahrnuje jen čtyři vesnice, s nimiž kulturně souvisejí další čtyři obce.
 - pro: T. Gabrhelová (diplomová práce MU): Kopanice tvoří pět obcí (Starý Hrozenkov, Žítková, Lopeník, Vyškovec, Vápenice); Strání a Bystřici pod Lopeníkem k nim připisují jen někteří badatelé.
 - pro: Lopeník je přechod: osídlením kopanice, krojem a tancem Březová.
+- pro: Straňanský soubor Javorina (web souboru, 2026) se nehlásí ke Kopanicím ani k Uherskobrodsku; k vlastním tancům přibírá tance z Hrozenkova, Korytné, Dolního Němčí a Myjavy.
 - proti: Vyžaduje šrafu nebo odstín navíc.
 
 **Co ukazují mapy**
@@ -250,13 +251,15 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 - proti: Mapa Malach–Válka kreslí Bojkovice, Pitín, Krhov, Hostětín a Bzovou už do Valašska.
 - proti: A. Václavík (1930, s. 620): Luhačovsko a Bojkovsko se Bzovou, Krhovem, Záhorovicemi, Nezdenicemi a Komňou „patřily jistě k této oblasti valašského charakteru“.
 - proti: A. Jeřábková (sborník Slovácko 1968–69, s. 21): na počátku 19. století patřily krojem k valašskému typu ještě Bojkovice, Komňa, Bzová, Krhov, Pitín a Hostětín; podle její mapky leží Záhorovice ještě uvnitř, Nezdenice na hranici a Šumice už mimo.
+- proti: Bojkovický soubor Světlovan (web souboru, 2026) jmenuje jako oblasti svého regionu Kopanice a Zálesí, Uherskobrodsko jen na jedné ze dvou stránek. Bojkovský a komenský kroj nosí jako rekonstrukce z let 1975 a 1954.
 
 **Varianta 2: Západní Slavičínsko jako přechod Zálesí / Valašsko (původní pracovní stav: šrafa)**
 
 - pro: A. Václavík (1930, s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je sídlem MAS Luhačovské Zálesí.
 - pro: Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem.
+- pro: Slavičínská cimbálová muzika Slavičan (web muziky, 2026) hraje folklor „jihovýchodního Valašska a Luhačovského Zálesí“, hlásí se tedy k oběma stranám přechodu; ke Slovácku ne.
 - proti: Slavičín je zároveň členem Jižního Valašska, na seznamu z roku 2004 chybí a Plockova mapa i mapa Malach–Válka ho kladou k Valašsku.
-- proti: Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku.
+- proti: Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku. Zánik přičítá zvěroklestičům („miškářům“); Peřinka (1905) k jejich osadám počítá i Slavičín a Hrádek.
 - proti: Václavík (1930, s. 9) ostatní Slavičínsko ze Zálesí výslovně vyjímá: obce na Slavičínsku a Bojkovsku „nepříslušejí do obvodu luhačovského Zálesí“. Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou.
 - proti: Jeřábková (1968–69) řadí kroj slavičínsko-bojkovický jako celek k valašskému typu; mezi hraničními obcemi jmenuje Šanov a Rokytnici.
 
