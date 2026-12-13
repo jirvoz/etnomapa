@@ -3,20 +3,21 @@
 #   region: „-“ = vyřadit ze Slovácka, prázdné = neměnit
 #   prechod: sousední region nebo „po roce 1945“ – v mapě se kreslí šrafou; okrsek: jméno pro popisek
 #   podoblast / prechod / okrsek / sporne „-“ = vymazat; sloupec NAZEV je jen pro čtení
-# Od 11. 12. 2026 jsou tu zapsané předběžné návrhy ze sporne_body/PREHLED.md.
+# Od 11. 12. 2026 jsou tu zapsané návrhy ze sporne_body/PREHLED.md, 13. 12. 2026 rozhodnuté (body 2–10 a 12).
 # Každý řádek je možné změnit nebo smazat; pak spustit skripty navrh_regionu → priprav_podklad → koncepty → web.
 KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV
 # Bod 1 – Veselsko a Ostrožsko: plochy beze změny; Moravský Písek k Bzenecku (Kyjovsko). ROZHODNUTO 11. 12. 2026: ponechat
 699233;Kyjovsko;-;;Bzenecko;"bod 1: u Strážnicka bez opory v pramenech; NÚLK Bzenecko-Moravskopísecko, Klvaňa muži veselský / ženy hradišťský kroj";Bzenecko: Kyjovsko, nebo podle Plockovy mapy Uherskohradišťsko;Moravský Písek
 # Bod 2 – Strání a Březová: k Uherskobrodsku podle Plockovy mapy (Folklorní mapa Moravy, Gnosis Brno 2002),
-#   dál označené jako sporné (šrafa přechodu ke Kopanicím, sloupec sporne zůstává). ROZHODNUTO 11. 12. 2026
-756113;Uherskobrodsko;;Moravské Kopanice;Strání a Březová;"bod 2: podle Plockovy mapy (Gnosis Brno 2002); dál sporné";;Strání
-614700;Uherskobrodsko;;Moravské Kopanice;Strání a Březová;"bod 2: podle Plockovy mapy (Gnosis Brno 2002); dál sporné";;Březová u Uherského Brodu
-# Bod 3 – Podluží × Hanácké Slovácko
-699250;Podluží;;Hanácké Slovácko;;"bod 3: tři mapy, svazek Region Podluží, Klvaňa „z části“; chasa nosí kroj hanáckoslovácký";dvojí kroj od Klvani 1899: Podluží × Hanácké Slovácko;Moravský Žižkov
-707856;;;Podluží;;bod 3;;Nový Poddvorov
-723835;;;Hanácké Slovácko;;bod 3;;Podivín
-# Bod 4 – Vlachovsko, Povláří a Loučka mimo Slovácko (Valašsko); Slavičínsko zůstává šrafou (pravidlo)
+#   se šrafou přechodu ke Kopanicím. ROZHODNUTO 11. 12. 2026, uzavřeno 13. 12. 2026
+756113;Uherskobrodsko;;Moravské Kopanice;Strání a Březová;"bod 2: podle Plockovy mapy (Gnosis Brno 2002); šrafa ke Kopanicím";;Strání
+614700;Uherskobrodsko;;Moravské Kopanice;Strání a Březová;"bod 2: podle Plockovy mapy (Gnosis Brno 2002); šrafa ke Kopanicím";;Březová u Uherského Brodu
+# Bod 3 – Podluží × Hanácké Slovácko: Moravský Žižkov, Nový Poddvorov a Podivín k Podluží podle dnešního kroje
+#   a svazku obcí, bez šrafy. ROZHODNUTO 13. 12. 2026
+699250;Podluží;;-;;"bod 3: tři mapy, svazek Region Podluží, Klvaňa „z části“; chasa nosí kroj hanáckoslovácký";dvojí kroj od Klvani 1899: Podluží × Hanácké Slovácko;Moravský Žižkov
+707856;Podluží;;-;;bod 3: dnešní podlužácký kroj, člen Regionu Podluží;;Nový Poddvorov
+723835;;;-;;bod 3: dnešní podlužácký kroj;;Podivín
+# Bod 4 – Vlachovsko, Povláří a Loučka mimo Slovácko (Valašsko); Bojkovsko u Uherskobrodska s popiskem okrsku
 783277;-;;;;bod 4: Bartoš 1886 a Peřinka 1905 valašská farnost, obce se hlásí k jižnímu Valašsku;;Vlachovice
 783285;-;;;;bod 4: Bartoš 1886 a Peřinka 1905 valašská farnost, obce se hlásí k jižnímu Valašsku;;Vrbětice
 783269;-;;;;bod 4: Bartoš 1886 a Peřinka 1905 valašská farnost, obce se hlásí k jižnímu Valašsku;;Vlachova Lhota
@@ -26,32 +27,34 @@ KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV
 798452;-;;;;bod 4: Bartoš 1886 a Peřinka 1905 valašská farnost, obce se hlásí k jižnímu Valašsku;;Loučka II
 # Bod 5 – Luhačovské Zálesí: Březnice u Zlína mimo (Zlínsko)
 614408;-;;;;"bod 5: Bartoš – Zlínsko; byla jen automaticky doplněná";;Březnice u Zlína
-# Bod 6 – Podchřibí: Újezdec k Uherskohradišťsku; okrsky Osvětimansko a Bzenecko
-774057;Uherskohradišťsko;;;Osvětimansko;bod 6: sousedé v okrese jsou u Uherskohradišťska, výčet NÚLK ho jen vynechal;Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko;Újezdec u Osvětiman
-716359;;;;Osvětimansko;bod 6;;Osvětimany
-692638;;;;Osvětimansko;bod 6;;Medlovice u Uherského Hradiště
-645656;;;;Osvětimansko;bod 6;;Hostějov
+# Bod 6 – Podchřibí: Osvětimansko ke Kyjovsku podle Klvani 1918, Babíka a Viktorína 1936 a Jeřábka 2000; ostatní po okresech;
+#   okrsky Osvětimansko a Bzenecko. ROZHODNUTO 13. 12. 2026
+774057;Kyjovsko;;;Osvětimansko;bod 6: jako Osvětimany;Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko;Újezdec u Osvětiman
+716359;Kyjovsko;;;Osvětimansko;bod 6: Klvaňa 1918 podhorácký kroj, Babík a Viktorín 1936 kroj kyjovský, Jeřábek 2000 Podhoráci;Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko;Osvětimany
+692638;Kyjovsko;;;Osvětimansko;bod 6: jako Osvětimany;Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko;Medlovice u Uherského Hradiště
+645656;Kyjovsko;;;Osvětimansko;bod 6: jako Osvětimany;Osvětimansko: NÚLK a Klvaňa 1899 Uherskohradišťsko × Klvaňa 1918 a Plockova mapa Kyjovsko;Hostějov
 617270;;;;Bzenecko;body 6 a 8;;Bzenec
 630608;;;;Bzenecko;bod 6;;Domanín
 761842;;;;Bzenecko;bod 6;;Syrovín
 765872;;;;Bzenecko;bod 6;;Těmice u Hodonína
 796425;;;;Bzenecko;bod 6;;Žeravice u Kyjova
-# Bod 7 – západ Podluží: Lednice a Valtice šrafou, s nimi Nejdek, Úvaly a Bulhary
+# Bod 7 – západ Podluží: Lednice a Valtice šrafou, s nimi Nejdek, Úvaly a Bulhary. ROZHODNUTO 13. 12. 2026
 679828;;;po roce 1945;;bod 7: stará vrstva doložená 1811–1899, pak poněmčení a výměna obyvatel;;Lednice na Moravě
 776696;;;po roce 1945;;bod 7: do 1945 německé město, folklor od 1999;;Valtice
 679836;Podluží;;po roce 1945;;bod 7: část obce Lednice, posuzováno stejně;tradice přenesená po roce 1945;Nejdek u Lednice
 776688;Podluží;;po roce 1945;;bod 7: část města Valtice, posuzováno stejně;tradice přenesená po roce 1945;Úvaly u Valtic
 616168;Podluží;;po roce 1945;;bod 7: hlásí se k Podluží, folklor po roce 1989;tradice přenesená po roce 1945;Bulhary
-# Bod 8 – Koryčansko šrafou jako zaniklý okraj; Mutěnsko
-669661;Kyjovsko;;Haná;Koryčansko;"bod 8: Klvaňa 1918 a Boháč 1922 uvnitř; Klvaňa 1899, NÚLK 2000, seznam 2004 a Plockova mapa mimo";zaniklý okraj: slabě podloženo;Koryčany
-669652;Kyjovsko;;Haná;Koryčansko;bod 8: jako Koryčany;zaniklý okraj: slabě podloženo;Blišice
-684881;Kyjovsko;;Haná;Koryčansko;bod 8: jako Koryčany;zaniklý okraj: slabě podloženo;Lískovec
-659053;;;Haná;Koryčansko;bod 8: jako Koryčany (krajní osada u Klvani 1899);zaniklý okraj: slabě podloženo;Jestřabice
+# Bod 8 – Koryčansko mimo Slovácko (Klvaňa 1899, NÚLK 2000, seznam 2004); Mutěnice šrafou Podluží; Čejč, Terezín a Karlín
+#   u Kyjovska podle kroje, bez šrafy. ROZHODNUTO 13. 12. 2026
+669661;-;;;;bod 8: Klvaňa 1899, NÚLK 2000 a seznam 2004 mimo;;Koryčany
+669652;-;;;;bod 8: Klvaňa 1899, NÚLK 2000 a seznam 2004 mimo;;Blišice
+684881;-;;;;bod 8: Klvaňa 1899, NÚLK 2000 a seznam 2004 mimo;;Lískovec
+659053;-;;;;bod 8: Klvaňa 1899, NÚLK 2000 a seznam 2004 mimo;;Jestřabice
 700444;;;Podluží;;bod 8: dnes podlužácký kroj ve všech generacích;;Mutěnice
-618942;;;Hanácké Slovácko;;bod 8: krojem mutěnsko-hovoranský, tři mapy Hanácké Slovácko;;Čejč
-766542;;;Hanácké Slovácko;;bod 8;;Terezín u Čejče
-663263;;;Hanácké Slovácko;;bod 8;;Karlín na Moravě
-# Bod 9a – západní okraj: Otnice, Lovčičky a Bošovice mimo; dosídlené obce jednotně
+618942;;;-;;bod 8: krojem mutěnsko-hovoranský (Klvaňa), svazkem Kyjovsko;;Čejč
+766542;;;-;;bod 8: jako Čejč;;Terezín u Čejče
+663263;;;-;;bod 8: jako Čejč;;Karlín na Moravě
+# Bod 9a – západní okraj: Otnice, Lovčičky a Bošovice mimo; dosídlené obce jednotně. ROZHODNUTO 13. 12. 2026
 716570;-;;;;"bod 9a: tři mapy ze čtyř mimo; ve výčtech Jelínkové ani Jeřábka není";;Otnice
 687651;-;;;;bod 9a: ve výčtech Jelínkové ani Jeřábka není (ověřit v knize);;Lovčičky
 608599;-;;;;bod 9a: ve výčtech Jelínkové ani Jeřábka není (ověřit v knize);;Bošovice
@@ -62,9 +65,16 @@ KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV
 736333;Hanácké Slovácko;;po roce 1945;;bod 9a: tanečník soutěží za Hanácké Slovácko (2025), LVA 2021;tradice přenesená po roce 1945;Přítluky
 # Bod 9b – severní okraj: Oldřichovice kvůli souvislosti s Pohořelicemi
 710024;Uherskohradišťsko;;;;bod 9b: leží mezi Napajedly a Komárovem, stejně jako Pohořelice;bez pramene – doplněno kvůli souvislosti území;Oldřichovice u Napajedel
-# Bod 4 – Slavičínsko: i automaticky doplněné Divnice a Hrádek patří k přechodu (části města Slavičín)
-750069;;;Valašsko;Slavičínsko;bod 4: část města Slavičín;;Divnice
-750077;;;Valašsko;Slavičínsko;bod 4: část města Slavičín, u Klvani 1899 kroj slavicko-bojkovský;;Hrádek na Vlárské dráze
+# Bod 4 – Slavičínsko celé mimo Slovácko (Valašsko) podle Václavíka 1930, Jeřábkové 1968–69 a mapy Malach–Válka.
+#   ROZHODNUTO 13. 12. 2026
+750085;-;;;;bod 4: Václavík 1930 ho ze Zálesí vyjímá, Jeřábková 1968–69 kroj valašského typu;;Slavičín
+750069;-;;;;bod 4: část města Slavičín;;Divnice
+750077;-;;;;bod 4: část města Slavičín;;Hrádek na Vlárské dráze
+704369;-;;;;"bod 4: část města Slavičín; Václavík 1930 Zálesí, kroj slavičsko-bojkovský";;Nevšová
+684589;-;;;;bod 4: Václavík 1930 Zálesí, kroj slavičsko-bojkovský;;Lipová u Slavičína
+743275;-;;;;bod 4: Václavík 1930 Zálesí, kroj slavičsko-bojkovský;;Rudimov
+740888;-;;;;bod 4: Václavík 1930 mimo Zálesí, Jeřábková 1968–69 hraniční obec valašského kroje;;Rokytnice u Slavičína
+761966;-;;;;bod 4: Václavík 1930 mimo Zálesí, Jeřábková 1968–69 hraniční obec valašského kroje;;Šanov
 # Bod 7 – moravští Charváti: popisek u tří charvátských obcí (Jeřábek 2000, Atlas krajiny ČR 2009); zařazení se nemění
 639435;;;;moravští Charváti;bod 7: charvátská obec (Jeřábek 2000);;Hlohovec
 650684;;;;moravští Charváti;bod 7: charvátská obec (Jeřábek 2000);;Charvátská Nová Ves

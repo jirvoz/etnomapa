@@ -523,48 +523,81 @@ OSTATNI = [
      "Vypustit Březnici u Zlína (bod 5) a rozhodnout Starovice, Kurdějov a Nikolčice spolu s bodem 9a. Ostatní mohou zůstat."),
 ]
 
-# co z návrhu je od 11. 12. 2026 zapracováno v mapě (seznamy_obci/navrh_regionu_rucni_opravy.csv)
+# co je zapracováno v mapě (seznamy_obci/navrh_regionu_rucni_opravy.csv)
 HOTOVO = {
     "1": "Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu E i vlastní odstín). Moravský Písek je "
          "přeřazen ke Kyjovsku (Bzenecko).",
     "2": "Strání a Březová jsou podle Plockovy mapy (Folklorní mapa Moravy, Gnosis Brno 2002) přeřazeny "
          "k Uherskobrodsku a mají šrafu přechodného pásma ke Kopanicím; Lopeník je u Kopanic.",
-    "3": "Moravský Žižkov je přeřazen k Podluží a má šrafu; šrafu mají i Nový Poddvorov (Hanácké Slovácko) a Podivín (Podluží).",
-    "4": "Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka jsou vypuštěny. Slavičínsko "
-         "(8 katastrů) má šrafu, Bojkovsko popisek okrsku.",
-    "5": "Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy všech šesti konceptů označují Luhačovské Zálesí "
-         "jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy se nezměnila.",
-    "6": "Újezdec u Osvětiman je přeřazen k Uherskohradišťsku; přibyly popisky Osvětimansko a Bzenecko.",
-    "7": "Lednice a Valtice mají šrafu „po roce 1945“; stejně jsou nově zařazeny Nejdek, Úvaly a Bulhary. Hlohovec, "
+    "3": "Moravský Žižkov, Nový Poddvorov a Podivín jsou v Podluží bez šrafy; Velké Bílovice, Čejkovice a Rakvice "
+         "v Hanáckém Slovácku.",
+    "4": "Slavičínsko (Slavičín, Divnice, Hrádek, Nevšová, Lipová, Rudimov, Rokytnice a Šanov) je vypuštěno, stejně jako "
+         "Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka. Petrůvka (kroj "
+         "luhačovsko-pozlovský) zůstává v Luhačovském Zálesí. Bojkovsko je u Uherskobrodska s popiskem okrsku.",
+    "5": "Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy konceptů označují Luhačovské Zálesí "
+         "jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy je stejná jako u ostatních podregionů.",
+    "6": "Osvětimany, Medlovice, Hostějov a Újezdec u Osvětiman jsou přeřazeny ke Kyjovsku s popiskem Osvětimansko; "
+         "Ořechov, Stříbrnice, Vážany a Buchlovsko zůstávají u Uherskohradišťska. Bzenecko má popisek okrsku.",
+    "7": "Lednice a Valtice mají šrafu „po roce 1945“; stejně jsou zařazeny Nejdek, Úvaly a Bulhary. Hlohovec, "
          "Charvátská Nová Ves a Poštorná mají ve všech konceptech popisek „moravští Charváti“.",
-    "8": "Koryčansko má šrafu; šrafu má i Mutěnice (přechod k Podluží) a Čejč, Terezín a Karlín (přechod k Hanáckému "
-         "Slovácku). Hodonín, Bzenec a Rohatec jsou beze změny.",
-    "9a": "Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a nově Přítluky mají šrafu „po roce 1945“. "
-          "Kurdějov zůstal se šrafou, protože leží uvnitř území a jeho vypuštěním by v mapě vznikla díra. Zaječí zůstalo mimo.",
+    "8": "Koryčany, Blišice, Lískovec a Jestřabice jsou vypuštěny. Mutěnice mají šrafu (přechod k Podluží); Čejč, Terezín "
+         "a Karlín jsou u Kyjovska bez šrafy. Hodonín, Bzenec a Rohatec jsou beze změny.",
+    "9a": "Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a Přítluky mají šrafu „po roce 1945“. "
+          "Kurdějov má tutéž šrafu; leží uvnitř území a doklad o dnešním folkloru pro něj chybí. Zaječí zůstalo mimo.",
     "9b": "Oldřichovice jsou doplněny k Uherskohradišťsku.",
     "10": "Koncept E rozlišuje krojové okrsky odstínem; koncepty A, B, C a E mají navíc popisky okrsků (Veselsko, Ostrožsko, "
-          "Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Slavičínsko, Koryčansko, Kloboucko, Ždánicko).",
+          "Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Kloboucko, Ždánicko).",
     "11": "Opraveno v seznamu pramenů.",
-    "12": "Březnice u Zlína a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.",
+    "12": "Březnice u Zlína, Divnice a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.",
 }
 
-# stav bodů: rozhodnuto (autor), rozhodnuto, stále sporné (zakresleno podle rozhodnutí, ale dál označeno jako sporné),
-# vyřešeno nebo částečně vyřešeno (vysoká jistota návrhu), jinak otevřené
+# stav bodů: rozhodnuto (autor mapy), vyřešeno (jednoznačné podle pramenů), jinak otevřené
 STAV = {
     "1": ("rozhodnuto", "Rozhodnuto 11. 12. 2026: zůstává, jak je v mapě zapracováno (Veselsko u Strážnicka, Ostrožsko "
           "u Uherskohradišťska, obě s popiskem okrsku; Moravský Písek u Kyjovska)."),
-    "2": ("rozhodnuto, stále sporné", "Rozhodnuto 11. 12. 2026 podle Folklorní mapy Moravy J. Plocka (Gnosis Brno "
-          "2002): Strání a Březová jsou zakresleny u Uherskobrodska, jako na této mapě. Bod přesto zůstává sporný, protože "
-          "Klvaňovo třídění z roku 1899, nářečí i tanec je řadí spíš ke Kopanicím. V mapě proto mají šrafu přechodného "
-          "pásma a v seznamu sporných katastrů zůstávají otevřené."),
-    "3": ("částečně vyřešeno", "Vyřešeno pro vysokou jistotu: Velké Bílovice, Čejkovice a Rakvice zůstávají v Hanáckém "
-          "Slovácku bez šrafy. Otevřené zůstávají přechodné obce Moravský Žižkov, Nový Poddvorov a Podivín."),
-    "4": ("částečně vyřešeno", "Vyřešeno pro vysokou jistotu: Vlachovsko a Povláří s Loučkou jsou mimo Slovácko. "
-          "Otevřené zůstává Bojkovsko a Slavičínsko."),
-    "7": ("částečně vyřešeno", "Vyřešeno pro vysokou jistotu: Hlohovec, Charvátská Nová Ves a Poštorná patří plně k Podluží. "
-          "Otevřené zůstávají Lednice a Valtice a s nimi Nejdek, Úvaly, Bulhary a Přítluky."),
+    "2": ("rozhodnuto", "Rozhodnuto 11. 12. 2026 podle Folklorní mapy Moravy J. Plocka (Gnosis Brno 2002): Strání "
+          "a Březová jsou zakresleny u Uherskobrodska, jako na této mapě. Protože je Klvaňovo třídění z roku 1899, nářečí "
+          "i tanec řadí spíš ke Kopanicím, mají v mapě šrafu přechodného pásma. Uzavřeno 13. 12. 2026."),
+    "3": ("rozhodnuto", "Rozhodnuto 13. 12. 2026 podle dnešní praxe: Moravský Žižkov, Nový Poddvorov a Podivín jsou "
+          "v Podluží bez šrafy (dnešní podlužácký kroj, členství v Regionu Podluží). Velké Bílovice, Čejkovice a Rakvice "
+          "zůstávají v Hanáckém Slovácku. Doklady pro Hanácké Slovácko zůstávají popsané níže."),
+    "4": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: celé Slavičínsko je mimo Slovácko (Václavík 1930 je ze Zálesí vyjímá, "
+          "Jeřábková 1968–69 řadí slavičínský kroj k valašskému typu, mapa Malach–Válka je kreslí do Valašska), stejně "
+          "jako Vlachovsko a Povláří s Loučkou. Bojkovsko zůstává u Uherskobrodska s popiskem okrsku."),
+    "5": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: Luhačovské Zálesí zůstává devátým podregionem, v legendě označeným "
+          "jako přechodná oblast mezi Slováckem, Valašskem a Hanou; kreslí se stejně jako ostatní. Bohuslavice u Zlína "
+          "zůstávají, Březnice u Zlína je mimo."),
+    "6": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: Osvětimansko (Osvětimany, Medlovice, Hostějov, Újezdec) patří ke Kyjovsku "
+          "podle Klvani (1918, podhorácké kroje), Babíka a Viktorína (1936) a Jeřábka (2000, Podhoráci). Ostatní obce "
+          "Podchřibí zůstávají po okresech."),
+    "7": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: Hlohovec, Charvátská Nová Ves a Poštorná patří plně k Podluží; Lednice, "
+          "Valtice, Nejdek, Úvaly a Bulhary jsou v Podluží se šrafou „po roce 1945“, takže mapa ukazuje i dnešní praxi."),
+    "8": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: Koryčansko je mimo Slovácko (Klvaňa 1899, NÚLK 2000, seznam z roku 2004). "
+          "Čejč, Terezín a Karlín jsou podle kroje u Kyjovska bez šrafy, Mutěnice u Kyjovska se šrafou Podluží. Hodonín "
+          "zůstává v Podluží, Bzenec u Kyjovska."),
+    "9a": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: široká hranice bez Otnic, Lovčiček, Bošovic a Starovic; Hustopeče, "
+           "Popice, Přítluky a Kurdějov se šrafou „po roce 1945“."),
     "9b": ("vyřešeno", "Vyřešeno pro vysokou jistotu: severní okraj zůstává, jak je, Oldřichovice jsou doplněné."),
+    "10": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: čtyři velké oblasti barvou, krojové okrsky odstínem a popiskem."),
     "11": ("vyřešeno", "Vyřešeno opravou v seznamu pramenů."),
+    "12": ("rozhodnuto", "Rozhodnuto 13. 12. 2026: ostatní automaticky doplněné katastry zůstávají."),
+}
+
+# rozhodnutí stručně, pro rozhodovací list
+ROZHODNUTI = {
+    "1": "Plochy beze změny, Veselsko a Ostrožsko s popiskem; Moravský Písek ke Kyjovsku.",
+    "2": "Strání a Březová u Uherskobrodska se šrafou ke Kopanicím.",
+    "3": "Moravský Žižkov, Nový Poddvorov a Podivín v Podluží bez šrafy; Velké Bílovice, Čejkovice a Rakvice v Hanáckém Slovácku.",
+    "4": "Bojkovsko u Uherskobrodska s popiskem; Slavičínsko, Vlachovsko a Povláří mimo Slovácko.",
+    "5": "Devátý podregion, v legendě přechodná oblast; bez Březnice u Zlína.",
+    "6": "Osvětimansko ke Kyjovsku, ostatní po okresech.",
+    "7": "Charvátské obce plně v Podluží; Lednice, Valtice, Nejdek, Úvaly a Bulhary šrafou „po roce 1945“.",
+    "8": "Koryčansko mimo; Čejč, Terezín a Karlín u Kyjovska bez šrafy; Mutěnice šrafou Podluží; Hodonín v Podluží.",
+    "9a": "Široká hranice bez Otnic, Lovčiček, Bošovic a Starovic; dosídlené obce šrafou „po roce 1945“.",
+    "9b": "Beze změny, doplněny Oldřichovice.",
+    "10": "Čtyři oblasti barvou, okrsky odstínem a popiskem.",
+    "11": "Vřesovice, Babice, Lopeník, Slavičín.",
+    "12": "Ostatní automaticky doplněné katastry zůstávají.",
 }
 
 
@@ -572,33 +605,44 @@ def stav(c):
     return STAV.get(c, ("otevřené", ""))
 
 
-# sporné katastry, jejichž otázka je vyřešená (zůstávají v seznamech i s důvodem, jen s označením stavu)
-VYRESENE_KU = {"699233": "1", "778672": "3", "619001": "3", "724882": "9b", "710024": "9b"}
+def rozhodnuti(c):
+    """Stav bodu a stručné rozhodnutí do rozhodovacího listu."""
+    s = stav(c)[0]
+    return f"{s}: {ROZHODNUTI[c]}" if c in ROZHODNUTI else s
+
+
+# sporný katastr → bod, který o něm rozhoduje (popis a doklady zůstávají v seznamech, jen s označením stavu)
+BOD_KU = {"707856": "3", "778672": "3", "619001": "3", "699250": "3", "723835": "3", "617270": "8", "736333": "9a",
+          "606570": "5", "724882": "9b"}
+BOD_PODLE_TEXTU = [("Veselsko:", "1"), ("Ostrožsko:", "1"), ("Bzenecko:", "1"), ("Kopanic", "2"),
+                   ("přechod Zálesí / Valašsko", "4"), ("Podchřibí", "6"), ("Osvětimansko", "6"),
+                   ("tradice přenesená po roce 1945", "7"), ("přechod Kyjovsko / Podluží", "8"),
+                   ("má nejblíže ke Strážnicku", "8"), ("Boháč 1922: mimo", "9a"), ("hlásí nově", "9a"),
+                   ("dosídlená", "9a"), ("bez pramene", "9b"), ("automaticky doplněno", "12")]
+
+
+def bod_ku(kod, sporne):
+    """Číslo bodu, který o sporném katastru rozhoduje, jinak prázdný řetězec."""
+    if kod in BOD_KU:
+        return BOD_KU[kod]
+    return next((b for vzor, b in BOD_PODLE_TEXTU if vzor in sporne), "")
 
 
 def bod_vyreseneho_ku(kod, sporne):
-    """Číslo bodu, kterým je sporný katastr vyřešen, jinak prázdný řetězec."""
-    if kod in VYRESENE_KU:
-        return VYRESENE_KU[kod]
-    if sporne.startswith(("Veselsko:", "Ostrožsko:")):
-        return "1"
-    return ""
+    """Číslo bodu, kterým je sporný katastr rozhodnut nebo vyřešen, jinak prázdný řetězec."""
+    b = bod_ku(kod, sporne)
+    return b if stav(b)[0] in ("rozhodnuto", "vyřešeno") else ""
 
 
-TRIDA_STAVU = {"rozhodnuto": "ok", "vyřešeno": "ok", "částečně vyřešeno": "cast", "rozhodnuto, stále sporné": "cast",
-               "otevřené": "otevrene"}
+TRIDA_STAVU = {"rozhodnuto": "ok", "vyřešeno": "ok", "otevřené": "otevrene"}
 
 
 OPRAVY = [
-    "**Návrhy jsou předběžné.** V mapě jsou zapsané jako ruční rozhodnutí v `seznamy_obci/navrh_regionu_rucni_opravy.csv`; "
-    "každý řádek jde změnit nebo smazat a mapy překreslit.",
-    "**Luhačovské Zálesí** je jako přechodná oblast označeno jen v legendě; plocha se kreslí stejně jako ostatní regiony "
-    "(návrh u bodu 5 počítal i s jiným rámem nebo šrafovaným okrajem).",
-    "**Kurdějov** zůstal v Hanáckém Slovácku se šrafou jen proto, že by jinak v mapě vznikla díra; doklad o dnešním folkloru chybí.",
-    "**Slavičín, Hrádek, Divnice, Rokytnice a Šanov** jsou v mapě u Luhačovského Zálesí se šrafou, i když je k němu Václavík "
-    "(1930) nepočítá a Jeřábková (1968–69) řadí jejich kroj k valašskému typu; rozhodnout, zda je ponechat.",
+    "**Rozhodnutí jsou zapsaná** jako ruční opravy v `seznamy_obci/navrh_regionu_rucni_opravy.csv`; každý řádek jde "
+    "změnit nebo smazat a mapy překreslit.",
+    "**Kurdějov** je v Hanáckém Slovácku se šrafou „po roce 1945“, i když doklad o dnešním folkloru chybí; leží uvnitř území.",
     "**Podivín** má v datech krojový typ „hanáckoslovácký jižní“ (Klvaňa), i když je kreslen u Podluží; v tabulce krojových "
-    "typů proto Podluží uvádí dva typy.",
+    "typů proto Podluží uvádí dva typy. Totéž platí pro Nový Poddvorov.",
     "**Keprník = Lopeník** je úsudek z pořadí v seznamu, ne doklad.",
     "**Strany u Bartoše** v seznamu pramenů (s. 46 a 48) nesouhlasí se značkami v OCR, výčet je nejspíš na s. 51; ověřit ve skenu.",
 ]
@@ -736,28 +780,28 @@ def main():
     md, ht = [], []
     uvod = (f"Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k {DATUM}. Ke každému bodu: otázka, varianty "
             "s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno "
-            "(návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné "
+            "(návrhy jsou od 11. 12. 2026 zapsané do dat, 13. 12. 2026 byly rozhodnuty všechny body; „původní pracovní stav“ znamená stav před 11. 12.). Podrobné "
             "tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích "
             f"v `dukazy_po_obcich.md` ({len(duk)} řádků ze {duk['pramen'].nunique()} pramenů).")
     md += ["# Sporné body: přehled podkladů k rozhodnutí", "", uvod, ""]
-    md += ["## Rozhodovací list", "", "| bod | otázka | návrh | jistota | stav |", "|---|---|---|---|---|"]
+    md += ["## Rozhodovací list", "", "| bod | otázka | návrh | jistota | rozhodnutí |", "|---|---|---|---|---|"]
     for b in BODY:
-        md.append(f"| {b['cislo']} | {b['nazev']} | {KRATCE[b['cislo']]} | {b['jistota'].split(' –')[0]} | {stav(b['cislo'])[0]} |")
+        md.append(f"| {b['cislo']} | {b['nazev']} | {KRATCE[b['cislo']]} | {b['jistota'].split(' –')[0]} | {rozhodnuti(b['cislo'])} |")
     for c, n, _, _, nv in OSTATNI:
-        md.append(f"| {c} | {n} | {KRATCE[c]} | — | {stav(c)[0]} |")
+        md.append(f"| {c} | {n} | {KRATCE[c]} | — | {rozhodnuti(c)} |")
     md.append("")
 
     ht.append(f"<h1>Sporné body: přehled podkladů k rozhodnutí</h1><p class='lead'>{md2html(uvod)}</p>"
               "<p class='pozn'>Výřezy zdrojových map jsou chráněná díla a slouží jen k vlastnímu studiu; tato stránka nepatří na web.</p>")
     ht.append("<h2 id='list'>Rozhodovací list</h2><table class='list'><tr><th>bod</th><th>otázka</th><th>návrh</th><th>jistota</th>"
-              "<th>stav</th></tr>")
+              "<th>rozhodnutí</th></tr>")
     for b in BODY:
         ht.append(f"<tr><td><a href='#b{b['cislo']}'>{b['cislo']}</a></td><td>{html.escape(b['nazev'])}</td>"
                   f"<td>{html.escape(KRATCE[b['cislo']])}</td><td>{html.escape(b['jistota'].split(' –')[0])}</td>"
-                  f"<td>{html.escape(stav(b['cislo'])[0])}</td></tr>")
+                  f"<td>{html.escape(rozhodnuti(b['cislo']))}</td></tr>")
     for c, n, _, _, nv in OSTATNI:
         ht.append(f"<tr><td><a href='#b{c}'>{c}</a></td><td>{html.escape(n)}</td><td>{html.escape(KRATCE[c])}</td><td>—</td>"
-                  f"<td>{html.escape(stav(c)[0])}</td></tr>")
+                  f"<td>{html.escape(rozhodnuti(c))}</td></tr>")
     ht.append("</table>")
 
     for b in BODY:

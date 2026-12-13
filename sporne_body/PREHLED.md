@@ -1,24 +1,24 @@
 # Sporné body: přehled podkladů k rozhodnutí
 
-Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1824 řádků ze 195 pramenů).
+Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat, 13. 12. 2026 byly rozhodnuty všechny body; „původní pracovní stav“ znamená stav před 11. 12.). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1824 řádků ze 195 pramenů).
 
 ## Rozhodovací list
 
-| bod | otázka | návrh | jistota | stav |
+| bod | otázka | návrh | jistota | rozhodnutí |
 |---|---|---|---|---|
-| 1 | Veselsko a Ostrožsko: vlastní oblast, nebo rozdělit? | Plochy jako dnes (Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku), obě odlišit odstínem; Moravský Písek přeřadit. | střední | rozhodnuto |
-| 2 | Strání, Březová a Lopeník: Kopanice, nebo Uherskobrodsko? | Kopanice plnou barvou jen 4–5 obcí; Strání a Březová jako vlastní okrsek se šrafou. | střední | rozhodnuto, stále sporné |
-| 3 | Hranice Podluží a Hanáckého Slovácka | Velké Bílovice, Čejkovice a Rakvice v Hanáckém Slovácku; Moravský Žižkov k Podluží; Nový Poddvorov a Podivín šrafou. | vysoká u tří obcí Hanáckého Slovácka, střední u tří přechodných | částečně vyřešeno |
-| 4 | Bojkovsko a Slavičínsko | Bojkovsko u Uherskobrodska s odstínem, západní Slavičínsko šrafou, Vlachovsko vypustit. | vysoká pro vypuštění Vlachovska, střední pro zbytek | částečně vyřešeno |
-| 5 | Patří Luhačovské Zálesí ke Slovácku celé? | Nechat jako devátý podregion, ale označit jako přechodnou oblast; vypustit Březnici u Zlína. | střední | otevřené |
-| 6 | Podhůří Chřibů: Uherskohradišťsko, nebo Kyjovsko? | Hranice po okresech; Újezdec u Osvětiman opravit na Uherskohradišťsko; Osvětimansko a Bzenecko odstínem. | střední | otevřené |
-| 7 | Západ Podluží: Valtice, Lednice, Hlohovec, Poštorná, Charvátská Nová Ves | Tři charvátské obce a Břeclav plně; Lednice šrafou; Valtice šrafou „po roce 1945“, nebo mimo. | vysoká pro tři charvátské obce, střední pro Lednici, nízká pro Valtice | částečně vyřešeno |
-| 8 | Hodonín, Bzenec, Koryčany a přechod Kyjovsko / Podluží | Hodonín u Podluží, Bzenec u Kyjovska, Koryčansko šrafou, Mutěnsko odstínem; Čejč, Terezín a Karlín rozhodnout. | střední; u Koryčanska a u Čejče nízká | otevřené |
-| 9a | Západní a severozápadní okraj: Hustopečsko, Kloboucko, Ždánicko | Široká hranice; vypustit Otnice; obce dosídlené po roce 1945 jednotně šrafou, nebo ven. | střední | otevřené |
-| 9b | Severní okraj: Napajedelsko | Není sporné; doplnit Oldřichovice. | vysoká | vyřešeno |
-| 10 | Jak podrobně dělit Dolňácko | Čtyři velké oblasti barvou, okrsky odstínem nebo popiskem. | — | otevřené |
-| 11 | Neztotožněné historické názvy | Vyřešeno: Vřesovice, Babice, Lopeník, Slavičín. | — | vyřešeno |
-| 12 | Obce doplněné automaticky | Vypustit Březnici u Zlína; Starovice, Kurdějov a Nikolčice rozhodnout s bodem 9a. | — | otevřené |
+| 1 | Veselsko a Ostrožsko: vlastní oblast, nebo rozdělit? | Plochy jako dnes (Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku), obě odlišit odstínem; Moravský Písek přeřadit. | střední | rozhodnuto: Plochy beze změny, Veselsko a Ostrožsko s popiskem; Moravský Písek ke Kyjovsku. |
+| 2 | Strání, Březová a Lopeník: Kopanice, nebo Uherskobrodsko? | Kopanice plnou barvou jen 4–5 obcí; Strání a Březová jako vlastní okrsek se šrafou. | střední | rozhodnuto: Strání a Březová u Uherskobrodska se šrafou ke Kopanicím. |
+| 3 | Hranice Podluží a Hanáckého Slovácka | Velké Bílovice, Čejkovice a Rakvice v Hanáckém Slovácku; Moravský Žižkov k Podluží; Nový Poddvorov a Podivín šrafou. | vysoká u tří obcí Hanáckého Slovácka, střední u tří přechodných | rozhodnuto: Moravský Žižkov, Nový Poddvorov a Podivín v Podluží bez šrafy; Velké Bílovice, Čejkovice a Rakvice v Hanáckém Slovácku. |
+| 4 | Bojkovsko a Slavičínsko | Bojkovsko u Uherskobrodska s odstínem, západní Slavičínsko šrafou, Vlachovsko vypustit. | vysoká pro vypuštění Vlachovska, střední pro zbytek | rozhodnuto: Bojkovsko u Uherskobrodska s popiskem; Slavičínsko, Vlachovsko a Povláří mimo Slovácko. |
+| 5 | Patří Luhačovské Zálesí ke Slovácku celé? | Nechat jako devátý podregion, ale označit jako přechodnou oblast; vypustit Březnici u Zlína. | střední | rozhodnuto: Devátý podregion, v legendě přechodná oblast; bez Březnice u Zlína. |
+| 6 | Podhůří Chřibů: Uherskohradišťsko, nebo Kyjovsko? | Hranice po okresech; Újezdec u Osvětiman opravit na Uherskohradišťsko; Osvětimansko a Bzenecko odstínem. | střední | rozhodnuto: Osvětimansko ke Kyjovsku, ostatní po okresech. |
+| 7 | Západ Podluží: Valtice, Lednice, Hlohovec, Poštorná, Charvátská Nová Ves | Tři charvátské obce a Břeclav plně; Lednice šrafou; Valtice šrafou „po roce 1945“, nebo mimo. | vysoká pro tři charvátské obce, střední pro Lednici, nízká pro Valtice | rozhodnuto: Charvátské obce plně v Podluží; Lednice, Valtice, Nejdek, Úvaly a Bulhary šrafou „po roce 1945“. |
+| 8 | Hodonín, Bzenec, Koryčany a přechod Kyjovsko / Podluží | Hodonín u Podluží, Bzenec u Kyjovska, Koryčansko šrafou, Mutěnsko odstínem; Čejč, Terezín a Karlín rozhodnout. | střední; u Koryčanska a u Čejče nízká | rozhodnuto: Koryčansko mimo; Čejč, Terezín a Karlín u Kyjovska bez šrafy; Mutěnice šrafou Podluží; Hodonín v Podluží. |
+| 9a | Západní a severozápadní okraj: Hustopečsko, Kloboucko, Ždánicko | Široká hranice; vypustit Otnice; obce dosídlené po roce 1945 jednotně šrafou, nebo ven. | střední | rozhodnuto: Široká hranice bez Otnic, Lovčiček, Bošovic a Starovic; dosídlené obce šrafou „po roce 1945“. |
+| 9b | Severní okraj: Napajedelsko | Není sporné; doplnit Oldřichovice. | vysoká | vyřešeno: Beze změny, doplněny Oldřichovice. |
+| 10 | Jak podrobně dělit Dolňácko | Čtyři velké oblasti barvou, okrsky odstínem nebo popiskem. | — | rozhodnuto: Čtyři oblasti barvou, okrsky odstínem a popiskem. |
+| 11 | Neztotožněné historické názvy | Vyřešeno: Vřesovice, Babice, Lopeník, Slavičín. | — | vyřešeno: Vřesovice, Babice, Lopeník, Slavičín. |
+| 12 | Obce doplněné automaticky | Vypustit Březnici u Zlína; Starovice, Kurdějov a Nikolčice rozhodnout s bodem 9a. | — | rozhodnuto: Ostatní automaticky doplněné katastry zůstávají. |
 
 ## 1. Veselsko a Ostrožsko: vlastní oblast, nebo rozdělit?
 
@@ -105,7 +105,7 @@ Podrobné prameny: [podklady_A.md](podklady_A.md), bod 1.
 
 ## 2. Strání, Březová a Lopeník: Kopanice, nebo Uherskobrodsko?
 
-**Stav: rozhodnuto, stále sporné.** Rozhodnuto 11. 12. 2026 podle Folklorní mapy Moravy J. Plocka (Gnosis Brno 2002): Strání a Březová jsou zakresleny u Uherskobrodska, jako na této mapě. Bod přesto zůstává sporný, protože Klvaňovo třídění z roku 1899, nářečí i tanec je řadí spíš ke Kopanicím. V mapě proto mají šrafu přechodného pásma a v seznamu sporných katastrů zůstávají otevřené.
+**Stav: rozhodnuto.** Rozhodnuto 11. 12. 2026 podle Folklorní mapy Moravy J. Plocka (Gnosis Brno 2002): Strání a Březová jsou zakresleny u Uherskobrodska, jako na této mapě. Protože je Klvaňovo třídění z roku 1899, nářečí i tanec řadí spíš ke Kopanicím, mají v mapě šrafu přechodného pásma. Uzavřeno 13. 12. 2026.
 
 Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) nikdo nezpochybňuje. Sporné je, kam zakreslit Strání, Březovou a Lopeník. Prameny se neliší v popisu, ale v tom, podle čeho třídí.
 
@@ -174,7 +174,7 @@ Podrobné prameny: [podklady_B.md](podklady_B.md), první bod.
 
 ## 3. Hranice Podluží a Hanáckého Slovácka
 
-**Stav: částečně vyřešeno.** Vyřešeno pro vysokou jistotu: Velké Bílovice, Čejkovice a Rakvice zůstávají v Hanáckém Slovácku bez šrafy. Otevřené zůstávají přechodné obce Moravský Žižkov, Nový Poddvorov a Podivín.
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026 podle dnešní praxe: Moravský Žižkov, Nový Poddvorov a Podivín jsou v Podluží bez šrafy (dnešní podlužácký kroj, členství v Regionu Podluží). Velké Bílovice, Čejkovice a Rakvice zůstávají v Hanáckém Slovácku. Doklady pro Hanácké Slovácko zůstávají popsané níže.
 
 Kam patří pás obcí mezi Podivínem a Čejkovicemi: Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov, Rakvice a Podivín?
 
@@ -208,7 +208,7 @@ Mapy: [pracovní návrh](mapy/03_podluzi_hanacke_slovacko_0_navrh.png), [Plocek 
 
 **Návrh:** Velké Bílovice, Čejkovice a Rakvice nechat v Hanáckém Slovácku bez šrafy. **Moravský Žižkov** přesunout k Podluží (všechny tři mapy, svazek obcí, Klvaňovo „z části“), se šrafou Hanáckého Slovácka. **Nový Poddvorov** šrafou obou barev (odborně Hanácké Slovácko, krojem a svazkem Podluží). **Podivín** nechat u Podluží se šrafou Hanáckého Slovácka.
 
-**V mapě zapracováno:** Moravský Žižkov je přeřazen k Podluží a má šrafu; šrafu mají i Nový Poddvorov (Hanácké Slovácko) a Podivín (Podluží).
+**V mapě zapracováno:** Moravský Žižkov, Nový Poddvorov a Podivín jsou v Podluží bez šrafy; Velké Bílovice, Čejkovice a Rakvice v Hanáckém Slovácku.
 
 **Jistota:** vysoká u tří obcí Hanáckého Slovácka, střední u tří přechodných
 
@@ -218,7 +218,6 @@ Mapy: [pracovní návrh](mapy/03_podluzi_hanacke_slovacko_0_navrh.png), [Plocek 
 
 | katastr | návrh | Klvaňa 1899 | Klvaňa/Niederle 1918–23 | NÚLK 2000–03 | nominace 2004 | Plocek 2002 | Malach–Válka | Jeřábek |
 |---|---|---|---|---|---|---|---|---|
-| Nový Poddvorov | Hanácké Slovácko | B25 hanácko-slovácký jižní | H28 hanáckoslovácký jižní | Hanácké Slovácko – jih; Podluží – přejatý podlužácký kroj … | ano | Hanácké Slovácko | Podluží | v oblasti |
 | Rakvice | Hanácké Slovácko | — | — | Hanácké Slovácko – jih | — | Hanácké Slovácko | Slovácko | mimo vybarvení |
 | Velké Bílovice | Hanácké Slovácko | B25 hanácko-slovácký jižní | H28 hanáckoslovácký jižní | Hanácké Slovácko – jih | ano | Hanácké Slovácko | Slovácko | mimo vybarvení |
 | Velké Pavlovice | Hanácké Slovácko | B25 hanácko-slovácký jižní | H28 hanáckoslovácký jižní | Hanácké Slovácko – jih | ano | Hanácké Slovácko | Hanácké Slovácko | v oblasti |
@@ -228,6 +227,7 @@ Mapy: [pracovní návrh](mapy/03_podluzi_hanacke_slovacko_0_navrh.png), [Plocek 
 | Josefov u Hodonína | Podluží | A18 břeclavsko-hodonský čili podlužácký | B9 podlužácký | Podluží – severní | ano | Podluží | Podluží | v oblasti |
 | Ladná | Podluží | A18 břeclavsko-hodonský čili podlužácký | B9 podlužácký | Podluží – jižní | — | Podluží | Podluží | v oblasti |
 | Moravský Žižkov | Podluží | A18 břeclavsko-hodonský čili podlužácký; B25 hanácko-slová… | B9 podlužácký; H28 hanáckoslovácký jižní | Hanácké Slovácko – jih | ano | Podluží | Podluží | v oblasti |
+| Nový Poddvorov | Podluží | B25 hanácko-slovácký jižní | H28 hanáckoslovácký jižní | Hanácké Slovácko – jih; Podluží – přejatý podlužácký kroj … | ano | Hanácké Slovácko | Podluží | v oblasti |
 | Podivín | Podluží | B25 hanácko-slovácký jižní | H28 hanáckoslovácký jižní | Hanácké Slovácko – dříve (dnes kroj Podluží); Podluží – př… | ano | Podluží (0.57) | Slovácko | mimo vybarvení |
 | Prušánky | Podluží | A18 břeclavsko-hodonský čili podlužácký | B9 podlužácký | Podluží – severní | — | Podluží | Podluží | v oblasti |
 | Starý Poddvorov | Podluží | A18 břeclavsko-hodonský čili podlužácký | B9 podlužácký | Podluží – severní | ano | Podluží | Podluží | v oblasti |
@@ -236,7 +236,7 @@ Podrobné prameny: [podklady_C.md](podklady_C.md), bod 1.
 
 ## 4. Bojkovsko a Slavičínsko
 
-**Stav: částečně vyřešeno.** Vyřešeno pro vysokou jistotu: Vlachovsko a Povláří s Loučkou jsou mimo Slovácko. Otevřené zůstává Bojkovsko a Slavičínsko.
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: celé Slavičínsko je mimo Slovácko (Václavík 1930 je ze Zálesí vyjímá, Jeřábková 1968–69 řadí slavičínský kroj k valašskému typu, mapa Malach–Válka je kreslí do Valašska), stejně jako Vlachovsko a Povláří s Loučkou. Bojkovsko zůstává u Uherskobrodska s popiskem okrsku.
 
 Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobrodskem, Zálesím, Kopanicemi a Valašskem. Podklady ukazují, že se rozpadá na tři části: Bojkovsko, západní Slavičínsko a Vlachovsko s Povlářím.
 
@@ -280,7 +280,7 @@ Mapy: [pracovní návrh](mapy/04_bojkovsko_slavicinsko_0_navrh.png), [Plocek 200
 
 **Návrh:** Odstupňovat. **Bojkovsko** (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice) nechat u Uherskobrodska s vlastním odstínem nebo šrafou. **Západní Slavičínsko** (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov) nechat šrafou jako přechod. **Vlachovsko a Povláří** se Loučkou vypustit. Kdo se chce držet Plockovy mapy, vypustí celé Slavičínsko. Z devíti katastrů západního Slavičínska mají oporu ve Václavíkově vymezení Zálesí jen Nevšová, Lipová, Rudimov a Petrůvka; u Slavičína, Hrádku, Divnice, Rokytnice a Šanova se šrafa opírá jen o dnešní mikroregion a o starší zprávy o nářečí a kroji.
 
-**V mapě zapracováno:** Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka jsou vypuštěny. Slavičínsko (8 katastrů) má šrafu, Bojkovsko popisek okrsku.
+**V mapě zapracováno:** Slavičínsko (Slavičín, Divnice, Hrádek, Nevšová, Lipová, Rudimov, Rokytnice a Šanov) je vypuštěno, stejně jako Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka. Petrůvka (kroj luhačovsko-pozlovský) zůstává v Luhačovském Zálesí. Bojkovsko je u Uherskobrodska s popiskem okrsku.
 
 **Jistota:** vysoká pro vypuštění Vlachovska, střední pro zbytek
 
@@ -291,23 +291,23 @@ Mapy: [pracovní návrh](mapy/04_bojkovsko_slavicinsko_0_navrh.png), [Plocek 200
 | katastr | návrh | Klvaňa 1899 | Klvaňa/Niederle 1918–23 | NÚLK 2000–03 | nominace 2004 | Plocek 2002 | Malach–Válka | Jeřábek |
 |---|---|---|---|---|---|---|---|---|
 | Bohuslavice nad Vláří | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Divnice | — | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Haluzice | — | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Hrádek na Vlárské dráze | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Kochavec | — | — | — | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
 | Křekov | — | — | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Lipová u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Nevšová | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Rokytnice u Slavičína | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko (0.44) | Valašsko | mimo vybarvení |
+| Rudimov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko (0.44) | Valašsko | mimo vybarvení |
+| Slavičín | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Vlachova Lhota | — | — | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | v oblasti |
 | Vlachovice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Vrbětice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Divnice | Luhačovské Zálesí | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Lipová u Slavičína | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Nevšová | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Šanov | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
 | Petrůvka u Slavičína | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
 | Přečkovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
-| Rokytnice u Slavičína | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko (0.44) | Valašsko | mimo vybarvení |
-| Rudimov | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko (0.44) | Valašsko | mimo vybarvení |
-| Slavičín | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Slopné | Luhačovské Zálesí | — | G25 luhačovsko-pozlovský | — | — | Valašsko | Luhačovické Zálesí | v oblasti |
-| Šanov | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
 | Bojkovice | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko (0.59) | Valašsko | mimo vybarvení |
 | Bzová u Uherského Brodu | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Moravské Kopanice (0.46) | Valašsko / zčásti Slovácko | v oblasti |
 | Hostětín | Uherskobrodsko | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | ano | Uherskobrodsko | Valašsko | mimo vybarvení |
@@ -322,7 +322,7 @@ Podrobné prameny: [podklady_B.md](podklady_B.md), druhý bod.
 
 ## 5. Patří Luhačovské Zálesí ke Slovácku celé?
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: Luhačovské Zálesí zůstává devátým podregionem, v legendě označeným jako přechodná oblast mezi Slováckem, Valašskem a Hanou; kreslí se stejně jako ostatní. Bohuslavice u Zlína zůstávají, Březnice u Zlína je mimo.
 
 Je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostatný region mimo Slovácko? A které okrajové obce k němu patří?
 
@@ -358,7 +358,7 @@ Mapy: [pracovní návrh](mapy/05_luhacovske_zalesi_0_navrh.png), [Plocek 2002](m
 
 **Návrh:** Varianta b): nechat Zálesí na plakátu jako devátý podregion, ale kresbou i legendou přiznat „přechodná oblast mezi Slováckem, Valašskem a Hanou“ (jiný rám, šrafovaný okraj). K rozsahu: **Březnici u Zlína** vypustit (Bartoš: Zlínsko, automaticky doplněná); Bohuslavice u Zlína jen pokud se držíte Plockovy mapy; Polichno nechat u Uherskobrodska (Klvaňa, NÚLK). Václavík (1930, s. 8–9) vymezuje užší Zálesí výčtem 28 obcí, Polichno k němu počítá jen „zčásti“ a Březnici i Bohuslavice u Zlína uvádí jen mezi obcemi, které se k Zálesí řadí „někdy“.
 
-**V mapě zapracováno:** Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy všech šesti konceptů označují Luhačovské Zálesí jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy se nezměnila.
+**V mapě zapracováno:** Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy konceptů označují Luhačovské Zálesí jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy je stejná jako u ostatních podregionů.
 
 **Jistota:** střední
 
@@ -371,39 +371,31 @@ Mapy: [pracovní návrh](mapy/05_luhacovske_zalesi_0_navrh.png), [Plocek 2002](m
 | Biskupice u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Bohuslavice u Zlína | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Valašsko | mimo vybarvení |
 | Březůvky | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
-| Divnice | Luhačovské Zálesí | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Dobrkovice | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Dolní Lhota u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Doubravy | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Horní Lhota u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí (0.57) | Luhačovické Zálesí | v oblasti |
-| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Hřivínův Újezd | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Kaňovice u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Kelníky | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Kladná Žilín | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
-| Lipová u Slavičína | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Ludkovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Luhačovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
-| Nevšová | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Petrůvka u Slavičína | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
 | Podhradí u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Pozlovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Provodov na Moravě | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Přečkovice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
-| Rokytnice u Slavičína | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko (0.44) | Valašsko | mimo vybarvení |
-| Rudimov | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko (0.44) | Valašsko | mimo vybarvení |
 | Sehradice | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Valašsko | Luhačovické Zálesí | v oblasti |
-| Slavičín | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Slopné | Luhačovské Zálesí | — | G25 luhačovsko-pozlovský | — | — | Valašsko | Luhačovické Zálesí | v oblasti |
 | Velký Ořechov | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Řetechov | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
-| Šanov | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Uherskobrodsko | Valašsko | mimo vybarvení |
 
 Podrobné prameny: [podklady_B.md](podklady_B.md), třetí bod.
 
 ## 6. Podhůří Chřibů: Uherskohradišťsko, nebo Kyjovsko?
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: Osvětimansko (Osvětimany, Medlovice, Hostějov, Újezdec) patří ke Kyjovsku podle Klvani (1918, podhorácké kroje), Babíka a Viktorína (1936) a Jeřábka (2000, Podhoráci). Ostatní obce Podchřibí zůstávají po okresech.
 
 Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osvětimany, Medlovice, Hostějov, Újezdec, Stříbrnice, Vážany, Ořechov a Buchlovsko jsou v okrese Uherské Hradiště, Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 
@@ -438,7 +430,7 @@ Mapy: [pracovní návrh](mapy/06_podchribi_0_navrh.png), [Plocek 2002](mapy/06_p
 
 **Návrh:** Varianta A a jedna oprava: **Újezdec u Osvětiman** přeřadit k Uherskohradišťsku (v původním stavu byl omylem ostrůvkem Kyjovska; všichni sousedé v okrese jsou u Uherskohradišťska a výčet NÚLK ho jen vynechal). Osvětimansko je sporné doopravdy, takže by mu slušel odstín „osvětimansko-domanínský“; Bzenecko může dostat odstín v rámci Kyjovska.
 
-**V mapě zapracováno:** Újezdec u Osvětiman je přeřazen k Uherskohradišťsku; přibyly popisky Osvětimansko a Bzenecko.
+**V mapě zapracováno:** Osvětimany, Medlovice, Hostějov a Újezdec u Osvětiman jsou přeřazeny ke Kyjovsku s popiskem Osvětimansko; Ořechov, Stříbrnice, Vážany a Buchlovsko zůstávají u Uherskohradišťska. Bzenecko má popisek okrsku.
 
 **Jistota:** střední
 
@@ -448,33 +440,33 @@ Mapy: [pracovní návrh](mapy/06_podchribi_0_navrh.png), [Plocek 2002](mapy/06_p
 
 | katastr | návrh | Klvaňa 1899 | Klvaňa/Niederle 1918–23 | NÚLK 2000–03 | nominace 2004 | Plocek 2002 | Malach–Válka | Jeřábek |
 |---|---|---|---|---|---|---|---|---|
-| Blišice | Kyjovsko | — | — | — | — | Haná | Slovácko | v oblasti |
+| Blišice | — | — | — | — | — | Haná | Slovácko | v oblasti |
+| Jestřabice | — | — | — | — | — | Haná (0.44) | Slovácko | mimo vybarvení |
+| Koryčany | — | — | — | — | — | Haná | Slovácko | mimo vybarvení |
+| Lískovec | — | — | — | — | — | Haná | Slovácko | mimo vybarvení |
 | Bzenec | Kyjovsko | — | — | — | ano | Strážnicko (0.46) | Slovácko | v oblasti |
 | Domanín | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | — | ano | Kyjovsko | Slovácko | v oblasti |
-| Jestřabice | Kyjovsko | — | — | — | — | Haná (0.44) | Slovácko | mimo vybarvení |
+| Hostějov | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
 | Ježov | Kyjovsko | A14 kyjovský čili podhorácký | F19 podhorácký severokyjovský | Kyjovsko – severní | ano | Kyjovsko | Slovácko | v oblasti |
-| Koryčany | Kyjovsko | — | — | — | — | Haná | Slovácko | mimo vybarvení |
-| Lískovec | Kyjovsko | — | — | — | — | Haná | Slovácko | mimo vybarvení |
+| Medlovice u Uherského Hradiště | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
+| Osvětimany | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
 | Syrovín | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | — | ano | Kyjovsko | Slovácko | v oblasti |
 | Těmice u Hodonína | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | — | ano | Kyjovsko | Slovácko | v oblasti |
+| Újezdec u Osvětiman | Kyjovsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | — | ano | Kyjovsko | Slovácko | v oblasti |
 | Žeravice u Kyjova | Kyjovsko | A12 žeravský | F23 žeravský | — | ano | Kyjovsko | Slovácko | v oblasti |
 | Buchlovice | Uherskohradišťsko | A10 buchlovský | F22 buchlovský | Uherskohradišťsko | ano | Haná (0.55) | Slovácko | v oblasti |
-| Hostějov | Uherskohradišťsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
-| Medlovice u Uherského Hradiště | Uherskohradišťsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
-| Osvětimany | Uherskohradišťsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | Uherskohradišťsko | ano | Kyjovsko | Slovácko | v oblasti |
 | Ořechov u Uherského Hradiště | Uherskohradišťsko | A1a hradišťský (dolácký) – polešovský | A1 hradišťský – polešovský | Uherskohradišťsko | ano | Kyjovsko (0.59) | Slovácko | v oblasti |
 | Polešovice | Uherskohradišťsko | A1a hradišťský (dolácký) – polešovský | A1 hradišťský – polešovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
 | Staré Hutě na Moravě | Uherskohradišťsko | A1b hradišťský – velehradsko-spytinovský | A1 hradišťský – velehradsko-spytinovský | Uherskohradišťsko | ano | Haná | Slovácko | mimo vybarvení |
 | Stupava | Uherskohradišťsko | — | — | Uherskohradišťsko | ano | Haná | Slovácko | mimo vybarvení |
 | Stříbrnice u Uherského Hradiště | Uherskohradišťsko | A10 buchlovský | F22 buchlovský | Uherskohradišťsko | ano | Uherskohradišťsko (0.41) | Slovácko | v oblasti |
 | Vážany u Uherského Hradiště | Uherskohradišťsko | A1a hradišťský (dolácký) – polešovský | A1 hradišťský – polešovský | Uherskohradišťsko | ano | Uherskohradišťsko | Slovácko | v oblasti |
-| Újezdec u Osvětiman | Uherskohradišťsko | A11 domanínsko-osvětimanský | F21 osvětimansko-domanínský | — | ano | Kyjovsko | Slovácko | v oblasti |
 
 Podrobné prameny: [podklady_D.md](podklady_D.md), bod 1.
 
 ## 7. Západ Podluží: Valtice, Lednice, Hlohovec, Poštorná, Charvátská Nová Ves
 
-**Stav: částečně vyřešeno.** Vyřešeno pro vysokou jistotu: Hlohovec, Charvátská Nová Ves a Poštorná patří plně k Podluží. Otevřené zůstávají Lednice a Valtice a s nimi Nejdek, Úvaly, Bulhary a Přítluky.
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: Hlohovec, Charvátská Nová Ves a Poštorná patří plně k Podluží; Lednice, Valtice, Nejdek, Úvaly a Bulhary jsou v Podluží se šrafou „po roce 1945“, takže mapa ukazuje i dnešní praxi.
 
 Valticko patřilo do roku 1920 k Dolním Rakousům. Tři obce byly charvátské a splynuly s Podlužím, Valtice a Lednice byly převážně německé a po roce 1945 dosídlené.
 
@@ -515,7 +507,7 @@ Mapy: [pracovní návrh](mapy/07_zapad_podluzi_0_navrh.png), [Plocek 2002](mapy/
 
 **Návrh:** Hlohovec, Poštorná, Charvátská Nová Ves a Břeclav plně v Podluží (shodnou se všichni). **Lednice** v Podluží se šrafou (stará vrstva je doložená, ale přerušená). **Valtice** šrafou „nově po roce 1945“, nebo mimo – záleží, zda má plakát ukazovat národopisné vymezení, nebo dnešní praxi. Místo vlastní barvy malý popisek „moravští Charváti“ u Hlohovce a Poštorné. Úvaly, Nejdek, Bulhary a Přítluky posuzovat stejně jako Valtice.
 
-**V mapě zapracováno:** Lednice a Valtice mají šrafu „po roce 1945“; stejně jsou nově zařazeny Nejdek, Úvaly a Bulhary. Hlohovec, Charvátská Nová Ves a Poštorná mají ve všech konceptech popisek „moravští Charváti“.
+**V mapě zapracováno:** Lednice a Valtice mají šrafu „po roce 1945“; stejně jsou zařazeny Nejdek, Úvaly a Bulhary. Hlohovec, Charvátská Nová Ves a Poštorná mají ve všech konceptech popisek „moravští Charváti“.
 
 **Jistota:** vysoká pro tři charvátské obce, střední pro Lednici, nízká pro Valtice
 
@@ -544,7 +536,7 @@ Podrobné prameny: [podklady_C.md](podklady_C.md), bod 2.
 
 ## 8. Hodonín, Bzenec, Koryčany a přechod Kyjovsko / Podluží
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: Koryčansko je mimo Slovácko (Klvaňa 1899, NÚLK 2000, seznam z roku 2004). Čejč, Terezín a Karlín jsou podle kroje u Kyjovska bez šrafy, Mutěnice u Kyjovska se šrafou Podluží. Hodonín zůstává v Podluží, Bzenec u Kyjovska.
 
 Města bez vlastního krojového typu (Hodonín, Bzenec, Koryčany) a mutěnsko-hovoranský okrsek (Mutěnice, Hovorany, Čejč, Terezín, Karlín, Šardice) mezi Kyjovskem, Podlužím a Hanáckým Slováckem.
 
@@ -576,7 +568,7 @@ Mapy: [pracovní návrh](mapy/08_hodonin_mutensko_0_navrh.png), [Plocek 2002](ma
 
 **Návrh:** **Hodonín** nechat u Podluží (obě mapy, které Slovácko dělí), v textu přiznat pojem Hodonínsko. **Bzenec** u Kyjovska, s odstínem Bzenecka. **Koryčansko** šrafou jako zaniklý okraj; kdo se drží Plockovy mapy, vypustí ho. **Hovorany a Šardice** u Kyjovska s vlastním odstínem; **Mutěnice** navíc šrafou Podluží (kroj je tam dnes podlužácký). U **Čejče, Terezína a Karlína** stojí kroj (Klvaňa: mutěnsko-hovoranský) proti třem mapám, které je kladou k Hanáckému Slovácku – šrafa, nebo přesun. **Rohatec** u Strážnicka (Klvaňa, Krist, Tarcalová, mapa 2004).
 
-**V mapě zapracováno:** Koryčansko má šrafu; šrafu má i Mutěnice (přechod k Podluží) a Čejč, Terezín a Karlín (přechod k Hanáckému Slovácku). Hodonín, Bzenec a Rohatec jsou beze změny.
+**V mapě zapracováno:** Koryčany, Blišice, Lískovec a Jestřabice jsou vypuštěny. Mutěnice mají šrafu (přechod k Podluží); Čejč, Terezín a Karlín jsou u Kyjovska bez šrafy. Hodonín, Bzenec a Rohatec jsou beze změny.
 
 **Jistota:** střední; u Koryčanska a u Čejče nízká
 
@@ -605,7 +597,7 @@ Podrobné prameny: [podklady_D.md](podklady_D.md), body 2 a 3.
 
 ## 9a. Západní a severozápadní okraj: Hustopečsko, Kloboucko, Ždánicko
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: široká hranice bez Otnic, Lovčiček, Bošovic a Starovic; Hustopeče, Popice, Přítluky a Kurdějov se šrafou „po roce 1945“.
 
 Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice kroje, nebo až u obcí dosídlených po roce 1945, které se k němu přihlásily?
 
@@ -642,7 +634,7 @@ Mapy: [pracovní návrh](mapy/09a_zapadni_okraj_0_navrh.png), [Plocek 2002](mapy
 
 **Návrh:** Držet širokou hranici (původní pracovní stav). Vypustit **Otnice** (tři mapy ze čtyř je mají mimo) a nejspíš i Lovčičky a Bošovice (Jelínkové výčet na s. 7 knihy Zavádka a skočná je neuvádí). Obce dosídlené po roce 1945 posuzovat jednotně: ty, kde se dnes folklor doloženě pěstuje (Hustopeče, Popice, případně Přítluky a Zaječí), šrafou „nově po roce 1945“; Starovice a Kurdějov bez dokladu vypustit. Mikulovsko a Pálavu nechat mimo barvy podregionů.
 
-**V mapě zapracováno:** Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a nově Přítluky mají šrafu „po roce 1945“. Kurdějov zůstal se šrafou, protože leží uvnitř území a jeho vypuštěním by v mapě vznikla díra. Zaječí zůstalo mimo.
+**V mapě zapracováno:** Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a Přítluky mají šrafu „po roce 1945“. Kurdějov má tutéž šrafu; leží uvnitř území a doklad o dnešním folkloru pro něj chybí. Zaječí zůstalo mimo.
 
 **Jistota:** střední
 
@@ -728,13 +720,13 @@ Podrobné prameny: [podklady_D.md](podklady_D.md), bod 4.
 
 ## 10. Jak podrobně dělit Dolňácko
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: čtyři velké oblasti barvou, krojové okrsky odstínem a popiskem.
 
 Přehledové práce i Plockova mapa znají čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko). Odborníci na kroj a tanec ze Slováckého muzea a NÚLK pracují i s Veselskem, Ostrožskem, severním a jižním Kyjovskem, Vracovem a Mutěnsko-Hovoranskem. Jediné členění se seznamem obcí pro celé Slovácko je Klvaňových 28 krojových okrsků (1899, přeskupeno 1918); Slovácké muzeum ho používá dodnes. Okrsek „Hlucko“ se nenašel v žádném prameni. R. Jeřábek (2000) připomíná, že název Dolňácko je umělý a vžil se až mezi válkami; mluví o uherskohradišťském, strážnickém a „popřípadě i kyjovském“ Dolňácku, kdežto Uherskobrodsko se dřív počítalo k Záhoří.
 
 **Návrh:** Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu E). Odstín umožní ukázat Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.
 
-**V mapě zapracováno:** Koncept E rozlišuje krojové okrsky odstínem; koncepty A, B, C a E mají navíc popisky okrsků (Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Slavičínsko, Koryčansko, Kloboucko, Ždánicko).
+**V mapě zapracováno:** Koncept E rozlišuje krojové okrsky odstínem; koncepty A, B, C a E mají navíc popisky okrsků (Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Kloboucko, Ždánicko).
 
 Podrobné prameny: [podklady_A.md](podklady_A.md), bod 2.
 
@@ -750,13 +742,13 @@ Všechna čtyři zbývající jména jsou určena. **Březovice** = Vřesovice u
 
 ## 12. Obce doplněné automaticky
 
-**Stav: otevřené.**
+**Stav: rozhodnuto.** Rozhodnuto 13. 12. 2026: ostatní automaticky doplněné katastry zůstávají.
 
 Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. Nové prameny část z nich pokryly – viz tabulka.
 
 **Návrh:** Vypustit Březnici u Zlína (bod 5) a rozhodnout Starovice, Kurdějov a Nikolčice spolu s bodem 9a. Ostatní mohou zůstat.
 
-**V mapě zapracováno:** Březnice u Zlína a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.
+**V mapě zapracováno:** Březnice u Zlína, Divnice a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.
 
 | katastr | návrh | Klvaňa 1899 | Klvaňa/Niederle 1918–23 | NÚLK 2000–03 | nominace 2004 | Plocek 2002 | Malach–Válka | Jeřábek |
 |---|---|---|---|---|---|---|---|---|
@@ -764,7 +756,6 @@ Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. No
 | Nikolčice | Hanácké Slovácko | — | — | — | — | Hanácké Slovácko | Hanácké Slovácko | v oblasti |
 | Bzenec | Kyjovsko | — | — | — | ano | Strážnicko (0.46) | Slovácko | v oblasti |
 | Bohuslavice u Zlína | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Valašsko | mimo vybarvení |
-| Divnice | Luhačovské Zálesí | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Nezdenice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | v oblasti |
 | Záhorovice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | mimo vybarvení |
 | Javorovec | Uherskohradišťsko | A1d hradišťský – bílovský | — | — | ano | Uherskohradišťsko | Hanácké Slovácko | v oblasti |
@@ -772,13 +763,11 @@ Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. No
 
 ## Co zbývá ověřit nebo doladit
 
-1. **Návrhy jsou předběžné.** V mapě jsou zapsané jako ruční rozhodnutí v `seznamy_obci/navrh_regionu_rucni_opravy.csv`; každý řádek jde změnit nebo smazat a mapy překreslit.
-2. **Luhačovské Zálesí** je jako přechodná oblast označeno jen v legendě; plocha se kreslí stejně jako ostatní regiony (návrh u bodu 5 počítal i s jiným rámem nebo šrafovaným okrajem).
-3. **Kurdějov** zůstal v Hanáckém Slovácku se šrafou jen proto, že by jinak v mapě vznikla díra; doklad o dnešním folkloru chybí.
-4. **Slavičín, Hrádek, Divnice, Rokytnice a Šanov** jsou v mapě u Luhačovského Zálesí se šrafou, i když je k němu Václavík (1930) nepočítá a Jeřábková (1968–69) řadí jejich kroj k valašskému typu; rozhodnout, zda je ponechat.
-5. **Podivín** má v datech krojový typ „hanáckoslovácký jižní“ (Klvaňa), i když je kreslen u Podluží; v tabulce krojových typů proto Podluží uvádí dva typy.
-6. **Keprník = Lopeník** je úsudek z pořadí v seznamu, ne doklad.
-7. **Strany u Bartoše** v seznamu pramenů (s. 46 a 48) nesouhlasí se značkami v OCR, výčet je nejspíš na s. 51; ověřit ve skenu.
+1. **Rozhodnutí jsou zapsaná** jako ruční opravy v `seznamy_obci/navrh_regionu_rucni_opravy.csv`; každý řádek jde změnit nebo smazat a mapy překreslit.
+2. **Kurdějov** je v Hanáckém Slovácku se šrafou „po roce 1945“, i když doklad o dnešním folkloru chybí; leží uvnitř území.
+3. **Podivín** má v datech krojový typ „hanáckoslovácký jižní“ (Klvaňa), i když je kreslen u Podluží; v tabulce krojových typů proto Podluží uvádí dva typy. Totéž platí pro Nový Poddvorov.
+4. **Keprník = Lopeník** je úsudek z pořadí v seznamu, ne doklad.
+5. **Strany u Bartoše** v seznamu pramenů (s. 46 a 48) nesouhlasí se značkami v OCR, výčet je nejspíš na s. 51; ověřit ve skenu.
 
 ## Co ještě chybí a jak se k tomu dostat
 
