@@ -16,7 +16,7 @@ u všech bodů i na webu.
 s hranicemi katastrů, můj návrh a tabulka po katastrech.
 
 Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy)
-popisují oddíly „Podklady druhého kola“ (kap. 2), „Co přineslo druhé kolo“ (kap. 3) a „Nalezeno, ale nestaženo“ (kap. 4);
+popisují oddíly „Podklady druhého kola“ (kap. 2) a „Co přineslo druhé kolo“ (kap. 3);
 dřív to byl samostatný soubor `DOPLNKY_2.md`.
 
 ---
