@@ -26,8 +26,6 @@ from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad,
                                papir, uloz, mm, LL2TM, REGIONY, LEGENDA, DOLNACKO,
                                OKOLI, STATY_POPIS, popisy_okrsku, sirka_mm, POPISY_NUTNE, PRECHODNE_REGIONY,
                                ZDROJE, blok, zalom)
-from vysivky import (VZORY, EMBLEMY, PASY_OBTAH, motiv, mono, dynko, znak, pas_obtah,
-                     pas_krizky_obtah, popis_ornamentu)
 
 A3 = (420, 297)
 STRED = (-9750, -3600)        # střed Slovácka v lokálním TM
@@ -53,8 +51,8 @@ def sidla_vyber(D, ax, jen_cz=False):
 
 
 # =====================================================================================
-# A – „Krojová“: barvy krojových nití, plochy prošité předním stehem, titulní pás s pruhem obtažených
-#     výšivek, legenda jako karty se znaky v rohu mapy.
+# A – „Krojová“: barvy krojových nití, plochy prošité předním stehem, tmavý titulní pás, legenda jako
+#     barevné karty v rohu mapy.
 # =====================================================================================
 BARVY_A = {"Podluží": "#a3243b", "Hanácké Slovácko": "#2e7d74", "Kyjovsko": "#dc9a2e", "Strážnicko": "#ecd496",
            "Uherskohradišťsko": "#e3a58a", "Uherskobrodsko": "#a95a2c", "Horňácko": "#33508e",
@@ -62,8 +60,6 @@ BARVY_A = {"Podluží": "#a3243b", "Hanácké Slovácko": "#2e7d74", "Kyjovsko":
 # legenda: nahoře podregiony Dolňácka, dole ostatní; v řadě od západu k východu
 LEGENDA_A = [["Kyjovsko", "Strážnicko", "Uherskohradišťsko", "Uherskobrodsko"],
              ["Hanácké Slovácko", "Podluží", "Horňácko", "Luhačovské Zálesí", "Moravské Kopanice"]]
-PRUH_A = ["Hanácké Slovácko", "Podluží", "Kyjovsko", "Strážnicko", "Uherskohradišťsko", "Horňácko",
-          "Uherskobrodsko", "Luhačovské Zálesí", "Moravské Kopanice"]
 NAZVY_KARET = {"Hanácké Slovácko": "Hanácké\nSlovácko", "Luhačovské Zálesí": "Luhačovské\nZálesí",
                "Moravské Kopanice": "Moravské\nKopanice", "Uherskohradišťsko": "Uhersko-\nhradišťsko",
                "Uherskobrodsko": "Uhersko-\nbrodsko"}
@@ -75,10 +71,10 @@ def koncept_A(D):
     W, H = A3
     fig = plt.figure(figsize=(mm(W), mm(H)))
     fig.patch.set_facecolor(PLATNO)
-    okr, ban, pruh = 8, 27, 7            # okraj stránky, titulní pás, pruh výšivek (mm)
+    okr, ban = 8, 27                     # okraj stránky, titulní pás (mm)
     M = 300000
     b = D["obrys"].bounds
-    ax = osy_mapy(fig, (okr, okr, W - 2 * okr, H - 2 * okr - ban - pruh),
+    ax = osy_mapy(fig, (okr, okr, W - 2 * okr, H - 2 * okr - ban),
                   ((b[0] + b[2]) / 2 + 1500, (b[1] + b[3]) / 2 - 1800), M)
     ax.set_facecolor("#e6dccb")
     ok = okno(ax)
@@ -165,7 +161,7 @@ def koncept_A(D):
     okoli_popisky(P, ax, fnad, barva="#9a8670", fs=8.5, weight="demibold", zorder=4, jen_kdyz_volno=True,
                   path_effects=HALO(PLATNO, 1.0, 0.6), **VALASSKO_HLEDAT(D))
 
-    # --- titulní pás a pod ním pruh výšivek, každý díl z jiného podregionu (od západu k východu)
+    # --- titulní pás
     yb = H - okr - ban
     axv.add_patch(Rectangle((okr, yb), W - 2 * okr, ban, fc="#2b2119", ec="none", zorder=7))
     axv.text(okr + 9, yb + ban / 2 + 0.6, "S L O V Á C K O", ha="left", va="center", fontsize=34, family=fnad,
@@ -176,14 +172,8 @@ def koncept_A(D):
              fontsize=9.5, family=fnad, color="#cbb89a", zorder=8)
     axv.text(W - okr - 8, yb + ban / 2, "pracovní návrh\nprosinec 2026", ha="right", va="center", fontsize=8,
              family=fnad, color="#cbb89a", zorder=8, linespacing=1.25)
-    yp = yb - pruh
-    dw = (W - 2 * okr) / len(PRUH_A)
-    for i, r in enumerate(PRUH_A):
-        pas_obtah(axv, okr + i * dw, yp, dw, pruh, PASY_OBTAH[r][0], vnejsi="nahore", z=7, posun=0.13 * i)
-        axv.add_patch(Rectangle((okr + i * dw, yp), dw, pruh, fc="none", ec=PLATNO, lw=0.9, zorder=7.2))
-    axv.plot([okr, W - okr], [yp, yp], color=NIT, lw=0.8, zorder=7.3)
 
-    # --- legenda: karty se znakem (dýnko v původních barvách výšivky) na barvě podregionu
+    # --- legenda: karty v barvě podregionu
     axv.add_patch(FancyBboxPatch((lx, ly), Lw, Lh, boxstyle="round,pad=0,rounding_size=2", fc=PLATNO,
                                  ec="#5b4636", lw=0.6, alpha=0.96, zorder=7))
     axv.text(lx + 4, ly + Lh - 4.6, "NÁRODOPISNÉ PODREGIONY", ha="left", va="center", fontsize=8, family=fnad,
@@ -193,13 +183,12 @@ def koncept_A(D):
         c = BARVY_A[r]
         axv.add_patch(FancyBboxPatch((x, y), kw_, kh, boxstyle="round,pad=0,rounding_size=1.2", fc=c, ec="none",
                                      zorder=8))
-        znak(axv, r, x + kh / 2, y + kh / 2, kh - 3.2, z=8.5)
         tc = "white" if jas(c) < 0.6 else NIT
         pr = PRECHODNE_REGIONY.get(r)
-        axv.text(x + kh + 0.4, y + kh / 2 + (1.6 if pr else 0), NAZVY_KARET.get(r, r), ha="left", va="center",
+        axv.text(x + 3.2, y + kh / 2 + (1.6 if pr else 0), NAZVY_KARET.get(r, r), ha="left", va="center",
                  fontsize=6.6, family=fnad, weight="demibold", color=tc, zorder=9, linespacing=1.05)
         if pr:
-            axv.text(x + kh + 0.4, y + 2.6, pr[0], ha="left", va="center", fontsize=4.8, family=font,
+            axv.text(x + 3.2, y + 2.6, pr[0], ha="left", va="center", fontsize=4.8, family=font,
                      style="italic", color=tc, zorder=9)
 
     y1 = ly + Lh - 10 - 3.5 - kh
@@ -230,9 +219,7 @@ def koncept_A(D):
     y = okr + 2.5 + 1.4
     sw = tw - 4
     y += blok(axv, tx + 2, y, ZDROJE, sw, 3.0, family=font, color="#4a3d33", zorder=8) + 1.0
-    y += blok(axv, tx + 2, y, POZN, sw, 3.4, family=font, color=NIT, zorder=8) + 1.0
-    y += blok(axv, tx + 2, y, popis_ornamentu() + " · znak podregionu má tvar vyšívaného dýnka čepce", sw, 3.0,
-              family=font, color="#7a3b2e", zorder=8) + 2.6
+    y += blok(axv, tx + 2, y, POZN, sw, 3.4, family=font, color=NIT, zorder=8) + 2.6
     meritko_graficke(axv, tx + 4, y + 2.2, M, km=(0, 5, 10, 15), font=font, fs=5.5, barva=NIT, svetla=PLATNO)
     axv.text(tx + tw - 2, y + 3.0, "KONCEPT A – „krojová“", ha="right", va="center", fontsize=6, family=font,
              weight="bold", color=NIT, zorder=8)
@@ -264,6 +251,12 @@ def smichej(a, b, k):
     """Barva a smíchaná s b v poměru k (0 = a, 1 = b)."""
     a, b = np.array(to_rgb(a)), np.array(to_rgb(b))
     return tuple(a * (1 - k) + b * k)
+
+
+def ctverec(ax, x, y, s, barva, okraj, z=8):
+    """Barevný čtvereček legendy se středem (x, y) a stranou s (mm)."""
+    ax.add_patch(FancyBboxPatch((x - s / 2, y - s / 2), s, s, boxstyle="round,pad=0,rounding_size=0.6", fc=barva,
+                                ec=okraj, lw=0.5, zorder=z))
 
 
 def jas(barva):
@@ -455,7 +448,7 @@ def koncept_B(D):
     x0, wbox = 108, 30.5
     for i, r in enumerate(LEGENDA):
         xx, yy = x0 + (i % 5) * (wbox + 2), 21.5 - (i // 5) * 9.5
-        znak(axv, r, xx + 3.2, yy, 7.4, barva=zesvetli(BARVY_B[r], 0.25), tmava=ztmav(BARVY_B[r], 0.5))
+        ctverec(axv, xx + 3.2, yy, 5.4, zesvetli(BARVY_B[r], 0.25), ztmav(BARVY_B[r], 0.5))
         pr = PRECHODNE_REGIONY.get(r)
         axv.text(xx + 8, yy + (1.3 if pr else 0), r, fontsize=5.8, family="Open Sans", va="center", color="#222")
         if pr:
@@ -468,8 +461,6 @@ def koncept_B(D):
     y = 1.6 + blok(axv, W - 9, 1.6, ZDROJE, 205, 3.0, ha="right", family="Open Sans", color="#555") + 0.9
     y += blok(axv, W - 9, y, POZN, 205, 3.4, ha="right", family="Open Sans", color="#333") + 0.9
     axv.text(W - 9, y, "KONCEPT B – „atlasová“ s reliéfem", ha="right", fontsize=6.2, family="Open Sans", weight="bold")
-    blok(axv, 9, 1.6, popis_ornamentu() + " · znak regionu má tvar vyšívaného dýnka čepce", 190, 3.0,
-         family="Open Sans", color="#7a3b2e")
     uloz(fig, "koncept_B_atlasova_s_reliefem")
 
 
@@ -643,14 +634,7 @@ def koncept_C(D):
     axt.text(kx + kw_ / 2, ky + 4.2, f"měřítko 1 : {M:,} · koncept C – „stará mapa“ · pracovní návrh hranic".replace(",", " "),
              ha="center", va="center", fontsize=4, family="P052", style="italic", color=SEPIE)
     ruzice(axt, okr + 21, okr + 20, 13, barva=SEPIE, svetla="#f6edd6")
-    # ornamenty z lanžhotských výšivek (Wanklová 1890: obojek z titulního listu, šatka z tab. I) v původních barvách,
-    # bez podkladu předlohy (role „a“), aby prosvítal pergamen
-    for x, y in ((okr / 2, okr / 2), (W - okr / 2, okr / 2), (okr / 2, H - okr / 2), (W - okr / 2, H - okr / 2)):
-        motiv(axt, "lanzhot_obojek_vir", x, y, okr - 1.2, barvy={"a": None}, z=7)
-    for dx, zr in ((-37, 1), (37, -1)):
-        motiv(axt, "lanzhot_satka_karafiat", kx + kw_ / 2 + dx, ky + kh - 14.5, 16, rot=zr * 12, barvy={"a": None}, z=7)
-    y = 1.4 + blok(axt, W / 2, 1.4, ZDROJE, W - 2 * okr - 16, 3.0, ha="center", family="P052", color=SEPIE) + 0.6
-    blok(axt, W / 2, y, popis_ornamentu(), W - 2 * okr - 16, 3.0, ha="center", family="P052", style="italic", color=SEPIE)
+    blok(axt, W / 2, 1.4, ZDROJE, W - 2 * okr - 16, 3.0, ha="center", family="P052", color=SEPIE)
     uloz(fig, "koncept_C_stara_mapa")
 
 
@@ -737,25 +721,17 @@ def koncept_D(D):
         axv.add_patch(FancyBboxPatch((cx, cy), kw_, kh, boxstyle="round,pad=0,rounding_size=2.2", fc="white", ec="none", zorder=5))
         axv.add_patch(FancyBboxPatch((cx, cy), 27, kh, boxstyle="round,pad=0,rounding_size=2.2", fc=b, ec="none", zorder=5.5))
         axv.add_patch(Rectangle((cx + 20, cy), 7, kh, fc=b, ec="none", zorder=5.5))
-        kl = EMBLEMY[r]
-        c1 = "white" if jas(b) < 0.62 else "#1c1c1c"
-        motiv(axv, kl, cx + 13.5, cy + kh / 2, 19, barvy=mono(kl, c1, smichej(c1, b, 0.62)), z=6)
         axv.text(cx + 31, cy + kh - 8.5, r, fontsize=10, family=F, weight="bold", color="#1c1c1c", va="center", zorder=7)
         axv.text(cx + 31, cy + kh - 16.5, KARTY[r][0], fontsize=5.4, family=F, weight="medium", color="#444", va="center", zorder=7)
         axv.text(cx + 31, cy + kh - 23, KARTY[r][1], fontsize=5.4, family=F, style="italic", color="#666", va="center", zorder=7)
         if r in PRECHODNE_REGIONY:
             axv.text(cx + 31, cy + kh - 28.6, PRECHODNE_REGIONY[r][1], fontsize=4.5, family=F, weight="semibold",
                      color=ztmav(b, 0.7), va="center", zorder=7)
-        if kl in VZORY:
-            v = VZORY[kl]
-            axv.text(cx + 31, cy + 4.6, f"ornament: {v['nazev'].split(',')[0]} · {v['obec'].split(' (')[0]}", fontsize=3.8, family=F, color="#999",
-                     va="center", zorder=7)
     meritko_graficke(axv, 17, 152.5, M, km=(0, 10, 20, 30), font=F, fs=5, barva="#555", svetla=krem, popis_meritka=False)
     y = 2.4 + blok(axv, W - 16, 2.4, ZDROJE, W - 32, 2.9, ha="right", family=F, color="#777") + 0.8
     y += blok(axv, W - 16, y, POZN + " · texty na kartách jsou jen ukázka rozvržení", W - 32, 3.3, ha="right", family=F,
               color="#555") + 0.9
     axv.text(W - 16, y, "KONCEPT D – „moderní plakát“ (na výšku)", ha="right", fontsize=6, family=F, weight="bold", color="#1c1c1c")
-    blok(axv, W - 16, y + 3.4, popis_ornamentu(), W - 32, 3.0, ha="right", family=F, color="#8a5a4a")
     uloz(fig, "koncept_D_moderni_plakat")
 
 
@@ -839,7 +815,7 @@ def koncept_E(D):
     axv.text(px, H - 24, "všechny dědiny · regiony a krojové okrsky", fontsize=6.4, family="Open Sans", color="#333", va="center")
     y = H - 32
     for r in LEGENDA:
-        znak(axv, r, px + 2.6, y, 6.0, barva=BARVY_E[r], tmava=ztmav(BARVY_E[r], 0.45))
+        ctverec(axv, px + 2.6, y, 4.4, BARVY_E[r], ztmav(BARVY_E[r], 0.45))
         n_obci = (ob["region"] == r).sum()
         tn = axv.text(px + 7, y, r, fontsize=7.2, family="Open Sans", weight="bold", va="center", color="#111")
         if r in PRECHODNE_REGIONY:
@@ -868,7 +844,6 @@ def koncept_E(D):
     axv.text(px, y, "Krojové okrsky podle L. Niederleho a J. Klvani\n(Moravské Slovensko, 1918–1923).", fontsize=4.6,
              family="Open Sans", style="italic", va="top", color="#444", linespacing=1.3)
     meritko_graficke(axv, px, 24, M, km=(0, 5, 10, 20), font="Open Sans", fs=5)
-    blok(axv, px, 31.0, popis_ornamentu(), W - px - 8, 3.0, family="Open Sans", color="#7a3b2e")
     axv.text(px, 14.5, "KONCEPT E – „všechny dědiny“", fontsize=6.2, family="Open Sans", weight="bold")
     axv.text(px, 11.6, "PRACOVNÍ NÁVRH · hranice jsou předběžné", fontsize=3.8, family="Open Sans", color="#333")
     blok(axv, px, 9.6, ZDROJE, W - px - 8, 2.8, va="top", family="Open Sans", color="#555", lh=1.25)
@@ -892,7 +867,7 @@ def koncept_F(D):
     axv = osy_volne(fig, zorder=0)
     axv.imshow(platno((594, 840)), extent=(0, W, 0, H), aspect="auto", interpolation="bilinear", zorder=0)
     M = 292000
-    okr = 17
+    okr = 10
     ax = osy_mapy(fig, (okr, okr, W - 2 * okr, H - 2 * okr), (STRED[0] - 2500, STRED[1] - 2500), M)
     ax.patch.set_alpha(0)
     ok = okno(ax)
@@ -946,18 +921,10 @@ def koncept_F(D):
         P.u_bodu(x, y, zkrat(r["nazev"]), odstup=4.2, fontsize=6.3, family="Kalam", color="#1e1a16", zorder=10,
                  path_effects=HALO("#f3ead7", 1.8, 0.9))
     okoli_popisky(P, ax, "Kalam", barva="#9c8f78", fs=10, weight="bold", zorder=5, jen_kdyz_volno=True, **VALASSKO_HLEDAT(D))
-    # vyšívaný lem křížkovým stehem: obtažené pásy slováckých výšivek převedené na počítanou mřížku, v původních barvách
-    lem = ["vlcnov_naramek", "veseli_obojek", "uh_uvodnice_pas", "kyjov_zasterka_pas", "lanzhot_satka", "kobyli_vlnovka",
-           "hrozna_lhota_obojek", "sumice_hvezdicka", "dubnany_obojek"]
-    for i, (yy, vn) in enumerate(((2.5, "dole"), (H - okr + 1.5, "nahore"))):
-        pas_krizky_obtah(axt, 4, yy, W - 8, okr - 4, lem[i * 4:] + lem[:i * 4], vnejsi=vn, z=2, lw=0.75)
-    for i, (xx, vn) in enumerate(((2.5, "vlevo"), (W - okr + 1.5, "vpravo"))):
-        pas_krizky_obtah(axt, xx, okr, okr - 4, H - 2 * okr, lem[2 + i * 4:] + lem[:2 + i * 4], vnejsi=vn, z=2, lw=0.75)
-    # kartuše: zdola tiráž (zdroje dat, ornamenty), měřítko a popis konceptu, legenda, podtitul a titul
+    # kartuše: zdola tiráž (zdroje dat), měřítko a popis konceptu, legenda, podtitul a titul
     kx, kw = W - okr - 112, 110
     y = okr + 4.6
-    y += blok(axt, kx + 4, y, ZDROJE, kw - 8, 2.7, family="Open Sans", color="#555", zorder=8, lh=1.25) + 0.7
-    y += blok(axt, kx + 4, y, popis_ornamentu(), kw - 8, 2.7, family="Open Sans", color="#7a3b2e", zorder=8, lh=1.25) + 2.2
+    y += blok(axt, kx + 4, y, ZDROJE, kw - 8, 2.7, family="Open Sans", color="#555", zorder=8, lh=1.25) + 2.2
     meritko_graficke(axt, kx + 5, y + 1.0, M, km=(0, 5, 10, 15), font="Kalam", fs=6, barva="#1e1a16", svetla="#f3ead7",
                      popis_meritka=False, zorder=8)
     axt.text(W - okr - 5, y + 0.4, "1 křížek = 900 m", ha="right", fontsize=4, family="Open Sans", zorder=8)
@@ -1350,7 +1317,7 @@ def koncept_H(D):
     yv -= 6.6
     for i, r in enumerate(REGIONY):
         x, y = lx + 4 + (i % 3) * 41, yv - (i // 3) * 7.4
-        znak(axv, r, x + 3, y, 5.6, z=8.5, barva=BARVY_H[r], tmava=ztmav(BARVY_H[r], 0.42))
+        ctverec(axv, x + 3, y, 4.2, BARVY_H[r], ztmav(BARVY_H[r], 0.42), z=8.5)
         axv.text(x + 7.2, y, r, ha="left", va="center", fontsize=6.4, family=font, weight="bold", color="#2a241d",
                  zorder=8)
     meritko_graficke(axv, lx - 62, ly + 2.8, M, km=(0, 5, 10, 15), font=font, fs=5.2, barva="#3b352d", svetla=PAPIR_H,
@@ -1358,7 +1325,7 @@ def koncept_H(D):
     # --- tiráž pod mapou
     axv.text(okr, okr + pata - 3.2, "KONCEPT H – „plynulé přechody“", fontsize=6.2, family=font, weight="bold",
              va="center", color="#2a241d")
-    axv.text(okr + 47, okr + pata - 3.2, "PRACOVNÍ NÁVRH (prosinec 2026) · hranice jsou předběžné · " + popis_ornamentu(),
+    axv.text(okr + 47, okr + pata - 3.2, "PRACOVNÍ NÁVRH (prosinec 2026) · hranice jsou předběžné",
              fontsize=3.6, family=font, color="#4a4136", va="center")
     blok(axv, okr, okr + pata - 5.6, ZDROJE, (W - 2 * okr) * 0.94, 2.8, va="top", family=font, color="#555", lh=1.25)
     uloz(fig, "koncept_H_plynule_prechody")
@@ -1425,10 +1392,10 @@ def koncept_I(D):
     W, H = A3
     fig = plt.figure(figsize=(mm(W), mm(H)))
     fig.patch.set_facecolor(MODRA)
-    okr, pata, pruh = 8, 6.5, 8.5          # okraj stránky, tiráž, pruh výšivek (mm)
+    okr, pata = 8, 6.5                     # okraj stránky, tiráž (mm)
     M = 275000
     b = D["obrys"].bounds
-    ym = okr + pata + pruh + 1.6
+    ym = okr + pata + 1.6
     ax = osy_mapy(fig, (okr, ym, W - 2 * okr, H - okr - ym), ((b[0] + b[2]) / 2 + 800, (b[1] + b[3]) / 2 - 300), M)
     ax.set_facecolor(MODRA)
     ok = okno(ax)
@@ -1508,15 +1475,10 @@ def koncept_I(D):
                      popis_meritka=False, vyska=1.3)
     axv.text(lx + Lw - 5, ly + 4.4, "KONCEPT I – „modrobílá“", ha="right", va="center", fontsize=6, family=font,
              weight="bold", color=BILA, zorder=8)
-    # --- pruh obtažených výšivek (jednou barvou) od západu k východu a tiráž
-    yp = okr + pata
-    dw = (W - 2 * okr) / len(PRUH_A)
-    for i, r in enumerate(PRUH_A):
-        pas_obtah(axv, okr + i * dw, yp, dw, pruh, PASY_OBTAH[r][0], vnejsi="nahore", z=7, posun=0.13 * i,
-                  jedna_barva=BILA, podklad=MODRA)
-        axv.add_patch(Rectangle((okr + i * dw, yp), dw, pruh, fc="none", ec=BILA, lw=0.6, zorder=7.2))
-    blok(axv, okr, okr + pata - 1.4, "PRACOVNÍ NÁVRH (prosinec 2026), hranice jsou předběžné · " + popis_ornamentu()
-         + " (zde jednou barvou) · " + ZDROJE, (W - 2 * okr) * 0.94, 2.6, va="top", family=font, color=BILA, lh=1.2)
+    # --- tiráž pod linkou
+    axv.plot([okr, W - okr], [okr + pata + 0.6] * 2, color=BILA, lw=0.6, zorder=7.2)
+    blok(axv, okr, okr + pata - 1.4, "PRACOVNÍ NÁVRH (prosinec 2026), hranice jsou předběžné · " + ZDROJE,
+         (W - 2 * okr) * 0.94, 2.6, va="top", family=font, color=BILA, lh=1.2)
     for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):
         axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=BILA, lw=lw, zorder=9))
     uloz(fig, "koncept_I_modrobila")

@@ -9,7 +9,7 @@ __pycache__/
 *.py[cod]
 
 # --- Vykreslené výstupy ---
-# koncepty.py a vysivky.py
+# koncepty.py
 /koncepty/
 # web.py
 /web/
@@ -17,8 +17,6 @@ __pycache__/
 /sporne_body/mapy/
 # sporne_prehled.py
 /sporne_body/index.html
-# predlohy_motivu.py (výřezy ze stažených volných děl)
-/ornamenty_a_fotky/predlohy_motivu/*.jpg
 # sparuj_obce.py, navrh_regionu.py, priprav_podklad.py (ze stažených dat RÚIAN, ZABAGED, DEM, OSM)
 /gis/*.gpkg
 /gis/*.npz
@@ -27,7 +25,6 @@ __pycache__/
 /literatura/**
 /mapy_hranic/**
 /gis/*/**
-/ornamenty_a_fotky/*/**
 /seznamy_obci/wikipedie/
 /seznamy_obci/doplnky/*.txt
 /seznamy_obci/Niederle1923_*.txt
@@ -38,7 +35,6 @@ __pycache__/
 !/literatura/**/
 !/mapy_hranic/**/
 !/gis/*/**/
-!/ornamenty_a_fotky/*/**/
 !/**/ZDROJ*.txt
 !/**/ZDROJ*.md
 !/**/README.md

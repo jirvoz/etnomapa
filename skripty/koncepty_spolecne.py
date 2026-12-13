@@ -1,4 +1,4 @@
-"""Společné funkce pro koncepty mapy Slovácka (načtení podkladu, popisky, reliéf, ornamenty)."""
+"""Společné funkce pro koncepty mapy Slovácka (načtení podkladu, popisky, reliéf)."""
 from pathlib import Path
 import math
 import numpy as np
@@ -284,7 +284,7 @@ def sirka_mm(axv, t):
 # ČÚZK „ČÚZK, rok“ + CC BY 4.0 + popis úprav; Copernicus čl. 6(b) doslova + věta o vyloučení odpovědnosti (6c);
 # OSM „OpenStreetMap“ + ODbL + vypsaná adresa openstreetmap.org/copyright. Vodstvo je od 12. 12. 2026 ze ZABAGED
 # (ČÚZK) místo DIBAVOD a okolní státy z RÚIAN + OSM místo Eurostat GISCO.
-# Odkazy na licence a podmínky, odvozená data z OSM (ODbL 4.6) a autoři fotografií předloh ornamentů jsou na webu
+# Odkazy na licence a podmínky a odvozená data z OSM (ODbL 4.6) jsou na webu
 # v oddílu #licence (CC BY 4.0, čl. 3(a)(2) dovoluje splnit uvedení odkazem na stránku s těmito údaji).
 WEB = "etnomapa.kosarky.cz"
 ZDROJE_DAT = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: výběr území, generalizace, "
@@ -294,7 +294,7 @@ ZDROJE_DAT = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY
               "the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou "
               "odpovědnost za jakékoli užití Copernicus WorldDEM-30.")
 LICENCE_MAPY = (f"Mapa © 2026 Etnomapa Slovácka, licence CC BY-NC 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
-                f"z OpenStreetMap a postup jejich vzniku, autoři předloh ornamentů: {WEB}/#licence")
+                f"z OpenStreetMap a postup jejich vzniku: {WEB}/#licence")
 ZDROJE = ZDROJE_DAT + " · " + LICENCE_MAPY
 
 

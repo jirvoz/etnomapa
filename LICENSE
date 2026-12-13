@@ -9,8 +9,8 @@ Repozitář má dvě licence podle druhu obsahu.
 
 2. Mapy, texty a tabulky – Creative Commons Uveďte původ-Neužívejte komerčně 4.0 Mezinárodní (CC BY-NC 4.0)
    https://creativecommons.org/licenses/by-nc/4.0/legalcode (shrnutí česky: .../by-nc/4.0/deed.cs)
-   Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, sporne_body/*.md a texty map a webu),
-   tabulky (seznamy_obci/*.csv, sporne_body/*.csv) a vektorové obtahy výšivek.
+   Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, sporne_body/*.md a texty map a webu)
+   a tabulky (seznamy_obci/*.csv, sporne_body/*.csv).
    Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY-NC 4.0“ a údaj o případných úpravách.
 
 Licence projektu se nevztahuje na:
@@ -18,8 +18,7 @@ Licence projektu se nevztahuje na:
      OpenStreetMap (ODbL 1.0), Copernicus DEM GLO-30 (licence programu Copernicus); povinná uvedení zdrojů
      jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;
    - sloupce se strojovým čtením cizích map v seznamy_obci/cteni_map_KU.csv;
-   - citace z literatury a pramenů (patří jejich autorům, u každé je pramen);
-   - předlohy ornamentů (volná díla a fotografie pod CC BY 4.0 s autory uvedenými v ornamenty_a_fotky/VZORY_VYSIVEK.md).
+   - citace z literatury a pramenů (patří jejich autorům, u každé je pramen).
 
 -------------------------------------------------------------------------------------------------------
 

@@ -7,11 +7,9 @@ Spuštění z kořene projektu:  .venv/bin/python -I skripty/web.py
 from pathlib import Path
 import html
 import importlib.util
-import json
 import re
 import shutil
 import subprocess
-import zipfile
 import numpy as np
 import pandas as pd
 import geopandas as gpd
@@ -19,10 +17,7 @@ import shapely
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
-import sys
-sys.path.insert(0, str(ROOT / "skripty"))
-import vysivky  # noqa: E402
-DATUM = "12. 12. 2026"
+DATUM = "13. 12. 2026"
 KONTAKT = "etnomapa@kosarky.cz"
 
 # texty ke sporným bodům (varianty, doklady, návrh) se píšou na jednom místě: skripty/sporne_prehled.py
@@ -33,36 +28,32 @@ _sp.loader.exec_module(SP)
 KONCEPTY = [
     ("A", "koncept_A_krojova", "Krojová",
      "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
-     "titulní pás s pruhem obtažených výšivek (každý díl z jiného podregionu, od západu k východu) a legenda "
-     "jako karty se znaky regionů.",
-     "Živá a z dálky přehledná; barvy i výšivky vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
+     "tmavý titulní pás a legenda jako barevné karty podregionů.",
+     "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
      "plochu listu, a proto působí klidně a území má dost místa.",
-     "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí; pruh výšivek "
-     "je na A3 drobný a vynikne až při tisku na A1."),
+     "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí."),
     ("B", "koncept_B_atlasova_s_reliefem", "Atlasová s reliéfem",
      "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
      "a všechny obce Slovácka.",
      "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). "
      "Dobře snese hodně popisků.",
-     "Méně „folklorní“ nálada; z výšivek jsou jen drobné znaky regionů v legendě."),
+     "Méně „folklorní“ nálada."),
     ("C", "koncept_C_stara_mapa", "Stará mapa",
-     "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť; "
-     "v rozích a u titulu růžice a karafiáty z lanžhotských výšivek.",
+     "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť.",
      "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
      "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
     ("D", "koncept_D_moderni_plakat", "Moderní plakát",
      "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů "
-     "s ornamentem z doložené výšivky daného podregionu.",
+     "s jejich středisky a tím, čím jsou známé.",
      "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu.",
      "Jen hlavní města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
     ("E", "koncept_E_vsechny_dediny", "Všechny dědiny",
      "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani, všechny obce popsané, "
-     "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945; v legendě znaky regionů.",
+     "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945.",
      "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
      "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější."),
     ("F", "koncept_F_vysivana", "Vyšívaná",
-     "Celá mapa z křížkových stehů na plátně (1 křížek = 900 m), řeky a hranice předním stehem, vyšívaný lem "
-     "s hvězdičkou z Vlčnova, stromečkem ze Starého Hrozenkova, háčkem z Veselí a srdéčky z hradišťské úvodnice.",
+     "Celá mapa z křížkových stehů na plátně (1 křížek = 900 m), řeky a hranice předním stehem.",
      "Originální a tematická; šla by podle ní opravdu vyšít.",
      "Hrubé rozlišení – hranice jsou jen přibližné a vejde se málo popisků."),
     ("G", "koncept_G_s_rejstrikem", "S rejstříkem",
@@ -71,7 +62,7 @@ KONCEPTY = [
      "Nejpraktičtější: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
      "Rejstřík je čitelný i na menším formátu.",
      "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
-     "Výtvarně střízlivá, bez výšivek."),
+     "Výtvarně střízlivá."),
     ("H", "koncept_H_plynule_prechody", "Plynulé přechody",
      "Podregiony jako barevné skvrny bez ostrých hranic: jádra jsou sytá, v přechodných a sporných pásmech se barvy "
      "sousedů prolínají a na okraji k Valašsku a Hané barva bledne. Dědiny v těchto pásmech jsou vypsané jménem, "
@@ -82,10 +73,10 @@ KONCEPTY = [
      "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
     ("I", "koncept_I_modrobila", "Modrobílá",
      "Jediná barva bez polotónů: bílá kresba na indigu, barevností připomíná modrotisk. Podregiony se liší rastrem "
-     "(tečky, linky, mřížka), ne barvou; dole pruh obtažených výšivek převedených do jedné barvy.",
+     "(tečky, linky, mřížka), ne barvou.",
      "Dá se tisknout jednou barvou: sítotisk, textil (taška, utěrka), razítko nebo gravírování. Z dálky výrazná.",
      "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Rastry jsou technické, nejsou to "
-     "modrotiskové vzory. Výšivky v jedné barvě ztrácejí původní barevnost."),
+     "modrotiskové vzory."),
 ]
 
 BARVY = {"Podluží": "#de7565", "Hanácké Slovácko": "#62b3a4", "Kyjovsko": "#9cc565", "Strážnicko": "#7aa0d8",
@@ -175,11 +166,6 @@ PRAMENY = [
     ("A. Boháč: hranice Moravského Slovenska, in Moravské Slovensko II (1922), volné dílo v digitální knihovně KFBZ",
      "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7"),
     ("F. Bartoš: Dialektologie moravská I (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
-    ("M. Wanklová: Moravské ornamenty II. Vyšívání (Olomouc 1890; text Vlasta Havelková) – předlohy ornamentů, volné dílo",
-     "https://archive.org/details/moravske_ornamenty-II"),
-    ("J. Klvaňa, F. Kretz: Výtvarné umění lidu slovenského, in Moravské Slovensko II (1922), s. 549–594 a barevné "
-     "tabulky – předlohy ornamentů, volné dílo v digitální knihovně KFBZ",
-     "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:e5c53ef5-4e28-4a03-b0d2-bada300c5213"),
     ("F. V. Peřinka: Vlastivěda moravská – Val.-Klobucký okres (1905), volné dílo v digitální knihovně KFBZ",
      "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:37ad7ed9-d1c8-4e24-8af9-ee70451a087e"),
     ("J. Chloupek, A. Studnička: K postavení kopaničářských dialektů mezi nářečími východomoravskými "
@@ -219,14 +205,14 @@ PRAMENY = [
      "https://cs.wikipedia.org/wiki/Slov%C3%A1cko"),
 ]
 
-# favicon: vyšívaný kvítek na červeném poli (jednoduchá verze pro záložku, zdobnější pro velké ikony)
+# favicon: kvítek na červeném poli (jednoduchá verze pro záložku, zdobnější pro velké ikony)
 _KVET = """<g transform="translate(32 32) scale({m})">
 <g fill="#f4c22b"><path id="z" d="M0-6C5.2-11 5-18 0-21.5C-5-18-5.2-11 0-6Z" transform="rotate(45)"/>
 <use href="#z" transform="rotate(90)"/><use href="#z" transform="rotate(180)"/><use href="#z" transform="rotate(270)"/></g>
 <g fill="#fff8e6"><path id="b" d="M0-5C8.5-10.5 8.5-21 0-25.5C-8.5-21-8.5-10.5 0-5Z"/>
 <use href="#b" transform="rotate(90)"/><use href="#b" transform="rotate(180)"/><use href="#b" transform="rotate(270)"/></g>
 <circle r="7.2" fill="#1f4f9e"/><circle r="2.8" fill="#f4c22b"/></g>"""
-FAVICON_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Etnomapa Slovácka</title>'
+FAVICON_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Etnografická mapa</title>'
                '<rect width="64" height="64" rx="13" fill="#b5121b"/>' + _KVET.format(m="1.12") + "</svg>\n")
 IKONA_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="{rx}" fill="#b5121b"/>'
              '<rect x="4.5" y="4.5" width="55" height="55" rx="9.5" fill="none" stroke="#fff4d6" stroke-width="1.6" '
@@ -247,43 +233,6 @@ def obrazky():
         subprocess.run(["magick", str(src), "-resize", "1100x1100", "-quality", "82", "-interlace", "Plane",
                         str(WEB / "img" / f"{jm}_nahled.jpg")], check=True)
         shutil.copyfile(ROOT / "koncepty" / f"{jm}.pdf", WEB / "pdf" / f"{jm}.pdf")
-    src = ROOT / "koncepty" / "vzornik_vysivek.png"
-    subprocess.run(["magick", str(src), "-resize", "2400x2400", "-quality", "86", "-interlace", "Plane",
-                    str(WEB / "img" / "vzornik_vysivek.jpg")], check=True)
-    subprocess.run(["magick", str(src), "-resize", "900x900", "-quality", "82", "-interlace", "Plane",
-                    str(WEB / "img" / "vzornik_vysivek_nahled.jpg")], check=True)
-    shutil.copyfile(ROOT / "koncepty" / "vzornik_vysivek.pdf", WEB / "pdf" / "vzornik_vysivek.pdf")
-
-
-def ornamenty_html():
-    radky = []
-    pouziti = [(r, k, "znak regionu") for r, k in vysivky.EMBLEMY.items()] + \
-              [(r, k, "pás výšivek") for r, pp in vysivky.PASY_OBTAH.items() for k in pp]
-    for r, k, jak in sorted(pouziti, key=lambda x: (list(vysivky.EMBLEMY).index(x[0]), x[2] != "znak regionu")):
-        o = vysivky.obtah(k)
-        radky.append(f"<tr><td>{e(r)}</td><td>{e(jak)}</td><td>{e(o['obec'])}</td><td>{e(o['predmet'])}</td>"
-                     f"<td>{odkazy(o['pramen'])}</td></tr>")
-    return f"""<h2 id="ornamenty">Ornamenty podle slováckých výšivek</h2>
-<div class="orn">
-<a href="img/vzornik_vysivek.jpg"><img src="img/vzornik_vysivek_nahled.jpg" alt="Vzorník ornamentů podle slováckých výšivek" loading="lazy"></a>
-<div>
-<p>Ozdoby v mapách nejsou vymyšlené ani překreslené vzory. Každý ornament je <strong>vektorový obtah konkrétní doložené
-výšivky ze Slovácka</strong> – náramku nebo obojku rukávců, úvodnice, zástěrky, šatky, dýnka čepce nebo plachty –
-v jejích původních barvách a tvarech, jen bez textury nití. Podregion dostal výšivky ze svých obcí.
-Předlohy jsou volná díla: vzorník Madlenky Wanklové <em>Moravské ornamenty II</em> (1890) a kapitola
-J. Klvani a F. Kretze o výtvarném umění v Niederleho <em>Moravském Slovensku</em> (1922) s barevnými tabulkami.
-Výšivky z Hanáckého Slovácka, Kopanic a Luhačovského Zálesí jsou obtažené z fotografií starých předmětů
-Národního muzea a Národního ústavu lidové kultury v eSbírkách (CC BY 4.0); samotné fotografie se nezveřejňují.</p>
-<p>Znak regionu v legendách má tvar vyšívaného <strong>dýnka čepce</strong> se zubatým černým lemem, jak je známe
-z Kunovic, Vlčnova a Hroznové Lhoty. Pruh pod titulem konceptu A je složený z obtažených pásů po regionech, lem konceptu F
-je z týchž pásů převedených na křížkový steh.
-Vektorové obtahy jsou <a href="data/obtahy_vysivek.zip">ke stažení</a> (JSON v ZIP, licence CC BY-NC 4.0, s popisem předloh).</p>
-<div class="odkazy"><a href="img/vzornik_vysivek.jpg">Velký vzorník</a><a href="pdf/vzornik_vysivek.pdf">PDF</a><a href="data/obtahy_vysivek.zip">Obtahy ke stažení (JSON)</a></div>
-</div></div>
-<div class="tab"><table>
-<thead><tr><th>Podregion</th><th>Použití</th><th>Obec</th><th>Předmět</th><th>Předloha</th></tr></thead>
-<tbody>{''.join(radky)}</tbody></table></div>
-"""
 
 
 def odkazy(t):
@@ -330,76 +279,11 @@ Kontakt: {KONTAKT}
 """, encoding="utf-8")
 
 
-def data_obtahy():
-    """Vektorové obtahy výšivek (ornamenty_a_fotky/obtazene/*.json) v jednom ZIPu ke stažení; bez cest z tohoto počítače,
-    výstup je deterministický (pevné časy, seřazené položky)."""
-    d = WEB / "data"
-    d.mkdir(parents=True, exist_ok=True)
-    cil = d / "obtahy_vysivek.zip"
-    predpona = str(ROOT) + "/"
-    soubory = []
-    radky = []
-    for f in sorted(vysivky.OBTAZENE.glob("*.json")):
-        o = json.loads(f.read_text(encoding="utf-8"))
-        if str(o.get("zdroj", "")).startswith(predpona):
-            o["zdroj"] = o["zdroj"][len(predpona):]
-        soubory.append((f"{o['klic']}.json", json.dumps(o, ensure_ascii=False, indent=0)))
-        radky.append(f"{o['klic']} – {o['region']} – {o['obec']} – {o['predmet']} – {o['pramen']}")
-    readme = f"""Etnomapa Slovácka – vektorové obtahy slováckých výšivek (stav {DATUM})
-
-Jsou to vektorové obtahy, podle kterých se v mapách kreslí ornamenty: znaky podregionů v legendách, pásy výšivek,
-lem konceptu F a rohy konceptu C. Každý soubor je jeden obtah jedné doložené výšivky.
-
-Použití: rozbalte do složky ornamenty_a_fotky/obtazene/ v repozitáři projektu; bez nich skripty vykreslí mapy bez ornamentů.
-
-Formát (JSON):
-  klic      – název souboru bez přípony
-  typ       – pas = pás, motiv = samostatný motiv
-  region, obec, predmet, pramen – podregion, obec, předmět a pramen předlohy
-  zdroj     – ('W', n) = strana n PDF vzorníku Wanklové, jinak cesta k předloze v projektu
-  vyrez     – výřez předlohy v pixelech (x0, y0, x1, y1)
-  sirka, vyska – rozměr obtahu v pixelech
-  vrstvy    – seznam barevných ploch {{barva, wkt}}, souřadnice v pixelech výřezu, osa y dolů,
-              první vrstva je podklad
-
-Soubory (klíč – region – obec – předmět – pramen):
-{chr(10).join(radky)}
-
-Licence:
-Obtahy: © 2026 Etnomapa Slovácka, licence CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/
-Předlohy: volná díla (M. Wanklová, Moravské ornamenty II, 1890; J. Klvaňa a F. Kretz in L. Niederle, Moravské Slovensko II, 1922)
-a fotografie předmětů Národního muzea a NÚLK v eSbírkách pod CC BY 4.0. Autor a odkaz jsou u každého souboru v poli pramen.
-Úprava: vektorový obtah, zjednodušení na plochy barev. Fotografie samy v balíku nejsou.
-Kontakt: {KONTAKT}
-"""
-    soubory.append(("README.txt", readme))
-    soubory.sort()
-    with zipfile.ZipFile(cil, "w", zipfile.ZIP_DEFLATED) as z:
-        for jmeno, text in soubory:
-            zi = zipfile.ZipInfo(jmeno, date_time=(1980, 1, 1, 0, 0, 0))
-            zi.compress_type = zipfile.ZIP_DEFLATED
-            zi.external_attr = 0o644 << 16
-            z.writestr(zi, text.encode("utf-8"))
-    with zipfile.ZipFile(cil) as z:
-        for jmeno in z.namelist():
-            data = z.read(jmeno).decode("utf-8")
-            for cizi in (str(ROOT), str(Path.home())):
-                if cizi in data:
-                    raise RuntimeError(f"{cil.name}: {jmeno} obsahuje cestu {cizi}")
-
-
 def licence_html():
-    pouziti = [(r, k) for r, k in vysivky.EMBLEMY.items()] + [(r, k) for r, pp in vysivky.PASY_OBTAH.items() for k in pp]
-    fotky = []
-    for r, k in pouziti:
-        o = vysivky.obtah(k)
-        if "CC BY" in o["pramen"] and o["pramen"] not in [f[1] for f in fotky]:
-            fotky.append((f"{o['obec']}: {o['predmet']}", o["pramen"]))
-    f_html = "".join(f"<li>{e(a)} – {odkazy(b)}</li>" for a, b in fotky)
     return f"""<h2 id="licence">Licence a podkladová data</h2>
-<p><strong>Vlastní mapy, texty a obtahy ornamentů:</strong> © 2026 Etnomapa Slovácka, licence
+<p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Slovácka, licence
 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a> (uveďte zdroj, nepoužívejte komerčně).
-Podkladová data a předlohy mají vlastní licence a jejich podmínky platí dál:</p>
+Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
 <ul class="fakta">
 <li><strong>ČÚZK, 2026</strong> – RÚIAN (hranice obcí, katastrů a České republiky) a ZABAGED® (vodní toky a plochy), licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
@@ -418,10 +302,6 @@ a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcho
 <a href="data/dotaz_overpass_hranice_sk_at.txt">hranice Slovensko–Rakousko</a>) a
 <a href="data/priprav_podklad.py">skript zpracování</a>.</li>
 </ul>
-<p><strong>Předlohy ornamentů</strong> jsou volná díla (M. Wanklová 1890; J. Klvaňa a F. Kretz 1922) a fotografie
-muzejních předmětů pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, ze kterých
-je ornament obtažený (úprava: vektorový obtah, zjednodušení na plochy barev):</p>
-<ul class="fakta">{f_html}</ul>
 <p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
 """
@@ -602,10 +482,6 @@ h3{font-size:1.15rem;margin:0 0 .3em}
 .stav{display:inline-block;background:#fdeeba;border:1px solid #e3c65a;border-radius:6px;padding:.35em .7em;font-size:.93rem}
 nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
 .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
-.orn{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:start;margin-bottom:1em}
-.orn img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
-.orn p{margin:0 0 .8em}
-@media (max-width:760px){.orn{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;height:250px;object-fit:cover;object-position:center;border-bottom:1px solid var(--line);background:#eee}
 .card .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.55em;flex:1}
@@ -695,13 +571,13 @@ def stranka(stat, reg, sp):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Etnomapa Slovácka – národopisné regiony (pracovní verze)</title>
+<title>Etnografická mapa – národopisné regiony Slovácka (pracovní verze)</title>
 <meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: devět návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
-<meta property="og:title" content="Etnomapa Slovácka – národopisné regiony">
+<meta property="og:title" content="Etnografická mapa – národopisné regiony Slovácka">
 <meta property="og:description" content="Devět návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
@@ -710,7 +586,7 @@ def stranka(stat, reg, sp):
 </head>
 <body>
 <header><div class="wrap">
-<h1>Etnomapa Slovácka</h1>
+<h1>Etnografická mapa</h1>
 <p class="lead">Chystáme velkou tištěnou mapu národopisných regionů Slovácka: Dolňácka s Uherskohradišťskem,
 Uherskobrodskem, Strážnickem a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic
 a Luhačovského Zálesí. Tady je devět návrhů, jak by mohla vypadat, pár zajímavostí a místa,
@@ -718,7 +594,7 @@ kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
 <p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou předběžné a ještě se můžou měnit.</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.
 Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
-<nav><a href="#koncepty">Návrhy vzhledu</a><a href="#ornamenty">Ornamenty</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
+<nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
 <a href="#sporne">Sporné body a doklady</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
 <a href="#licence">Licence</a><a href="#kontakt">Kontakt</a></nav>
 </div></header>
@@ -733,7 +609,6 @@ přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 {''.join(k_html)}
 </div>
 
-{ornamenty_html()}
 <h2 id="zajimavosti">Slovácko v číslech a zajímavosti</h2>
 <div class="tiles">
 <div class="tile"><b>{cislo(stat['plocha'])} km²</b><span>rozloha pracovního vymezení</span></div>
@@ -779,8 +654,6 @@ Tabulka má dnes dvanáct pramenů včetně Klvaňových krojových okrsků z ro
 Na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
 <li>Návrh jsme porovnali se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
 kraje 2017 a Jeřábkova mapa): mapy jsme umístili do souřadnic a po katastrech přečetli, kam kterou obec kreslí.</li>
-<li>Ornamenty jsou vektorové obtahy doložených slováckých výšivek ze starých vzorníků a z fotografií muzejních
-předmětů, v původních barvách (viz <a href="#ornamenty">Ornamenty</a>).</li>
 <li>Další kroky: rozhodnout sporná místa a vybrat vzhled.</li>
 </ul>
 
@@ -797,9 +670,9 @@ a Březové k Uherskobrodsku (sporný bod 2).</p>
 <p>Návrhy, opravy a dotazy k mapě posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>. Zvlášť nás zajímá, kam
 podle vás patří obce u sporných bodů a jestli znáte další doklady.</p>
 </main>
-<footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Slovácka, vlastní mapy, texty
-a obtahy ornamentů pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
-podkladová data a předlohy mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
+<footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Slovácka, vlastní mapy
+a texty pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
+podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
 návrhy a dotazy: <a href="mailto:{KONTAKT}">{KONTAKT}</a></div></footer>
 </body>
 </html>
@@ -807,15 +680,10 @@ návrhy a dotazy: <a href="mailto:{KONTAKT}">{KONTAKT}</a></div></footer>
 
 
 def main():
-    chybi = [k for k in list(vysivky.EMBLEMY.values()) + [b for pp in vysivky.PASY_OBTAH.values() for b in pp]
-             if not vysivky.ma_obtah(k)]
-    if chybi:
-        sys.exit("web.py potřebuje obtahy výšivek v ornamenty_a_fotky/obtazene/ (viz README)")
     obrazky()
     obrazky_sporne()
     favicon()
     data_osm()
-    data_obtahy()
     stat, reg, sp = data()
     (WEB / "index.html").write_text(stranka(stat, reg, sp), encoding="utf-8")
     (WEB / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")

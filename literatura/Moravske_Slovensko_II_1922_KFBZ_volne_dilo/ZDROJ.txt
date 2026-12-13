@@ -9,10 +9,8 @@ Staženy jen kapitoly důležité pro mapu:
             (přepsáno do seznamy_obci/doplnky_seznamy_obci.csv, zdroj Bohac1922_hranice_MS). Rozloha 2649 km², 241 obcí.
   kap_XIII – J. Klvaňa: Moravští Hrvati (s. 837–843).
   kap_VII – J. Folprecht: Slovenské nářečí (s. 537–548) – přechodné obce na hranici nářečí.
-  kap_VIII – J. Klvaňa, F. Kretz: Výtvarné umění lidu slovenského (s. 549–594) – výšivky podle obvodů
-            (uh.-hradišťský, uh.-brodský, ostrožský, kyjovský, velecký, lanžhotský); zdroj ornamentů.
+  kap_VIII – J. Klvaňa, F. Kretz: Výtvarné umění lidu slovenského (s. 549–594).
   seznamy_tabulek_obrazku_obsah – seznam 60 barevných tabulek, obrázků a obsah obou svazků.
-Barevné tabulky ze svazku II/1 jsou v ornamenty_a_fotky/Moravske_Slovensko_II_1922_barevne_tabulky_PD/.
 POZOR: svazek I (1918/1923; Niederle – Hranice Mor. Slovenska, Klvaňa – Lidové kroje se seznamy obcí, s. 97–250)
 je v Krameriu jen pod licencí DNNT/onsite (MZK, NK, ÚZEI) – volně ke stažení není.
 
@@ -20,7 +18,7 @@ AUTORSKÁ PRÁVA (opraveno 2026-12-12 podle autorit NK ČR): svazek není
 volné dílo celý.
 Napsali A. Boháč († 1950), J. Černík († 1969), J. Folprecht († 1950), J. Húsek, K. Chotek († 1967), J. Klvaňa († 1919),
 F. Kretz († 1929) a L. Niederle († 1944).
-  - volné: kapitoly Boháče, Klvani, Kretze a Niederleho (kap. VIII, XI, XIII a barevné tabulky výšivek)
+  - volné: kapitoly Boháče, Klvani, Kretze a Niederleho (kap. VIII, XI a XIII)
     a kap. VII Josefa Folprechta (6. 4. 1879 Lanžhot – 28. 5. 1950 Praha, autority NK ČR jk01031524; volná od 1. 1. 2021);
   - chráněné: J. Černík (kap. IX Umění hudební, do 31. 12. 2039), K. Chotek (do 31. 12. 2037; kapitola nezjištěna);
   - J. Húsek: nejspíš Jan Húsek (17. 10. 1884 Ostrožská Nová Ves – 6. 12. 1973 Brno, autority NK ČR jk01043307);

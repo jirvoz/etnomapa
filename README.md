@@ -15,7 +15,7 @@ u všech bodů i na webu.
 (nebo `PREHLED.md`). Ke každému bodu jsou tam varianty s důkazy pro a proti, výřezy čtyř zdrojových map
 s hranicemi katastrů, můj návrh a tabulka po katastrech.
 
-Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy, ornamenty)
+Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy)
 popisují oddíly „Podklady druhého kola“ (kap. 2), „Co přineslo druhé kolo“ (kap. 3) a „Nalezeno, ale nestaženo“ (kap. 4);
 dřív to byl samostatný soubor `DOPLNKY_2.md`.
 
@@ -119,36 +119,25 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 ### `koncepty/` – devět návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
 | soubor | pojetí |
 |---|---|
-| `koncept_A_krojova` | barvy krojových nití, plochy prošité stehem, titulní pás s pruhem obtažených výšivek, legenda jako karty se znaky |
+| `koncept_A_krojova` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_B_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
-| `koncept_C_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš s karafiáty, růžice; v rozích lanžhotské růžice |
-| `koncept_D_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů s ornamentem |
+| `koncept_C_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
+| `koncept_D_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
 | `koncept_E_vsechny_dediny` | každý katastr, krojové okrsky odstínem, šrafa na sporných místech |
-| `koncept_F_vysivana` | mapa z křížkových stehů (1 křížek = 900 m), lem z počítaných slováckých motivů |
+| `koncept_F_vysivana` | mapa z křížkových stehů (1 křížek = 900 m) |
 | `koncept_G_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
 | `koncept_H_plynule_prechody` | podregiony bez ostrých hranic: sytá jádra, v přechodných a sporných pásmech se barvy prolínají (váhy v `clenstvi_H`), na okraji blednou |
-| `koncept_I_modrobila` | jedna barva bez polotónů (bílá na indigu), podregiony odlišené rastrem; pro sítotisk, textil, gravírování; pruh výšivek jednou barvou |
-| `vzornik_vysivek` | vzorník ornamentů: každý motiv s obcí, předmětem a předlohou |
+| `koncept_I_modrobila` | jedna barva bez polotónů (bílá na indigu), podregiony odlišené rastrem; pro sítotisk, textil, gravírování |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
-
-**Ornamenty** (pruh výšivek v A, znaky regionů v legendách, karty v D, lem v F, rohy v C) jsou **vektorové obtahy** konkrétních
-doložených výšivek **jen ze Slovácka** v původních barvách, bez vlastní stylizace (rozhodnutí autora 11. 12. 2026).
-Obtahy dělá `skripty/obtahni_vysivky.py` do `ornamenty_a_fotky/obtazene/` (JSON s polygony, náhledy předloha × obtah),
-kreslí je `skripty/vysivky.py`. Předlohy: Wanklová, Moravské ornamenty II (1890), Klvaňa–Kretz in Niederle, Moravské
-Slovensko II (1922), a fotografie starých předmětů Národního muzea a NÚLK v eSbírkách (CC BY 4.0) pro Hanácké Slovácko,
-Kopanice a Zálesí. Soupis s předlohami: `ornamenty_a_fotky/VZORY_VYSIVEK.md`; vzorník: `.venv/bin/python -I skripty/vysivky.py`.
-Obtahy nejsou v gitu; hotové jsou ke stažení na https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip (rozbalit do
-`ornamenty_a_fotky/obtazene/`). Bez nich se koncepty vykreslí bez ornamentů (znaky regionů v legendách B, E a H zůstanou
-jako barevná dýnka bez motivu, vypíše se varování `! chybí obtah …`) a `vysivky.py` skončí s hlášením, nic nezapíše.
 
 ### `web/` – statická stránka https://etnomapa.kosarky.cz
 Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporné body a doklady“ se skládá
 z textů ve `skripty/sporne_prehled.py` (varianty, doklady, předběžný návrh) a z vlastních detailních map
-`sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Favicon (vyšívaný kvítek) je jako SVG
+`sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Favicon (kvítek) je jako SVG
 přímo ve `web.py`. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
 (CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
-Overpass a skript `priprav_podklad.py`, a `web/data/obtahy_vysivek.zip` s vektorovými obtahy výšivek (JSON, CC BY-NC 4.0). Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
+Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
 nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).
 Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 
@@ -195,8 +184,6 @@ a veřejná API).
    Doláci kroje slovenského a „polohanáckého“ (Kyjovsko + Hanácké Slovácko), západní mez slovenského nářečí.
 5. **Tematický atlas Jihomoravského kraje (2017), mapa „Národopisné oblasti“ 1 : 900 000** – výřez 4400 × 3230 px.
 6. **Staré mapy z MZK (volná díla) ve vysokém rozlišení** – Šembera 1881, Chytil 1907 (národnostní mapa), Lepař 1854.
-7. **Volné ornamenty a obrazy**: barevné tabulky výšivek z *Moravského Slovenska II*, Wanklová *Moravské ornamenty* I–II
-   a 10 obrázků z Wikimedia Commons.
 
 **Přidané soubory:**
 
@@ -211,7 +198,7 @@ a veřejná API).
 | `mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_morava.jpg` | **Jeřábek: Národopisné oblasti Moravy a Slezska**, 4724 × 3406 | https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_morava.jpg | © autoři/NÚLK, studijní | druhá odborná mapa vedle Malach–Válka; vyznačuje i „Zálesí (do pol. 19. stol.)“ na Uherskobrodsku a Charváty |
 | `mapy_hranic/nulk_lidovakultura_cz/etnografické-oblasti-page-001.jpg`, `Cesko_EtnoOblasti.cz_.jpg`, `mapa_regiony_cechy_2.jpg` | přehledové mapy etnografických oblastí ČR | https://www.lidovakultura.cz/lidova-kultura/lidova-kultura-v-cr/etnograficke-regiony/ | © NÚLK | kontext, sousedé |
 | `mapy_hranic/jmk_tematicky_atlas_2017/*.png` + `literatura/Tematicky_atlas_JMK_3_vydani.pdf` | mapa Národopisné oblasti 1 : 900 000 (celá strana 300 dpi, výřez mapy 600 dpi) | https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf | © JMK / Kartografie Praha | třetí nezávislá mapa; Dolňácko, Hanácké Slovácko, Podluží, Horňácko, Luhačovické Zálesí |
-| `literatura/Moravske_Slovensko_II_1922_KFBZ_volne_dilo/` (91 MB; skeny stran + `OCR_text.txt`) | Niederle (ed.): *Moravské Slovensko II* – kap. XI Boháč (statistika, **hranice**), XIII Klvaňa (Moravští Hrvati), VII Folprecht (nářečí), VIII Klvaňa–Kretz (výšivky), seznamy tabulek a obsah | https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7 , …/uuid:e5c53ef5-4e28-4a03-b0d2-bada300c5213 | volné dílo (Kramerius „public“) | vnější hranice; ornamenty podle obvodů |
+| `literatura/Moravske_Slovensko_II_1922_KFBZ_volne_dilo/` (91 MB; skeny stran + `OCR_text.txt`) | Niederle (ed.): *Moravské Slovensko II* – kap. XI Boháč (statistika, **hranice**), XIII Klvaňa (Moravští Hrvati), VII Folprecht (nářečí), seznamy tabulek a obsah | https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7 , …/uuid:e5c53ef5-4e28-4a03-b0d2-bada300c5213 | volné dílo (Kramerius „public“) | vnější hranice |
 | `literatura/stare_tisky_volna_dila/1886_Bartos_Dialektologie_moravska_I_*.pdf` + `_OCR.txt` | F. Bartoš: *Dialektologie moravská I* (nářečí slovenské, dolské, valašské, lašské) | https://archive.org/details/dialektologiemor01bartuoft | volné dílo | nářeční hranice a výčty obcí z r. 1886 |
 | `mapy_hranic/historicke_mapy/1881_Sembera_*_HR.jpg` (4 listy), `1907_Chytil_*_HR.jpg` (mapa + 4 listy příloh), `1854_Lepac_*_HR.jpg` (2) | A. V. Šembera: *Mapa země Moravské* 1881, 1 : 288 000 (**Slovácko je na listu 4**); A. Chytil: *Národnostní mapa Moravy* 1907; J. Lepař: *Národopisná mapka Moravy* 1854 (jen česko-německá hranice). Delší strana 9000 px (originály skenů až 23923 px) | Kramerius MZK: uuid:04f156c1-3b5f-469b-83b9-54d331e984ec, uuid:85de9983-2456-41c0-9441-8e9f049f29db, uuid:30a8f15c-dda6-4992-91a5-aa9b226c2703 (https://www.digitalniknihovna.cz/mzk/uuid/…) | volná díla | hranice německých obcí u Podluží a Hanáckého Slovácka; dekorativní podklad |
 | `literatura/clanky_regiony/2007_Siwek_Bogdova_*.pdf` | České kulturně-historické regiony ve vědomí svých obyvatel (Sociologický časopis 2007) | https://sreview.soc.cas.cz/pdfs/csr/2007/05/09.pdf | © autoři, volně přístupné | vnímání regionů |
@@ -222,9 +209,6 @@ a veřejná API).
 | `literatura/SlovackeMuzeum_Lidove_stavby_zname_nezname_Uherskohradistsko.pdf` | Lidové stavby známé neznámé – Uherskohradišťsko (88 s.) | https://www.slovackemuzeum.cz/cardfiles/card-slovackemuzeum/card-4265/files/lidove-stavby-zname-nezname-uherskohradistsko.pdf | © Slovácké muzeum | regionální charakteristiky, ilustrace |
 | `literatura/2021_Gabrhelova_BP_UK_*.pdf` | BP UK: Tradiční aspekty života na Moravských Kopanicích | https://dspace.cuni.cz/bitstream/20.500.11956/172939/1/130328021.pdf | © autorka | vymezení Kopanic (4 obce, dříve i Lopeník) |
 | `literatura/verbunk_UNESCO/ZLK_krajsky_seznam_Slovacky_verbunk_popis_statku.pdf` | popis statku pro krajský seznam (6 typů verbuňku, regionální kola UH/UB) | https://zlinskykraj.cz/file/641c23b454915632a60d88dc | veřejný dokument | doplněk k nominaci |
-| `ornamenty_a_fotky/Moravske_Slovensko_II_1922_barevne_tabulky_PD/` (6 JPG) | barevné tabulky: vyšívání na zástěrce od Kyjova, vyšívaná úvodnice od Uh. Hradiště, čepec s dýnkem, keramika, Uprka – jízda králů ve Vlčnově, družičky z Hroznové Lhoty | Kramerius KFBZ (viz výše) | volné dílo | předlohy ornamentů; jen 1500 px – pro tisk stáhnout znovu ve vyšším rozlišení |
-| `ornamenty_a_fotky/vzorniky_PD/*.pdf` | M. Wanklová: *Moravské ornamenty* I (1888), II (1890, výšivky) | https://archive.org/details/moravske_ornamenty-I , …-II | volné dílo | vektorizovatelné vzory (pozor: převážně hanácké) |
-| `ornamenty_a_fotky/commons_kroje_a_slavnosti/` + `ZDROJE.txt` | **jen 10 souborů**: 8 detailů krojů ze Slováckých slavností vína 2011 (Atillak; region v popisu neuveden) a 2 obrazy J. Uprky (Poslední velká pouť u sv. Antonínka 4124 px; Úvodnice z Velké). Seznam dalších kandidátů a kategorií podle obcí je v `ZDROJE.txt` | https://commons.wikimedia.org/wiki/Category:Traditional_clothing_of_Moravské_Slovácko | Uprka = volné dílo; Atillak = CC BY-SA 3.0 | ilustrace; **CC BY-SA znamená sdílet plakát pod stejnou licencí** |
 
 **Použité zdroje (URL):**
 
@@ -234,7 +218,6 @@ a veřejná API).
 - https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf
 - https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7 (Moravské Slovensko II/2)
 - https://archive.org/details/dialektologiemor01bartuoft
-- https://archive.org/details/moravske_ornamenty-I
 - https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2020-01.pdf
 - https://sreview.soc.cas.cz/pdfs/csr/2007/05/09.pdf
 - https://geografie.cz/media/pdf/geo_2013118040392.pdf
@@ -278,11 +261,6 @@ Pomocné skripty ke sporným bodům:
 - `sporne_mapy.py [bod …]` – detailní mapy a překryvy do `sporne_body/mapy/`.
 - `sporne_prehled.py` – souhrn `sporne_body/PREHLED.md` a `index.html`.
 
-Ornamenty:
-- `obtahni_vysivky.py [klíč …]` – vektorové obtahy předloh (slovník `PREDLOHY`: zdroj, výřez, počet barev) do
-  `ornamenty_a_fotky/obtazene/`; potřebuje stažené předlohy a výřezy z `predlohy_motivu.py`.
-- `vysivky.py` – kreslení ornamentů z obtahů, vzorník `koncepty/vzornik_vysivek.*` a soupis `ornamenty_a_fotky/VZORY_VYSIVEK.md`.
-- `predlohy_motivu.py` – výřezy předloh ze stažených volných děl do `ornamenty_a_fotky/predlohy_motivu/` (potřebuje `pdftoppm`).
 
 ---
 
@@ -381,7 +359,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
    spustit skripty 2–5 a opravit texty v `web.py`.
 3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
    Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
-4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků a ornamentů (`skripty/vysivky.py`),
+4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků,
    legenda, tiráž; export PDF pro tiskárnu (CMYK).
 
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY-NC 4.0.
@@ -403,12 +381,10 @@ Textové výstupy skriptů (CSV, přehledy) v gitu jsou také, aby bylo v rozdí
 (např. které katastry přešly do jiného podregionu v `navrh_prirazeni_KU.csv`).
 
 Mimo git (viz `.gitignore`):
-- **stažené podklady** – `literatura/`, `mapy_hranic/`, surová data v `gis/*/`, sbírky v `ornamenty_a_fotky/*/`,
+- **stažené podklady** – `literatura/`, `mapy_hranic/`, surová data v `gis/*/`,
   texty stránek a Wikipedie v `seznamy_obci/`; z nich je v gitu jen záznam,
   odkud jsou (`ZDROJ*.txt`, `ZDROJE*`, dotazy Overpass `dotaz_overpass.txt`);
-- **vykreslené výstupy** – `koncepty/`, `web/`, `sporne_body/mapy/`, `sporne_body/index.html`,
-  výřezy `ornamenty_a_fotky/predlohy_motivu/*.jpg`, obtahy výšivek `ornamenty_a_fotky/obtazene/` (JSON, jdou
-  znovu vytvořit ze stažených předloh nebo stáhnout hotové z webu);
+- **vykreslené výstupy** – `koncepty/`, `web/`, `sporne_body/mapy/`, `sporne_body/index.html`;
 - **odvozená binární GIS data** – `gis/*.gpkg`, `gis/relief_TM.npz`;
 - **plné strojové čtení chráněných map** – `seznamy_obci/cteni_map_KU_vse.csv`; v gitu je jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web.
 
@@ -417,9 +393,4 @@ Repozitář se zveřejňuje jen přes `git push` nebo z čistého klonu, nikdy k
 Obnova na novém stroji: stáhnout podklady podle záznamů o zdrojích, `python3 -m venv .venv &&
 .venv/bin/pip install -r requirements.txt`, pak skripty v pořadí podle oddílu `skripty/` výše
 (`sparuj_obce.py` → `navrh_regionu.py` → `stahni_podklady.py` → `priprav_podklad.py` → `sporne_mapy.py` → `sporne_prehled.py` →
-`predlohy_motivu.py` → `obtahni_vysivky.py` → `koncepty.py` → `vysivky.py` → `web.py`). `web.py` potřebuje ImageMagick (`magick`).
-Místo `predlohy_motivu.py` → `obtahni_vysivky.py` lze obtahy výšivek stáhnout hotové:
-```
-curl -fLO https://etnomapa.kosarky.cz/data/obtahy_vysivek.zip
-unzip -o obtahy_vysivek.zip -d ornamenty_a_fotky/obtazene/
-```
+`koncepty.py` → `web.py`). `web.py` potřebuje ImageMagick (`magick`).
