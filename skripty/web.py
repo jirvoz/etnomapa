@@ -73,14 +73,14 @@ KONCEPTY = [
      "Nedá se z ní přesně vyčíst, kam která obec patří. Míra prolnutí je schematická (pevné poměry podle toho, "
      "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
     ("I", "koncept_I_modrotiskova", "Modrotisková",
-     "Bílá kresba na indigu jako modrotisk. Každý podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry "
-     "ze Slovácka: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury "
-     "(Radějov, Sudoměřice, Syrovín, Buchlovice, Strání, Louka, Lipov). U každého vzoru je v legendě obec a součást kroje.",
+     "Bílá kresba na indigu jako modrotisk. Podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry z téhož "
+     "podregionu: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury (Radějov, "
+     "Syrovín, Buchlovice, Strání, Louka). V legendě je u každého vzoru obec a součást kroje.",
      "Tematická a výrazná, tiskne se jednou barvou: sítotisk, textil (taška, utěrka), razítko. Vzory jsou převzaté "
      "z dokladů, ne vymyšlené.",
-     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Pro Podluží, Hanácké Slovácko, Moravské "
-     "Kopanice a Luhačovské Zálesí se ve sbírkách s otevřenou licencí modrotiskový kus nenašel; mají vzor z jiné "
-     "obce Slovácka (uvedené v legendě)."),
+     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Čtyři podregiony jsou jednobarevné: "
+     "na Podluží a na Luhačovském Zálesí modrotisk v kroji doložený není, na Hanáckém Slovácku a na Moravských "
+     "Kopanicích ano, ale fotografie kusu s otevřenou licencí zatím chybí."),
     ("J", "koncept_J_cernobila", "Černobílá",
      "Tatáž mapa jako modrotisková, ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
      "mřížka, křížky, kroužky), ne barvou ani polotónem.",

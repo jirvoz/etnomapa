@@ -1325,8 +1325,9 @@ def koncept_H(D):
 
 
 # =====================================================================================
-# I – „Modrotisková“: bílá kresba na indigu jako modrotisk. Každý podregion vyplňuje vzor modrotisku podle
-#     skutečné modrotiskové sukně nebo zástěry ze Slovácka (skripty/modrotisk.py). Jde tisknout jednou barvou.
+# I – „Modrotisková“: bílá kresba na indigu jako modrotisk. Podregion vyplňuje vzor modrotisku podle skutečné
+#     modrotiskové sukně nebo zástěry z téhož podregionu (skripty/modrotisk.py); kde vzor doložený není, zůstává
+#     plocha jednobarevná. Jde tisknout jednou barvou.
 # J – „Černobílá“: tatáž mapa černě na bílém papíře pro černobílé tiskárny; podregiony se liší technickým
 #     rastrem (čáry, tečky, křížky, kroužky), který vydrží i laciný tisk a kopírku.
 # =====================================================================================
@@ -1420,8 +1421,9 @@ def jednobarevna(D, k):
     kresli(D["obrys"], ax, fc=POZ, ec="none", zorder=2.5)
     for r in REGIONY:
         plocha = reg.loc[r, "geometry"].buffer(-420)
-        if modr:
-            modrotisk.vypln(ax, plocha, vzory[r], M / 1000, KR, z=3)
+        if modr:                                          # bez doloženého vzoru zůstává plocha jednobarevná
+            if r in vzory:
+                modrotisk.vypln(ax, plocha, vzory[r], M / 1000, KR, z=3)
         else:
             rastr_I(ax, plocha, RASTRY_I[r], z=3, barva=KR)
     for t, lw in ((4, 1.5), (5, 1.9)):                      # hlavní řeky uvnitř: průsek ve vzoru
@@ -1483,16 +1485,18 @@ def jednobarevna(D, k):
         x, y = lx + 5 + (i % 3) * dx, ly + Lh - (18.5 if modr else 16.5) - (i // 3) * dy
         vzorek = box(x, y - vh / 2, x + vw, y + vh / 2)
         if modr:
-            modrotisk.vypln(axv, vzorek, vzory[r], 1.0, KR, z=8)
+            if r in vzory:
+                modrotisk.vypln(axv, vzorek, vzory[r], 1.0, KR, z=8)
         else:
             rastr_I(axv, vzorek, RASTRY_I[r], k=1000 / M, z=8, barva=KR)
         axv.add_patch(Rectangle((x, y - vh / 2), vw, vh, fc="none", ec=KR, lw=0.6, zorder=8.2))
         if modr:
-            v = vzory[r]
+            v = vzory.get(r)
             axv.text(x + vw + 1.6, y + 0.9, NAZVY_KARET.get(r, r), ha="left", va="bottom", fontsize=6.0, family=font,
                      weight="bold", color=KR, zorder=8, linespacing=1.0)
-            axv.text(x + vw + 1.6, y - 0.4, f"vzor ze {PREDMET_2P[v['predmet']]}\n{v['obec']}", ha="left",
-                     va="top", fontsize=4.6, family=font, color=KR, zorder=8, linespacing=1.05)
+            axv.text(x + vw + 1.6, y - 0.4, f"vzor ze {PREDMET_2P[v['predmet']]}\n{v['obec']}" if v else
+                     modrotisk.BEZ_VZORU[r], ha="left", va="top", fontsize=4.6, family=font, color=KR, zorder=8,
+                     linespacing=1.05)
         else:
             axv.text(x + vw + 1.6, y, NAZVY_KARET.get(r, r), ha="left", va="center", fontsize=6.0, family=font,
                      weight="bold", color=KR, zorder=8, linespacing=1.0)
@@ -1505,11 +1509,12 @@ def jednobarevna(D, k):
     tiraz = "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026) · "
     if modr:
         cisla = ", ".join(v["inv"] for v in vzory.values())
-        cizi = [r for r in REGIONY if not modrotisk.z_regionu(vzory[r])]
+        nedolozen = [r for r in REGIONY if "nedoložen" in modrotisk.BEZ_VZORU.get(r, "")]
+        chybi = [r for r in REGIONY if r in modrotisk.BEZ_VZORU and r not in nedolozen]
         tiraz += (f"Vzory modrotisku: vektorová kresba podle fotografií sukní a zástěr ze sbírky Národního ústavu "
-                  f"lidové kultury (eSbírky, CC BY-NC 4.0; inv. č. {cisla}). "
-                  + (f"{', '.join(cizi)}: vzor z jiné obce Slovácka, z podregionu se modrotiskový kus ve sbírkách "
-                     f"s otevřenou licencí nenašel. " if cizi else "") + "· ")
+                  f"lidové kultury (eSbírky, CC BY-NC 4.0; inv. č. {cisla}). Jednobarevné podregiony: "
+                  f"{' a '.join(nedolozen)} – modrotisk v kroji nedoložen; {' a '.join(chybi)} – modrotisk doložen, "
+                  f"fotografie kusu s otevřenou licencí zatím chybí. · ")
     blok(axv, okr, okr + pata - 1.4, tiraz + ZDROJE, (W - 2 * okr) * 0.94, 2.6, va="top", family=font, color=KR,
          lh=1.2)
     for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):

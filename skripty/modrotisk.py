@@ -39,9 +39,14 @@ POSTUP = FOTKY / "postup"                 # ukázka postupu u každého vzoru (v
 ESB = "https://www.esbirky.cz/predmet/"
 MEDIA = "https://media.esbirky.cz/predmet/"
 
-# Pro každý podregion vzor z kusu z téhož podregionu, pokud ho veřejné sbírky s otevřenou licencí mají.
-# Z Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí se modrotiskový kus nenašel
-# (prosinec 2026); tyto podregiony mají vzor z jiné slovácké obce a tiráž mapy to uvádí.
+# Každý vzor je z kusu z podregionu, který v mapě vyplňuje. Podregiony bez vzoru (BEZ_VZORU) zůstávají
+# jednobarevné: na Podluží a na Luhačovském Zálesí modrotisk v kroji doložený není (oděvní sbírky NÚLK ani
+# literatura ho neuvádějí, modré zástěry z Podluží jsou jednobarevné), na Hanáckém Slovácku a na Moravských
+# Kopanicích doložený je (indigové a vyvazované zástěry, kopanická prešporská záscera), ale fotografie kusu
+# s otevřenou licencí zatím chybí (prosinec 2026).
+BEZ_VZORU = {"Podluží": "modrotisk v kroji\nnedoložen", "Luhačovské Zálesí": "modrotisk v kroji\nnedoložen",
+             "Hanácké Slovácko": "modrotisk doložen,\nvzor zatím chybí",
+             "Moravské Kopanice": "modrotisk doložen,\nvzor zatím chybí"}
 # Souřadnice jsou v pixelech stažené fotografie: sablona = jeden otisk (x0, y0, x1, y1), hledat = rovná
 # část látky, a a b = vektory mřížky otisků (bez mrizka_pevna se zpřesní z nalezených otisků), mm = velikost
 # pixelu na mapě, prah = jas, od kterého je bod součástí vzoru (0–1), kanal = jak se jas počítá (bílý
@@ -54,18 +59,6 @@ VZORY = {
         foto=MEDIA + "63655241/subject-image/da554af09175afaa8eb83346ca83d68e.jpg",
         kanal="min", prah=0.30, prumer=False,
         sablona=(1178, 1052, 1268, 1142), hledat=(1000, 600, 1600, 1750), a=(182, -3), b=(0, 186), mm=0.040),
-    "sudomerice_vlnovky": dict(
-        region="Podluží", obec="Sudoměřice", predmet="sukně", sbirka="NÚLK", inv="37695", ku=758817,
-        stranka=ESB + "sukne-vrchni-sesita-63655199",
-        foto=MEDIA + "63655199/subject-image/2af1a579333393683cbf5f9cf8b88c9e.jpg",
-        kanal="min", prah=0.50, prumer=False,
-        sablona=(400, 600, 450, 660), hledat=(300, 470, 650, 900), a=(94, 0), b=(50, 59), mm=0.060),
-    "radejov_hrozny": dict(
-        region="Hanácké Slovácko", obec="Radějov", predmet="sukně", sbirka="NÚLK", inv="38045", ku=737461,
-        stranka=ESB + "sukne-vrchni-sesita-63655220",
-        foto=MEDIA + "63655220/subject-image/2edd403b371809fbc2991859c9bbc262.jpg",
-        kanal="min", prah=0.33, prumer=False,
-        sablona=(676, 668, 736, 723), hledat=(540, 280, 960, 1350), a=(145, 0), b=(0, 271), mm=0.035),
     "syrovin_puntiky": dict(
         region="Kyjovsko", obec="Syrovín", predmet="sukně", sbirka="NÚLK", inv="5439", ku=761842,
         stranka=ESB + "sukne-vrchni-nesesita-63728833",
@@ -90,18 +83,6 @@ VZORY = {
         foto=MEDIA + "63575468/subject-image/4aa7d835af38538fbf08181b629f06e2.jpg",
         kanal="min", prah=0.62, motiv=True, mrizka_pevna=True, prah_shody=0.6,
         sablona=(1107, 712, 1131, 736), hledat=(700, 450, 1500, 1100), a=(23, 12), b=(0, 24), mm=0.095),
-    "louka_hvezdicky": dict(
-        region="Moravské Kopanice", obec="Louka", predmet="zástěra", sbirka="NÚLK", inv="4898", ku=687201,
-        stranka=ESB + "zastera-zenska-63575396",
-        foto=MEDIA + "63575396/subject-image/68c029dbcbf1635bff4c606b0d2a290e.jpg",
-        kanal="min", prah=0.55, motiv=True, mrizka_pevna=True, prah_shody=0.6,
-        sablona=(723, 501, 737, 515), hledat=(500, 350, 1200, 900), a=(25, 0), b=(12.5, 12.5), mm=0.100),
-    "lipov_pantle": dict(
-        region="Luhačovské Zálesí", obec="Lipov", predmet="sukně", sbirka="NÚLK", inv="23180", ku=684368,
-        stranka=ESB + "sukne-vrchni-nesesita-63729031",
-        foto=MEDIA + "63729031/subject-image/ca09909b945bd0c64fce9a69debe0df9.jpg",
-        kanal="min", prah=0.42, prumer=False, mrizka_pevna=True, svisle=True, rez="orez",
-        sablona=(330, 500, 380, 560), hledat=(270, 420, 520, 880), a=(86, 0), b=(-37, 265), mm=0.050),
 }
 
 
@@ -400,6 +381,11 @@ def kresli_postup(klic, v, vzor, m):
 
 
 def postup_html(vzory):
+    # doplňující nálezy (doklady a fotografie bez otevřené licence) jsou v místním souboru nalezy/nalezy.html
+    nalezy = FOTKY / "nalezy" / "nalezy.html"
+    dalsi = nalezy.read_text(encoding="utf-8") if nalezy.exists() else ""
+    odkaz = ('<p><a href="#nalezy">Další materiály k modrotisku</a>: doklady a fotografie, které do mapy zatím '
+             'převzít nejde.</p>' if dalsi else "")
     radky = []
     for klic, v in vzory.items():
         z = VZORY[klic]
@@ -413,7 +399,11 @@ def postup_html(vzory):
     (POSTUP / "index.html").write_text(f"""<!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><title>Jak vznikly vzory modrotisku</title>
 <style>body{{font-family:sans-serif;max-width:1800px;margin:2em auto;padding:0 1em;color:#222}}
-img{{max-width:100%;border:1px solid #ccc}} h2{{margin-top:2em}}</style></head><body>
+img{{max-width:100%;border:1px solid #ccc}} h2{{margin-top:2em}}
+.galerie{{display:flex;flex-wrap:wrap;gap:1em}} .galerie figure{{margin:0;width:340px}}
+.galerie img{{width:340px}} figcaption{{font-size:.85em;color:#444}}
+table.souhrn{{border-collapse:collapse}} .souhrn td,.souhrn th{{border:1px solid #ccc;padding:.3em .6em;text-align:left}}
+h1#nalezy{{margin-top:2.5em;border-top:2px solid #1b2f6e;padding-top:1em}}</style></head><body>
 <h1>Jak vznikly vzory modrotisku v konceptu I</h1>
 <p>Každý vzor je kresba podle fotografie modrotiskové sukně nebo zástěry ze sbírky NÚLK (eSbírky).
 Na fotografii se v rovné části látky vyhledají všechny otisky téhož vzoru (modrotisk se tiskl stále
@@ -423,7 +413,9 @@ Výsledná buňka se v mapě opakuje jako dlaždice. Fotografie a výřezy z nic
 <p>Celá mapa: <a href="../../../koncepty/koncept_I_modrotiskova.png">koncept_I_modrotiskova.png</a>,
 všechny vzory vedle sebe: <a href="../../../koncepty/modrotisk_vzory.png">modrotisk_vzory.png</a>,
 seznam fotografií: <a href="../ZDROJE.md">ZDROJE.md</a>, postup v kódu: skripty/modrotisk.py.</p>
+{odkaz}
 {''.join(radky)}
+{dalsi}
 </body></html>
 """, encoding="utf-8")
     print("postup", (POSTUP / "index.html").relative_to(KOREN))

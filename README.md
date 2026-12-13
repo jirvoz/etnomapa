@@ -127,7 +127,7 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 | `koncept_F_vysivana` | mapa z křížkových stehů (1 křížek = 900 m) |
 | `koncept_G_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
 | `koncept_H_plynule_prechody` | podregiony bez ostrých hranic: sytá jádra, v přechodných a sporných pásmech se barvy prolínají (váhy v `clenstvi_H`), na okraji blednou |
-| `koncept_I_modrotiskova` | bílá kresba na indigu; podregiony vyplňují vzory modrotisku podle sukní a zástěr ze sbírky NÚLK (`skripty/modrotisk.py`); jedna barva, pro sítotisk a textil |
+| `koncept_I_modrotiskova` | bílá kresba na indigu; pět podregionů vyplňují vzory modrotisku podle sukní a zástěr z nich ze sbírky NÚLK (`skripty/modrotisk.py`), čtyři bez doloženého vzoru jsou jednobarevné; jedna barva, pro sítotisk a textil |
 | `koncept_J_cernobila` | tatáž mapa černě na bílém, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
 | `koncept_K_ze_jmen` | typografická mapa: katastry vyplněné jmény dědin a měst, barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
 | `koncept_L_skladacka` | podregiony rozložené jako dílky skládačky; ve spárách délky společných hranic, uvnitř krojové okrsky a přechodná pásma, tabulka měr dílků |
