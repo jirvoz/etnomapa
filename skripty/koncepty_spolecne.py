@@ -293,7 +293,7 @@ ZDROJE_DAT = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY
               "WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by "
               "the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou "
               "odpovědnost za jakékoli užití Copernicus WorldDEM-30.")
-LICENCE_MAPY = (f"Mapa © 2026 Etnomapa Slovácka, licence CC BY-NC 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
+LICENCE_MAPY = (f"Mapa © 2026 Etnomapa Kosárky.cz, licence CC BY-NC 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
                 f"z OpenStreetMap a postup jejich vzniku: {WEB}/#licence")
 ZDROJE = ZDROJE_DAT + " · " + LICENCE_MAPY
 

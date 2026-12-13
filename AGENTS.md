@@ -24,7 +24,7 @@ python3 -m venv .venv
 
 **Podklady nejsou v gitu.** Stáhněte je podle `README.md` (oddíl 2) a záznamů o zdroji (`ZDROJ*.txt`,
 `gis/osm_*/dotaz_overpass.txt`). Všechno kromě RÚIAN stáhne `skripty/stahni_podklady.py` (`--suchy` jen vypíše,
-co by stáhl). Pro vykreslení map stačí:
+co by stáhl). Spusťte ho až po kroku 2 (`navrh_regionu.py`): výřez pro ZABAGED se počítá z navržených podregionů. Pro vykreslení map stačí:
 
 - `gis/cuzk_ruian_cr_shp/rozbaleno/1/` – RÚIAN, hranice ČR (SHP v S-JTSK);
 - `gis/zabaged_vodstvo/` – řeky a vodní plochy ze ZABAGED (ČÚZK);

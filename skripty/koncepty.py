@@ -247,12 +247,6 @@ def zesvetli(barva, k=0.5):
     return (r + (1 - r) * k, g + (1 - g) * k, b + (1 - b) * k)
 
 
-def smichej(a, b, k):
-    """Barva a smíchaná s b v poměru k (0 = a, 1 = b)."""
-    a, b = np.array(to_rgb(a)), np.array(to_rgb(b))
-    return tuple(a * (1 - k) + b * k)
-
-
 def ctverec(ax, x, y, s, barva, okraj, z=8):
     """Barevný čtvereček legendy se středem (x, y) a stranou s (mm)."""
     ax.add_patch(FancyBboxPatch((x - s / 2, y - s / 2), s, s, boxstyle="round,pad=0,rounding_size=0.6", fc=barva,

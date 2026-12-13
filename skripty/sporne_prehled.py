@@ -89,7 +89,7 @@ BODY = [
               "**Malach–Válka 2015, Jeřábek, atlas JMK 2017:** Dolňácko uvnitř nedělí.",
               "**Mapka NÚLK (díl IV, 2002):** Strážnicko, Veselsko a Uherskoostrožsko jako tři plošky "
               "(`mapy_hranic/nulk_verbunk_2000-2003/`)."],
-        navrh="Plochy nechat podle varianty a), tedy jako na Plockově mapě, a Veselsko s Ostrožskem odlišit odstínem a popiskem "
+        navrh="Plochy nechat podle varianty a) a Veselsko s Ostrožskem odlišit odstínem a popiskem "
               "(viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** "
               "u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-"
               "Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy "

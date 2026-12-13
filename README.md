@@ -4,7 +4,7 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav ke 2026-12-11: do mapy jsou zapracované předběžné návrhy ke sporným bodům (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`) a koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **devět konceptů
+Stav k 2026-12-13: do mapy jsou zapracované předběžné návrhy ke sporným bodům (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`) a koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **devět konceptů
 vzhledu mapy** (A–F z 11. 12., G–I z 12. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
 a spornými body. Vzhled zatím rozhodnutý není; finální mapa nakreslená není. Ze sporných bodů je rozhodnutý bod 1
 (Veselsko a Ostrožsko: ponechat, jak je zapracováno); body s vysokou jistotou návrhu (9b, 11 a části bodů 3, 4 a 7)
@@ -144,7 +144,7 @@ Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní
 ### `sporne_body/` – podklady k rozhodnutí sporných bodů (třetí kolo, 2026-12-11)
 | soubor | obsah |
 |---|---|
-| `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; opravy, které stojí za to udělat vždy; co chybí. Generuje `skripty/sporne_prehled.py`. **Obsahuje výřezy chráněných map – nepatří na web.** |
+| `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; opravy, které stojí za to udělat vždy; co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
 | `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
 | `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 697 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 176 pramenů |
 | `mapy/` | pro každé sporné místo detail návrhu a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
@@ -222,10 +222,9 @@ a veřejná API).
 - https://sreview.soc.cas.cz/pdfs/csr/2007/05/09.pdf
 - https://geografie.cz/media/pdf/geo_2013118040392.pdf
 - https://dspace.cuni.cz/bitstream/20.500.11956/172939/1/130328021.pdf
-- https://commons.wikimedia.org/wiki/Category:Traditional_clothing_of_Moravské_Slovácko
 
 ### `seznamy_obci/`
-- `Niederle1923_kroje_a_obce_dle_Seckova2007_prilohy5-7.txt` – přepis Niederleho
+- `Niederle1923_kroje_a_obce_dle_Seckova2007_prilohy5-7.txt` (mimo git) – přepis Niederleho
   (*Moravské Slovensko*, 1923): **28 krojových typů s obcemi** (skupiny A–H), Klvaňova západní hranice
   a úplný seznam obcí Moravského Slovenska podle hejtmanství. Pravopis je původní.
 - `zdrojove_seznamy_obci.csv` – **všechny seznamy obcí z pramenů v jedné tabulce**
@@ -239,7 +238,7 @@ a veřejná API).
   k `zdrojove_seznamy_obci.csv` (993 řádků, 9 zdrojů).
 - `navrh_prirazeni_KU.csv` – **pracovní návrh: KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
 - `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;poznamka;sporne). Sem zapisovat rozhodnutí o sporných obcích.
-- `wikipedie/` – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
+- `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
   Hanácké Slovácko s hraniční linií podle Jelínkové 1984, Luhačovské Zálesí se seznamem obcí podle Václavíka …).
 
 ### `skripty/` – celý postup od pramenů po web
@@ -250,11 +249,12 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
    wiki a Jaborník), doplnění podle sousedů, ruční opravy → `gis/slovacko_regiony_navrh.gpkg`.
 3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
    stáhne `stahni_podklady.py`.
-4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 2 minuty.
+4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 3 minuty.
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 
 Pomocné skripty ke sporným bodům:
-- `seznamy_obci/doplnky/mkcsv_klvana1899.py` – doplní do seznamu pramenů Klvaňu 1899 a nominaci verbuňku 2004 (pak spustit krok 1).
+- `seznamy_obci/doplnky/mkcsv_klvana1899.py` – doplní do seznamu pramenů Klvaňu 1899 a nominaci verbuňku 2004 (pak spustit krok 1);
+  potřebuje místní výpis `literatura/sporne_body/D/Verbunk_nominace_UNESCO_2004_seznam_obci_vypis.txt`, který v gitu není.
 - `cti_mapy.py` – strojově přečte georeferencované mapy po katastrech → `seznamy_obci/cteni_map_KU_vse.csv`
   (plné čtení, jen místně; georeference je v `gis/georeference_zdrojovych_map.json`, přesnost 150–400 m).
   Z něj `sporne_prehled.py` zapíše zúženou `cteni_map_KU.csv` (jen katastry, které ukazuje web).
@@ -369,7 +369,7 @@ adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 
 a DIBAVOD byly nahrazeny). Jednotný
 text je `ZDROJE` v `skripty/koncepty_spolecne.py`. U převzatých
 obrázků z Commons viz `ZDROJE_licence.txt`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
-jen zařazení Strání a Březové (bod 2). Kresbu, rozvržení, titul ani barvy z ní nepřebírat.
+jen zařazení Strání a Březové (bod 2).
 Sloupce se čtením cizích map v `seznamy_obci/cteni_map_KU.csv` (Plocek 2002, Jeřábek, Malach–Válka 2015) jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 
 ---

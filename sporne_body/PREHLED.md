@@ -61,7 +61,7 @@ Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí s vlastním 
 
 Mapy: [pracovní návrh](mapy/01_veselsko_ostrozsko_0_navrh.png), [Plocek 2002](mapy/01_veselsko_ostrozsko_1_plocek.png), [Malach–Válka 2015](mapy/01_veselsko_ostrozsko_2_malach_valka.png), [atlas JMK 2017](mapy/01_veselsko_ostrozsko_3_jmk.png), [Jeřábek](mapy/01_veselsko_ostrozsko_4_jerabek.png)
 
-**Můj návrh:** Plochy nechat podle varianty a), tedy jako na Plockově mapě, a Veselsko s Ostrožskem odlišit odstínem a popiskem (viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy k Uherskohradišťsku. **Milokošť** má u Klvani 1899 kroj ostrožský; dnes je částí Veselí, takže ji lze nechat s městem.
+**Můj návrh:** Plochy nechat podle varianty a) a Veselsko s Ostrožskem odlišit odstínem a popiskem (viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy k Uherskohradišťsku. **Milokošť** má u Klvani 1899 kroj ostrožský; dnes je částí Veselí, takže ji lze nechat s městem.
 
 **V mapě zapracováno:** Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu E i vlastní odstín). Moravský Písek je přeřazen ke Kyjovsku (Bzenecko).
 

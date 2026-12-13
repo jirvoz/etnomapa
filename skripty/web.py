@@ -281,7 +281,7 @@ Kontakt: {KONTAKT}
 
 def licence_html():
     return f"""<h2 id="licence">Licence a podkladová data</h2>
-<p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Slovácka, licence
+<p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Kosárky.cz, licence
 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a> (uveďte zdroj, nepoužívejte komerčně).
 Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
 <ul class="fakta">
@@ -479,7 +479,7 @@ h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:0 0 .35em;letter-s
 h2{font-size:1.75rem;margin:2.6em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
 h3{font-size:1.15rem;margin:0 0 .3em}
 .lead{font-size:1.15rem;max-width:60em;margin:.2em 0 .8em}
-.stav{display:inline-block;background:#fdeeba;border:1px solid #e3c65a;border-radius:6px;padding:.35em .7em;font-size:.93rem}
+.stav{display:inline-block;background:#fdeeba;border:1px solid #e3c65a;border-radius:6px;margin:.2em 0 .6em;padding:.3em .8em;font-size:.95rem}
 nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
 .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
@@ -503,9 +503,6 @@ th{background:#f4efe3;font-weight:600;white-space:nowrap}
 tr:last-child td{border-bottom:0}
 td.c{white-space:nowrap;text-align:right}
 .chip{display:inline-block;width:.95em;height:.95em;border-radius:3px;margin-right:.45em;vertical-align:-.1em;border:1px solid rgba(0,0,0,.25)}
-ol.sporne{padding-left:1.3em;max-width:62em}
-ol.sporne li{margin:.75em 0}
-ol.sporne strong{display:block}
 .bod{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
 .bod>h3{font-size:1.25rem;margin-bottom:.45em}
 .bod>p{max-width:64em}
@@ -524,7 +521,6 @@ ul.proti li::marker{content:"− ";color:#a33;font-weight:700}
 .mapka{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--mut);font-size:.86rem;background:#fff}
 .mapka img{display:block;width:100%;height:auto}
 .mapka span{display:block;padding:.35em .7em}
-.stav{display:inline-block;margin:.2em 0 .6em;padding:.3em .8em;border-radius:6px;font-size:.95rem}
 .stav.ok,.st.ok{background:#e1f0e3}.stav.cast,.st.cast{background:#eef2d8}.stav.otevrene,.st.otevrene{background:#f5e9e5}
 .st{display:inline-block;padding:.05em .5em;border-radius:5px;font-size:.88rem;white-space:nowrap}
 .navrh{background:#fff7e0;border-left:4px solid #d9a441;border-radius:0 8px 8px 0;padding:.5em 1em;margin:1.1em 0 .4em}
@@ -670,7 +666,7 @@ a Březové k Uherskobrodsku (sporný bod 2).</p>
 <p>Návrhy, opravy a dotazy k mapě posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>. Zvlášť nás zajímá, kam
 podle vás patří obce u sporných bodů a jestli znáte další doklady.</p>
 </main>
-<footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Slovácka, vlastní mapy
+<footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
 a texty pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
 podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
 návrhy a dotazy: <a href="mailto:{KONTAKT}">{KONTAKT}</a></div></footer>

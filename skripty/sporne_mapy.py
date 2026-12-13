@@ -154,7 +154,7 @@ def navrh(kod, titul, bb, vyber):
     # tiráž: zdroje dat podle licencí
     ax.text(bb[2] - 0.006 * w, bb[1] + 0.008 * h,
             "Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, CC BY 4.0; upraveno: výběr, generalizace)\n"
-            "Mapa © 2026 Etnomapa Slovácka, CC BY-NC 4.0 · licence a podmínky: etnomapa.kosarky.cz/#licence",
+            "Mapa © 2026 Etnomapa Kosárky.cz, CC BY-NC 4.0 · licence a podmínky: etnomapa.kosarky.cz/#licence",
             ha="right", va="bottom", fontsize=5.6, color="#444", zorder=8, linespacing=1.3,
             path_effects=[pe.withStroke(linewidth=1.8, foreground="white", alpha=0.85)])
     reg = [r for r in BARVY if (ku["region"] == r).any()]
