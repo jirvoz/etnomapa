@@ -2,7 +2,7 @@
 
 Tři sporné body: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** západ Podluží (Valticko, Lednice, někdejší charvátské obce), **(3)** západní a severozápadní okraj Slovácka (Hustopečsko, Kloboucko, Ždánicko, Mikulovsko).
 
-- Důkazy po obcích jsou v `sporne_body/dukazy_C.csv` (602 řádků, 71 obcí, 40 pramenů; jeden řádek = jeden pramen o jedné obci).
+- Důkazy po obcích jsou v `sporne_body/dukazy_C.csv` (629 řádků, 72 obcí, 41 pramenů; jeden řádek = jeden pramen o jedné obci).
 - Nově stažené prameny jsou v `literatura/sporne_body/C/` (14 MB, seznam v `ZDROJ.txt`).
 - Chráněné texty parafrázuji; doslovně cituji jen krátce. Volná díla (Klvaňa, Boháč, Folprecht, Vlastivěda moravská) cituji volněji.
 - Mapy jsem četl z rastrů v `mapy_hranic/`. Jsou schematické, u obcí při hranici počítejte s chybou 2–3 km.
@@ -128,7 +128,7 @@ HS = Hanácké Slovácko.
 - Současný vývoj kroje a lidového oděvu na Podluží – https://dspace.cuni.cz/handle/20.500.11956/202478 – nestaženo.
 - Seznam členů svazku Region Podluží (https://www.podluzi.cz/) je převzatý z Wikipedie, s webem svazku neověřený.
 - Celý katalog Zavádka na Hanáckém Slovácku (MZM 2024, 150 s., hesla V. Bílovice s. 112 a Mor. Žižkov s. 92) – jen tištěně; online je ukázka.
-- Z. Jelínková: Zavádka a skočná I–II (OKS Břeclav 1984); Kovařík, Hudeček: Krajem zavádky (1987); Jeřábek, Frolec, Holý: Podluží (1962); J. Kružík: Kroje na Podluží (1977) – knihovna.
+- Z. Jelínková: Zavádka a skočná II (písně; OKS Břeclav 1984); Kovařík, Hudeček: Krajem zavádky (1987); Jeřábek, Frolec, Holý: Podluží (1962); J. Kružík: Kroje na Podluží (1977) – knihovna. První díl Zavádky a skočné je přečten (bod 3, tabulka pramenů).
 - Členství ve svazcích Čistý jihovýchod a Modré Hory jsem neověřil.
 
 ---
@@ -233,7 +233,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 | VM Klobucký 1909 | 1909 | odborná literatura | Obyvatelstvo okresu se nářečím čítá „ku kmenům horáckému, hanáckému a slováckému (Brumovice, Krumvíř, Morkůvky)“. Národní kroj zčásti zachován v Boleradicích, Morkůvkách, Brumovicích, Divákách a Šitbořicích. | s. 18–19 |
 | Boháč 1922 | 1922 | odborná literatura | Krajní slovenské osady: Šakvice, V. Pavlovice, Vrbice, Němčičky, Kobylí; Morkůvky, Brumovice, Krumvíř. Starovičky a Bořetice „nepatříce podle tohoto nejnovějšího určení do slovenské oblasti“ jsou vklíněny mezi slovenské obce a německé Hustopeče. Z okresu klobouckého jen 3 obce, ze ždánického 5. | s. 800 |
 | Trávníček 1926 | 1926 | nářečí | Krajní obce slovenského nářečí: Rakvice, Šakvice, Starovičky, Němčičky, Morkůvky, Krumvíř, Násedlovice, Želetice, Věteřov, Ostrovánky. Z druhé ruky. | Němeček 2018 |
-| Jelínková (1984) | 1984 | tanec a hudba | Hraniční obce Hanáckého Slovácka: Hustopeče – Šakvice – Popice – Starovičky – Podivín…; na severozápadě Žarošice, Uhřice, Dambořice, Bošovice, Lovčičky, Otnice, Borkovany, Těšany, Šitbořice, Křepice. | Wikipedie, heslo Hanácké Slovácko |
+| Jelínková, Zavádka a skočná I | 1984 | tanec a hudba | Hranice hanáckoslovácké oblasti (s. 7): na západě trať Brno–Břeclav a silnice Velké Němčice – Šakvice – Starovičky – Rakvice – Podivín; na jihu Velké Bílovice, Moravský Žižkov, Nový Poddvorov, Čejkovice, odtud na Krumvíř a ke Kloboukům; na východě Nenkovice, Stavěšice, Strážovice, Věteřov, Nechvalín, Ostrovánky, Lovčice a Ždánice; na severozápadě Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. **Bošovice, Lovčičky ani Otnice ve výčtu nejsou.** Výčet na Wikipedii se od knihy liší: tyto tři obce přidává a na západě jmenuje Hustopeče a Popice. V Lovčičkách zná Jelínková jen „skládku“, zbytek zavádky (s. 27). | s. 7 a 27, výpisky `literatura/sporne_body/C/Jelinkova_1984_…_vypisky.md` |
 | Jeřábek 1996 | 1996 | odborná literatura | Severozápadní hranice proti Brněnsku je „značně nezřetelná“; příbuzné jsou Boleradice, Diváky a Borkovany. „Nezbytné počítat“ s Dambořicemi, Uhřicemi, Žarošicemi, Archlebovem a Ždánicemi. Jižní hranice byla ostrá: za ní německé osídlení. Oblast je nářečně předělená diagonálou jižně od Hustopečí, Klobouk a Ždánic. | s. 3–5 |
 | Nezhodová 2001 | 2001 | odborná literatura | Hustopeče byly do 1945 německé město (1930: 1 802 Němců, 1 715 Čechů). Po 1945 přišlo 1 395 osob, z toho 58 % z obcí bývalého okresu Hustopeče. První české hody 1919 v kroji jihokyjovském a vlčnovském; ženský jihokyjovský kroj se drží dodnes, mužský přechází k hanácko-slováckému. Hustopeče sdílejí „problém ostatních novoosídleneckých obcí“. | RegioM 2000–2001 (OCR) |
 | NÚLK III | 2001 | odborná literatura | Kloboucko: 9 obcí (Borkovany, Kašnice, Klobouky, Krumvíř, Diváky, Boleradice, H. Bojanovice, Morkůvky, Brumovice). Ždánicko: 16 obcí (po Dambořice, V. Hostěrádky, Násedlovice). Nově se hlásí Hustopeče, některé sousední obce a přesídlenecké obce na Mikulovsku; verbuňk se šíří až do V. Němčic a Židlochovic. Na mapce jsou Hustopeče mimo obrys. | s. 7–9 |
@@ -284,7 +284,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 **Široká hranice (celé Kloboucko a Ždánicko, dnešní návrh)**
 - Jeřábek 1996, NÚLK III, Seifertová 2009 a všechny tři novější mapy.
 - Jednotícím znakem je kroj a zvyk, ne nářečí: zavádka žije v Kloboukách, Boleradicích, Archlebově, Dražůvkách i Lovčicích, tedy i v obcích hanáckého nářečí.
-- Severozápadní pás za Klobouky (Těšany, Bošovice, Otnice, Lovčičky, Šitbořice, Křepice) má oporu jen v Jelínkové 1984 (přes Wikipedii), v mapě M–V a v seznamu MZM 2024. Jeřábek a NÚLK ho neuvádějí. Je to nejslabší část dnešního návrhu.
+- Severozápadní pás za Klobouky: Těšany, Šitbořice a Křepice jsou u Jelínkové (1984, s. 7) hraničními obcemi oblasti. Bošovice, Otnice a Lovčičky v jejím výčtu nejsou a oporu mají jen v mapě M–V a v seznamu MZM 2024. Jeřábek a NÚLK pás neuvádějí. Je to nejslabší část dnešního návrhu.
 
 **Nejširší (i obce dosídlené po 1945)**
 - Hustopeče a Popice dnes patří mezi 19 obcí se zavádkou; NÚLK III i MZM 2024 mluví o příklonu k Hanáckému Slovácku. Přítluky řadí k Hanáckému Slovácku LVA 2021.

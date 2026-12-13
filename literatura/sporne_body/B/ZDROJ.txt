@@ -28,3 +28,9 @@ wikipedie_*.txt · https://cs.wikipedia.org/wiki/Moravské_Kopanice , …/Luhač
 
 Perinka_1905_Val-Klobucky_okres/s017.txt, s018.txt, s042.txt, s063.txt, s206.txt · https://www.digitalniknihovna.cz/ (root uuid:37ad7ed9-d1c8-4e24-8af9-ee70451a087e; OCR stran) · F. V. Peřinka: Vlastivěda moravská – Val.-Klobucký okres (1905), veřejně přístupné (volné dílo); s. 17–18 Národnost, nářečí a kroj
 (Klvaňa 1899 leží v literatura/stare_tisky_volna_dila/Klvana_kroje/.)
+
+Výpisky z četby 2026-12-13 (chráněné dílo v režimu „díla nedostupná na trhu“, online jen ke čtení po přihlášení čtenáře; uloženy jsou jen vlastní výpisky s čísly stran a krátkými citacemi, skeny ani plný text ne):
+Vaclavik_1930_Luhacovske_Zalesi_vypisky.md · https://www.digitalniknihovna.cz/mzk/uuid/uuid:2d9fa8a0-5063-11e4-8344-005056827e52 · A. Václavík: Luhačovské Zálesí (1930), s. 7–10, 179, 183 a 611–621: vymezení užšího a širšího Zálesí, Slavičínsko a Bojkovsko, závěr o hranici
+Klvana_1918_Moravske_Slovensko_I_vypisky.md · https://www.digitalniknihovna.cz/mzk/uuid/uuid:e3c091f0-2c58-11e4-8f64-005056827e52 · J. Klvaňa: Lidové kroje na moravském Slovensku (Moravské Slovensko I, 1918), s. 107–109 a 229–238: přehled krojových typů porovnaný s přepisem u Sečkové, kroje valašsko-slovenské
+Jerabkova_1968-69_Delimitace_typu_odevu_vypisky.md · https://www.digitalniknihovna.cz/kfbz/view/uuid:70984464-4254-4fc3-b93d-a2a887371861 · A. Jeřábková: Delimitace regionálních typů lidového oděvu na rozhraní Valašska a Moravského Slovenska (sborník Slovácko, svazek 1968–1969, s. 5–26): hraniční obce valašského typu kroje, čtení mapky ze s. 7
+Benes_1968-69_Lidove_kroje_v_okoli_Uherskeho_Brodu_vypisky.md · https://www.digitalniknihovna.cz/kfbz/view/uuid:70984464-4254-4fc3-b93d-a2a887371861 · J. Beneš: Lidové kroje v okolí Uherského Brodu (tamtéž, s. 43–45): pět krojových okrsků Uherskobrodska podle náčrtu

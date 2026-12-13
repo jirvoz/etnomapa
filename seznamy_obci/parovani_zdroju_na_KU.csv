@@ -138,10 +138,11 @@ Niederle1923_kroje,D17 horňácký (velecký),Lipov,,,,KÚ přesně,1,684368,Lip
 Niederle1923_kroje,D17 horňácký (velecký),Louka,,,,obec přesně,1,687201,Louka u Ostrohu,Louka,Hodonín
 Niederle1923_kroje,D17 horňácký (velecký),Suchov,,,,KÚ přesně,1,759287,Suchov,Suchov,Hodonín
 Niederle1923_kroje,E18 kopaničářský (starohrozenkovský),Starý Hrozenkov,,,,KÚ přesně,1,755001,Starý Hrozenkov,Starý Hrozenkov,Uherské Hradiště
+Niederle1923_kroje,E18 kopaničářský (starohrozenkovský),Žítková,"doplněno podle originálu (Moravské Slovensko I, 1918, s. 108); v přepisu u Sečkové chybí",,,KÚ přesně,1,797243,Žítková,Žítková,Uherské Hradiště
 Niederle1923_kroje,E18 kopaničářský (starohrozenkovský),Vápenice,,,,obec přesně,1,776882,Vápenice u Starého Hrozenkova,Vápenice,Uherské Hradiště
 Niederle1923_kroje,E18 kopaničářský (starohrozenkovský),Vyškovec,,,,KÚ přesně,1,788856,Vyškovec,Vyškovec,Uherské Hradiště
 Niederle1923_kroje,F19 podhorácký severokyjovský,Sobůlky,,,,KÚ přesně,1,752151,Sobůlky,Sobůlky,Hodonín
-Niederle1923_kroje,F19 podhorácký severokyjovský,Němčice,,-,"Niederle F19 (okolí Kyjova) – obec nezjištěna, ověřit",NEJASNÉ (ručně vyřazeno),0,,,,
+Niederle1923_kroje,F19 podhorácký severokyjovský,Nětčice,"v originále „Něčice“ (Moravské Slovensko I, 1918, s. 108); přepis u Sečkové má chybně Němčice",Nětčice u Kyjova,dnes část Kyjova,ručně určeno,1,678511,Nětčice u Kyjova,Kyjov,Hodonín
 Niederle1923_kroje,F19 podhorácký severokyjovský,Boršov,,,,KÚ bez přívlastku,1,678520,Boršov u Kyjova,Kyjov,Hodonín
 Niederle1923_kroje,F19 podhorácký severokyjovský,Bukovany,,,,obec přesně,1,615919,Bukovany u Kyjova,Bukovany,Hodonín
 Niederle1923_kroje,F19 podhorácký severokyjovský,Kostelec,,,,obec přesně,1,670316,Kostelec u Kyjova,Kostelec,Hodonín
@@ -197,6 +198,7 @@ Niederle1923_kroje,G26 slavičsko-bojkovský,Křekov,"severnější obce tíhly 
 Niederle1923_kroje,G26 slavičsko-bojkovský,Vlachova Lhota,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783269,Vlachova Lhota,Vlachova Lhota,Zlín
 Niederle1923_kroje,G26 slavičsko-bojkovský,Vrbětice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,783285,Vrbětice,Vlachovice,Zlín
 Niederle1923_kroje,G26 slavičsko-bojkovský,Bohuslavice nad Vláří,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín
+Niederle1923_kroje,G26 slavičsko-bojkovský,Hrádek,"doplněno podle originálu (Moravské Slovensko I, 1918, s. 109 a 238); v přepisu u Sečkové chybí",Hrádek na Vlárské dráze,,ručně určeno,1,750077,Hrádek na Vlárské dráze,Slavičín,Zlín
 Niederle1923_kroje,G26 slavičsko-bojkovský,Slavičín,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,750085,Slavičín,Slavičín,Zlín
 Niederle1923_kroje,G26 slavičsko-bojkovský,Mladotice,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",Slavičín,"osada u Slavičína (Klvaňa 1899; Peřinka 1905, s. 206)",ručně určeno,1,750085,Slavičín,Slavičín,Zlín
 Niederle1923_kroje,G26 slavičsko-bojkovský,Rudimov,"severnější obce tíhly k valašskému kroji, jižnější ke slovenskému",,,KÚ přesně,1,743275,Rudimov,Rudimov,Zlín

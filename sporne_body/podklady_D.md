@@ -2,7 +2,7 @@
 
 Čtyři sporné body: (1) Podchřibí, (2) města bez krojového typu, (3) přechod Kyjovsko / Podluží / Hanácké Slovácko,
 (4) severní okraj Uherskohradišťska. Každé tvrzení má pramen; řádky po obcích jsou strojově v `sporne_body/dukazy_D.csv`
-(346 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
+(358 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
 
 **Zkratky pramenů**
 
@@ -54,6 +54,8 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 | Jelínková | web | tanec a hudba | Uherskohradišťsko sahá po pravém břehu do podhůří Chřibů „až po Buchlovice“; Těmice řadí k Veselsku s Moravskopíseckem a Bzeneckem. Severní hranici Kyjovska tvoří „vrcholky Chřibů“. | texty E, F, H |
 | Park Rochus (Blahůšek) | cca 2015 | odborná literatura | Uherskohradišťské Dolňácko vymezuje prostorem „Košíky – Medlovice – Hluk – Zlámanec“, 54 obcí; jsou mezi nimi Hostějov, Medlovice, Ořechov, Polešovice, **Újezdec**, Vážany, Stříbrnice, Stupava, Buchlovice. Osvětimany ve výčtu chybějí (patrně opomenutí). Na jihu sousedí s kyjovským Dolňáckem. | archivovaná stránka |
 | Kondrová | 2004 | krojový typ | Slovácké muzeum vede osvětimansko-domanínský (17 předmětů) a buchlovický (93) jako samostatné typy č. 21 a 23 za severokyjovským; do součtu „Uherskohradišťsko celkem“ počítá jen čtyři odstíny hradišťského kroje. | tabulka za s. 40 |
+| M. Náplavová, Lidový oděv v Osvětimanech (sborník Slovácko) | 1968–69 | krojový typ | Ženský osvětimanský kroj je „nutno řadit ke kroji buchlovskému“ (s podobností s bohuslavským), mužský zůstává u domanínského. Medlovice, Újezdec a Hostějov nosí kroj domanínský, Vřesovice a Ježov severokyjovský. Původní kroj v Osvětimanech zanikl; při slavnostech se nosí kroj kyjovský. Osvětimany patřily k buchlovskému panství. | s. 137 a 145–146, výpisky `literatura/sporne_body/D/Naplavova_1968-69_…_vypisky.md` |
+| F. Babík, F. Viktorín, Kyjovsko a Ždánsko v souborném popisu | 1936 | krojový typ | Sedm skupin kroje na Kyjovsku; pátou tvoří Syrovín, Újezdec, Hostějov a Medlovice, šestou Bohuslavice, Jestřabice, Koryčany, Blišice, Lískovec, Osvětimany a Žeravice. | podle Náplavové, s. 146, pozn. 4 |
 | Šimša | 2025 | krojový typ | V přednášce o Kyjovsku má vedle jižního a severního Kyjovska a Vracova část „Chřibské Podhorácko“ (obce nejmenuje). V přednášce o Uherskohradišťsku ale ukazuje součástky z Buchlovic, Osvětiman a Domanína. | Kyjovsko sn. 8; UH sn. 33, 37 |
 | Teturová | 2014 | krojový typ | Žeravice jsou samostatný krojový okrsek v rámci Kyjovska. | s. 236 pozn. 25 |
 | Mikroregion Buchlov | 2026 | svazky obcí | 14 obcí: Buchlovice, Boršice, Břestek, Hostějov, Medlovice, Modrá, Osvětimany, Salaš, Staré Hutě, Stupava, Stříbrnice, Tupesy, Velehrad, Zlechov. | buchlov.cz |
@@ -82,17 +84,20 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 - Bartoš 1886 dává Domanín, Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi, proti „polohanáckému“ Kyjovsku.
 - NÚLK V (2002) je sem počítá výslovně a jmenovitě; Park Rochus a Mikroregion Buchlov to potvrzují pro obce v okrese Uherské Hradiště.
 - Dnešní praxe: tyto obce vystupují v Uherském Hradišti (slavnosti vína).
+- Náplavová (1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; Osvětimany patřily k buchlovskému panství.
 
 **Pro Kyjovsko:**
 - Klvaňa 1918 typ přeřadil mezi „podhorácké“ kroje vedle severokyjovského; z téhož dělení vychází i Slovácké muzeum (Kondrová 2004).
 - Šimša 2025 má „Chřibské Podhorácko“ v přednášce o Kyjovsku (obce ale nejmenuje a ukázky z Osvětiman dává k Uherskohradišťsku).
 - Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně (okres Hodonín, MAS Kyjovské Slovácko, kyjovský děkanát u Žeravic).
+- Babík a Viktorín (1936) vedou Osvětimany, Medlovice, Hostějov, Újezdec a Syrovín mezi sedmi skupinami kroje na Kyjovsku; podle Náplavové (1968–69) se v Osvětimanech po zániku původního kroje nosí při slavnostech kroj kyjovský.
 
 **Pro samostatné Bzenecko (varianta D):**
 - NÚLK I (2000) vede Bzenecko-Moravskopísecko jako sousední oblast, ne jako Kyjovsko; Jelínková řadí Těmice k Veselsku.
 - Dnešní Mikroregion Bzenecko má přesně tyto obce: Bzenec, Domanín, Moravský Písek, Syrovín, Těmice, Žeravice.
 
-**Újezdec u Osvětiman:** pro Kyjovsko nemluví žádný pramen kromě toho, že chybí ve výčtu NÚLK. Leží v okrese Uherské
+**Újezdec u Osvětiman:** pro Kyjovsko mluví jen to, že chybí ve výčtu NÚLK, a starší třídění kroje (Babík a Viktorín 1936:
+skupina Syrovín, Újezdec, Hostějov, Medlovice), které ale platí stejně pro sousední Medlovice a Hostějov. Leží v okrese Uherské
 Hradiště, Park Rochus ho řadí k Uherskohradišťsku a obec je v mikroregionu Staroměstsko. Doporučuji přeřadit ho
 k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 

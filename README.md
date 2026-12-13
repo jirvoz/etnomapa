@@ -147,7 +147,7 @@ Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní
 |---|---|
 | `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; neztotožněné názvy a automaticky doplněné obce; co zbývá ověřit a co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
 | `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
-| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 697 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 176 pramenů |
+| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 800 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 183 pramenů |
 | `mapy/` | pro každé sporné místo detail návrhu a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
 | `dalsi_prameny.md` | další prameny a co z nich plyne |
 
@@ -159,8 +159,15 @@ Národopisné regiony (`mapy_hranic/atlas_krajiny_CR/`); osm dalších prací a 
 NÚLK volně dostupná *Lidová kultura na Moravě* (2000, s kapitolou R. Jeřábka o etnografických oblastech)
 a článek J. Pajera o strážnickém Dolňácku (1973) v `literatura/nulk_digitalni_knihovna/`.
 
-Jak se dostat ke zbylým pramenům (stav v digitálních knihovnách ověřen 2026-12-11): Klvaňa 1918, *Veselsko* (1999),
-Václavík 1930, *Podluží* (1962), Jelínkové *Zavádka a skočná 1* (1984) a sborník *Slovácko* 1968–69 jsou v režimu „díla nedostupná na trhu“ – čtou se online po přihlášení čtenáře
+Čtvrté kolo (2026-12-13): v režimu „díla nedostupná na trhu“ (online po přihlášení čtenáře, jen ke čtení) přečteny
+A. Václavík, *Luhačovské Zálesí* (1930), Z. Jelínková, *Zavádka a skočná 1* (1984), Klvaňův přehled krojových typů
+a kroje valašsko-slovenské v *Moravském Slovensku I* (1918) a ze sborníku *Slovácko* 1968–69 články A. Jeřábkové
+(delimitace typů oděvu na rozhraní Valašska a Slovácka), M. Náplavové (Osvětimany) a úvod článku J. Beneše
+(Uherskobrodsko). Výpisky s čísly stran jsou v `literatura/sporne_body/B`–`D` (`*_vypisky.md`, mimo git); co z nich
+plyne, je v `podklady_B.md` až `podklady_D.md`, v tabulkách důkazů a v `PREHLED.md`.
+
+Jak se dostat ke zbylým pramenům (stav v digitálních knihovnách ověřen 2026-12-11): zbylé kapitoly Klvani 1918, *Veselsko* (1999)
+a *Podluží* (1962) jsou v režimu „díla nedostupná na trhu“ – čtou se online po přihlášení čtenáře
 zapojené knihovny (MZK, NK ČR, KFBZ Zlín…); *Národopisná encyklopedie* (2007) a Tarcalové *Kroj na Uherskohradišťsku*
 (2013) jen v budově knihovny; Tarcalové *Mapa krojů na Slovácku* (2006), Matuszkové *Kroje na Podluží a Hodonínsku*
 (2015) a *Lidový oděv na Kyjovsku* (2021) jen tištěné, všechny tři jsou v katalogu MZK Brno.
@@ -227,7 +234,9 @@ a veřejná API).
 ### `seznamy_obci/`
 - `Niederle1923_kroje_a_obce_dle_Seckova2007_prilohy5-7.txt` (mimo git) – přepis Niederleho
   (*Moravské Slovensko*, 1923): **28 krojových typů s obcemi** (skupiny A–H), Klvaňova západní hranice
-  a úplný seznam obcí Moravského Slovenska podle hejtmanství. Pravopis je původní.
+  a úplný seznam obcí Moravského Slovenska podle hejtmanství. Pravopis je původní. Přepis se na třech místech liší
+  od originálu (Klvaňa 1918, s. 108–109): v typu 18 chybí Žítková, v typu 26 Hrádek a v typu 19 má být Nětčice
+  místo „Němčice“. V `zdrojove_seznamy_obci.csv` jsou tato místa opravena podle originálu.
 - `zdrojove_seznamy_obci.csv` – **všechny seznamy obcí z pramenů v jedné tabulce**
   (zdroj · kategorie · název · poznámka). Historické názvy jsem při přepisu převedl na dnešní
   (Lanštorf → Ladná, Potvorov → Poddvorov, Velká → Velká nad Veličkou, Hor./Dolněmčí → Horní/Dolní Němčí …).
@@ -236,7 +245,7 @@ a veřejná API).
 - `matice_KU_x_zdroje.csv` – KÚ × zdroje (co o kterém KÚ říká který pramen); totéž je v `gis/slovacko_KU_zdroje.gpkg`.
 - `doplnky_seznamy_obci.csv`, `doplnky/` – druhé kolo: seznamy obcí z brožur NÚLK o verbuňku (2000–2003), z webu NÚLK
   Lidové tance (Jelínková), hranice podle Boháče 1922 a nářeční skupiny podle Bartoše 1886. Už jsou připojené
-  k `zdrojove_seznamy_obci.csv` (1448 řádků, 12 zdrojů).
+  k `zdrojove_seznamy_obci.csv` (1450 řádků, 12 zdrojů).
 - `navrh_prirazeni_KU.csv` – **pracovní návrh: KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
 - `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat rozhodnutí o sporných obcích.
 - `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,

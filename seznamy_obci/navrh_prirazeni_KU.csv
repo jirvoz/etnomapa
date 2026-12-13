@@ -70,7 +70,7 @@ KOD,NAZEV,OBEC,OKRES,region,podoblast,okrsek,prechod,sporne,duvod,NULK_verbunk_2
 606588,Bohuslavice u Kyjova,Kyjov,Hodonín,Kyjovsko,bohuslavský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,F24 bohuslavský,,,krajní obce – severozápad (okr. kyjovský),Doláci kroje „polohanáckého“ (nářečí dolské),hejtmanství Kyjov
 678520,Boršov u Kyjova,Kyjov,Hodonín,Kyjovsko,severokyjovský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,F19 podhorácký severokyjovský,,,,,hejtmanství Kyjov
 678431,Kyjov,Kyjov,Hodonín,Kyjovsko,,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,,,,,Doláci kroje „polohanáckého“ (nářečí dolské),
-678511,Nětčice u Kyjova,Kyjov,Hodonín,Kyjovsko,,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,,,,,,hejtmanství Kyjov
+678511,Nětčice u Kyjova,Kyjov,Hodonín,Kyjovsko,severokyjovský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,F19 podhorácký severokyjovský,,,,,hejtmanství Kyjov
 678856,Labuty,Labuty,Hodonín,Kyjovsko,severokyjovský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,F19 podhorácký severokyjovský,,,,,hejtmanství Kyjov
 695157,Milotice u Kyjova,Milotice,Hodonín,Kyjovsko,jihokyjovský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – jižní,,B7 jihokyjovský (milotsko-dubňanský),,,,západní mez nářečí slovenského (pomoravského) – farní osady,hejtmanství Kyjov
 698521,Moravany u Kyjova,Moravany,Hodonín,Kyjovsko,severokyjovský,,,,NÚLK verbuňk 2000–2003,Kyjovsko – severní,,F19 podhorácký severokyjovský,,,,,hejtmanství Kyjov
@@ -118,7 +118,7 @@ KOD,NAZEV,OBEC,OKRES,region,podoblast,okrsek,prechod,sporne,duvod,NULK_verbunk_2
 743275,Rudimov,Rudimov,Zlín,Luhačovské Zálesí,slavičsko-bojkovský,Slavičínsko,Valašsko,"přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)",Niederle G26,,,G26 slavičsko-bojkovský,Luhačovské Zálesí (dle Václavíka),,,,hejtmanství Uh. Brod
 747106,Sehradice,Sehradice,Zlín,Luhačovské Zálesí,luhačovsko-pozlovský,,,,Niederle G25,,,G25 luhačovsko-pozlovský,Luhačovské Zálesí (dle Václavíka),,,,hejtmanství Holešov
 750069,Divnice,Slavičín,Zlín,Luhačovské Zálesí,,Slavičínsko,Valašsko,automaticky doplněno – ověřit,doplněno podle sousedů (KÚ je v pramenech bez krojového typu),,,,,,krajní obce – východ (údolí Říky a Vláry),,hejtmanství Uh. Brod
-750077,Hrádek na Vlárské dráze,Slavičín,Zlín,Luhačovské Zálesí,,Slavičínsko,Valašsko,automaticky doplněno – ověřit,doplněno podle sousedů (KÚ je v pramenech bez krojového typu),,,,,,,,hejtmanství Uh. Brod
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,Luhačovské Zálesí,slavičsko-bojkovský,Slavičínsko,Valašsko,"přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)",Niederle G26,,,G26 slavičsko-bojkovský,,,,,hejtmanství Uh. Brod
 704369,Nevšová,Slavičín,Zlín,Luhačovské Zálesí,slavičsko-bojkovský,Slavičínsko,Valašsko,"přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)",Niederle G26,,,G26 slavičsko-bojkovský,Luhačovské Zálesí (dle Václavíka),,krajní obce – severovýchod (okr. val.-kloboucký a vizovský),,hejtmanství Uh. Brod
 750085,Slavičín,Slavičín,Zlín,Luhačovské Zálesí,slavičsko-bojkovský,Slavičínsko,Valašsko,"přechod Zálesí / Valašsko (Slavičínsko, Bojkovsko)",Niederle G26,,,G26 slavičsko-bojkovský,Luhačovské Zálesí (dle Václavíka),,,Záhoří / Zálešáci – různořečí záhorské (farní osady),hejtmanství Uh. Brod
 750611,Slopné,Slopné,Zlín,Luhačovské Zálesí,luhačovsko-pozlovský,,,,Niederle G25,,,G25 luhačovsko-pozlovský,Luhačovské Zálesí (dle Václavíka),,krajní obce – severovýchod (okr. val.-kloboucký a vizovský),,hejtmanství Holešov
@@ -128,7 +128,7 @@ KOD,NAZEV,OBEC,OKRES,region,podoblast,okrsek,prechod,sporne,duvod,NULK_verbunk_2
 755001,Starý Hrozenkov,Starý Hrozenkov,Uherské Hradiště,Moravské Kopanice,kopaničářský,,,,wiki (užší vymezení),,Moravské Kopanice,E18 kopaničářský (starohrozenkovský),Moravské Kopanice – v užším smyslu,,,uherskoslovenská různořečí (18 osad),hejtmanství Uh. Brod
 788856,Vyškovec,Vyškovec,Uherské Hradiště,Moravské Kopanice,kopaničářský,,,,wiki (užší vymezení),,Moravské Kopanice,E18 kopaničářský (starohrozenkovský),Moravské Kopanice – v užším smyslu,,,,
 776882,Vápenice u Starého Hrozenkova,Vápenice,Uherské Hradiště,Moravské Kopanice,kopaničářský,,,,wiki (užší vymezení),,Moravské Kopanice,E18 kopaničářský (starohrozenkovský),Moravské Kopanice – v užším smyslu,,,,
-797243,Žítková,Žítková,Uherské Hradiště,Moravské Kopanice,kopaničářský,,,,wiki (užší vymezení),,Moravské Kopanice,,Moravské Kopanice – v užším smyslu,,,,
+797243,Žítková,Žítková,Uherské Hradiště,Moravské Kopanice,kopaničářský,,,,wiki (užší vymezení),,Moravské Kopanice,E18 kopaničářský (starohrozenkovský),Moravské Kopanice – v užším smyslu,,,,
 616168,Bulhary,Bulhary,Břeclav,Podluží,,,po roce 1945,tradice přenesená po roce 1945,"ruční oprava: bod 7: hlásí se k Podluží, folklor po roce 1989",,,,,,,,
 613584,Břeclav,Břeclav,Břeclav,Podluží,podlužácký,,,,NÚLK verbuňk 2000–2003,Podluží – jižní,,B9 podlužácký,Podluží – části Břeclavi,Podluží (syntéza etnografických map),,,hejtmanství Hodonín
 650684,Charvátská Nová Ves,Břeclav,Břeclav,Podluží,,moravští Charváti,,,NÚLK verbuňk 2000–2003,Podluží – jižní,,,Podluží – části Břeclavi,,,,

@@ -14,3 +14,6 @@ web_vypisy/Wikipedie_Mikroregion_Hodoninsko.txt · https://cs.wikipedia.org/wiki
 wikipedie_vypisy/*.txt · https://cs.wikipedia.org/wiki/<název> (API extracts) · CC BY-SA 4.0; Hodonín, Napajedla, Otrokovice, Šardice, Žeravice, Dolňácko, Koryčany, Halenkovice, Vracov
 
 Pozn.: staré doménové jméno mas-dolnimorava.cz dnes obsahuje cizí (reklamní) odkazy – nepoužívat; MAS se přejmenovala na MAS Jižní Slovácko (jiznislovacko.cz).
+
+Výpisky z četby 2026-12-13 (chráněné dílo v režimu „díla nedostupná na trhu“, online jen ke čtení po přihlášení čtenáře; uloženy jsou jen vlastní výpisky s čísly stran a krátkými citacemi, skeny ani plný text ne):
+Naplavova_1968-69_Lidovy_odev_v_Osvetimanech_vypisky.md · https://www.digitalniknihovna.cz/kfbz/view/uuid:70984464-4254-4fc3-b93d-a2a887371861 · M. Náplavová: Lidový oděv v Osvětimanech (sborník Slovácko, svazek 1968–1969, s. 137–148): zařazení osvětimanského kroje, sousední kroje, sedm skupin kroje na Kyjovsku podle Babíka a Viktorína (1936)

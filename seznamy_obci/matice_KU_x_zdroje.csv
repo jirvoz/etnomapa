@@ -322,7 +322,7 @@ KOD,NAZEV,OBEC,OKRES,Niederle1923_kroje,Niederle1923_Klvana_zapadni_hranice,Nied
 606588,Bohuslavice u Kyjova,Kyjov,Hodonín,F24 bohuslavský,hranice slovenského/slovenskohanáckého kroje a jazyka na západě (krajní obce),hejtmanství Kyjov,,,Kyjovsko – severní,,krajní obce – severozápad (okr. kyjovský),Doláci kroje „polohanáckého“ (nářečí dolské),A15 bohuslavský,krajní osady Moravského Slovenska (1899),,8
 678520,Boršov u Kyjova,Kyjov,Hodonín,F19 podhorácký severokyjovský,,hejtmanství Kyjov,,,Kyjovsko – severní,,,,A14 kyjovský čili podhorácký,,,4
 678431,Kyjov,Kyjov,Hodonín,,,,,,Kyjovsko – severní,,,Doláci kroje „polohanáckého“ (nářečí dolské),,,verbuňk se tancuje,3
-678511,Nětčice u Kyjova,Kyjov,Hodonín,,,hejtmanství Kyjov,,,Kyjovsko – severní,,,,A14 kyjovský čili podhorácký,,,3
+678511,Nětčice u Kyjova,Kyjov,Hodonín,F19 podhorácký severokyjovský,,hejtmanství Kyjov,,,Kyjovsko – severní,,,,A14 kyjovský čili podhorácký,,,4
 678856,Labuty,Labuty,Hodonín,F19 podhorácký severokyjovský,,hejtmanství Kyjov,,,Kyjovsko – severní,,,,A14 kyjovský čili podhorácký,,verbuňk se nedochoval,5
 684368,Lipov,Lipov,Hodonín,D17 horňácký (velecký),,hejtmanství Hodonín,Horňácko (9 obcí),,Horňácko,,,uherskoslovenská různořečí (18 osad),A21 velecký („horňácký čili kopaničářský“),,verbuňk se tancuje,7
 687201,Louka u Ostrohu,Louka,Hodonín,D17 horňácký (velecký),,hejtmanství Uh. Hradiště,Horňácko (9 obcí),,Horňácko,,,uherskoslovenská různořečí (18 osad),A21 velecký („horňácký čili kopaničářský“),,verbuňk se tancuje,7
@@ -612,7 +612,7 @@ KOD,NAZEV,OBEC,OKRES,Niederle1923_kroje,Niederle1923_Klvana_zapadni_hranice,Nied
 774057,Újezdec u Osvětiman,Újezdec,Uherské Hradiště,F21 osvětimansko-domanínský,,hejtmanství Kyjov,,,,,,,A11 domanínsko-osvětimanský,,verbuňk se nedochoval,4
 618608,Částkov,Částkov,Uherské Hradiště,A1 hradišťský – bilovský,,hejtmanství Uh. Brod,,,Uherskohradišťsko,Uherskohradišťsko s Napajedelskem,,,A1d hradišťský – bílovský,krajní osady Moravského Slovenska (1899),verbuňk se tancuje,7
 764230,Šumice u Uherského Brodu,Šumice,Uherské Hradiště,C10 uherskobrodský,,hejtmanství Uh. Brod,,,Uherskobrodsko,,,Záhoří / Zálešáci – různořečí záhorské (farní osady),A6 uherskobrodský,krajní osady Moravského Slovenska (1899),verbuňk se nedochoval,7
-797243,Žítková,Žítková,Uherské Hradiště,,,,Moravské Kopanice – v užším smyslu,,,Moravské Kopanice,,,A24 starohrozenkovský („horňácký čili kopaničářský“),krajní osady Moravského Slovenska (1899),verbuňk se nedochoval,5
+797243,Žítková,Žítková,Uherské Hradiště,E18 kopaničářský (starohrozenkovský),,,Moravské Kopanice – v užším smyslu,,,Moravské Kopanice,,,A24 starohrozenkovský („horňácký čili kopaničářský“),krajní osady Moravského Slovenska (1899),verbuňk se nedochoval,6
 606006,Bohaté Málkovice,Bohaté Málkovice,Vyškov,,,,,,,,,,,,,0
 606031,Bohdalice,Bohdalice-Pavlovice,Vyškov,,,,,,,,,,,,,0
 606057,Pavlovice,Bohdalice-Pavlovice,Vyškov,,,,,,,,,,,,,0
@@ -798,7 +798,7 @@ KOD,NAZEV,OBEC,OKRES,Niederle1923_kroje,Niederle1923_Klvana_zapadni_hranice,Nied
 746304,Sazovice,Sazovice,Zlín,,,,,,,,,,,,,0
 747106,Sehradice,Sehradice,Zlín,G25 luhačovsko-pozlovský,,hejtmanství Holešov,Luhačovské Zálesí (dle Václavíka),,,,,,C27 luhačovsko-pozlovský (valašsko-slovácký),,,4
 750069,Divnice,Slavičín,Zlín,,,hejtmanství Uh. Brod,,,,,krajní obce – východ (údolí Říky a Vláry),,,,,2
-750077,Hrádek na Vlárské dráze,Slavičín,Zlín,,,hejtmanství Uh. Brod,,,,,,,"C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý)",,,2
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,G26 slavičsko-bojkovský,,hejtmanství Uh. Brod,,,,,,,"C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý)",,,3
 704369,Nevšová,Slavičín,Zlín,G26 slavičsko-bojkovský,,hejtmanství Uh. Brod,Luhačovské Zálesí (dle Václavíka),,,,krajní obce – severovýchod (okr. val.-kloboucký a vizovský),,"C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý)",,,5
 750085,Slavičín,Slavičín,Zlín,G26 slavičsko-bojkovský,,hejtmanství Uh. Brod,Luhačovské Zálesí (dle Václavíka),,,,,Záhoří / Zálešáci – různořečí záhorské (farní osady),"C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý)",,,5
 750611,Slopné,Slopné,Zlín,G25 luhačovsko-pozlovský,,hejtmanství Holešov,Luhačovské Zálesí (dle Václavíka),,,,krajní obce – severovýchod (okr. val.-kloboucký a vizovský),,,,,4

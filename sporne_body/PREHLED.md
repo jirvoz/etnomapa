@@ -1,6 +1,6 @@
 # Sporné body: přehled podkladů k rozhodnutí
 
-Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 11. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1697 řádků ze 176 pramenů).
+Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1800 řádků ze 183 pramenů).
 
 ## Rozhodovací list
 
@@ -125,6 +125,7 @@ Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) 
 - pro: Slovácké muzeum (Kondrová 2004) píše „Březová na Uherskobrodsku“, Zlínský kraj (2021) zapsal straňanský tanec Pod šable jako tanec „z Uherskobrodska“, Šimša ukazuje Strání v přednášce o Uherskobrodsku.
 - pro: Tak je kreslí Plockova mapa.
 - proti: Stojí proti tomu Klvaňovo vlastní třídění z roku 1899, nářečí a tanec.
+- proti: J. Beneš (sborník Slovácko 1968–69) vymezuje Uherskobrodsko pěti krojovými okrsky s 20 obcemi (brodský, hradčovský, vlčnovský, nivnický, bánovský); Strání a Březovou kreslí mimo ně.
 
 **Varianta c: Kopanice jen 4–5 obcí, Strání a Březová jako vlastní horský okrsek**
 
@@ -161,7 +162,7 @@ Mapy: [pracovní návrh](mapy/02_strani_brezova_kopanice_0_navrh.png), [Plocek 2
 | Starý Hrozenkov | Moravské Kopanice | A24 starohrozenkovský („horňácký čili kopaničářský“) | E18 kopaničářský (starohrozenkovský) | — | ano | Moravské Kopanice | Kopanice | v oblasti (jádro) |
 | Vyškovec | Moravské Kopanice | A24 starohrozenkovský („horňácký čili kopaničářský“) | E18 kopaničářský (starohrozenkovský) | — | ano | Moravské Kopanice | Kopanice | v oblasti |
 | Vápenice u Starého Hrozenkova | Moravské Kopanice | A24 starohrozenkovský („horňácký čili kopaničářský“) | E18 kopaničářský (starohrozenkovský) | — | ano | Moravské Kopanice | Kopanice | v oblasti |
-| Žítková | Moravské Kopanice | A24 starohrozenkovský („horňácký čili kopaničářský“) | — | — | ano | Moravské Kopanice | Kopanice | v oblasti |
+| Žítková | Moravské Kopanice | A24 starohrozenkovský („horňácký čili kopaničářský“) | E18 kopaničářský (starohrozenkovský) | — | ano | Moravské Kopanice | Kopanice | v oblasti |
 | Bystřice pod Lopeníkem | Uherskobrodsko | A7 bánovský | C14 bánovský | Uherskobrodsko | ano | Moravské Kopanice (0.51) | Slovácko | v oblasti |
 | Březová u Uherského Brodu | Uherskobrodsko | A23 březovský („horňácký čili kopaničářský“) | C16 březovský | mimo Uherskobrodsko (Kopanice v širším smyslu) | ano | Uherskobrodsko | Slovácko | v oblasti |
 | Horní Němčí | Uherskobrodsko | A8 nivnický | C13 nivnický | Uherskobrodsko | ano | Uherskobrodsko | Slovácko | v oblasti |
@@ -180,7 +181,7 @@ Kam patří pás obcí mezi Podivínem a Čejkovicemi: Velké Bílovice, Moravsk
 
 - pro: Velké Bílovice, Čejkovice a Rakvice řadí k Hanáckému Slovácku všechny odborné prameny od Klvani (1899) po Moravské zemské muzeum (2024) a také atlas JMK. Žádný odborný text je neklade do Podluží.
 - pro: Živá praxe: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko.
-- pro: Z. Jelínková (1984) vede hranici Hanáckého Slovácka „od Podivína na Velké Bílovice, Moravský Žižkov, Nový Poddvorov, Čejkovice“.
+- pro: Z. Jelínková (1984, s. 7) vede hranici Hanáckého Slovácka po silnici „Velké Němčice – Šakvice – Starovičky – Rakvice – Podivín“ a dál „na Velké Bílovice, Moravský Žižkov, Nový Podvorov, Čejkovice“; zavádky z Velkých Bílovic, Moravského Žižkova a Čejkovic má ve sbírce.
 - pro: R. Jeřábek (2000) jmenuje jako hraniční obce Hanáckého Slovácka Podivín, Žižkov, Velké Bílovice, Nový i Starý Poddvorov a Čejkovice.
 - pro: Žádná z těchto tří obcí není členem svazku Region Podluží.
 - proti: U Moravského Žižkova a Nového Poddvorova stojí proti dnešní kroj, svazek i mapy.
@@ -243,21 +244,27 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 - pro: Bartoš (1886): farnosti Bojkovice, Pitín a Komňa patří k Záhoří, tedy k uherskobrodským Slovákům. Klvaňa (1899): řečí se od sousedních Slováků neliší.
 - pro: Seznam obcí Slovácka v nominaci verbuňku (2004) uvádí Bojkovice, Hostětín, Komňu, Pitín, Nezdenice i Záhorovice.
 - pro: Správně a spádově jde o Uherskobrodsko.
+- pro: Klvaňa (1918): kroj komenský (Komňa, Bzová, Krhov) se ze slavicko-bojkovských nejvíc chýlil ke slovenskému, bánovsko-bystřickému; kroj bojkovský (Bojkovice, Pitín) byl „jedním z městských krojů slovenských“.
 - proti: R. Jeřábek (2000) řadí část Luhačovicka, Slavičínska a Bojkovicka k přechodnému pásmu na okraji Valašska.
 - proti: NÚLK (2002) i Zlínský kraj říkají, že Bojkovsko leží mimo vlastní Uherskobrodsko; Klvaňa ho klade za hranici slováckého kroje a ke Slovácku jen „přidružuje“.
 - proti: Mapa Malach–Válka kreslí Bojkovice, Pitín, Krhov, Hostětín a Bzovou už do Valašska.
+- proti: A. Václavík (1930, s. 620): Luhačovsko a Bojkovsko se Bzovou, Krhovem, Záhorovicemi, Nezdenicemi a Komňou „patřily jistě k této oblasti valašského charakteru“.
+- proti: A. Jeřábková (sborník Slovácko 1968–69, s. 21): na počátku 19. století patřily krojem k valašskému typu ještě Bojkovice, Komňa, Bzová, Krhov, Pitín a Hostětín; podle její mapky leží Záhorovice ještě uvnitř, Nezdenice na hranici a Šumice už mimo.
 
 **Varianta 2: Západní Slavičínsko jako přechod Zálesí / Valašsko (původní pracovní stav: šrafa)**
 
-- pro: A. Václavík (1930) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je sídlem MAS Luhačovské Zálesí.
+- pro: A. Václavík (1930, s. 8–9) řadí k Zálesí Nevšovou, Lipovou, Rudimov a Petrůvku; Slavičín je sídlem MAS Luhačovské Zálesí.
 - pro: Bartoš (1886) i F. V. Peřinka (1905): slavičínská farnost patří ke Slovákům, i bývalým krojem.
 - proti: Slavičín je zároveň členem Jižního Valašska, na seznamu z roku 2004 chybí a Plockova mapa i mapa Malach–Válka ho kladou k Valašsku.
 - proti: Klvaňa (1899): slavičínský kroj zanikl kolem roku 1870 a nejsevernější osady se nosily po valašsku.
+- proti: Václavík (1930, s. 9) ostatní Slavičínsko ze Zálesí výslovně vyjímá: obce na Slavičínsku a Bojkovsku „nepříslušejí do obvodu luhačovského Zálesí“. Slavičín, Hrádek, Divnice, Rokytnice ani Šanov v jeho výčtu nejsou.
+- proti: Jeřábková (1968–69) řadí kroj slavičínsko-bojkovický jako celek k valašskému typu; mezi hraničními obcemi jmenuje Šanov a Rokytnici.
 
 **Varianta 3: Vlachovsko a Povláří (Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří) k Valašsku**
 
 - pro: Bartoš (1886) výslovně: Vlachovice jsou pohraniční valašská farnost; Peřinka (1905) to přebírá.
 - pro: Obce jsou členy jen valašských svazků (Jižní Valašsko, Ploština) a hlásí se k jižnímu Valašsku včetně rekonstruovaného kroje.
+- pro: Jeřábková (1968–69) jmenuje Vlachovice, Vrbětice a Bohuslavice nad Vláří mezi obcemi valašského typu kroje; Václavík (1930) uvádí Vlachovice, Haluzice a Loučku jen mezi obcemi, které se k Zálesí řadí „někdy“.
 - proti: Klvaňa (1899 i 1918) řadí Vlachovice a Vrbětice ke slavičínskému kroji a A. Boháč (1922) celé Vlachovsko k Moravskému Slovensku.
 
 **Co ukazují mapy**
@@ -268,7 +275,7 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 
 Mapy: [pracovní návrh](mapy/04_bojkovsko_slavicinsko_0_navrh.png), [Plocek 2002](mapy/04_bojkovsko_slavicinsko_1_plocek.png), [Malach–Válka 2015](mapy/04_bojkovsko_slavicinsko_2_malach_valka.png), [Jeřábek](mapy/04_bojkovsko_slavicinsko_4_jerabek.png)
 
-**Návrh:** Odstupňovat. **Bojkovsko** (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice) nechat u Uherskobrodska s vlastním odstínem nebo šrafou. **Západní Slavičínsko** (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov) nechat šrafou jako přechod. **Vlachovsko a Povláří** se Loučkou vypustit. Kdo se chce držet Plockovy mapy, vypustí celé Slavičínsko.
+**Návrh:** Odstupňovat. **Bojkovsko** (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice) nechat u Uherskobrodska s vlastním odstínem nebo šrafou. **Západní Slavičínsko** (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov) nechat šrafou jako přechod. **Vlachovsko a Povláří** se Loučkou vypustit. Kdo se chce držet Plockovy mapy, vypustí celé Slavičínsko. Z devíti katastrů západního Slavičínska mají oporu ve Václavíkově vymezení Zálesí jen Nevšová, Lipová, Rudimov a Petrůvka; u Slavičína, Hrádku, Divnice, Rokytnice a Šanova se šrafa opírá jen o dnešní mikroregion a o starší zprávy o nářečí a kroji.
 
 **V mapě zapracováno:** Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka jsou vypuštěny. Slavičínsko (8 katastrů) má šrafu, Bojkovsko popisek okrsku.
 
@@ -288,7 +295,7 @@ Mapy: [pracovní návrh](mapy/04_bojkovsko_slavicinsko_0_navrh.png), [Plocek 200
 | Vlachovice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Vrbětice | — | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Divnice | Luhačovské Zálesí | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | — | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Lipová u Slavičína | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Nevšová | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Petrůvka u Slavičína | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Valašsko / zčásti Slovácko | mimo vybarvení |
@@ -325,6 +332,7 @@ Je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostat
 **Varianta b: Přechodná oblast, odlišně vyznačená, ale u Slovácka**
 
 - pro: Shodují se na tom skoro všichni: Václavík (podtitul knihy z roku 1930), Jelínková, Tarcalová, mikroregion i MAS.
+- pro: A. Václavík (1930, s. 614–620): území se přiděluje „buď moravskému Slovensku nebo moravskému Valašsku“; znaků, jimiž se blíží Valašsku, je nejvíc, hanáckých nejméně, a přesto je Zálesí „v podstatě vlastním celkem“. Slovácké vlivy sílí od jihozápadu: Zlámanec přešel ke kroji dolskému, Velkoořechovsko se přizpůsobuje Dolákům.
 - pro: Klvaňa (1896, 1899, 1918): kroj je „valašsko-slovácký“ a oblast se ke Slovácku jen „přidružuje“.
 - pro: R. Jeřábek (2000): po Václavíkově monografii se pojem Zálesí zúžil na okolí Luhačovic, přechodné pásmo na rozhraní Hané, Valašska a Slovácka; jeho mapa ho nechává mimo vybarvené jádro Slovácka.
 - pro: Atlas krajiny ČR (2009; Jeřábek, Vařeka, Woitsch) píše Luhačovické Zálesí kurzívou, tedy jako „region vymezený pouze vlastivědným výzkumem“; Dolňácko, Horňácko, Podluží, Hanácké Slovácko a Kopanice tučně jako etnografické regiony.
@@ -333,6 +341,7 @@ Je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostat
 
 - pro: Nominace verbuňku (2004) jádro Zálesí mezi obce Slovácka nezařadila (ze seznamu je tu jen Zlámanec).
 - pro: Turisticky patří ke Zlínsku a Luhačovicku; v mentálních mapách (Sečková 2007) leží většinou vně.
+- pro: A. Jeřábková (sborník Slovácko 1968–69): na počátku 19. století patřil luhačovický kroj k valašskému typu; hraničními obcemi proti slováckému kroji byly Zlámanec, Kelníky, Velký Ořechov, Kaňovice a Biskupice. Slovácké prvky sem pronikly až během 19. století.
 - proti: Odporuje Plockově mapě i Niederlovi.
 
 **Co ukazují mapy**
@@ -344,7 +353,7 @@ Je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostat
 
 Mapy: [pracovní návrh](mapy/05_luhacovske_zalesi_0_navrh.png), [Plocek 2002](mapy/05_luhacovske_zalesi_1_plocek.png), [Malach–Válka 2015](mapy/05_luhacovske_zalesi_2_malach_valka.png), [Jeřábek](mapy/05_luhacovske_zalesi_4_jerabek.png)
 
-**Návrh:** Varianta b): nechat Zálesí na plakátu jako devátý podregion, ale kresbou i legendou přiznat „přechodná oblast mezi Slováckem, Valašskem a Hanou“ (jiný rám, šrafovaný okraj). K rozsahu: **Březnici u Zlína** vypustit (Bartoš: Zlínsko, automaticky doplněná); Bohuslavice u Zlína jen pokud se držíte Plockovy mapy; Polichno nechat u Uherskobrodska (Klvaňa, NÚLK).
+**Návrh:** Varianta b): nechat Zálesí na plakátu jako devátý podregion, ale kresbou i legendou přiznat „přechodná oblast mezi Slováckem, Valašskem a Hanou“ (jiný rám, šrafovaný okraj). K rozsahu: **Březnici u Zlína** vypustit (Bartoš: Zlínsko, automaticky doplněná); Bohuslavice u Zlína jen pokud se držíte Plockovy mapy; Polichno nechat u Uherskobrodska (Klvaňa, NÚLK). Václavík (1930, s. 8–9) vymezuje užší Zálesí výčtem 28 obcí, Polichno k němu počítá jen „zčásti“ a Březnici i Bohuslavice u Zlína uvádí jen mezi obcemi, které se k Zálesí řadí „někdy“.
 
 **V mapě zapracováno:** Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy všech šesti konceptů označují Luhačovské Zálesí jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy se nezměnila.
 
@@ -364,7 +373,7 @@ Mapy: [pracovní návrh](mapy/05_luhacovske_zalesi_0_navrh.png), [Plocek 2002](m
 | Dolní Lhota u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Doubravy | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Horní Lhota u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí (0.57) | Luhačovické Zálesí | v oblasti |
-| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | — | — | — | Valašsko | Valašsko | mimo vybarvení |
+| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | G26 slavičsko-bojkovský | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Hřivínův Újezd | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Kaňovice u Luhačovic | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
 | Kelníky | Luhačovské Zálesí | C27 luhačovsko-pozlovský (valašsko-slovácký) | G25 luhačovsko-pozlovský | — | — | Luhačovské Zálesí | Luhačovické Zálesí | mimo vybarvení |
@@ -400,12 +409,14 @@ Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osv�
 - pro: NÚLK (2002) jmenuje obce uherskohradišťské části výslovně mezi 48 obcemi Uherskohradišťska.
 - pro: Klvaňa (1899) popisuje domanínsko-osvětimanský kroj jako podobný hradišťskému; Bartoš (1886) dává Domanín, Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi.
 - pro: Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně.
+- pro: M. Náplavová (sborník Slovácko 1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; Osvětimany patřily k buchlovskému panství.
 
 **Varianta C: Celé Podchřibí ke Kyjovsku**
 
 - pro: Klvaňa (1918) typ přeřadil mezi „podhorácké“ kroje vedle severokyjovského; Šimša má „Chřibské Podhorácko“ v přednášce o Kyjovsku.
 - pro: Plockova mapa kreslí Osvětimany, Medlovice, Hostějov, Újezdec a Ořechov v barvě Kyjovska.
 - pro: R. Jeřábek (2000): obcím Kyjovska na jižních svazích Chřibů se v 19. století říkalo Podhoráci; oblast je plynulým přechodem k jižní Hané a k Hanáckému Slovácku.
+- pro: F. Babík a F. Viktorín (1936) vedou Osvětimany, Medlovice, Hostějov, Újezdec a Syrovín mezi skupinami kroje na Kyjovsku; podle M. Náplavové (1968–69) se v Osvětimanech po zániku původního kroje nosí při slavnostech kroj kyjovský.
 - proti: Proti stojí výčet NÚLK a dnešní praxe (obce vystupují v Uherském Hradišti).
 
 **Varianta D: Bzenecko zvlášť (Bzenec, Domanín, Syrovín, Těmice, Žeravice, Moravský Písek)**
@@ -603,7 +614,7 @@ Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice k
 - pro: Jeřábek (1996), NÚLK (2001), Seifertová (2009) a všechny tři novější mapy.
 - pro: Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany a s obcemi na jižních svazích Ždánického lesa (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice).
 - pro: Jednotí kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj.
-- proti: Jelínková (1984), jak ji cituje E. Rusňáková, vede západní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou; do návrhu se dostaly přes seznam na Wikipedii a oporu mají jen v mapě Malach–Válka a v seznamu Moravského zemského muzea (2024).
+- proti: Jelínková (1984, s. 7) vede západní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou (v Lovčičkách zná jen „skládku“, zbytek zavádky); do návrhu se dostaly přes seznam na Wikipedii a oporu mají jen v mapě Malach–Válka a v seznamu Moravského zemského muzea (2024).
 
 **Varianta nejširší: I obce dosídlené po roce 1945 (Hustopeče, Popice, Starovice, Kurdějov, Přítluky, Zaječí)**
 
@@ -621,7 +632,7 @@ Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice k
 
 Mapy: [pracovní návrh](mapy/09a_zapadni_okraj_0_navrh.png), [Plocek 2002](mapy/09a_zapadni_okraj_1_plocek.png), [Malach–Válka 2015](mapy/09a_zapadni_okraj_2_malach_valka.png), [atlas JMK 2017](mapy/09a_zapadni_okraj_3_jmk.png), [Jeřábek](mapy/09a_zapadni_okraj_4_jerabek.png)
 
-**Návrh:** Držet širokou hranici (původní pracovní stav). Vypustit **Otnice** (tři mapy ze čtyř je mají mimo) a nejspíš i Lovčičky a Bošovice (Jelínkové výčet je neuvádí; ověřit v knize). Obce dosídlené po roce 1945 posuzovat jednotně: ty, kde se dnes folklor doloženě pěstuje (Hustopeče, Popice, případně Přítluky a Zaječí), šrafou „nově po roce 1945“; Starovice a Kurdějov bez dokladu vypustit. Mikulovsko a Pálavu nechat mimo barvy podregionů.
+**Návrh:** Držet širokou hranici (původní pracovní stav). Vypustit **Otnice** (tři mapy ze čtyř je mají mimo) a nejspíš i Lovčičky a Bošovice (Jelínkové výčet na s. 7 knihy Zavádka a skočná je neuvádí). Obce dosídlené po roce 1945 posuzovat jednotně: ty, kde se dnes folklor doloženě pěstuje (Hustopeče, Popice, případně Přítluky a Zaječí), šrafou „nově po roce 1945“; Starovice a Kurdějov bez dokladu vypustit. Mikulovsko a Pálavu nechat mimo barvy podregionů.
 
 **V mapě zapracováno:** Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a nově Přítluky mají šrafu „po roce 1945“. Kurdějov zůstal se šrafou, protože leží uvnitř území a jeho vypuštěním by v mapě vznikla díra. Zaječí zůstalo mimo.
 
@@ -746,7 +757,6 @@ Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. No
 | Bzenec | Kyjovsko | — | — | — | ano | Strážnicko (0.46) | Slovácko | v oblasti |
 | Bohuslavice u Zlína | Luhačovské Zálesí | — | — | — | — | Luhačovské Zálesí | Valašsko | mimo vybarvení |
 | Divnice | Luhačovské Zálesí | — | — | — | — | Valašsko | Valašsko | mimo vybarvení |
-| Hrádek na Vlárské dráze | Luhačovské Zálesí | C28 slavicko-bojkovský (valašsko-slovácký, takměř zaniklý) | — | — | — | Valašsko | Valašsko | mimo vybarvení |
 | Nezdenice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | v oblasti |
 | Záhorovice | Uherskobrodsko | — | — | — | ano | Uherskobrodsko | Slovácko | mimo vybarvení |
 | Javorovec | Uherskohradišťsko | A1d hradišťský – bílovský | — | — | ano | Uherskohradišťsko | Hanácké Slovácko | v oblasti |
@@ -757,7 +767,7 @@ Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. No
 1. **Návrhy jsou předběžné.** V mapě jsou zapsané jako ruční rozhodnutí v `seznamy_obci/navrh_regionu_rucni_opravy.csv`; každý řádek jde změnit nebo smazat a mapy překreslit.
 2. **Luhačovské Zálesí** je jako přechodná oblast označeno jen v legendě; plocha se kreslí stejně jako ostatní regiony (návrh u bodu 5 počítal i s jiným rámem nebo šrafovaným okrajem).
 3. **Kurdějov** zůstal v Hanáckém Slovácku se šrafou jen proto, že by jinak v mapě vznikla díra; doklad o dnešním folkloru chybí.
-4. **Bošovice a Lovčičky** jsou vypuštěny podle výčtů Jelínkové (1984, citováno z druhé ruky) a Jeřábka (2000); ověřit přímo v knize Zavádka a skočná.
+4. **Slavičín, Hrádek, Divnice, Rokytnice a Šanov** jsou v mapě u Luhačovského Zálesí se šrafou, i když je k němu Václavík (1930) nepočítá a Jeřábková (1968–69) řadí jejich kroj k valašskému typu; rozhodnout, zda je ponechat.
 5. **Podivín** má v datech krojový typ „hanáckoslovácký jižní“ (Klvaňa), i když je kreslen u Podluží; v tabulce krojových typů proto Podluží uvádí dva typy.
 6. **Keprník = Lopeník** je úsudek z pořadí v seznamu, ne doklad.
 7. **Strany u Bartoše** v seznamu pramenů (s. 46 a 48) nesouhlasí se značkami v OCR, výčet je nejspíš na s. 51; ověřit ve skenu.
@@ -765,7 +775,8 @@ Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. No
 ## Co ještě chybí a jak se k tomu dostat
 
 - **Volně online, už staženo** (digitální knihovna NÚLK): R. Jeřábek, Etnické a etnografické skupiny a oblasti, in Lidová kultura na Moravě (Vlastivěda moravská 10, 2000), s. 9–29; J. Pajer, Zvláštnosti lidové kultury strážnického Dolňácka (Národopisné aktuality 1973). Oba texty jsou v `literatura/nulk_digitalni_knihovna/`.
-- **Online po přihlášení čtenáře** (díla nedostupná na trhu; stačí platná registrace v zapojené knihovně, např. MZK Brno, Národní knihovna nebo krajská knihovna ve Zlíně; čte se v prohlížeči, bez stahování): J. Klvaňa, Lidové kroje na moravském Slovensku (Moravské Slovensko I, 1918); Vlastivěda moravská 66 – Veselsko (1999); A. Václavík, Luhačovské Zálesí (1930); Jeřábek, Frolec, Holý: Podluží (1962); Z. Jelínková, Zavádka a skočná 1 (1984); A. Jeřábková a R. Jeřábek, Delimitace regionálních typů lidového oděvu na rozhraní Valašska a Moravského Slovenska (sborník Slovácko, svazek 1968–1969, s. 5n; digitalizovala krajská knihovna ve Zlíně); R. Jeřábek (ed.), Moravští Charváti (1991).
+- **Přečteno 13. 12. 2026** (díla nedostupná na trhu, online po přihlášení čtenáře, jen ke čtení; výpisky s čísly stran jsou v `literatura/sporne_body/`): A. Václavík, Luhačovské Zálesí (1930); Z. Jelínková, Zavádka a skočná 1 (1984); J. Klvaňa, Lidové kroje na moravském Slovensku (Moravské Slovensko I, 1918; přehled typů na s. 107–109 a kroje valašsko-slovenské na s. 229–238); ze sborníku Slovácko, svazek 1968–1969: A. Jeřábková, Delimitace regionálních typů lidového oděvu na rozhraní Valašska a Moravského Slovenska (s. 5–26), M. Náplavová, Lidový oděv v Osvětimanech (s. 137–148) a úvod článku J. Beneše, Lidové kroje v okolí Uherského Brodu (s. 43–45).
+- **Online po přihlášení čtenáře, zatím nečteno** (díla nedostupná na trhu; stačí platná registrace v zapojené knihovně, např. MZK Brno, Národní knihovna nebo krajská knihovna ve Zlíně; čte se v prohlížeči, bez stahování): zbylé kapitoly Klvani v Moravském Slovensku I (1918); Vlastivěda moravská 66 – Veselsko (1999); Jeřábek, Frolec, Holý: Podluží (1962); R. Jeřábek (ed.), Moravští Charváti (1991).
 - **Jen v budově knihovny** (digitalizováno, ale přístupné pouze na místě; jinak tištěné): Národopisná encyklopedie Čech, Moravy a Slezska (2007), hesla Dolňácko, Strážnicko, Moravské Kopanice, Luhačovské Zálesí, Podluží, Hanácké Slovácko; L. Tarcalová, Kroj na Uherskohradišťsku (2013).
 - **Jen tištěné, ale v katalogu MZK Brno** (ověřeno 11. 12. 2026): L. Tarcalová, Mapa krojů na Slovácku (Slovácké muzeum, asi 2006; v MZK vedena jako mapa); J. Matuszková, Kroje na Podluží a Hodonínsku (2015); P. Hrbáčová a M. Vašulková, Lidový oděv na Kyjovsku (2021); katalog Zavádka na Hanáckém Slovácku (2024). Do Slováckého muzea by bylo nutné jen pro nedatovaný text R. Habartové Národopisné vymezení uherskohradišťského Dolňácka, který v katalogu MZK není.
 
