@@ -1,6 +1,6 @@
 # Důkazy po obcích
 
-Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojově čitelná verze: `dukazy_vse.csv`.
+Sloučeno ze čtyř rešerší (1824 řádků, 227 obcí, 195 pramenů). Strojově čitelná verze: `dukazy_vse.csv`.
 
 ## (celé Dolňácko)
 
@@ -217,6 +217,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Buchlovice
 
+- *folklorní praxe (soubory, festivaly, soutěže)* · L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) (2019): Uherskohradišťsko – chasa chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti — s. 18; dotazník Slováckého muzea obcím Uherskohradišťska; Hostějov, Újezdec, Stříbrnice ani Vážany v článku nejsou [https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2019-01.pdf]
 - *folklorní praxe (soubory, festivaly, soutěže)* · Slovácké slavnosti vína a otevřených památek (Uh. Hradiště) – přehled mikroregionů (web) (2026): Uherskohradišťsko – mikroregion Buchlov se prezentuje na Slováckých slavnostech vína v Uh. Hradišti [https://www.slavnostivinauh.cz/mikroregiony]
 - *krojový typ* · J. Klvaňa: Kroj lidu slovenského na Moravě (1899): typ buchlovský – „zcela odchylný od okolního kroje“, mužský ráz „německohorácký“ — strana 6–7 (poř. 51–52) [literatura/stare_tisky_volna_dila/Klvana_kroje/1899_Klvana_Kroj_lidu_slovenskeho_na_Morave_OCR.txt]
 - *krojový typ* · J. Klvaňa in L. Niederle (ed.): Moravské Slovensko (převzato přes Sečková 2007, příl. 5–6) (1918–1923): krojová skupina F podhorácká – typ buchlovský [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
@@ -230,7 +231,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Bulhary
 
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): hlásí se k Podluží – folklor vzniká až po 1989 — Valtice: Valtická krojovaná společnost od 1999; Bulhary: soubor Hrozének od 2000 [https://www.lva.cz/folklor]
 
 ## Bučovice
@@ -345,7 +346,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): Podluží – jižní — lidé z obcí zasažených charvátskou kolonizací se sami nazývají Krobóti, ne Podlužáci; Starobřeclavané etnonym Podlužák odmítají (s. 9) [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
 - *odborná literatura* · J. Matuszková: Obec Hlohovec po prohlášení LVA památkou UNESCO, RegioM 2012 (2012): původně charvátské, akulturace k Podluží už v 18. stol. [https://www.rmm.cz/regiom/2012/11_matuszkova.pdf]
 - *odborná literatura* · F. Kašník: K problematice údajného vlivu Charvátů… na lidovou kulturu Podluží, Národopisná revue 1/2015 (2015): „charvátské Podluží“ – nedílná součást vlastního Podluží od konce 19. stol. — s. 45; červenice podle autora spíš převzali Charváti od Podlužáků než naopak [https://revue.nulk.cz/]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): do 1920 Dolní Rakousy; charvátská kolonizace 16. stol.; splynutí s Podlužím [https://cs.wikipedia.org/]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): Podluží – původní centrum [https://www.lva.cz/folklor]
 - *tanec a hudba* · Z. Jelínková: Lidové tance – Slovácko 3 (Podluží, Hanácké Slovácko), text z 90. let, web NÚLK 2019 (2019): širší Podluží (od připojení k Moravě) [https://www.lidovakultura.cz/lidove-tance/slovacko-3-cast/]
@@ -406,7 +407,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Dolní Dunajovice
 
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
 
 ## Dolní Lhota
 
@@ -485,7 +486,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): Podluží – jižní — lidé z obcí zasažených charvátskou kolonizací se sami nazývají Krobóti, ne Podlužáci; Starobřeclavané etnonym Podlužák odmítají (s. 9) [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
 - *odborná literatura* · J. Matuszková: Obec Hlohovec po prohlášení LVA památkou UNESCO, RegioM 2012 (2012): Podluží; výjimečné postavení (izolovanost, nářečí, mentalita); sami se zvou Krobóti — zbytky charvátštiny do počátku 20. stol. [https://www.rmm.cz/regiom/2012/11_matuszkova.pdf]
 - *odborná literatura* · F. Kašník: K problematice údajného vlivu Charvátů… na lidovou kulturu Podluží, Národopisná revue 1/2015 (2015): „charvátské Podluží“ – nedílná součást vlastního Podluží od konce 19. stol. — s. 45; červenice podle autora spíš převzali Charváti od Podlužáků než naopak [https://revue.nulk.cz/]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí jen do přechodného pásma — Břeclav: víc odpovědí „ne“, čtvrtina „ano“ [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): do 1920 Dolní Rakousy; charvátská kolonizace 16. stol.; splynutí s Podlužím [https://cs.wikipedia.org/]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): Podluží – západní (charvátská) část — Lednice: do 1938 dvojí hody, slovácké a německé; oživení po 1945 příchodem obyvatel z okolí; dnes hody obnovovány [https://www.lva.cz/folklor]
@@ -696,6 +697,10 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *krojový typ* · Klvaňa: Kroj lidu slovenského na Moravě – dokončení (zvl. otisk ČMMZ IX, č. 2; vlastní stránkování) (1899 (dokončení kolem 1909–1910)): kroj luhačovsko-pozlovský (okrsky valašsko-slovácké) — s. 16; nejzachovalejší v Doubravách, Hřivínově Újezdě a Kelníkách; na východě (Lhoty, Sehradice, Žilín, Kladná, Přečkovice, Petrůvka) u mužů skoro vymizel [literatura/stare_tisky_volna_dila/Klvana_kroje/1899_Klvana_Kroj_lidu_slovenskeho_na_Morave_OCR.txt]
 - *krojový typ* · Klvaňa/Niederle: Moravské Slovensko I – druhy krojů (přepis in Sečková 2007, příloha 6) (1918/1923): kroj valašsko-slovenský, typ luhačovsko-pozlovský („zanikající“) — počítán k Moravskému Slovensku [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
 - *odborná literatura* · Václavík: Luhačovské Zálesí (1930) – výčet obcí podle B. Petrákové (FolklorWeb; Malé Zálesí; Mikroregion Luhačovské Zálesí) (1930): Luhačovské Zálesí — 27 jmen (Petráková uvádí „26 obcí“) [https://www.malezalesi.cz/o-regionu/]
+
+## Klentnice
+
+- *krojový typ* · Obec Klentnice – web obce (Krojová chasa Klentnice) (2026): převzatý kroj – obec po výměně obyvatel nemá vlastní tradiční kroj; dosídlenci, hlavně ze Slovácka, „zvolili kyjovský kroj“ — hody pořádá chasa od roku 2009, spolek od 2017; dnešní kroj v dosídlené obci o regionu nevypovídá [https://www.klentnice.cz/organizace-a-spolky/krojova-chasa-klentnice/]
 
 ## Klobouky u Brna
 
@@ -914,8 +919,9 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · R. Jeřábek: Hanácké Slovácko a hanáčtí Slováci, Národopisná revue 1/1996 (1996): mimo – německé osídlení do 1945 (Valticko, Mikulovsko, jih Hustopečska) — charvátská kolonizace sahala „od Hlohovce přes Lednici až po Hovorany“ (s. 5) [https://revue.nulk.cz/]
 - *odborná literatura* · R. Jeřábek: Podluží a Podlužáci před vznikem vědeckého národopisu, Národopisná revue 1/1998 (1998): Dudík 1873: Slováci okolo Valtic, Lednice a Břeclavi; jižní hranice Slováků k Lednici a Ladné — s. 7 [https://revue.nulk.cz/wp-content/uploads/2021/04/r1-1998.pdf]
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): ve výčtu podlužáckých obcí chybí — u J. A. Zemana 1811 byla mezi Podlužáky „slovanská populace Lednice“ [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): za 1. republiky se „v mapách etnografického regionu Podluží neobjevovala“ — 1910: 99 Čechů, 2 246 Němců; tradici držely jen selské rodiny „slovácké Lednice“ [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): za 1. republiky se „v mapách etnografického regionu Podluží neobjevovala“ — 1910: 99 Čechů, 2 246 Němců; tradici držely jen selské rodiny „slovácké Lednice“ [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: úvod projektu Lednický kroj (A. Káňová) (nedatováno): Podluží přerušené – po roce 1945 kroj „bez pravidel“ přebírá součásti z ostatních částí Podluží i ze sousedních regionů; projekt chce Lednici „vrátit“ na etnografickou mapu — původní kroj se v obci teprve obnovuje; obce LVA podle úvodu patří k západnímu Podluží a zčásti zasahují do jihu Hanáckého Slovácka [https://lednickykroj.cz/]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): sami sebe: třetina „ano“, třetina „ne“, třetina „nevím“ — ostatní obce Lednici do Podluží většinou neřadí [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí jen do přechodného pásma — Břeclav: víc odpovědí „ne“, čtvrtina „ano“ [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): po 1945 vysídlení starousedlíků a výměna obyvatelstva [https://cs.wikipedia.org/]
@@ -1016,6 +1022,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Medlovice
 
+- *folklorní praxe (soubory, festivaly, soutěže)* · L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) (2019): Uherskohradišťsko – chasa chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti — s. 18; dotazník Slováckého muzea obcím Uherskohradišťska; Hostějov, Újezdec, Stříbrnice ani Vážany v článku nejsou [https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2019-01.pdf]
 - *folklorní praxe (soubory, festivaly, soutěže)* · Slovácké slavnosti vína a otevřených památek (Uh. Hradiště) – přehled mikroregionů (web) (2026): Uherskohradišťsko – mikroregion Buchlov se prezentuje na Slováckých slavnostech vína v Uh. Hradišti [https://www.slavnostivinauh.cz/mikroregiony]
 - *krojový typ* · J. Klvaňa: Kroj lidu slovenského na Moravě (1899): typ domanínsko-osvětimanský – „podobá se velice starému Hradištskému“; dětský i mužský oděv jako na Hradišťsku (krojem k Uherskohradišťsku) — strana 5 (poř. 50), OCR ř. 1831–1850; v přehledu typů strana 5 (poř. 6): „podobný poněkud Uhersko-Hradištskému“; haleny jako na Ostrožsku [literatura/stare_tisky_volna_dila/Klvana_kroje/1899_Klvana_Kroj_lidu_slovenskeho_na_Morave_OCR.txt]
 - *krojový typ* · J. Klvaňa in L. Niederle (ed.): Moravské Slovensko (převzato přes Sečková 2007, příl. 5–6) (1918–1923): krojová skupina F podhorácká – typ osvětimansko-domanínský (spolu se severokyjovským, vracovským, buchlovským) — tj. krojem blíž severnímu Kyjovsku než hradišťským krojům skupiny A [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
@@ -1030,6 +1037,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 - *folklorní praxe* · Břeclavský deník: Mikulovští hodovali. Poprvé v historii (podle výsledku vyhledávání) (2008): první krojové hody až 2008, podle podlužáckých zvyklostí [https://breclavsky.denik.cz/kultura_region/mikulov-zazil-prvni-krojove-hody20080628.html]
 - *folklorní praxe* · Z. Krůzová: Třicet let národopisného souboru Pálava, RegioM 2009 (2009): novoosídlenecké město bez vlastní tradice; soubor Pálava (1979) hraje Podluží, Dolňácko, Kopanice, později Hanácké Slovácko a moravské Charváty [https://www.rmm.cz/regiom/2009/kruzova_palava.pdf]
+- *folklorní praxe* · Festival Kraj beze stínu, Krumvíř – program 32. ročníku (popisy souborů) (2023): přenesený a smíšený folklor – soubory Pálava a Palavánek zpracovávají tradice krajů, odkud přišli dosídlenci po roce 1945 (Kyjovsko, Kopanice, Strání, Podluží, Hanácké Slovácko, Dolňácko, Uherskobrodsko) — stěžejní jsou pro Pálavu zvyky moravských Chorvatů; účast na přehlídce Hanáckého Slovácka o příslušnosti nevypovídá [https://www.krajbezestinu.cz/dalsi/minule-rocniky/32-rocnik/program-32-rocniku]
 - *mapa* · R. Jeřábek (kartografie K. Zpěvák): mapa Národopisné oblasti Moravy a Slezska – čtení z mapy (2000): mimo [https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_morava.jpg]
 - *mapa* · R. Malach, M. Válka: Etnografická rajonizace Moravy a Slezska (MU) – čtení z mapy (2015): mimo – oblast německého osídlení do 1945 [https://gistralik.muni.cz/data/02_diferenciace_a_rajonizace.pdf]
 - *mapa* · Tematický atlas Jihomoravského kraje, mapa Národopisné oblasti 1 : 900 000 – čtení z mapy (2017): mimo [https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf]
@@ -1075,6 +1083,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Moravský Žižkov
 
+- *folklorní praxe* · Festival Kraj beze stínu, Krumvíř – program 32. ročníku (popisy souborů) (2023): Hanácké Slovácko – dětský soubor Žižkovjánek se učí tance „z velké části z Hanáckého Slovácka“ a vystupuje na jeho přehlídce — soubor od roku 2005; Podluží popis nejmenuje [https://www.krajbezestinu.cz/dalsi/minule-rocniky/32-rocnik/program-32-rocniku]
 - *folklorní praxe* · V. Colledani, J. Šuba: Zavádka na Hanáckém Slovácku (MZM, katalog; ukázka) (2024): Hanácké Slovácko – zavádka se tančí — výzkum 2020–2023; zavádka zapsána 2023 na Seznam nemateriálních statků ČR [https://mzm.cz/uploads/tx_aimeos/1.d/files/2/e/2e69a60d_Zavadka_ukazky.pdf]
 - *folklorní praxe* · Festival Kraj beze stínu, Krumvíř – program 33. ročníku (zavádka chas) (2025): Hanácké Slovácko – krojovaný pár chasy v zavádce na zahájení festivalu [https://www.krajbezestinu.cz/dalsi/minule-rocniky/33-rocnik/program-33-rocniku]
 - *krojový typ* · J. Klvaňa: Kroj lidu slovenského na Moravě (ČVSMO 1898–99, pokr. ČMMZ 1911) (1899): dvojí kroj: „rodiny slovácké“ (od Břeclavi) podlužácký, rodiny z Bílovic hanácko-slovácký — část I, s. 4 a 6–7; část II, s. 1 pozn.: „Rody ty z většiny do dnes se krojem odlišují“ [https://www.digitalniknihovna.cz/]
@@ -1091,7 +1100,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · NÚLK: Mužské taneční projevy III – Hanácké Slovácko (výčet podle R. Jeřábka) (2001): Hanácké Slovácko – jih — výčet „vyšli z vymezení Jeřábkova“ (s. 8); i na mapce část B [https://www.lidovakultura.cz/wp-content/uploads/2026/02/hanacke-slovacko.pdf]
 - *odborná literatura* · S. Nezhodová: Hustopeče – národopisná charakteristika, RegioM 2000–2001 (2001): jižní okrsek hanácko-slováckého kroje sahá „k hranicím Podluží“ [https://www.rmm.cz/regiom/2000-2001/16_nezhodova.pdf]
 - *odborná literatura* · Wikipedie (cs): Hanácké Slovácko – vymezení podle Z. Jelínkové 1984 a nezdrojované doplňky (2026): Hanácké Slovácko – hraniční obec (Jelínková 1984) [https://cs.wikipedia.org/wiki/Han%C3%A1ck%C3%A9_Slov%C3%A1cko]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): na pomezí; chasa nosí kroj Hanáckého Slovácka, vdané ženy podlužácký — koncem 19. stol. dvojí kroj (osadníci z Břeclavi i z Bílovic) [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): na pomezí; chasa nosí kroj Hanáckého Slovácka, vdané ženy podlužácký — koncem 19. stol. dvojí kroj (osadníci z Břeclavi i z Bílovic) [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): sami sebe: nikdo „ne“, třetina „nevím“, zbytek „ano“ (obyvatel Podluží) — malý vzorek (řádově 15 respondentů na obec, přes školy) [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí do slabší zóny Podluží (2. pásmo) — obr. 22 [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): „hanáckoslovácká obec“ — https://cs.wikipedia.org/wiki/Moravsk%C3%BD_%C5%BDi%C5%BEkov [https://cs.wikipedia.org/]
@@ -1121,6 +1130,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *krojový typ* · J. Teturová: Novodobá hodová tradice v Dobročkovicích (Národopisná revue 3/2014), s. 236 pozn. 25 (2014): Kyjovsko – okrsek mutěnicko-hovoranský se silným vlivem Podluží [https://revue.nulk.cz/?p=1802]
 - *nářečí* · F. Bartoš: Dialektologie moravská I (1886): nářeční znaky shodné s Podlužím (tvary zájmen aj.) — OCR ř. 2172–2196, s. 31–32 [https://archive.org/details/dialektologiemor01bartuoft]
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): mimo Podluží – přejatý slavnostní podlužácký kroj — „podmanivá, ba poněkud agresivní“ podlužácká kultura proniká do sousedství (s. 9) [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
+- *sebeidentifikace obce* · Kudy z nudy (CzechTourism): Folklorní i vinařské Mutěnice (kontakt Obec Mutěnice) (2026): Podluží krojem – folklorní tradice „umocněné podlužáckými kroji, slováckými písněmi a tanci“ — propagační text; Kyjovsko nezmiňuje [https://www.kudyznudy.cz/aktivity/folklorni-i-vinarske-mutenice]
 - *svazky obcí a MAS* · MAS Jižní Slovácko (dříve Dolní Morava) – členové, půjčovna krojů (web) (2026): MAS Jižní Slovácko (Podluží + Hodonínsko) [https://www.jiznislovacko.cz/o-spolku/organy-spolku/valna-hromada/seznam-clenu]
 - *svazky obcí a MAS* · SMO ČR: ORP Kyjov – analýza DSO (cca 2014): DSO Mutěnka (s Kyjovem, Svatobořicemi-Mistřínem a Dubňany) [https://smocr.cz/shared/clanky/5339/ORP%20Kyjov%20-%20anal%C3%BDza%20DSO.pdf]
 - *tanec a hudba* · J. M. Krist: Mužské taneční projevy I – Verbuňk na Kyjovsku (NÚLK), s. 7 + mapka (2000): „Mutěnsko-Hovoransko“ – sousední oblast (E na mapce), do národopisného Kyjovska nepočítáno — obce na mapce jmenovány nejsou; Šardice ve výčtu Kyjovska chybějí [https://www.lidovakultura.cz/wp-content/uploads/2026/02/kyjovsko.pdf]
@@ -1202,7 +1212,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · NÚLK: Mužské taneční projevy III – Hanácké Slovácko (výčet podle R. Jeřábka) (2001): Hanácké Slovácko – jih — výčet „vyšli z vymezení Jeřábkova“ (s. 8); i na mapce část B [https://www.lidovakultura.cz/wp-content/uploads/2026/02/hanacke-slovacko.pdf]
 - *odborná literatura* · Wikipedie (cs): Hanácké Slovácko – vymezení podle Z. Jelínkové 1984 a nezdrojované doplňky (2026): Hanácké Slovácko – hraniční obec (Jelínková 1984) [https://cs.wikipedia.org/wiki/Han%C3%A1ck%C3%A9_Slov%C3%A1cko]
 - *odborná literatura* · Wikipedie (cs): Hanácké Slovácko – vymezení podle Z. Jelínkové 1984 a nezdrojované doplňky (2026): dnes „pevná součást Podluží“ (nezdrojované tvrzení hesla) [https://cs.wikipedia.org/wiki/Han%C3%A1ck%C3%A9_Slov%C3%A1cko]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): autorka řadí k severnímu Podluží (podlužácký kroj zaváděn od pol. 20. stol., vytlačil hanácko-slovácký) — zavedení kroje souviselo s folklorním programem Moravských naftových dolů [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): autorka řadí k severnímu Podluží (podlužácký kroj zaváděn od pol. 20. stol., vytlačil hanácko-slovácký) — zavedení kroje souviselo s folklorním programem Moravských naftových dolů [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí do slabší zóny Podluží (2. pásmo) — obr. 22 [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *svazky obcí a MAS* · DSO Region Podluží – členské obce (podle Wikipedie) (1999): člen svazku Region Podluží — správní svazek, ne národopisné vymezení [https://cs.wikipedia.org/wiki/Region_Podlu%C5%BE%C3%AD]
 - *tanec a hudba* · Z. Jelínková: Zavádka a skočná I (OKS Břeclav 1984), čteno v originále (1984): Hanácké Slovácko – hraniční obec na jihu — s. 7: „Od Podivína pak vede hranice na Velké Bílovice, Moravský Žižkov, Nový Podvorov, Čejkovice“; zavádky z Velkých Bílovic, Moravského Žižkova a Čejkovic jsou ve sbírce [https://www.digitalniknihovna.cz/mzk/uuid/uuid:5ae13700-9b9d-11e8-a1e1-005056827e51]
@@ -1293,6 +1303,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Osvětimany
 
+- *folklorní praxe (soubory, festivaly, soutěže)* · L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) (2019): Uherskohradišťsko – obec v dotazníku Slováckého muzea; chasa se zapojuje do masopustní obchůzky — s. 14; mezi obcemi v průvodu Slavností vína jmenována není [https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2019-01.pdf]
 - *folklorní praxe (soubory, festivaly, soutěže)* · Slovácké slavnosti vína a otevřených památek (Uh. Hradiště) – přehled mikroregionů (web) (2026): Uherskohradišťsko – mikroregion Buchlov se prezentuje na Slováckých slavnostech vína v Uh. Hradišti [https://www.slavnostivinauh.cz/mikroregiony]
 - *krojový typ* · J. Klvaňa: Kroj lidu slovenského na Moravě (1899): typ domanínsko-osvětimanský – „podobá se velice starému Hradištskému“; dětský i mužský oděv jako na Hradišťsku (krojem k Uherskohradišťsku) — strana 5 (poř. 50), OCR ř. 1831–1850; v přehledu typů strana 5 (poř. 6): „podobný poněkud Uhersko-Hradištskému“; haleny jako na Ostrožsku [literatura/stare_tisky_volna_dila/Klvana_kroje/1899_Klvana_Kroj_lidu_slovenskeho_na_Morave_OCR.txt]
 - *krojový typ* · J. Klvaňa in L. Niederle (ed.): Moravské Slovensko (převzato přes Sečková 2007, příl. 5–6) (1918–1923): krojová skupina F podhorácká – typ osvětimansko-domanínský (spolu se severokyjovským, vracovským, buchlovským) — tj. krojem blíž severnímu Kyjovsku než hradišťským krojům skupiny A [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
@@ -1319,6 +1330,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Ořechov
 
+- *folklorní praxe (soubory, festivaly, soutěže)* · L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) (2019): Uherskohradišťsko – chasa chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti — s. 18; dotazník Slováckého muzea obcím Uherskohradišťska; Hostějov, Újezdec, Stříbrnice ani Vážany v článku nejsou [https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2019-01.pdf]
 - *krojový typ* · J. Klvaňa in L. Niederle (ed.): Moravské Slovensko (převzato přes Sečková 2007, příl. 5–6) (1918–1923): Uherskohradišťsko – typ hradišťský, odstín polešovský (skupina A dolské kroje) — Moravský Písek: ženy polešovský, muži veselský [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
 - *odborná literatura* · J. Blahůšek: Uherskohradišťské Dolňácko – rozvržení sídla v terénu (Park Rochus; archiv 2021) (cca 2015): Uherskohradišťské Dolňácko (54 obcí, vymezení „Košíky – Medlovice – Hluk – Zlámanec“) — odkazuje na R. Habartovou: Národopisné vymezení uherskohradišťského Dolňácka (Slovácké muzeum, nedat.) [http://web.archive.org/web/20210507192856/https://www.parkrochus.cz/doc/172/]
 - *tanec a hudba* · Z. Jelínková: Uherskohradišťsko s Napajedelskem a Uherskoostrožskem (web NÚLK) (1990s/web): Uherskohradišťsko (podhůří Chřibů „až po Buchlovice“) [https://www.lidovakultura.cz/lidove-tance/slovacko-2-cast/uherskohradistsko-s-napajedelskem-a-uherskoostrozskem/]
@@ -1400,7 +1412,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · Škubal 1995, Doležálek 2006, Tarcalová 2016 – převyprávěno v BP M. Němečka 2018 (2018): přechodná oblast Haná–Slovácko (Tarcalová 2016) [https://theses.cz/id/vhathk/]
 - *odborná literatura* · Wikipedie (cs): Hanácké Slovácko – vymezení podle Z. Jelínkové 1984 a nezdrojované doplňky (2026): Hanácké Slovácko – hraniční obec (Jelínková 1984) [https://cs.wikipedia.org/wiki/Han%C3%A1ck%C3%A9_Slov%C3%A1cko]
 - *odborná literatura* · Wikipedie (cs): Hanácké Slovácko – vymezení podle Z. Jelínkové 1984 a nezdrojované doplňky (2026): dnes „pevná součást Podluží“ (nezdrojované tvrzení hesla) [https://cs.wikipedia.org/wiki/Han%C3%A1ck%C3%A9_Slov%C3%A1cko]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní část; renesance podlužáckého kroje, ale „většina badatelů“ ho do Podluží nezařazuje [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní část; renesance podlužáckého kroje, ale „většina badatelů“ ho do Podluží nezařazuje [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): sami sebe: nejvíc „ne“, třetina „ano“, čtvrtina „nevím“ [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí jen do přechodného pásma — obr. 22 [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *svazky obcí a MAS* · DSO Region Podluží – členské obce (podle Wikipedie) (1999): není členem svazku Region Podluží — Velké Bílovice, Podivín a Rakvice jsou v DSO Lednicko-valtický areál [https://cs.wikipedia.org/wiki/Region_Podlu%C5%BE%C3%AD]
@@ -1415,6 +1427,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Polešovice
 
+- *folklorní praxe (soubory, festivaly, soutěže)* · L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) (2019): Uherskohradišťsko – chasa chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti — s. 18; dotazník Slováckého muzea obcím Uherskohradišťska; Hostějov, Újezdec, Stříbrnice ani Vážany v článku nejsou [https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2019-01.pdf]
 - *krojový typ* · J. Klvaňa in L. Niederle (ed.): Moravské Slovensko (převzato přes Sečková 2007, příl. 5–6) (1918–1923): Uherskohradišťsko – typ hradišťský, odstín polešovský (skupina A dolské kroje) — Moravský Písek: ženy polešovský, muži veselský [http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf]
 - *odborná literatura* · J. Blahůšek: Uherskohradišťské Dolňácko – rozvržení sídla v terénu (Park Rochus; archiv 2021) (cca 2015): Uherskohradišťské Dolňácko (54 obcí, vymezení „Košíky – Medlovice – Hluk – Zlámanec“) — odkazuje na R. Habartovou: Národopisné vymezení uherskohradišťského Dolňácka (Slovácké muzeum, nedat.) [http://web.archive.org/web/20210507192856/https://www.parkrochus.cz/doc/172/]
 - *svazky obcí a MAS* · Slovácké slavnosti vína a otevřených památek (Uh. Hradiště) – přehled mikroregionů (web) (2026): Mikroregion Staroměstsko (Uherskohradišťsko) [https://www.slavnostivinauh.cz/mikroregiony]
@@ -1464,7 +1477,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): Podluží – jižní — lidé z obcí zasažených charvátskou kolonizací se sami nazývají Krobóti, ne Podlužáci; Starobřeclavané etnonym Podlužák odmítají (s. 9) [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
 - *odborná literatura* · J. Matuszková: Obec Hlohovec po prohlášení LVA památkou UNESCO, RegioM 2012 (2012): původně charvátské, akulturace k Podluží už v 18. stol. [https://www.rmm.cz/regiom/2012/11_matuszkova.pdf]
 - *odborná literatura* · F. Kašník: K problematice údajného vlivu Charvátů… na lidovou kulturu Podluží, Národopisná revue 1/2015 (2015): „charvátské Podluží“ – nedílná součást vlastního Podluží od konce 19. stol. — s. 45; červenice podle autora spíš převzali Charváti od Podlužáků než naopak [https://revue.nulk.cz/]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): do 1920 Dolní Rakousy; charvátská kolonizace 16. stol.; splynutí s Podlužím [https://cs.wikipedia.org/]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): Podluží – původní centrum [https://www.lva.cz/folklor]
 - *tanec a hudba* · Z. Jelínková: Lidové tance – Slovácko 3 (Podluží, Hanácké Slovácko), text z 90. let, web NÚLK 2019 (2019): širší Podluží (od připojení k Moravě) [https://www.lidovakultura.cz/lidove-tance/slovacko-3-cast/]
@@ -1700,7 +1713,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *mapa* · R. Malach, M. Válka: Etnografická rajonizace Moravy a Slezska (MU) – čtení z mapy (2015): Podluží [https://gistralik.muni.cz/data/02_diferenciace_a_rajonizace.pdf]
 - *odborná literatura* · A. Boháč: Území moravského Slovenska a jeho hranice, Moravské Slovensko II, kap. XI (1922): Moravské Slovensko — Břeclav jako východisko hranice [https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7]
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): Podluží – jižní — lidé z obcí zasažených charvátskou kolonizací se sami nazývají Krobóti, ne Podlužáci; Starobřeclavané etnonym Podlužák odmítají (s. 9) [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): Podluží – západní (charvátská) část [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): Podluží – původní centrum [https://www.lva.cz/folklor]
 - *tanec a hudba* · Z. Jelínková: Lidové tance – Slovácko 3 (Podluží, Hanácké Slovácko), text z 90. let, web NÚLK 2019 (2019): Dolní Podluží [https://www.lidovakultura.cz/lidove-tance/slovacko-3-cast/]
 
@@ -1978,7 +1991,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 - *odborná literatura* · R. Jeřábek: Podluží a Podlužáci před vznikem vědeckého národopisu, Národopisná revue 1/1998 (1998): Dudík 1873: Slováci okolo Valtic, Lednice a Břeclavi; jižní hranice Slováků k Lednici a Ladné — s. 7 [https://revue.nulk.cz/wp-content/uploads/2021/04/r1-1998.pdf]
 - *odborná literatura* · NÚLK: Mužské taneční projevy II – Podluží (slovácký verbuňk), kap. Podluží – vymezení (2001): ve výčtu podlužáckých obcí chybí — u J. A. Zemana 1811 byla mezi Podlužáky „slovanská populace Lednice“ [https://www.lidovakultura.cz/wp-content/uploads/2026/02/podluzi.pdf]
 - *odborná literatura* · Škubal 1995, Doležálek 2006, Tarcalová 2016 – převyprávěno v BP M. Němečka 2018 (2018): Slovácko „protaženo“ přes Valtice a Mikulov (Škubal 1995) × zbytek ORP Břeclav do Slovácka nepatří (Doležálek 2006) — obojí z druhé ruky [https://theses.cz/id/vhathk/]
-- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (autorka na stránce neuvedena) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
+- *odborná literatura* · lednickykroj.cz: Národopisný region Podluží; Lednice – historický vývoj (texty A. Káňová) (nedatováno): přejatý podlužácký kroj v obci dosídlené po 1945 [https://lednickykroj.cz/narodopisny-region-podluzi]
 - *sebeidentifikace obce* · L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (DP JČU) – dotazník, 266 respondentů ze 17 obcí (2013): ostatní je řadí jen do přechodného pásma — Břeclav: víc odpovědí „ne“, čtvrtina „ano“ [https://dspace.jcu.cz/handle/20.500.14390/30509]
 - *sebeidentifikace obce* · Wikipedie (cs): heslo obce (2026): do 1920 Dolní Rakousy; do 1945 německé město [https://cs.wikipedia.org/]
 - *svazky obcí a MAS* · DSO Lednicko-valtický areál: web Folklor (projekt Historie a současnost folklorního života v obcích LVA) (2021): hlásí se k Podluží – folklor vzniká až po 1989 — Valtice: Valtická krojovaná společnost od 1999; Bulhary: soubor Hrozének od 2000 [https://www.lva.cz/folklor]
@@ -2402,6 +2415,7 @@ Sloučeno ze čtyř rešerší (1813 řádků, 226 obcí, 190 pramenů). Strojov
 
 ## Ždánice
 
+- *folklorní praxe* · Festival Kraj beze stínu, Krumvíř – program 32. ročníku (popisy souborů) (2023): Hanácké Slovácko – Chasa ze Ždánic je „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje na jeho přehlídce — soubor vznikl 2009 ze zakládajících členů souboru Ždáničan; jezdí i do Strážnice, Kyjova a Milotic [https://www.krajbezestinu.cz/dalsi/minule-rocniky/32-rocnik/program-32-rocniku]
 - *folklorní praxe* · V. Colledani, J. Šuba: Zavádka na Hanáckém Slovácku (MZM, katalog; ukázka) (2024): Hanácké Slovácko – zavádka v letech 2021–2023 nezaznamenána — autoři obeslali 46 obcí vybraných podle map a webů; Kurdějov ve výčtu není [https://mzm.cz/uploads/tx_aimeos/1.d/files/2/e/2e69a60d_Zavadka_ukazky.pdf]
 - *folklorní praxe* · Soutěž o nejlepšího tanečníka slováckého verbuňku – regionální kolo Hanácké Slovácko, výsledky (2025): tanečník soutěží za Hanácké Slovácko (2025) — jména soutěžících neuvádím [https://www.krajbezestinu.cz/soutez-verbiru/vysledky-minulych-rocniku]
 - *krojový typ* · J. Klvaňa: Kroj lidu slovenského na Moravě (ČVSMO 1898–99, pokr. ČMMZ 1911) (1899): 26. severní kroj hanácko-slovácký – ale osada „hanácká, lépe řečeno brněnská“ (mluví se hanácky) — 1911, s. 11: od Klobouk „až po Ždánice skorém mluví se hanácky“ [https://www.digitalniknihovna.cz/]

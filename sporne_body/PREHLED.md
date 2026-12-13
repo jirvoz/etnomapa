@@ -1,6 +1,6 @@
 # Sporné body: přehled podkladů k rozhodnutí
 
-Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1813 řádků ze 190 pramenů).
+Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 13. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1824 řádků ze 195 pramenů).
 
 ## Rozhodovací list
 
@@ -192,7 +192,7 @@ Kam patří pás obcí mezi Podivínem a Čejkovicemi: Velké Bílovice, Moravsk
 - pro: Nový Poddvorov: podlužácký kroj od poloviny 20. století (NÚLK, Matuszková 2014), člen Regionu Podluží.
 - pro: Moravský Žižkov: dvojí kroj už u Klvani 1899 (obec osadili zčásti hanáčtí Slováci, zčásti Podlužáci), člen Regionu Podluží, obyvatelé se k Podluží hlásí.
 - pro: Podivín má důvody pro obojí: Klvaňa, Jeřábek (1996) a Jelínková ho mají v Hanáckém Slovácku; pro Podluží mluví dnešní kroj, hody od roku 1976 a atlas JMK. K. Zigáčková (diplomová práce MU): v Podivíně dnes převažují podlužácké kroje, historicky ale do Podluží nespadá.
-- proti: Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku.
+- proti: Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí tance „z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023).
 
 **Varianta C: Jádra barvou, tři přechodné obce šrafou**
 
@@ -413,6 +413,7 @@ Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osv�
 - pro: Klvaňa (1899) popisuje domanínsko-osvětimanský kroj jako podobný hradišťskému; Bartoš (1886) dává Domanín, Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi.
 - pro: Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně.
 - pro: M. Náplavová (sborník Slovácko 1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; Osvětimany patřily k buchlovskému panství.
+- pro: L. Tarcalová (sborník Slovácko 2019): chasa z Medlovic, Buchlovic, Ořechova a Polešovic chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti; Osvětimany jsou v jejím přehledu obcí Uherskohradišťska u masopustu.
 
 **Varianta C: Celé Podchřibí ke Kyjovsku**
 
@@ -496,6 +497,7 @@ Valticko patřilo do roku 1920 k Dolním Rakousům. Tři obce byly charvátské 
 - pro: Valtice žádnou takovou vrstvu nemají.
 - pro: Zigáčková (diplomová práce MU): Lednice se do poloviny 19. století řadila k Podluží; Valtice, Bulhary a Mikulov patří k obcím, které se k Podluží hlásí, ač do něj historicky nespadají.
 - proti: Roku 1910 žilo v Lednici jen 99 Čechů; mapy Jeřábka i Malacha a Války ji nechávají mimo.
+- proti: A. Káňová (web Lednický kroj): po roce 1945 lednický kroj „bez pravidel“ přebírá součásti z celého Podluží i ze sousedních regionů; původní kroj se v obci teprve obnovuje.
 
 **Varianta D: Vlastní značka „moravští Charváti“**
 
@@ -562,6 +564,7 @@ Města bez vlastního krojového typu (Hodonín, Bzenec, Koryčany) a mutěnsko-
 - proti: K Podluží nebo jako přechod: Klvaňa (1918) ho dal do skupiny s podlužáckým krojem, ženský kroj se už 1899 klonil k Podluží; NÚLK vede Mutěnsko-Hovoransko mimo národopisné Kyjovsko.
 - proti: R. Jeřábek (2000) popisuje šíření podlužáckého kroje do obcí na severní hranici Podluží, hlavně na Kyjovsku.
 - proti: Zigáčková (diplomová práce MU): v Mutěnicích se od meziválečného období nosí severopodlužácký kroj, dnes ve všech generacích; v Čejči, Hovoranech, Karlíně a Šardicích nosí svobodní podlužácké červenice, dívky variantu kyjovského kroje.
+- proti: Mutěnice samy píší o folklorních tradicích „umocněných podlužáckými kroji“ (text obce na portálu Kudy z nudy).
 
 **Co ukazují mapy**
 
@@ -617,6 +620,7 @@ Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice k
 - pro: Jeřábek (1996), NÚLK (2001), Seifertová (2009) a všechny tři novější mapy.
 - pro: Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany a s obcemi na jižních svazích Ždánického lesa (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice).
 - pro: Jednotí kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj.
+- pro: Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje na jeho přehlídce (program festivalu Kraj beze stínu 2023).
 - proti: Jelínková (1984, s. 7) vede západní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou (v Lovčičkách zná jen „skládku“, zbytek zavádky); do návrhu se dostaly přes seznam na Wikipedii a oporu mají jen v mapě Malach–Válka a v seznamu Moravského zemského muzea (2024).
 
 **Varianta nejširší: I obce dosídlené po roce 1945 (Hustopeče, Popice, Starovice, Kurdějov, Přítluky, Zaječí)**
@@ -624,6 +628,7 @@ Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice k
 - pro: Hustopeče a Popice dnes patří mezi obce se zavádkou; NÚLK i MZM mluví o příklonu k Hanáckému Slovácku.
 - proti: Do roku 1945 německé obce, tradice je přejatá; pro Kurdějov a Starovice se doklad o dnešním folkloru nenašel.
 - proti: Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl český živel do poloviny 20. století podmínky pro vlastní kulturu.
+- proti: Dnešní kroj v dosídlené obci o příslušnosti nevypovídá: v Klentnici si dosídlenci „zvolili kyjovský kroj“ (web obce) a mikulovské soubory Pálava a Palavánek zpracovávají tradice všech krajů, odkud dosídlenci přišli.
 - proti: Původní stav byl nedůsledný: Popice, Starovice a Kurdějov v něm byly, Přítluky a Zaječí ne.
 
 **Co ukazují mapy**

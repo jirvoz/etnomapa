@@ -2,7 +2,7 @@
 
 Čtyři sporné body: (1) Podchřibí, (2) města bez krojového typu, (3) přechod Kyjovsko / Podluží / Hanácké Slovácko,
 (4) severní okraj Uherskohradišťska. Každé tvrzení má pramen; řádky po obcích jsou strojově v `sporne_body/dukazy_D.csv`
-(358 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
+(364 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
 
 **Zkratky pramenů**
 
@@ -17,6 +17,7 @@
 | UNESCO 2004 | nominace Slovácký verbuňk, s. 5 pozn. 8: výzkum NÚLK 2004, seznam obcí Slovácka | `literatura/verbunk_UNESCO/Verbunk_nominace_CZ.pdf`; výpis `literatura/sporne_body/D/Verbunk_nominace_UNESCO_2004_seznam_obci_vypis.txt` |
 | Kondrová 2004 | Typologie textilní sbírky Slováckého muzea (Slovácko 46), tabulka krojových typů za s. 40 | `literatura/slovacko_sbornik_SM/slovacko-2004-01.pdf` |
 | Hrbáčová 2020 | Ženský lidový oděv na jižním Kyjovsku (Slovácko 62) | `literatura/slovacko_sbornik_SM/slovacko-2020-01.pdf` |
+| Tarcalová 2019 | L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) | `literatura/slovacko_sbornik_SM/slovacko-2019-01.pdf` |
 | Teturová 2014 | Novodobá hodová tradice v Dobročkovicích (Národopisná revue 3/2014), s. 236 pozn. 25 | `literatura/narodopisna_revue/Narodopisna_revue_2014-3_…pdf` |
 | Šimša 2025 | přednášky Regionální typy lidového oděvu (FF MU) | `literatura/muni_is_prednasky/13_…`, `14_…`, `18_…Kyjovsko.pdf` |
 | Park Rochus | J. Blahůšek: Uherskohradišťské Dolňácko – rozvržení sídla v terénu (archiv 2021) | `literatura/sporne_body/D/ParkRochus_…txt` |
@@ -60,6 +61,7 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 | Teturová | 2014 | krojový typ | Žeravice jsou samostatný krojový okrsek v rámci Kyjovska. | s. 236 pozn. 25 |
 | Mikroregion Buchlov | 2026 | svazky obcí | 14 obcí: Buchlovice, Boršice, Břestek, Hostějov, Medlovice, Modrá, Osvětimany, Salaš, Staré Hutě, Stupava, Stříbrnice, Tupesy, Velehrad, Zlechov. | buchlov.cz |
 | Slovácké slavnosti vína | 2026 | folklorní praxe | Mikroregion Buchlov se prezentuje v Uherském Hradišti; Újezdec, Vážany a Polešovice vystupují v mikroregionu Staroměstsko. | slavnostivinauh.cz |
+| Tarcalová 2019 | 2019 | folklorní praxe | Dotazník Slováckého muzea obcím Uherskohradišťska. Chasa z Medlovic, Buchlovic, Ořechova a Polešovic chodí v kroji v průvodu Slováckých slavností vína v Uherském Hradišti; chasa z Osvětiman a Medlovic se zapojuje do masopustní obchůzky. Hostějov, Újezdec, Stříbrnice ani Vážany článek nejmenuje. | s. 14 a 18 |
 | DSO Kyjov; MAS Kyjovské Slovácko | cca 2014; 2026 | svazky obcí | Mikroregion **Bzenecko**: Bzenec, Domanín, Moravský Písek, Syrovín, Těmice, Žeravice. Svazek **Podchřibí** (kyjovský): Ježov, Kelčany, Labuty, Skalka, Vřesovice, Žádovice. Oba patří do MAS Kyjovské Slovácko v pohybu. | PDF s. 53, 61; web MAS |
 | ZLK hody | cca 2016 | folklorní praxe | Hody s právem se drží ve 47 obcích bývalého okresu Uherské Hradiště (jmenný seznam ve výtahu není). | oddíl 3 Zeměpisná lokalizace |
 
@@ -83,7 +85,7 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 - Klvaňa 1899 popisuje kroj jako zjednodušený starý hradišťský, tedy příbuzný na východ, ne ke Kyjovu.
 - Bartoš 1886 dává Domanín, Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi, proti „polohanáckému“ Kyjovsku.
 - NÚLK V (2002) je sem počítá výslovně a jmenovitě; Park Rochus a Mikroregion Buchlov to potvrzují pro obce v okrese Uherské Hradiště.
-- Dnešní praxe: tyto obce vystupují v Uherském Hradišti (slavnosti vína).
+- Dnešní praxe: tyto obce vystupují v Uherském Hradišti (slavnosti vína). Podle Tarcalové (2019) chodí v průvodu slavností v kroji chasa z Medlovic, Buchlovic, Ořechova a Polešovic; Osvětimany jsou v jejím přehledu obcí Uherskohradišťska jen u masopustu.
 - Náplavová (1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; Osvětimany patřily k buchlovskému panství.
 
 **Pro Kyjovsko:**
@@ -212,6 +214,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 | Kondrová | 2004 | krojový typ | Mutěnicko-hovoranský (225 předmětů) a vracovský (112) jsou samostatné typy sbírky. | tabulka za s. 40 |
 | DSO Kyjov; MAS | cca 2014; 2026 | svazky obcí | Mikroregion Hovoransko: Hovorany, Čejč, Karlín, Šardice (Terezín podle Wikipedie) – v MAS Kyjovské Slovácko. Mutěnice: DSO Mutěnka s Kyjovem, Dubňany a Svatobořicemi-Mistřínem, ale MAS Jižní Slovácko (Podluží + Hodonínsko). Dubňany a Ratíškovice: Mikroregion Hodonínsko. | PDF kap. 3.2 a s. 24; weby |
 | Wikipedie | 2026 | sebeidentifikace | Šardice: střet kyjovského Dolňácka (tmavý kroj) s Podlužím (červené nohavice). | `wikipedie_vypisy/Šardice.txt` |
+| Kudy z nudy | 2026 | sebeidentifikace | Mutěnice: folklorní tradice „umocněné podlužáckými kroji, slováckými písněmi a tanci“; kontaktem stránky je obec. Kyjovsko text nezmiňuje. | `web_vypisy/Kudyznudy_Mutenice.txt` |
 | UNESCO 2004 | 2004 | folklorní praxe | Všechny tyto obce jsou v seznamu obcí Slovácka, kde se verbuňk tančí; podoblast neurčena. | s. 5 |
 
 ### Po obcích
@@ -234,7 +237,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 **K Podluží nebo jako přechod:**
 - Klvaňa 1918 ho dal do jedné skupiny s podlužáckým krojem; ženský kroj se už 1899 klonil k Podluží; Bartoš uvádí nářeční shody Hovoran a Mutěnic s Podlužím.
-- NÚLK I vede Mutěnsko-Hovoransko jako oblast mimo národopisné Kyjovsko; Mutěnice podle NÚLK II nově nosí podlužácký kroj a jsou v MAS s Podlužím.
+- NÚLK I vede Mutěnsko-Hovoransko jako oblast mimo národopisné Kyjovsko; Mutěnice podle NÚLK II nově nosí podlužácký kroj a jsou v MAS s Podlužím; k podlužáckému kroji se hlásí i text obce na portálu Kudy z nudy.
 - Pozor: stejná skupina B zahrnuje i jižní Kyjovsko, které nikdo k Podluží neřadí. Skupina tedy sama o sobě Podluží neznamená.
 
 **Dělit jižní a severní Kyjovsko:** shodují se Klvaňa (1899 i 1918), NÚLK I, Hrbáčová, Teturová i Šimša; seznam obcí je ve všech stejný. Klvaňův výrok o tom, že severní obce se nepočítaly za Slováky, je vhodná zajímavost na plakát.

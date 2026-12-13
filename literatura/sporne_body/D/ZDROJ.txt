@@ -10,6 +10,7 @@ web_vypisy/Slavnosti_vina_UH_mikroregiony.txt · https://www.slavnostivinauh.cz/
 web_vypisy/MAS_Kyjovske_Slovacko_region.txt · https://www.kyjovske-slovacko.com/cs/region · textový výpis stránky
 web_vypisy/MAS_Jizni_Slovacko_clenove.txt · https://www.jiznislovacko.cz/o-spolku/organy-spolku/valna-hromada/seznam-clenu · textový výpis stránky (zkráceno)
 web_vypisy/MAS_Jizni_Slovacko_pujcovna_kroju.txt · https://www.jiznislovacko.cz/nase-uspechy/pujcovna-kroju-na-podluzi · textový výpis stránky (zkráceno)
+web_vypisy/Kudyznudy_Mutenice.txt · https://www.kudyznudy.cz/aktivity/folklorni-i-vinarske-mutenice · textový výpis stránky (staženo 2026-12-13)
 web_vypisy/Wikipedie_Mikroregion_Hodoninsko.txt · https://cs.wikipedia.org/wiki/Mikroregion_Hodon%C3%ADnsko · CC BY-SA 4.0
 wikipedie_vypisy/*.txt · https://cs.wikipedia.org/wiki/<název> (API extracts) · CC BY-SA 4.0; Hodonín, Napajedla, Otrokovice, Šardice, Žeravice, Dolňácko, Koryčany, Halenkovice, Vracov
 

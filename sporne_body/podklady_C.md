@@ -2,7 +2,7 @@
 
 Tři sporné body: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** západ Podluží (Valticko, Lednice, někdejší charvátské obce), **(3)** západní a severozápadní okraj Slovácka (Hustopečsko, Kloboucko, Ždánicko, Mikulovsko).
 
-- Důkazy po obcích jsou v `sporne_body/dukazy_C.csv` (629 řádků, 72 obcí, 41 pramenů; jeden řádek = jeden pramen o jedné obci).
+- Důkazy po obcích jsou v `sporne_body/dukazy_C.csv` (634 řádků, 73 obcí, 44 pramenů; jeden řádek = jeden pramen o jedné obci).
 - Nově stažené prameny jsou v `literatura/sporne_body/C/` (14 MB, seznam v `ZDROJ.txt`).
 - Chráněné texty parafrázuji; doslovně cituji jen krátce. Volná díla (Klvaňa, Boháč, Folprecht, Vlastivěda moravská) cituji volněji.
 - Mapy jsem četl z rastrů v `mapy_hranic/`. Jsou schematické, u obcí při hranici počítejte s chybou 2–3 km.
@@ -31,9 +31,10 @@ Tři sporné body: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** z�
 | Mračnová 2015 | BP ZČU o festivalu Podluží v písni a tanci | `literatura/2015_Mracnova_*.pdf` |
 | Němeček 2018 | BP UP; převypráví Trávníčka 1926, Škubala 1995, Doležálka 2006 a Tarcalovou 2016 (vše z druhé ruky) | `literatura/2018_Nemecek_*.pdf` |
 | LVA 2021 | web DSO Lednicko-valtický areál, oddíl Folklor (10 obcí) | https://www.lva.cz/folklor ; `literatura/sporne_body/C/web_lva_cz_folklor_obce_LVA.txt` |
-| lednickykroj.cz | web Lednický kroj (autorka neuvedena, nedatováno) | https://lednickykroj.cz/narodopisny-region-podluzi ; `literatura/sporne_body/C/web_lednickykroj_cz_*.txt` |
+| lednickykroj.cz | web Lednický kroj (texty PhDr. A. Káňová, nedatováno) | https://lednickykroj.cz/narodopisny-region-podluzi ; `literatura/sporne_body/C/web_lednickykroj_cz_*.txt` |
 | MZM 2024 | V. Colledani, J. Šuba: Zavádka na Hanáckém Slovácku (katalog MZM, ukázka), s. 5–7 a 18 | `literatura/sporne_body/C/2024_MZM_Zavadka_*.pdf` |
 | KBS 2025 | festival Kraj beze stínu, Krumvíř: program 33. ročníku a výsledky regionálního kola verbuňku | https://www.krajbezestinu.cz/dalsi/minule-rocniky/33-rocnik/program-33-rocniku ; https://www.krajbezestinu.cz/soutez-verbiru/vysledky-minulych-rocniku |
+| KBS 2023 | festival Kraj beze stínu, Krumvíř: program 32. ročníku s popisy vystupujících souborů | https://www.krajbezestinu.cz/dalsi/minule-rocniky/32-rocnik/program-32-rocniku ; `literatura/sporne_body/C/web_krajbezestinu_cz_program-32-rocniku.txt` |
 | NESČ 2017 | S. Kloferová: hesla Východomoravská a Středomoravská nářeční skupina | https://www.czechency.org/slovnik/ |
 | mapa Jeřábek | Národopisné oblasti Moravy a Slezska (web NÚLK) | `mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_morava.jpg` |
 | mapa M–V 2015 | Malach, Válka: etnografická rajonizace (MU) | `mapy_hranic/malach_valka_2015/vyrez_Slovacko.png` |
@@ -82,6 +83,7 @@ Oprava k textu na webu: ve svazku Region Podluží jsou z těchto obcí jen **Mo
 | lednickykroj.cz | b. r. | odborná literatura | Podivín: renesance podlužáckého kroje, přesto ho „většina badatelů“ do Podluží nezařazuje. Nový Poddvorov: autorka ho řadí k severnímu Podluží, kroj se zaváděl od poloviny 20. stol. Žižkov: chasa nosí kroj Hanáckého Slovácka, vdané ženy podlužácký. | web |
 | MZM 2024 | 2024 | folklorní praxe | Zavádka (od 2023 na Seznamu nemateriálních statků ČR) se tančí v 19 obcích, mj. v **Mor. Žižkově a V. Bílovicích**. Mezi obcemi Hanáckého Slovácka, kde se netančí, jsou **Čejkovice, Podivín a Rakvice**. | s. 5, 18 |
 | KBS 2025 | 2025 | folklorní praxe | Na zahájení festivalu Hanáckého Slovácka tančí zavádku páry mj. z Mor. Žižkova a V. Bílovic. V regionálním kole verbuňku za Hanácké Slovácko postoupili tanečníci mj. z V. Bílovic a Rakvic. | web festivalu |
+| KBS 2023 | 2023 | folklorní praxe | Dětský soubor Žižkovjánek z Mor. Žižkova (od 2005) se učí místní zvyky a tance „z velké části z Hanáckého Slovácka, ale i z jiných oblastí“; vystupuje na přehlídce Hanáckého Slovácka. Podluží popis nejmenuje. | program 32. ročníku |
 | DSO Region Podluží | 1999 | svazky obcí | Členy: Hrušky, Kostice, Ladná, Lanžhot, Mor. Žižkov, Tvrdonice, Týnec, D. Bojanovice, Josefov, Lužice, Mikulčice, Nový Poddvorov, Prušánky, Starý Poddvorov. | cs.wikipedia.org/wiki/Region_Podluží |
 | Wikipedie | 2026 | – | Heslo Hanácké Slovácko (nezdrojovaně): oba Poddvorovy a Podivín jsou „pevnou součástí Podluží“. Heslo Mor. Žižkov: „hanáckoslovácká obec“. Heslo Čejkovice: oblast Hanáckého Slovácka. | cs.wikipedia.org |
 
@@ -111,7 +113,7 @@ HS = Hanácké Slovácko.
 
 **B – řídit se dnešním krojem a svazkem obcí**
 - **Nový Poddvorov** má nejsilnější důvody pro přesun k Podluží: podlužácký kroj od poloviny 20. století (NÚLK II, Matuszková 2014, lednickykroj.cz), členství v Regionu Podluží, sousedé ho řadí do Podluží. K Hanáckému Slovácku ho pojí už jen historické zařazení.
-- **Moravský Žižkov** je doloženě dvojí od Klvani 1899: člen Regionu Podluží, vdané ženy v podlužáckém oděvu, obyvatelé se k Podluží hlásí. Chasa ale nosí kroj Hanáckého Slovácka a tančí zavádku.
+- **Moravský Žižkov** je doloženě dvojí od Klvani 1899: člen Regionu Podluží, vdané ženy v podlužáckém oděvu, obyvatelé se k Podluží hlásí. Chasa ale nosí kroj Hanáckého Slovácka a tančí zavádku; i dětský soubor Žižkovjánek se učí hlavně tance Hanáckého Slovácka (KBS 2023).
 - **Podivín** (dnes v návrhu k Podluží) má důvody i pro opak: Klvaňa, Jeřábek 1996 a Jelínková ho mají v Hanáckém Slovácku, MZM 2024 ho vede mezi jeho obcemi a podle lednickykroj.cz ho většina badatelů do Podluží neřadí. Pro Podluží mluví dnešní kroj, hody od 1976, LVA 2021 a mapa JMK.
 - Jaborníkova syntéza map dává k Podluží i V. Bílovice a Čejkovice; v téže práci ale autor píše, že zdrojové mapy V. Bílovice do Podluží neřadí.
 
@@ -167,6 +169,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 | LVA 2021 | 2021 | svazky obcí | Stará Břeclav, Poštorná a Ch. Nová Ves = původní centrum Podluží. Ladná, Podivín, Lednice a Hlohovec = západní (charvátská) část. Bulhary a Valtice se k Podluží „hlásí“; folklor tam vzniká až po roce 1989 (Valtická krojovaná společnost 1999, soubor Hrozének 2000). Přítluky = Hanácké Slovácko po dosídlení. | lva.cz |
 | LVA 2021 | 2021 | svazky obcí | Lednice: v polovině 19. stol. převaha slováckého obyvatelstva, pak germanizace; do 1938 dvojí hody, slovácké a německé; mezi válkami tradici drželo jen několik selských rodin; oživení po 1945 příchodem lidí z okolí. | lva.cz |
 | lednickykroj.cz | b. r. | odborná literatura | Podluží má část jižní, severní a západní (charvátskou): Hlohovec, Poštorná, Ch. Nová Ves, Lednice, Stará Břeclav, Ladná. Lednice 1910: 99 Čechů a 2 246 Němců; za první republiky se v mapách Podluží neobjevovala. Podlužácký kroj přejaly po roce 1989 Valtice, Bulhary a Dolní Dunajovice. Starousedlíci charvátské části se zvou Slováky nebo Krobóty. | web |
+| lednickykroj.cz, úvod | b. r. | odborná literatura | A. Káňová: v Lednici se vedle břeclavského panství vyvíjel podlužácký kroj, ústup od něj byl ale tak velký, že ji badatelé přestali k Podluží počítat; projekt ji chce na etnografickou mapu „vrátit“. Po roce 1945 se změnilo obyvatelstvo a kroj „bez pravidel“ přebírá součásti z ostatních částí Podluží i ze sousedních regionů; původní kroj se teprve obnovuje. | https://lednickykroj.cz/ ; `literatura/sporne_body/C/web_lednickykroj_cz_uvod.txt` |
 | Wikipedie | 2026 | – | Valtice, Hlohovec, Poštorná a Ch. Nová Ves do roku 1920 Dolní Rakousy. Valtice do 1945 německé město. V Lednici po 1945 výměna obyvatelstva. | hesla obcí |
 
 ### Po obcích
@@ -193,6 +196,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 - Lednice má doloženou starou slováckou vrstvu: Zeman 1811, Dudík 1873, Klvaňa 1899 (kroj podlužácký), dvojí hody do roku 1938.
 - Valtice žádnou takovou vrstvu nemají: město v Dolních Rakousích, do 1945 německé, folklor až od roku 1999. Stejně Bulhary (od 2000).
 - Proti Lednici: roku 1910 jen 99 Čechů, roku 1956 úředně „není součástí Podluží“, mapy Jeřábka i M–V ji nechávají mimo, obyvatelé jsou nerozhodní.
+- Dnešní lednický kroj na starou vrstvu nenavazuje: po roce 1945 se skládá z prvků celého Podluží i sousedních regionů a původní podoba se teprve obnovuje (Káňová, lednickykroj.cz). Odpovídá tomu šrafa, ne plná barva.
 
 **A – celé k Podluží (dnešní návrh)**
 - Mapa JMK 2017 a Jaborníkova syntéza map; Jelínková („až k Lednici a Valticím“); LVA 2021 (Valtice se „hlásí“).
@@ -246,6 +250,8 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 | Němeček 2018 | 2018 | odborná literatura | Škubal 1995: krajinu od Břeclavi k Drnholci dosídlili hlavně lidé z Podluží, okolí Hustopečí lidé z jižního Kloboucka a Kyjovska; Slovácko proto „protahuje“ přes Valtice a Mikulov. Tarcalová 2016: nově osídlená území až k Pálavě stojí vedle Slovácka. Doležálek 2006: z ORP Břeclav patří ke Slovácku jen Podluží. Z druhé ruky. | kap. 5 |
 | MZM 2024 | 2024 | folklorní praxe | Pro výzkum obesláno 46 obcí Hanáckého Slovácka. Zavádka žije mj. v Archlebově, Boleradicích, Bořeticích, Brumovicích, Dražůvkách, Kloboukách, Krumvíři, Lovčicích, Morkůvkách, Šakvicích a Želeticích. Hustopeče a Popice jsou „novoosídlenecké lokality“ s příklonem k Hanáckému Slovácku po roce 2000 (Popice: zavádka od 2012). Bez zavádky mj. Bohumilice, Borkovany, Bošovice, Diváky, Křepice, Násedlovice, Nikolčice, Starovice, Šitbořice, Uhřice, Zaječí, Žarošice, Ždánice. | s. 5–7, 18 |
 | KBS 2025 | 2025 | folklorní praxe | V zavádce na zahájení festivalu tančí i páry z Hustopečí a Popic. V regionálním kole verbuňku za Hanácké Slovácko uspěli tanečníci z Přítluk, Hustopečí a Ždánic. | web festivalu |
+| KBS 2023 | 2023 | folklorní praxe | Chasa ze Ždánic (od 2009, ze zakládajících členů souboru Ždáničan) je „soubor zpracovávající písně a tance z Hanáckého Slovácka“. Mikulovské soubory Pálava a Palavánek zpracovávají tradice krajů, odkud po roce 1945 přišli dosídlenci (Kyjovsko, Kopanice, Strání, Podluží, Hanácké Slovácko, Dolňácko, Uherskobrodsko), a zvyky moravských Chorvatů. | program 32. ročníku |
+| Obec Klentnice (web) | 2026 | krojový typ | Obec po výměně obyvatel nemá vlastní tradiční kroj; dosídlenci, hlavně ze Slovácka, „zvolili kyjovský kroj“ a chasa v něm chodí na hody (od 2009). | https://www.klentnice.cz/organizace-a-spolky/krojova-chasa-klentnice/ ; `literatura/sporne_body/C/web_klentnice_cz_krojova-chasa.txt` |
 | Mikroregiony | 2002 | svazky obcí | Hustopečsko (29 obcí): mj. Hustopeče, Kurdějov, Nikolčice, Starovice, Starovičky, Šakvice, Zaječí, Popice, Boleradice, Diváky, Křepice, Šitbořice. Ždánicko (9): Archlebov, Dambořice, Dražůvky, Lovčice, Násedlovice, Uhřice, Žarošice, Ždánice, Želetice. Jsou to správní svazky. | Wikipedie |
 | Wikipedie | 2026 | – | Hustopeče leží „v národopisné oblasti Hanáckého Slovácka“, hlásí se od konce 20. stol. Kurdějov 1930 z 95 % německý, Pavlov z 98,7 %, Starovice a Zaječí převážně německé; po 1945 výměna obyvatel. Heslo Hanácké Slovácko (nezdrojovaně): lze sem řadit Hustopeče, Zaječí, Přítluky a od 2008 Popice. | hesla obcí |
 | Břeclavský deník | 2008 | folklorní praxe | Mikulov měl první krojové hody až roku 2008, podle podlužáckých zvyklostí. Znám jen z výsledku vyhledávání. | breclavsky.denik.cz |
@@ -284,6 +290,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 **Široká hranice (celé Kloboucko a Ždánicko, dnešní návrh)**
 - Jeřábek 1996, NÚLK III, Seifertová 2009 a všechny tři novější mapy.
 - Jednotícím znakem je kroj a zvyk, ne nářečí: zavádka žije v Kloboukách, Boleradicích, Archlebově, Dražůvkách i Lovčicích, tedy i v obcích hanáckého nářečí.
+- Ždánice se k Hanáckému Slovácku hlásí i praxí souborů: Chasa ze Ždánic zpracovává jeho písně a tance a vystupuje na jeho přehlídce (KBS 2023).
 - Severozápadní pás za Klobouky: Těšany, Šitbořice a Křepice jsou u Jelínkové (1984, s. 7) hraničními obcemi oblasti. Bošovice, Otnice a Lovčičky v jejím výčtu nejsou a oporu mají jen v mapě M–V a v seznamu MZM 2024. Jeřábek a NÚLK pás neuvádějí. Je to nejslabší část dnešního návrhu.
 
 **Nejširší (i obce dosídlené po 1945)**
@@ -294,6 +301,7 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 **Mikulovsko a Pálava**
 - Žádná z map je ke Slovácku nepočítá; Jeřábek 1996 i Doležálek 2006 je vylučují.
 - Dnešní folklor je přenesený a smíšený (Podluží, Hanácké Slovácko, Charváti). Pokud má být na plakátu, tak jen jako „nově osídlené území“ mimo barvy podregionů.
+- Říkají to o sobě i mikulovské soubory (KBS 2023). V Klentnici si dosídlenci zvolili kroj kyjovský: dnešní kroj v dosídlené obci tedy o národopisné příslušnosti nevypovídá.
 
 ### Co se nepodařilo získat
 - J. Bělič: Dolská nářečí na Moravě (1954) a Český jazykový atlas 5 (svazky izoglos) – přesný průběh nářeční hranice u Hustopečí, Klobouk a Ždánic; knihovna, ČJA online jsem nezkoušel.

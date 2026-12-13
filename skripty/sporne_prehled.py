@@ -174,7 +174,8 @@ BODY = [
               "Podivín má důvody pro obojí: Klvaňa, Jeřábek (1996) a Jelínková ho mají v Hanáckém Slovácku; pro Podluží mluví "
               "dnešní kroj, hody od roku 1976 a atlas JMK. K. Zigáčková (diplomová práce MU): v Podivíně dnes převažují "
               "podlužácké kroje, historicky ale do Podluží nespadá."],
-             ["Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku."]),
+             ["Chasa v Moravském Žižkově nosí kroj Hanáckého Slovácka a tančí zavádku; dětský soubor Žižkovjánek se učí "
+              "tance „z velké části z Hanáckého Slovácka“ (program festivalu Kraj beze stínu 2023)."]),
             ("C", "Jádra barvou, tři přechodné obce šrafou",
              ["Skutečně rozporné důkazy mají jen Moravský Žižkov, Nový Poddvorov a Podivín; NÚLK píše, že oba procesy "
               "(příklon k Podluží i k Hanáckému Slovácku) pokračují."],
@@ -309,7 +310,9 @@ BODY = [
               "Syrovín, Osvětimany a Buchlovice do jedné třídy s Velehradem a Polešovicemi.",
               "Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně.",
               "M. Náplavová (sborník Slovácko 1968–69): ženský osvětimanský kroj je třeba řadit ke kroji buchlovskému; "
-              "Osvětimany patřily k buchlovskému panství."],
+              "Osvětimany patřily k buchlovskému panství.",
+              "L. Tarcalová (sborník Slovácko 2019): chasa z Medlovic, Buchlovic, Ořechova a Polešovic chodí v kroji v průvodu "
+              "Slováckých slavností vína v Uherském Hradišti; Osvětimany jsou v jejím přehledu obcí Uherskohradišťska u masopustu."],
              []),
             ("C", "Celé Podchřibí ke Kyjovsku",
              ["Klvaňa (1918) typ přeřadil mezi „podhorácké“ kroje vedle severokyjovského; Šimša má „Chřibské Podhorácko“ "
@@ -361,7 +364,9 @@ BODY = [
               "Valtice žádnou takovou vrstvu nemají.",
               "Zigáčková (diplomová práce MU): Lednice se do poloviny 19. století řadila k Podluží; Valtice, Bulhary a Mikulov "
               "patří k obcím, které se k Podluží hlásí, ač do něj historicky nespadají."],
-             ["Roku 1910 žilo v Lednici jen 99 Čechů; mapy Jeřábka i Malacha a Války ji nechávají mimo."]),
+             ["Roku 1910 žilo v Lednici jen 99 Čechů; mapy Jeřábka i Malacha a Války ji nechávají mimo.",
+              "A. Káňová (web Lednický kroj): po roce 1945 lednický kroj „bez pravidel“ přebírá součásti z celého Podluží "
+              "i ze sousedních regionů; původní kroj se v obci teprve obnovuje."]),
             ("D", "Vlastní značka „moravští Charváti“",
              ["Jeřábkova mapa i mapa Malach–Válka tu Charváty vyznačují; Atlas krajiny ČR (2009) píše „Moravští Charváti“ "
               "kurzívou jako region vymezený jen vlastivědným výzkumem."],
@@ -404,7 +409,8 @@ BODY = [
               "R. Jeřábek (2000) popisuje šíření podlužáckého kroje do obcí na severní hranici Podluží, hlavně na Kyjovsku.",
               "Zigáčková (diplomová práce MU): v Mutěnicích se od meziválečného období nosí severopodlužácký kroj, dnes ve "
               "všech generacích; v Čejči, Hovoranech, Karlíně a Šardicích nosí svobodní podlužácké červenice, dívky variantu "
-              "kyjovského kroje."]),
+              "kyjovského kroje.",
+              "Mutěnice samy píší o folklorních tradicích „umocněných podlužáckými kroji“ (text obce na portálu Kudy z nudy)."]),
         ],
         mapy=["**Plocek 2002:** Hodonín na okraji barvy Podluží; Mutěnice, Hovorany, Šardice, Dubňany "
               "a Ratíškovice v Kyjovsku; **Čejč, Terezín a Karlín v barvě Hanáckého Slovácka**; Koryčansko v barvě Hané; "
@@ -438,7 +444,9 @@ BODY = [
               "Jeřábek (2000): severozápadní hranice proti Brněnsku je nezřetelná; počítá s Boleradicemi, Diváky, Borkovany "
               "a s obcemi na jižních svazích Ždánického lesa (Dambořice, Uhřice, Žarošice, Archlebov, Ždánice).",
               "Jednotí kroj a zvyk, ne nářečí: zavádka žije i v obcích hanáckého nářečí (Klobouky, Boleradice, Archlebov, "
-              "Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj."],
+              "Dražůvky, Lovčice). Už Klvaňa (1899) píše, že obce na Kloboucku a Ždánsku nosí týž kroj.",
+              "Chasa ze Ždánic se představuje jako „soubor zpracovávající písně a tance z Hanáckého Slovácka“ a vystupuje "
+              "na jeho přehlídce (program festivalu Kraj beze stínu 2023)."],
              ["Jelínková (1984, s. 7) vede západní hranici přes Žarošice, Uhřice, Dambořice, Borkovany, Těšany, Šitbořice "
               "a Křepice. Otnice, Bošovice a Lovčičky v tom výčtu nejsou (v Lovčičkách zná jen „skládku“, zbytek zavádky); "
               "do návrhu se dostaly přes seznam na Wikipedii a oporu mají jen v mapě Malach–Válka a v seznamu Moravského "
@@ -448,6 +456,8 @@ BODY = [
              ["Do roku 1945 německé obce, tradice je přejatá; pro Kurdějov a Starovice se doklad o dnešním folkloru nenašel.",
               "Jeřábek (2000): na Valticku, Mikulovsku a jihu Hustopečska neměl český živel do poloviny 20. století podmínky "
               "pro vlastní kulturu.",
+              "Dnešní kroj v dosídlené obci o příslušnosti nevypovídá: v Klentnici si dosídlenci „zvolili kyjovský kroj“ "
+              "(web obce) a mikulovské soubory Pálava a Palavánek zpracovávají tradice všech krajů, odkud dosídlenci přišli.",
               "Původní stav byl nedůsledný: Popice, Starovice a Kurdějov v něm byly, Přítluky a Zaječí ne."]),
         ],
         mapy=["**Plocek 2002:** barva Hanáckého Slovácka sahá po Hustopeče, Kurdějov, Nikolčice, Křepice, "
