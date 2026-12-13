@@ -195,8 +195,14 @@ _im = {}
 def prekryv(kod, poradi, klic, titul, bb, vyber):
     g = GEO[klic]
     if klic not in _im:
-        _im[klic] = Image.open(ROOT / g["soubor"]).convert("RGB")
+        if not (ROOT / g["soubor"]).exists():
+            print(f"! chybí sken {g['soubor']} – překryv se vynechá")
+            _im[klic] = None
+        else:
+            _im[klic] = Image.open(ROOT / g["soubor"]).convert("RGB")
     im = _im[klic]
+    if im is None:
+        return False
     f = tm2px(g["M"])
     xs, ys = zip(*[tuple(map(float, f(x, y))) for x in (bb[0], bb[2]) for y in (bb[1], bb[3])])
     x0, x1, y0, y1 = int(min(xs)), int(max(xs)), int(min(ys)), int(max(ys))

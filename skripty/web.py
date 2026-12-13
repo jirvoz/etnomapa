@@ -431,6 +431,9 @@ def obrazky_sporne():
     """Detaily pracovního návrhu ke sporným místům (vlastní kresba z otevřených dat; překryvy cizích map na web nepatří)."""
     for b in SP.BODY:
         src = ROOT / "sporne_body/mapy" / f"{b['kod']}_0_navrh.png"
+        if not src.exists():
+            print(f"! chybí {src.relative_to(ROOT)} – detail se vynechá (spusťte sporne_mapy.py)")
+            continue
         subprocess.run(["magick", str(src), "-resize", "1800x1800", "-quality", "86", "-interlace", "Plane",
                         str(WEB / "img" / f"sporne_{b['kod']}.jpg")], check=True)
         subprocess.run(["magick", str(src), "-resize", "900x900", "-quality", "82", "-interlace", "Plane",
@@ -527,11 +530,13 @@ def sporne_html():
             h.append(f'<div class="var"><h4><span>{e(oz)}</span>{e(popis)}</h4>' +
                      ('<ul class="pro">' + "".join(f"<li>{web_text(x)}</li>" for x in pro) + "</ul>" if pro else "") +
                      ('<ul class="proti">' + "".join(f"<li>{web_text(x)}</li>" for x in proti) + "</ul>" if proti else "") + "</div>")
+        mapka = ""
+        if (ROOT / "sporne_body/mapy" / f"{b['kod']}_0_navrh.png").exists():
+            mapka = (f'<a class="mapka" href="img/sporne_{b["kod"]}.jpg"><img src="img/sporne_{b["kod"]}_nahled.jpg" '
+                     f'alt="Detail pracovního návrhu po katastrech: {e(b["nazev"])}" loading="lazy">'
+                     "<span>Detail pracovního návrhu po katastrech (kliknutím zvětšit)</span></a>")
         h.append('</div><div class="dva"><div><h4>Co ukazují mapy</h4><ul>' +
-                 "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul></div>"
-                 f'<a class="mapka" href="img/sporne_{b["kod"]}.jpg"><img src="img/sporne_{b["kod"]}_nahled.jpg" '
-                 f'alt="Detail pracovního návrhu po katastrech: {e(b["nazev"])}" loading="lazy">'
-                 "<span>Detail pracovního návrhu po katastrech (kliknutím zvětšit)</span></a></div>")
+                 "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul></div>" + mapka + "</div>")
         h.append(f'<div class="navrh"><p><strong>Předběžný návrh:</strong> {web_text(b["navrh"])}</p>'
                  f'<p><strong>V mapě zapracováno:</strong> {web_text(SP.HOTOVO[b["cislo"]])}</p>'
                  f'<p><strong>Jistota:</strong> {e(b["jistota"])}</p></div>')
@@ -697,7 +702,7 @@ def stranka(stat, reg, sp):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
 <meta property="og:title" content="Etnomapa Slovácka – národopisné regiony">
-<meta property="og:description" content="Šest návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
+<meta property="og:description" content="Devět návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
 <meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
@@ -719,7 +724,7 @@ Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 </div></header>
 <main class="wrap">
 
-<h2 id="koncepty">Šest návrhů vzhledu</h2>
+<h2 id="koncepty">Devět návrhů vzhledu</h2>
 <p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím.
 Náhledy jsou ve formátu A3; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
 Od 11. 12. 2026 jsou v mapách zapracované předběžné návrhy ke sporným místům: šrafa značí přechodné pásmo nebo tradici
