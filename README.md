@@ -13,7 +13,7 @@ u všech bodů i na webu.
 
 **Podklady k rozhodnutí sporných bodů** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html`
 (nebo `PREHLED.md`). Ke každému bodu jsou tam varianty s důkazy pro a proti, výřezy čtyř zdrojových map
-s hranicemi katastrů, můj návrh a tabulka po katastrech.
+s hranicemi katastrů, návrh a tabulka po katastrech.
 
 Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy)
 popisují oddíly „Podklady druhého kola“ (kap. 2) a „Co přineslo druhé kolo“ (kap. 3);
@@ -31,7 +31,8 @@ dřív to byl samostatný soubor `DOPLNKY_2.md`.
 | ETRS89-LAEA (EPSG:3035) | +5,7° | spíš pro celoevropské mapy |
 
 Na ploše asi 100 × 62 km se všechna konformní zobrazení liší jen pootočením. Délkové zkreslení
-je všude pod 0,05 %. Data proto nechávám v S-JTSK (EPSG:5514) a zobrazení se zvolí až při sazbě (QGIS → vlastní CRS).
+je všude pod 0,05 %. Data proto zůstávají v S-JTSK (EPSG:5514) a koncepty se kreslí v lokálním příčném Mercatoru
+se středem 17,45° v. d. a 48,95° s. š. (`TM` ve `skripty/koncepty_spolecne.py`), takže sever míří přesně nahoru.
 
 **Rozsah a měřítko.** KÚ uvedená v pramenech zabírají ~2 980 km² (wiki uvádí 2 500–3 000 km²)
 a mají rozsah 99,8 × 62,3 km. Obdélník v S-JTSK: `-598715, -1227296, -498884, -1165018`.
@@ -144,7 +145,7 @@ Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní
 ### `sporne_body/` – podklady k rozhodnutí sporných bodů (třetí kolo, 2026-12-11)
 | soubor | obsah |
 |---|---|
-| `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; opravy, které stojí za to udělat vždy; co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
+| `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; neztotožněné názvy a automaticky doplněné obce; co zbývá ověřit a co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
 | `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
 | `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 697 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 176 pramenů |
 | `mapy/` | pro každé sporné místo detail návrhu a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
@@ -235,9 +236,9 @@ a veřejná API).
 - `matice_KU_x_zdroje.csv` – KÚ × zdroje (co o kterém KÚ říká který pramen); totéž je v `gis/slovacko_KU_zdroje.gpkg`.
 - `doplnky_seznamy_obci.csv`, `doplnky/` – druhé kolo: seznamy obcí z brožur NÚLK o verbuňku (2000–2003), z webu NÚLK
   Lidové tance (Jelínková), hranice podle Boháče 1922 a nářeční skupiny podle Bartoše 1886. Už jsou připojené
-  k `zdrojove_seznamy_obci.csv` (993 řádků, 9 zdrojů).
+  k `zdrojove_seznamy_obci.csv` (1448 řádků, 12 zdrojů).
 - `navrh_prirazeni_KU.csv` – **pracovní návrh: KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
-- `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;poznamka;sporne). Sem zapisovat rozhodnutí o sporných obcích.
+- `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat rozhodnutí o sporných obcích.
 - `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
   Hanácké Slovácko s hraniční linií podle Jelínkové 1984, Luhačovské Zálesí se seznamem obcí podle Václavíka …).
 
@@ -355,7 +356,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 1. **Vybrat koncept vzhledu** (A–I) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
    (jen města, nebo všechny dědiny; jen 9 podregionů, nebo i krojové okrsky).
 2. **Rozhodnout sporné body** podle `sporne_body/index.html` (rozhodovací list nahoře); rozhodnutí a opravy
-   z oddílu „Opravy, které doporučuji bez ohledu na rozhodnutí“ zapsat do `navrh_regionu_rucni_opravy.csv`,
+   z `PREHLED.md` (body 1–12, oddíl „Co zbývá ověřit nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,
    spustit skripty 2–5 a opravit texty v `web.py`.
 3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
    Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
@@ -367,8 +368,7 @@ Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „�
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
 adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
-text je `ZDROJE` v `skripty/koncepty_spolecne.py`. U převzatých
-obrázků z Commons viz `ZDROJE_licence.txt`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
+text je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (bod 2).
 Sloupce se čtením cizích map v `seznamy_obci/cteni_map_KU.csv` (Plocek 2002, Jeřábek, Malach–Válka 2015) jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 

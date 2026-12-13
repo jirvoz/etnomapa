@@ -1,10 +1,10 @@
 # Sporné body: přehled podkladů k rozhodnutí
 
-Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 11. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, můj návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1697 řádků ze 176 pramenů).
+Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k 11. 12. 2026. Ke každému bodu: otázka, varianty s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno (návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1697 řádků ze 176 pramenů).
 
 ## Rozhodovací list
 
-| bod | otázka | můj návrh | jistota | stav |
+| bod | otázka | návrh | jistota | stav |
 |---|---|---|---|---|
 | 1 | Veselsko a Ostrožsko: vlastní oblast, nebo rozdělit? | Plochy jako dnes (Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku), obě odlišit odstínem; Moravský Písek přeřadit. | střední | rozhodnuto |
 | 2 | Strání, Březová a Lopeník: Kopanice, nebo Uherskobrodsko? | Kopanice plnou barvou jen 4–5 obcí; Strání a Březová jako vlastní okrsek se šrafou. | střední | rozhodnuto, stále sporné |
@@ -61,7 +61,7 @@ Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí s vlastním 
 
 Mapy: [pracovní návrh](mapy/01_veselsko_ostrozsko_0_navrh.png), [Plocek 2002](mapy/01_veselsko_ostrozsko_1_plocek.png), [Malach–Válka 2015](mapy/01_veselsko_ostrozsko_2_malach_valka.png), [atlas JMK 2017](mapy/01_veselsko_ostrozsko_3_jmk.png), [Jeřábek](mapy/01_veselsko_ostrozsko_4_jerabek.png)
 
-**Můj návrh:** Plochy nechat podle varianty a) a Veselsko s Ostrožskem odlišit odstínem a popiskem (viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy k Uherskohradišťsku. **Milokošť** má u Klvani 1899 kroj ostrožský; dnes je částí Veselí, takže ji lze nechat s městem.
+**Návrh:** Plochy nechat podle varianty a) a Veselsko s Ostrožskem odlišit odstínem a popiskem (viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy k Uherskohradišťsku. **Milokošť** má u Klvani 1899 kroj ostrožský; dnes je částí Veselí, takže ji lze nechat s městem.
 
 **V mapě zapracováno:** Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu E i vlastní odstín). Moravský Písek je přeřazen ke Kyjovsku (Bzenecko).
 
@@ -145,7 +145,7 @@ Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) 
 
 Mapy: [pracovní návrh](mapy/02_strani_brezova_kopanice_0_navrh.png), [Plocek 2002](mapy/02_strani_brezova_kopanice_1_plocek.png), [Malach–Válka 2015](mapy/02_strani_brezova_kopanice_2_malach_valka.png), [Jeřábek](mapy/02_strani_brezova_kopanice_4_jerabek.png)
 
-**Můj návrh:** Varianta c): plnou barvou Kopanic Starý Hrozenkov, Žítková, Vápenice, Vyškovec (a Lopeník); Strání a Březová jako vlastní okrsek – barva Kopanic se šrafou Uherskobrodska nebo světlejší odstín, s popiskem. Žádný pramen je neřadí k Uherskobrodsku beze zbytku a žádný novější odborný text je nenazývá přímo Kopanicemi. Nářečně má ke Kopanicím blíž Březová než Strání. Bez šraf bych se držel Plockovy mapy a Klvani 1918, tedy b).
+**Návrh:** Varianta c): plnou barvou Kopanic Starý Hrozenkov, Žítková, Vápenice, Vyškovec (a Lopeník); Strání a Březová jako vlastní okrsek – barva Kopanic se šrafou Uherskobrodska nebo světlejší odstín, s popiskem. Žádný pramen je neřadí k Uherskobrodsku beze zbytku a žádný novější odborný text je nenazývá přímo Kopanicemi. Nářečně má ke Kopanicím blíž Březová než Strání. Bez šraf bych se držel Plockovy mapy a Klvani 1918, tedy b).
 
 **V mapě zapracováno:** Strání a Březová jsou podle Plockovy mapy (Folklorní mapa Moravy, Gnosis Brno 2002) přeřazeny k Uherskobrodsku a mají šrafu přechodného pásma ke Kopanicím; Lopeník je u Kopanic.
 
@@ -204,7 +204,7 @@ Kam patří pás obcí mezi Podivínem a Čejkovicemi: Velké Bílovice, Moravsk
 
 Mapy: [pracovní návrh](mapy/03_podluzi_hanacke_slovacko_0_navrh.png), [Plocek 2002](mapy/03_podluzi_hanacke_slovacko_1_plocek.png), [Malach–Válka 2015](mapy/03_podluzi_hanacke_slovacko_2_malach_valka.png), [atlas JMK 2017](mapy/03_podluzi_hanacke_slovacko_3_jmk.png), [Jeřábek](mapy/03_podluzi_hanacke_slovacko_4_jerabek.png)
 
-**Můj návrh:** Velké Bílovice, Čejkovice a Rakvice nechat v Hanáckém Slovácku bez šrafy. **Moravský Žižkov** přesunout k Podluží (všechny tři mapy, svazek obcí, Klvaňovo „z části“), se šrafou Hanáckého Slovácka. **Nový Poddvorov** šrafou obou barev (odborně Hanácké Slovácko, krojem a svazkem Podluží). **Podivín** nechat u Podluží se šrafou Hanáckého Slovácka.
+**Návrh:** Velké Bílovice, Čejkovice a Rakvice nechat v Hanáckém Slovácku bez šrafy. **Moravský Žižkov** přesunout k Podluží (všechny tři mapy, svazek obcí, Klvaňovo „z části“), se šrafou Hanáckého Slovácka. **Nový Poddvorov** šrafou obou barev (odborně Hanácké Slovácko, krojem a svazkem Podluží). **Podivín** nechat u Podluží se šrafou Hanáckého Slovácka.
 
 **V mapě zapracováno:** Moravský Žižkov je přeřazen k Podluží a má šrafu; šrafu mají i Nový Poddvorov (Hanácké Slovácko) a Podivín (Podluží).
 
@@ -268,7 +268,7 @@ Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobro
 
 Mapy: [pracovní návrh](mapy/04_bojkovsko_slavicinsko_0_navrh.png), [Plocek 2002](mapy/04_bojkovsko_slavicinsko_1_plocek.png), [Malach–Válka 2015](mapy/04_bojkovsko_slavicinsko_2_malach_valka.png), [Jeřábek](mapy/04_bojkovsko_slavicinsko_4_jerabek.png)
 
-**Můj návrh:** Odstupňovat. **Bojkovsko** (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice) nechat u Uherskobrodska s vlastním odstínem nebo šrafou. **Západní Slavičínsko** (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov) nechat šrafou jako přechod. **Vlachovsko a Povláří** se Loučkou vypustit. Kdo se chce držet Plockovy mapy, vypustí celé Slavičínsko.
+**Návrh:** Odstupňovat. **Bojkovsko** (Bojkovice, Bzová, Krhov, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice) nechat u Uherskobrodska s vlastním odstínem nebo šrafou. **Západní Slavičínsko** (Slavičín, Hrádek, Divnice, Nevšová, Lipová, Rudimov, Petrůvka, Rokytnice, Šanov) nechat šrafou jako přechod. **Vlachovsko a Povláří** se Loučkou vypustit. Kdo se chce držet Plockovy mapy, vypustí celé Slavičínsko.
 
 **V mapě zapracováno:** Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice, Bohuslavice nad Vláří a Loučka jsou vypuštěny. Slavičínsko (8 katastrů) má šrafu, Bojkovsko popisek okrsku.
 
@@ -344,7 +344,7 @@ Je Zálesí podregion Slovácka jako ostatní, přechodná oblast, nebo samostat
 
 Mapy: [pracovní návrh](mapy/05_luhacovske_zalesi_0_navrh.png), [Plocek 2002](mapy/05_luhacovske_zalesi_1_plocek.png), [Malach–Válka 2015](mapy/05_luhacovske_zalesi_2_malach_valka.png), [Jeřábek](mapy/05_luhacovske_zalesi_4_jerabek.png)
 
-**Můj návrh:** Varianta b): nechat Zálesí na plakátu jako devátý podregion, ale kresbou i legendou přiznat „přechodná oblast mezi Slováckem, Valašskem a Hanou“ (jiný rám, šrafovaný okraj). K rozsahu: **Březnici u Zlína** vypustit (Bartoš: Zlínsko, automaticky doplněná); Bohuslavice u Zlína jen pokud se držíte Plockovy mapy; Polichno nechat u Uherskobrodska (Klvaňa, NÚLK).
+**Návrh:** Varianta b): nechat Zálesí na plakátu jako devátý podregion, ale kresbou i legendou přiznat „přechodná oblast mezi Slováckem, Valašskem a Hanou“ (jiný rám, šrafovaný okraj). K rozsahu: **Březnici u Zlína** vypustit (Bartoš: Zlínsko, automaticky doplněná); Bohuslavice u Zlína jen pokud se držíte Plockovy mapy; Polichno nechat u Uherskobrodska (Klvaňa, NÚLK).
 
 **V mapě zapracováno:** Březnice u Zlína je vypuštěna, Bohuslavice u Zlína zůstaly. Legendy všech šesti konceptů označují Luhačovské Zálesí jako přechodnou oblast (mezi Slováckem, Valašskem a Hanou); kresba plochy se nezměnila.
 
@@ -421,7 +421,7 @@ Pás obcí pod jižním svahem Chřibů dělí okresní a krajská hranice: Osv�
 
 Mapy: [pracovní návrh](mapy/06_podchribi_0_navrh.png), [Plocek 2002](mapy/06_podchribi_1_plocek.png), [Malach–Válka 2015](mapy/06_podchribi_2_malach_valka.png), [atlas JMK 2017](mapy/06_podchribi_3_jmk.png), [Jeřábek](mapy/06_podchribi_4_jerabek.png)
 
-**Můj návrh:** Varianta A a jedna oprava: **Újezdec u Osvětiman** přeřadit k Uherskohradišťsku (v původním stavu byl omylem ostrůvkem Kyjovska; všichni sousedé v okrese jsou u Uherskohradišťska a výčet NÚLK ho jen vynechal). Osvětimansko je sporné doopravdy, takže by mu slušel odstín „osvětimansko-domanínský“; Bzenecko může dostat odstín v rámci Kyjovska.
+**Návrh:** Varianta A a jedna oprava: **Újezdec u Osvětiman** přeřadit k Uherskohradišťsku (v původním stavu byl omylem ostrůvkem Kyjovska; všichni sousedé v okrese jsou u Uherskohradišťska a výčet NÚLK ho jen vynechal). Osvětimansko je sporné doopravdy, takže by mu slušel odstín „osvětimansko-domanínský“; Bzenecko může dostat odstín v rámci Kyjovska.
 
 **V mapě zapracováno:** Újezdec u Osvětiman je přeřazen k Uherskohradišťsku; přibyly popisky Osvětimansko a Bzenecko.
 
@@ -497,7 +497,7 @@ Valticko patřilo do roku 1920 k Dolním Rakousům. Tři obce byly charvátské 
 
 Mapy: [pracovní návrh](mapy/07_zapad_podluzi_0_navrh.png), [Plocek 2002](mapy/07_zapad_podluzi_1_plocek.png), [Malach–Válka 2015](mapy/07_zapad_podluzi_2_malach_valka.png), [atlas JMK 2017](mapy/07_zapad_podluzi_3_jmk.png), [Jeřábek](mapy/07_zapad_podluzi_4_jerabek.png)
 
-**Můj návrh:** Hlohovec, Poštorná, Charvátská Nová Ves a Břeclav plně v Podluží (shodnou se všichni). **Lednice** v Podluží se šrafou (stará vrstva je doložená, ale přerušená). **Valtice** šrafou „nově po roce 1945“, nebo mimo – záleží, zda má plakát ukazovat národopisné vymezení, nebo dnešní praxi. Místo vlastní barvy malý popisek „moravští Charváti“ u Hlohovce a Poštorné. Úvaly, Nejdek, Bulhary a Přítluky posuzovat stejně jako Valtice.
+**Návrh:** Hlohovec, Poštorná, Charvátská Nová Ves a Břeclav plně v Podluží (shodnou se všichni). **Lednice** v Podluží se šrafou (stará vrstva je doložená, ale přerušená). **Valtice** šrafou „nově po roce 1945“, nebo mimo – záleží, zda má plakát ukazovat národopisné vymezení, nebo dnešní praxi. Místo vlastní barvy malý popisek „moravští Charváti“ u Hlohovce a Poštorné. Úvaly, Nejdek, Bulhary a Přítluky posuzovat stejně jako Valtice.
 
 **V mapě zapracováno:** Lednice a Valtice mají šrafu „po roce 1945“; stejně jsou nově zařazeny Nejdek, Úvaly a Bulhary. Hlohovec, Charvátská Nová Ves a Poštorná mají ve všech konceptech popisek „moravští Charváti“.
 
@@ -557,7 +557,7 @@ Města bez vlastního krojového typu (Hodonín, Bzenec, Koryčany) a mutěnsko-
 
 Mapy: [pracovní návrh](mapy/08_hodonin_mutensko_0_navrh.png), [Plocek 2002](mapy/08_hodonin_mutensko_1_plocek.png), [Malach–Válka 2015](mapy/08_hodonin_mutensko_2_malach_valka.png), [atlas JMK 2017](mapy/08_hodonin_mutensko_3_jmk.png), [Jeřábek](mapy/08_hodonin_mutensko_4_jerabek.png)
 
-**Můj návrh:** **Hodonín** nechat u Podluží (obě mapy, které Slovácko dělí), v textu přiznat pojem Hodonínsko. **Bzenec** u Kyjovska, s odstínem Bzenecka. **Koryčansko** šrafou jako zaniklý okraj; kdo se drží Plockovy mapy, vypustí ho. **Hovorany a Šardice** u Kyjovska s vlastním odstínem; **Mutěnice** navíc šrafou Podluží (kroj je tam dnes podlužácký). U **Čejče, Terezína a Karlína** stojí kroj (Klvaňa: mutěnsko-hovoranský) proti třem mapám, které je kladou k Hanáckému Slovácku – šrafa, nebo přesun. **Rohatec** u Strážnicka (Klvaňa, Krist, Tarcalová, mapa 2004).
+**Návrh:** **Hodonín** nechat u Podluží (obě mapy, které Slovácko dělí), v textu přiznat pojem Hodonínsko. **Bzenec** u Kyjovska, s odstínem Bzenecka. **Koryčansko** šrafou jako zaniklý okraj; kdo se drží Plockovy mapy, vypustí ho. **Hovorany a Šardice** u Kyjovska s vlastním odstínem; **Mutěnice** navíc šrafou Podluží (kroj je tam dnes podlužácký). U **Čejče, Terezína a Karlína** stojí kroj (Klvaňa: mutěnsko-hovoranský) proti třem mapám, které je kladou k Hanáckému Slovácku – šrafa, nebo přesun. **Rohatec** u Strážnicka (Klvaňa, Krist, Tarcalová, mapa 2004).
 
 **V mapě zapracováno:** Koryčansko má šrafu; šrafu má i Mutěnice (přechod k Podluží) a Čejč, Terezín a Karlín (přechod k Hanáckému Slovácku). Hodonín, Bzenec a Rohatec jsou beze změny.
 
@@ -621,7 +621,7 @@ Kde končí Hanácké Slovácko: u obcí se slováckým nářečím, u hranice k
 
 Mapy: [pracovní návrh](mapy/09a_zapadni_okraj_0_navrh.png), [Plocek 2002](mapy/09a_zapadni_okraj_1_plocek.png), [Malach–Válka 2015](mapy/09a_zapadni_okraj_2_malach_valka.png), [atlas JMK 2017](mapy/09a_zapadni_okraj_3_jmk.png), [Jeřábek](mapy/09a_zapadni_okraj_4_jerabek.png)
 
-**Můj návrh:** Držet širokou hranici (původní pracovní stav). Vypustit **Otnice** (tři mapy ze čtyř je mají mimo) a nejspíš i Lovčičky a Bošovice (Jelínkové výčet je neuvádí; ověřit v knize). Obce dosídlené po roce 1945 posuzovat jednotně: ty, kde se dnes folklor doloženě pěstuje (Hustopeče, Popice, případně Přítluky a Zaječí), šrafou „nově po roce 1945“; Starovice a Kurdějov bez dokladu vypustit. Mikulovsko a Pálavu nechat mimo barvy podregionů.
+**Návrh:** Držet širokou hranici (původní pracovní stav). Vypustit **Otnice** (tři mapy ze čtyř je mají mimo) a nejspíš i Lovčičky a Bošovice (Jelínkové výčet je neuvádí; ověřit v knize). Obce dosídlené po roce 1945 posuzovat jednotně: ty, kde se dnes folklor doloženě pěstuje (Hustopeče, Popice, případně Přítluky a Zaječí), šrafou „nově po roce 1945“; Starovice a Kurdějov bez dokladu vypustit. Mikulovsko a Pálavu nechat mimo barvy podregionů.
 
 **V mapě zapracováno:** Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a nově Přítluky mají šrafu „po roce 1945“. Kurdějov zůstal se šrafou, protože leží uvnitř území a jeho vypuštěním by v mapě vznikla díra. Zaječí zůstalo mimo.
 
@@ -678,7 +678,7 @@ Patří Napajedla, Halenkovice, Žlutava, Spytihněv, Komárov a Šarovy ještě
 
 Mapy: [pracovní návrh](mapy/09b_severni_okraj_0_navrh.png), [Plocek 2002](mapy/09b_severni_okraj_1_plocek.png), [Malach–Válka 2015](mapy/09b_severni_okraj_2_malach_valka.png), [atlas JMK 2017](mapy/09b_severni_okraj_3_jmk.png), [Jeřábek](mapy/09b_severni_okraj_4_jerabek.png)
 
-**Můj návrh:** Tohle místo sporné není. Nechat, jak je, a kvůli souvislosti doplnit **Oldřichovice** (nebo vypustit i Pohořelice).
+**Návrh:** Tohle místo sporné není. Nechat, jak je, a kvůli souvislosti doplnit **Oldřichovice** (nebo vypustit i Pohořelice).
 
 **V mapě zapracováno:** Oldřichovice jsou doplněny k Uherskohradišťsku.
 
@@ -713,7 +713,7 @@ Podrobné prameny: [podklady_D.md](podklady_D.md), bod 4.
 
 Přehledové práce i Plockova mapa znají čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko). Odborníci na kroj a tanec ze Slováckého muzea a NÚLK pracují i s Veselskem, Ostrožskem, severním a jižním Kyjovskem, Vracovem a Mutěnsko-Hovoranskem. Jediné členění se seznamem obcí pro celé Slovácko je Klvaňových 28 krojových okrsků (1899, přeskupeno 1918); Slovácké muzeum ho používá dodnes. Okrsek „Hlucko“ se nenašel v žádném prameni. R. Jeřábek (2000) připomíná, že název Dolňácko je umělý a vžil se až mezi válkami; mluví o uherskohradišťském, strážnickém a „popřípadě i kyjovském“ Dolňácku, kdežto Uherskobrodsko se dřív počítalo k Záhoří.
 
-**Můj návrh:** Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu E). Odstín umožní ukázat Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.
+**Návrh:** Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu E). Odstín umožní ukázat Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.
 
 **V mapě zapracováno:** Koncept E rozlišuje krojové okrsky odstínem; koncepty A, B, C a E mají navíc popisky okrsků (Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Slavičínsko, Koryčansko, Kloboucko, Ždánicko).
 
@@ -725,7 +725,7 @@ Podrobné prameny: [podklady_A.md](podklady_A.md), bod 2.
 
 Všechna čtyři zbývající jména jsou určena. **Březovice** = Vřesovice u Kyjova (starší jméno obce; Vřesovice v Niederlově seznamu jinak chybějí). **Cerony** = osada založená roku 1786, od roku 1919 část Babic (Klvaňa 1899: „v Babicích, Ceronech a Huštěnovicích“). **Keprník** = nejspíš Lopeník (chyba přepisu: v abecední řadě stojí mezi Lhotkou a Ludkovicemi a Lopeník v seznamu jinak chybí). **Mladotice** = osada u Slavičína (Klvaňa 1899, Peřinka 1905).
 
-**Můj návrh:** Opraveno v `seznamy_obci/zdrojove_seznamy_obci.csv`; u Keprníku je to můj úsudek, ne doklad.
+**Návrh:** Opraveno v `seznamy_obci/zdrojove_seznamy_obci.csv`; u Keprníku je to můj úsudek, ne doklad.
 
 **V mapě zapracováno:** Opraveno v seznamu pramenů.
 
@@ -735,7 +735,7 @@ Všechna čtyři zbývající jména jsou určena. **Březovice** = Vřesovice u
 
 Katastry, které žádný pramen nezařazoval, byly doplněny podle sousedů. Nové prameny část z nich pokryly – viz tabulka.
 
-**Můj návrh:** Vypustit Březnici u Zlína (bod 5) a rozhodnout Starovice, Kurdějov a Nikolčice spolu s bodem 9a. Ostatní mohou zůstat.
+**Návrh:** Vypustit Březnici u Zlína (bod 5) a rozhodnout Starovice, Kurdějov a Nikolčice spolu s bodem 9a. Ostatní mohou zůstat.
 
 **V mapě zapracováno:** Březnice u Zlína a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.
 

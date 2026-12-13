@@ -9,7 +9,6 @@ Spuštění z kořene projektu:  .venv/bin/python -I skripty/priprav_podklad.py
 from pathlib import Path
 import json
 import numpy as np
-import pandas as pd
 import geopandas as gpd
 from shapely.geometry import LineString, Point, box
 from shapely.ops import linemerge, polygonize, unary_union

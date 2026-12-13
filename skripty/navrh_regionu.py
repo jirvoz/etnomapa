@@ -2,7 +2,7 @@
 """Pracovní (!) návrh přiřazení katastrálních území k podregionům Slovácka.
 
 Vstup : gis/slovacko_KU_zdroje.gpkg  (vytváří skripty/sparuj_obce.py)
-        seznamy_obci/navrh_regionu_rucni_opravy.csv  (volitelné: KOD;region;poznamka)
+        seznamy_obci/navrh_regionu_rucni_opravy.csv  (volitelné: KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV)
 Výstup: gis/slovacko_regiony_navrh.gpkg   vrstvy KU_navrh, regiony_navrh, obrys_slovacka
         seznamy_obci/navrh_prirazeni_KU.csv
 

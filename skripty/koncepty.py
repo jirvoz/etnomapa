@@ -17,13 +17,13 @@ import shapely
 from shapely.geometry import box, Point
 import matplotlib.pyplot as plt
 from matplotlib import patheffects as pe
-from matplotlib.patches import Rectangle, FancyBboxPatch, Polygon as MplPolygon, Circle
+from matplotlib.patches import Rectangle, FancyBboxPatch, Polygon as MplPolygon
 from matplotlib.collections import LineCollection
 from matplotlib.colors import to_rgb, LinearSegmentedColormap
 from koncepty_spolecne import *  # noqa: F401,F403
 from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad, vyhlad2, stinovani, stin_rgba,
-                               Popisovac, HALO, zkrat, stred_regionu, uhel_regionu, meritko_graficke, ruzice,
-                               papir, uloz, mm, LL2TM, REGIONY, LEGENDA, DOLNACKO,
+                               Popisovac, HALO, zkrat, meritko_graficke, ruzice,
+                               papir, uloz, mm, LL2TM, REGIONY, LEGENDA,
                                OKOLI, STATY_POPIS, popisy_okrsku, sirka_mm, POPISY_NUTNE, PRECHODNE_REGIONY,
                                ZDROJE, blok, zalom)
 
@@ -538,7 +538,6 @@ def koncept_C(D):
     kresli(hr, ax, color="#7a2f2a", lw=2.8, alpha=0.22, zorder=5.2)
     kresli(hr, ax, color=SEPIE, lw=0.8, ls=(0, (5, 1.5, 1, 1.5)), zorder=5.3)
     # zeměpisná síť po 10'
-    from pyproj import Transformer
     for lon in np.arange(16.0, 18.6, 1 / 6):
         xs, ys = LL2TM.transform(np.full(40, lon), np.linspace(48.3, 49.6, 40))
         ax.plot(xs, ys, color=SEPIE, lw=0.18, alpha=0.45, zorder=1.5)

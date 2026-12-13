@@ -637,7 +637,7 @@ def cteni_map(nav):
     chybi = sorted(kody - set(cm["KOD"]))
     if chybi:
         kde = ("spusťte znovu skripty/cti_mapy.py" if zdroj == CTENI_VSE else
-               "plné čtení map (cteni_map_KU_vse.csv) má jen autor projektu")
+               "plné čtení map (cteni_map_KU_vse.csv) je jen místně, v gitu není")
         print(f"   ! čtení map chybí u {len(chybi)} katastrů ({', '.join(chybi[:5])}{' …' if len(chybi) > 5 else ''}); "
               f"sloupce map budou prázdné – {kde}")
     return cm
@@ -682,12 +682,12 @@ def main():
     # ---------- skládání ----------
     md, ht = [], []
     uvod = (f"Podklady ke sporným bodům mapy národopisných regionů Slovácka, stav k {DATUM}. Ke každému bodu: otázka, varianty "
-            "s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, můj návrh a co je z něj v mapě zapracováno "
+            "s nejsilnějšími důkazy pro a proti, co ukazují čtyři zdrojové mapy, návrh a co je z něj v mapě zapracováno "
             "(návrhy jsou od 11. 12. 2026 zapsané do dat a koncepty překreslené; „původní pracovní stav“ znamená stav před tím). Podrobné "
             "tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích "
             f"v `dukazy_po_obcich.md` ({len(duk)} řádků ze {duk['pramen'].nunique()} pramenů).")
     md += ["# Sporné body: přehled podkladů k rozhodnutí", "", uvod, ""]
-    md += ["## Rozhodovací list", "", "| bod | otázka | můj návrh | jistota | stav |", "|---|---|---|---|---|"]
+    md += ["## Rozhodovací list", "", "| bod | otázka | návrh | jistota | stav |", "|---|---|---|---|---|"]
     for b in BODY:
         md.append(f"| {b['cislo']} | {b['nazev']} | {KRATCE[b['cislo']]} | {b['jistota'].split(' –')[0]} | {stav(b['cislo'])[0]} |")
     for c, n, _, _, nv in OSTATNI:
@@ -696,7 +696,7 @@ def main():
 
     ht.append(f"<h1>Sporné body: přehled podkladů k rozhodnutí</h1><p class='lead'>{md2html(uvod)}</p>"
               "<p class='pozn'>Výřezy zdrojových map jsou chráněná díla a slouží jen k vlastnímu studiu; tato stránka nepatří na web.</p>")
-    ht.append("<h2 id='list'>Rozhodovací list</h2><table class='list'><tr><th>bod</th><th>otázka</th><th>můj návrh</th><th>jistota</th>"
+    ht.append("<h2 id='list'>Rozhodovací list</h2><table class='list'><tr><th>bod</th><th>otázka</th><th>návrh</th><th>jistota</th>"
               "<th>stav</th></tr>")
     for b in BODY:
         ht.append(f"<tr><td><a href='#b{b['cislo']}'>{b['cislo']}</a></td><td>{html.escape(b['nazev'])}</td>"
@@ -728,9 +728,9 @@ def main():
         ht.append("<div class='obr'>" + "".join(
             f"<a href='mapy/{o}'><img loading='lazy' src='mapy/{o}' alt=''><span>{html.escape(popis_obr(o))}</span></a>" for o in obr) + "</div>")
         md += ["Mapy: " + ", ".join(f"[{popis_obr(o)}](mapy/{o})" for o in obr), ""]
-        md += [f"**Můj návrh:** {b['navrh']}", "", f"**V mapě zapracováno:** {HOTOVO[b['cislo']]}", "",
+        md += [f"**Návrh:** {b['navrh']}", "", f"**V mapě zapracováno:** {HOTOVO[b['cislo']]}", "",
                f"**Jistota:** {b['jistota']}", "", f"**Co by která varianta změnila proti původnímu stavu:** {b['zmena']}", ""]
-        ht.append(f"<div class='navrh'><p><strong>Můj návrh:</strong> {md2html(b['navrh'])}</p>"
+        ht.append(f"<div class='navrh'><p><strong>Návrh:</strong> {md2html(b['navrh'])}</p>"
                   f"<p><strong>V mapě zapracováno:</strong> {md2html(HOTOVO[b['cislo']])}</p>"
                   f"<p><strong>Jistota:</strong> {html.escape(b['jistota'])}</p>"
                   f"<p><strong>Co by která varianta změnila proti původnímu stavu:</strong> {html.escape(b['zmena'])}</p></div>")
@@ -745,9 +745,9 @@ def main():
         ht.append(f"<p class='pozn'>Podrobné prameny se stranami a odkazy: <a href='{soub}'>{soub}</a>, {html.escape(kot)}.</p></section>")
 
     for c, n, pod, text, nv in OSTATNI:
-        md += [f"## {c}. {n}", "", stav_md(c), "", text, "", f"**Můj návrh:** {nv}", "", f"**V mapě zapracováno:** {HOTOVO[c]}", ""]
+        md += [f"## {c}. {n}", "", stav_md(c), "", text, "", f"**Návrh:** {nv}", "", f"**V mapě zapracováno:** {HOTOVO[c]}", ""]
         ht.append(f"<section id='b{c}'><h2>{c}. {html.escape(n)}</h2>{stav_html(c)}<p>{md2html(text)}</p>"
-                  f"<div class='navrh'><p><strong>Můj návrh:</strong> {md2html(nv)}</p>"
+                  f"<div class='navrh'><p><strong>Návrh:</strong> {md2html(nv)}</p>"
                   f"<p><strong>V mapě zapracováno:</strong> {md2html(HOTOVO[c])}</p></div>")
         if c == "12":
             auto = data[data["sporne"].str.contains("automaticky")]

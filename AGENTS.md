@@ -136,6 +136,6 @@ Ke sporným bodům patří ještě tyto skripty:
      V rozdílech je pak vidět, které katastry změnily region.
    - Obrázky, PDF, HTML a stažené podklady se necommitují.
    - Repozitář se zveřejňuje jen přes `git push` nebo z čistého klonu, nikdy kopií složky (leží v ní i skeny map, plné čtení map a další místní soubory); předem projít `git ls-files`.
-6. **Nasazení webu** dělá jen správce stránky a jen na jeho pokyn: nejdřív zkušební běh
+6. **Nasazení webu** dělá jen správce stránky, a to na pokyn autora: nejdřív zkušební běh
    `rsync -n --itemize-changes`, pak ostrý. Příkaz je v `README.md` u složky `web/`. Na web patří jen obsah
    složky `web/`, kterou vytváří `web.py`.

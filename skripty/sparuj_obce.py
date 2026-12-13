@@ -5,7 +5,7 @@ s katastrálními územími RÚIAN a vytvoří:
   gis/slovacko_KU_zdroje.gpkg              – totéž jako vrstva pro QGIS (S-JTSK, EPSG:5514)
 Spuštění: .venv/bin/python skripty/sparuj_obce.py   (z kořene projektu)
 """
-import re, csv, unicodedata
+import re, unicodedata
 from pathlib import Path
 import geopandas as gpd
 import pandas as pd

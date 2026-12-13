@@ -4,7 +4,7 @@ import math
 import numpy as np
 import geopandas as gpd
 import shapely
-from shapely.geometry import Polygon, MultiPolygon, box
+from shapely.geometry import box
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -23,7 +23,6 @@ REGIONY = ["Podluží", "Hanácké Slovácko", "Kyjovsko", "Strážnicko", "Uher
            "Uherskobrodsko", "Horňácko", "Moravské Kopanice", "Luhačovské Zálesí"]
 LEGENDA = ["Horňácko", "Moravské Kopanice", "Hanácké Slovácko", "Kyjovsko", "Strážnicko",
            "Uherskobrodsko", "Uherskohradišťsko", "Podluží", "Luhačovské Zálesí"]
-DOLNACKO = {"Kyjovsko", "Strážnicko", "Uherskobrodsko", "Uherskohradišťsko"}
 
 # okolní oblasti (lon, lat, text, stát)
 OKOLI = [

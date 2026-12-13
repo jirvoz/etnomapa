@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stáhne podklady, které nahradily DIBAVOD a Eurostat GISCO (12. 12. 2026).
+"""Stáhne podklady pro vykreslení map kromě RÚIAN (ZABAGED, OpenStreetMap přes Overpass, Copernicus DEM).
 
 - gis/zabaged_vodstvo/: vodní toky s názvem a vodní plochy nad 0,1 km² ze ZABAGED® (ČÚZK, CC BY 4.0),
   z mapové služby https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer
