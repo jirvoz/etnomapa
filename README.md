@@ -4,8 +4,8 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **dvanáct konceptů
-vzhledu mapy** (A–F z 11. 12., G–I z 12. 12., J–L 13. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
+Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **patnáct konceptů
+vzhledu mapy** (A–F z 11. 12., G–I z 12. 12., J–O 13. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
 a spornými body. Hranice podregionů jsou rozhodnuté (body 1 a 2 11. 12., ostatní 13. 12. 2026; body 9b a 11 vyřešené
 podle pramenů; stav a stručné rozhodnutí jsou ve `STAV` a `ROZHODNUTI` ve `skripty/sporne_prehled.py`). Vzhled zatím
 rozhodnutý není; finální mapa nakreslená není. Popis a doklady zůstávají u všech bodů i na webu.
@@ -116,7 +116,7 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – dvanáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
+### `koncepty/` – patnáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
 | soubor | pojetí |
 |---|---|
 | `koncept_A_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
@@ -131,6 +131,9 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 | `koncept_J_cernobila` | tatáž mapa černě na bílém, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
 | `koncept_K_ze_jmen` | typografická mapa: katastry vyplněné jmény dědin a měst, barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
 | `koncept_L_skladacka` | podregiony rozložené jako dílky skládačky; ve spárách délky společných hranic, uvnitř krojové okrsky a přechodná pásma, tabulka měr dílků |
+| `koncept_M_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
+| `koncept_N_plastev` | kartogram: každá dědina a město má jednu stejně velkou šestiúhelníkovou buňku v obrysu Slovácka |
+| `koncept_O_sablona` | obkreslovací šablona z plastu: hranice a řeky jako štěrbiny, města jako otvory, pravítko v km; k výrobě laserem |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
 
@@ -369,7 +372,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 ---
 
 ## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–L) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
+1. **Vybrat koncept vzhledu** (A–O) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
    (jen města, nebo všechny dědiny). Krojové okrsky budou odstínem a popiskem (sporný bod 10).
 2. Sporné body jsou rozhodnuté (13. 12. 2026). Případné změny a opravy z `PREHLED.md` (oddíl „Co zbývá ověřit
    nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,

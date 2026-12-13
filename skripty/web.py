@@ -101,9 +101,35 @@ KONCEPTY = [
      "programu; dílky se dají vystřihnout a složit.",
      "Rozložené dílky neukazují souvislou krajinu. Spáry jsou různě široké a délky hranic jsou počítané ze "
      "zjednodušených hranic, takže jsou přibližné."),
+    ("M", "koncept_M_rezy_krajinou", "Řezy krajinou",
+     "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
+     "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
+     "podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m).",
+     "Výrazný dekorativní plakát, ukazuje, jak se Slovácko zvedá od nivy Moravy a Dyje k Bílým Karpatům. Čárovou "
+     "kresbu zvládne i kreslicí plotr.",
+     "Tmavý podklad znamená při tisku hodně barvy. Za hřebeny je kresba zakrytá, takže z mapy nejde přesně vyčíst, "
+     "kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."),
+    ("N", "koncept_N_plastev", "Plástev",
+     "Kartogram: každá dědina a každé město má jednu stejně velkou šestiúhelníkovou buňku, celkem 259. Buňky "
+     "vyplňují obrys Slovácka a leží co nejblíž svému skutečnému místu. Města jsou tmavší, krojové okrsky "
+     "světlejší, přechodná pásma šrafou; vedle je skutečná mapka a srovnání podílu podregionů podle rozlohy "
+     "a podle počtu buněk.",
+     "Každá dědina má stejnou váhu, takže je vidět, kolik dědin který podregion má. Hodí se do školy, k souboru "
+     "nebo jako hrací plán.",
+     "Tvar a vzdálenosti jsou jen přibližné. Buňka patří katastru, takže části měst mají vlastní buňku; po změně "
+     "hranic se buňky mohou přestěhovat. Jména okrsků jsou na A3 drobná."),
+    ("O", "koncept_O_sablona", "Šablona",
+     "Mapa jako školní obkreslovací šablona z průhledného plastu: hranice podregionů a řeky jsou štěrbiny "
+     "s můstky, města otvory, názvy a šrafa přechodných pásem jsou ryté, spodní hrana je pravítko v kilometrech. "
+     "Tvar drží pohromadě jako jeden kus.",
+     "Mapu si každý nakreslí sám: hodí se do školy, pro dětské soubory a do muzejních dílen. Vyrábí se laserem "
+     "nebo řezacím plotrem.",
+     "Vyřezání zatím nikdo nezkoušel, šířky štěrbin a můstků jsou odhad a pro výrobu chybí samostatný export "
+     "řezů. Na šabloně jsou jen města."),
 ]
 
-POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct"}[len(KONCEPTY)]
+POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třináct", 14: "čtrnáct",
+         15: "patnáct", 16: "šestnáct"}[len(KONCEPTY)]
 
 BARVY = {"Podluží": "#de7565", "Hanácké Slovácko": "#62b3a4", "Kyjovsko": "#9cc565", "Strážnicko": "#7aa0d8",
          "Uherskohradišťsko": "#efd04f", "Uherskobrodsko": "#e99b45", "Horňácko": "#b385c4",
