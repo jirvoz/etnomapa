@@ -4,12 +4,11 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-13: do mapy jsou zapracované předběžné návrhy ke sporným bodům (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`) a koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **devět konceptů
-vzhledu mapy** (A–F z 11. 12., G–I z 12. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
-a spornými body. Vzhled zatím rozhodnutý není; finální mapa nakreslená není. Ze sporných bodů je rozhodnutý bod 1
-(Veselsko a Ostrožsko: ponechat, jak je zapracováno); body s vysokou jistotou návrhu (9b, 11 a části bodů 3, 4 a 7)
-jsou označené jako vyřešené (`STAV` a `VYRESENE_KU` ve `skripty/sporne_prehled.py`). Popis a doklady zůstávají
-u všech bodů i na webu.
+Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **deset konceptů
+vzhledu mapy** (A–F z 11. 12., G–I z 12. 12., J 13. 12. 2026) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
+a spornými body. Hranice podregionů jsou rozhodnuté (body 1 a 2 11. 12., ostatní 13. 12. 2026; body 9b a 11 vyřešené
+podle pramenů; stav a stručné rozhodnutí jsou ve `STAV` a `ROZHODNUTI` ve `skripty/sporne_prehled.py`). Vzhled zatím
+rozhodnutý není; finální mapa nakreslená není. Popis a doklady zůstávají u všech bodů i na webu.
 
 **Podklady k rozhodnutí sporných bodů** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html`
 (nebo `PREHLED.md`). Ke každému bodu jsou tam varianty s důkazy pro a proti, výřezy čtyř zdrojových map
@@ -117,10 +116,10 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – devět návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
+### `koncepty/` – deset návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
 | soubor | pojetí |
 |---|---|
-| `koncept_A_krojova` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
+| `koncept_A_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_B_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
 | `koncept_C_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
 | `koncept_D_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
@@ -128,13 +127,14 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 | `koncept_F_vysivana` | mapa z křížkových stehů (1 křížek = 900 m) |
 | `koncept_G_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
 | `koncept_H_plynule_prechody` | podregiony bez ostrých hranic: sytá jádra, v přechodných a sporných pásmech se barvy prolínají (váhy v `clenstvi_H`), na okraji blednou |
-| `koncept_I_modrobila` | jedna barva bez polotónů (bílá na indigu), podregiony odlišené rastrem; pro sítotisk, textil, gravírování |
+| `koncept_I_modrobila` | bílá kresba na indigu; podregiony vyplňují vzory modrotisku podle sukní a zástěr ze sbírky NÚLK (`skripty/modrotisk.py`); jedna barva, pro sítotisk a textil |
+| `koncept_J_cernobila` | tatáž mapa černě na bílém, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
 
 ### `web/` – statická stránka https://etnomapa.kosarky.cz
 Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporné body a doklady“ se skládá
-z textů ve `skripty/sporne_prehled.py` (varianty, doklady, předběžný návrh) a z vlastních detailních map
+z textů ve `skripty/sporne_prehled.py` (varianty, doklady, návrh, rozhodnutí) a z vlastních detailních map
 `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK
 v eSbírkách, CC BY 4.0) je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
 (CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
@@ -260,6 +260,9 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
 3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
    stáhne `stahni_podklady.py`.
 4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 3 minuty.
+   Vzory modrotisku pro koncept I čte z `skripty/modrotisk_vzory.json` (v gitu). Ten vytváří `modrotisk.py`:
+   stáhne fotografie sukní a zástěr z eSbírek do `literatura/modrotisk/` (mimo git, záznam v `ZDROJE.md`),
+   najde opakované otisky vzoru, zprůměruje je a převede na křivky; náhled všech vzorů uloží do `koncepty/`.
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 
 Pomocné skripty ke sporným bodům:
@@ -340,9 +343,10 @@ a podhůří Chřibů), Uherskobrodsko (19 obcí, bez Strání a Březové), Pod
 (Ždánicko, Kloboucko, jih včetně Velkých Bílovic, Moravského Žižkova, Čejkovic a Nového Poddvorova).
 Pracovní návrh se jimi řídí: 281 KÚ, 241 obcí, asi 3 200 km², 78 KÚ označených jako sporné nebo k ověření.
 V návrhu je Veselsko u Strážnicka, Ostrožsko u Uherskohradišťska, Strání a Březová u Kopanic (širší pojetí),
-Bojkovsko u Uherskobrodska a Slavičínsko jako přechod Zálesí/Valašsko – to vše je k rozhodnutí.
-Od 11. 12. 2026 jsou Strání a Březová podle Plockovy mapy (Gnosis Brno 2002) u Uherskobrodska, se šrafou
-a dál označené jako sporné (bod 2); stav ostatních bodů je v `sporne_body/PREHLED.md`.
+Bojkovsko u Uherskobrodska a Slavičínsko jako přechod Zálesí/Valašsko. Tato pracovní zařazení nahradila rozhodnutí
+sporných bodů (11. a 13. 12. 2026): mimo jiné jsou Strání a Březová podle Plockovy mapy (Gnosis Brno 2002)
+u Uherskobrodska se šrafou ke Kopanicím (bod 2) a Slavičínsko je mimo Slovácko (bod 4); přehled je
+v `sporne_body/PREHLED.md`.
 
 ---
 
@@ -362,11 +366,11 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 ---
 
 ## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–I) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
-   (jen města, nebo všechny dědiny; jen 9 podregionů, nebo i krojové okrsky).
-2. **Rozhodnout sporné body** podle `sporne_body/index.html` (rozhodovací list nahoře); rozhodnutí a opravy
-   z `PREHLED.md` (body 1–12, oddíl „Co zbývá ověřit nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,
-   spustit skripty 2–5 a opravit texty v `web.py`.
+1. **Vybrat koncept vzhledu** (A–J) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
+   (jen města, nebo všechny dědiny). Krojové okrsky budou odstínem a popiskem (sporný bod 10).
+2. Sporné body jsou rozhodnuté (13. 12. 2026). Případné změny a opravy z `PREHLED.md` (oddíl „Co zbývá ověřit
+   nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,
+   spustit skripty 2–5 a opravit texty ve `sporne_prehled.py`.
 3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
    Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
 4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků,

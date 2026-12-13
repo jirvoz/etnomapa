@@ -6,6 +6,7 @@ Spuštění z kořene projektu:  .venv/bin/python -I skripty/web.py
 """
 from pathlib import Path
 import html
+import json
 import importlib.util
 import re
 import shutil
@@ -26,7 +27,7 @@ SP = importlib.util.module_from_spec(_sp)
 _sp.loader.exec_module(SP)
 
 KONCEPTY = [
-    ("A", "koncept_A_krojova", "Krojová",
+    ("A", "koncept_A_nastenna", "Nástěnná",
      "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
      "tmavý titulní pás a legenda jako barevné karty podregionů.",
      "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
@@ -72,12 +73,22 @@ KONCEPTY = [
      "Nedá se z ní přesně vyčíst, kam která obec patří. Míra prolnutí je schematická (pevné poměry podle toho, "
      "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
     ("I", "koncept_I_modrobila", "Modrobílá",
-     "Jediná barva bez polotónů: bílá kresba na indigu, barevností připomíná modrotisk. Podregiony se liší rastrem "
-     "(tečky, linky, mřížka), ne barvou.",
-     "Dá se tisknout jednou barvou: sítotisk, textil (taška, utěrka), razítko nebo gravírování. Z dálky výrazná.",
-     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Rastry jsou technické, nejsou to "
-     "modrotiskové vzory."),
+     "Bílá kresba na indigu jako modrotisk. Každý podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry "
+     "ze Slovácka: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury "
+     "(Radějov, Sudoměřice, Syrovín, Buchlovice, Strání, Louka, Lipov). U každého vzoru je v legendě obec a součást kroje.",
+     "Tematická a výrazná, tiskne se jednou barvou: sítotisk, textil (taška, utěrka), razítko. Vzory jsou převzaté "
+     "z dokladů, ne vymyšlené.",
+     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Pro Podluží, Hanácké Slovácko, Moravské "
+     "Kopanice a Luhačovské Zálesí se ve sbírkách s otevřenou licencí modrotiskový kus nenašel; mají vzor z jiné "
+     "obce Slovácka (uvedené v legendě)."),
+    ("J", "koncept_J_cernobila", "Černobílá",
+     "Tatáž mapa jako modrobílá, ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
+     "mřížka, křížky, kroužky), ne barvou ani polotónem.",
+     "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
+     "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
 ]
+
+POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct"}[len(KONCEPTY)]
 
 BARVY = {"Podluží": "#de7565", "Hanácké Slovácko": "#62b3a4", "Kyjovsko": "#9cc565", "Strážnicko": "#7aa0d8",
          "Uherskohradišťsko": "#efd04f", "Uherskobrodsko": "#e99b45", "Horňácko": "#b385c4",
@@ -265,9 +276,18 @@ Postup vzniku: dotazy Overpass API (instance overpass-api.de) v souborech
 dotaz_overpass_silnice_zeleznice.txt, dotaz_overpass_sidla_vrcholy.txt (staženo 2026-12-11)
 a dotaz_overpass_hranice_sk_at.txt (staženo 2026-12-12), zpracování ve skriptu priprav_podklad.py
 (výřez kolem Slovácka, převod do lokálního příčného Mercatoru, sloučení a zjednodušení linií, připojení atributů).
-Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–I, PNG a PDF).
+Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–{KONCEPTY[-1][0]}, PNG a PDF).
 Kontakt: {KONTAKT}
 """, encoding="utf-8")
+
+
+def modrotisk_html():
+    vzory = json.loads((ROOT / "skripty/modrotisk_vzory.json").read_text(encoding="utf-8"))
+    kusy = {}
+    for v in vzory.values():                       # jeden kus může dát vzor víc podregionům
+        kusy.setdefault(v["inv"], (v, []))[1].append(v["region"])
+    return "; ".join(f'<a href="{e(v["stranka"])}">{e(v["predmet"])}, {e(v["obec"])}, inv. č. {e(v["inv"])}</a> '
+                     f'(vzor pro {e(", ".join(r))})' for v, r in kusy.values())
 
 
 def licence_html():
@@ -296,6 +316,10 @@ a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcho
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
+<li><strong>Vzory modrotisku v konceptu I:</strong> vektorová kresba opakující se buňky vzoru podle fotografií sbírkových
+předmětů Národního ústavu lidové kultury, eSbírky, licence
+<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>: {modrotisk_html()}.
+Upraveno: výřez rovné části látky, průměr opakovaných otisků, převod na křivky, změna velikosti.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
@@ -351,7 +375,8 @@ def tab_ku(kody, dku):
 
 def stav_bunka(c):
     st, _ = SP.stav(c)
-    return f'<td><span class="st {SP.TRIDA_STAVU[st]}">{e(st)}</span></td>'
+    roz = SP.ROZHODNUTI.get(c, "")
+    return f'<td><span class="st {SP.TRIDA_STAVU[st]}">{e(st)}</span>{" " + e(roz) if roz else ""}</td>'
 
 
 def stav_odstavec(c):
@@ -362,21 +387,18 @@ def stav_odstavec(c):
 def stav_uvod():
     """Věta do úvodu sekce: které body jsou rozhodnuté nebo vyřešené."""
     roz = [c for c, (st, _) in SP.STAV.items() if st == "rozhodnuto"]
-    roz_sp = [c for c, (st, _) in SP.STAV.items() if st == "rozhodnuto, stále sporné"]
     cele = [c for c, (st, _) in SP.STAV.items() if st == "vyřešeno"]
-    cast = [c for c, (st, _) in SP.STAV.items() if st == "částečně vyřešeno"]
+    otevrene = [c for c in [b["cislo"] for b in SP.BODY] + [o[0] for o in SP.OSTATNI] if SP.stav(c)[0] == "otevřené"]
     a = lambda xs: ", ".join(xs[:-1]) + " a " + xs[-1] if len(xs) > 1 else xs[0]
-    return (f"{'Bod' if len(roz) == 1 else 'Body'} {a(roz)} {'je rozhodnutý' if len(roz) == 1 else 'jsou rozhodnuté'}; "
-            + (f"{'bod' if len(roz_sp) == 1 else 'body'} {a(roz_sp)} {'je zakreslený' if len(roz_sp) == 1 else 'jsou zakreslené'} "
-               f"podle rozhodnutí, ale {'zůstává označený jako sporný' if len(roz_sp) == 1 else 'zůstávají označené jako sporné'}; "
-               if roz_sp else "") +
-            f"místa, u kterých měl návrh vysokou jistotu (body {a(cele)} a části bodů {a(cast)}), jsou označená jako vyřešená. "
-            "Ostatní návrhy jsou předběžné a dají se změnit. Popis, varianty a doklady zůstávají u všech bodů, i u vyřešených.")
+    return (f"Body {a(roz)} rozhodl autor mapy (11. a 13. 12. 2026), body {a(cele)} jsou vyřešené podle pramenů"
+            + (f"; otevřené {'zůstává bod' if len(otevrene) == 1 else 'zůstávají body'} {a(otevrene)}" if otevrene else "")
+            + ". Popis, varianty a doklady zůstávají u všech bodů, aby bylo vidět, proč je mapa nakreslená právě takto.")
 
 
 def stav_ku(kod, sporne):
     c = SP.bod_vyreseneho_ku(kod, sporne)
-    return f'<span class="st ok">vyřešeno (bod {e(c)})</span>' if c else '<span class="st otevrene">otevřené</span>'
+    return (f'<span class="st ok">{e(SP.stav(c)[0])} (bod {e(c)})</span>' if c else
+            '<span class="st otevrene">otevřené</span>')
 
 
 def sporne_html():
@@ -386,8 +408,8 @@ def sporne_html():
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
     duk = pd.read_csv(ROOT / "sporne_body/dukazy_vse.csv", sep=";", dtype=str).fillna("")
-    h = ['<div class="tab"><table><thead><tr><th>Bod</th><th>Sporné místo</th><th>Předběžný návrh</th><th>Jistota</th>'
-         '<th>Stav</th></tr></thead><tbody>']
+    h = ['<div class="tab"><table><thead><tr><th>Bod</th><th>Sporné místo</th><th>Návrh</th><th>Jistota</th>'
+         '<th>Rozhodnutí</th></tr></thead><tbody>']
     for b in SP.BODY:
         h.append(f'<tr><td class="c"><a href="#bod-{b["cislo"]}">{b["cislo"]}</a></td><td>{e(b["nazev"])}</td>'
                  f'<td>{e(SP.KRATCE[b["cislo"]])}</td><td>{e(b["jistota"].split(" –")[0])}</td>{stav_bunka(b["cislo"])}</tr>')
@@ -411,7 +433,7 @@ def sporne_html():
                      "<span>Detail pracovního návrhu po katastrech (kliknutím zvětšit)</span></a>")
         h.append('</div><div class="dva"><div><h4>Co ukazují mapy</h4><ul>' +
                  "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul></div>" + mapka + "</div>")
-        h.append(f'<div class="navrh"><p><strong>Předběžný návrh:</strong> {web_text(b["navrh"])}</p>'
+        h.append(f'<div class="navrh"><p><strong>Návrh:</strong> {web_text(b["navrh"])}</p>'
                  f'<p><strong>V mapě zapracováno:</strong> {web_text(SP.HOTOVO[b["cislo"]])}</p>'
                  f'<p><strong>Jistota:</strong> {e(b["jistota"])}</p></div>')
         h.append("<details><summary>Po katastrech: návrh, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
@@ -420,7 +442,7 @@ def sporne_html():
                  "barev).</p></details></article>")
     for c, n, _, text, nv in SP.OSTATNI:
         h.append(f'<article class="bod" id="bod-{c}"><h3><span class="kod">{c}</span>{e(n)}</h3>{stav_odstavec(c)}<p>{web_text(text)}</p>'
-                 f'<div class="navrh"><p><strong>Předběžný návrh:</strong> {web_text(nv)}</p>'
+                 f'<div class="navrh"><p><strong>Návrh:</strong> {web_text(nv)}</p>'
                  f'<p><strong>V mapě zapracováno:</strong> {web_text(SP.HOTOVO[c])}</p></div>')
         if c == "12":
             auto = dku[dku["sporne"].str.contains("automaticky")]
@@ -562,13 +584,13 @@ def stranka(stat, reg, sp):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Etnografická mapa – národopisné regiony Slovácka (pracovní verze)</title>
-<meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: devět návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
+<meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: {POCET} návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
 <meta property="og:title" content="Etnografická mapa – národopisné regiony Slovácka">
-<meta property="og:description" content="Devět návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
+<meta property="og:description" content="{POCET.capitalize()} návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
 <meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
@@ -579,10 +601,11 @@ def stranka(stat, reg, sp):
 <h1>Etnografická mapa</h1>
 <p class="lead">Chystáme velkou tištěnou mapu národopisných regionů Slovácka: Dolňácka s Uherskohradišťskem,
 Uherskobrodskem, Strážnickem a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic
-a Luhačovského Zálesí. Tady je devět návrhů, jak by mohla vypadat, pár zajímavostí a místa,
+a Luhačovského Zálesí. Tady je {POCET} návrhů, jak by mohla vypadat, pár zajímavostí a místa,
 kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
-<p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou předběžné a ještě se můžou měnit.</p>
-<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.
+<p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou rozhodnuté, vzhled mapy zatím ne.</p>
+<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus, vzory modrotisku podle fotografií ze sbírky
+Národního ústavu lidové kultury. Podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.
 Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 <nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
 <a href="#sporne">Sporné body a doklady</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
@@ -590,10 +613,10 @@ Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 </div></header>
 <main class="wrap">
 
-<h2 id="koncepty">Devět návrhů vzhledu</h2>
+<h2 id="koncepty">{POCET.capitalize()} návrhů vzhledu</h2>
 <p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím.
 Náhledy jsou ve formátu A3; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
-Od 11. 12. 2026 jsou v mapách zapracované předběžné návrhy ke sporným místům: šrafa značí přechodné pásmo nebo tradici
+V mapách jsou zapracovaná rozhodnutí sporných míst (13. 12. 2026): šrafa značí přechodné pásmo nebo tradici
 přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="grid">
 {''.join(k_html)}
@@ -606,7 +629,7 @@ přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="tile"><b>{stat['obce']}</b><span>obcí ({stat['ku']} katastrálních území)</span></div>
 <div class="tile"><b>28</b><span>krojových okrsků popsal J. Klvaňa (1899)</span></div>
 <div class="tile"><b>150–970 m</b><span>nadmořská výška: od soutoku Moravy a Dyje po Velkou Javořinu</span></div>
-<div class="tile"><b>{stat['sporne'] - stat['vyreseno']}</b><span>katastrů zatím sporných nebo k ověření (dalších {stat['vyreseno']} je už vyřešeno)</span></div>
+<div class="tile"><b>{stat['sporne']}</b><span>katastrů, kde se prameny rozcházejí ({'všechny už rozhodnuté' if stat['sporne'] == stat['vyreseno'] else f"{stat['sporne'] - stat['vyreseno']} zatím otevřených"})</span></div>
 <div class="tile"><b>{cislo(n_duk)}</b><span>dokladů ze {n_pram} pramenů ke sporným místům</span></div>
 </div>
 <ul class="fakta">{z_html}</ul>
@@ -623,12 +646,12 @@ přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 Ke každému spornému místu jsme proto prošli další prameny: {cislo(n_duk)} jednotlivých dokladů ze {n_pram} pramenů
 pro {n_obci} obcí (kroj, nářečí, tanec, svazky obcí, dnešní folklorní praxe) a pracovní návrh jsme porovnali se čtyřmi
 odbornými a popularizačními mapami. U každého bodu jsou varianty s nejsilnějšími doklady pro (+) a proti (−),
-detail návrhu po katastrech a předběžný návrh řešení. Předběžné návrhy jsou od 11. 12. 2026 <strong>zapracované do map
+detail návrhu po katastrech, návrh řešení a rozhodnutí, které je <strong>zapracované do map
 výše</strong>. {stav_uvod()}</p>
 {sporne}
-<details><summary>Všech {len(sp)} sporných katastrů v pracovním návrhu (z toho {stat['vyreseno']} už vyřešeno)</summary>
+<details><summary>Všech {len(sp)} katastrů, kde se prameny rozcházejí (rozhodnuto nebo vyřešeno {stat['vyreseno']})</summary>
 <div class="tab" style="margin-top:.8em"><table>
-<thead><tr><th>Katastrální území</th><th>Obec</th><th>Zatím zařazeno</th><th>Proč je sporné</th><th>Stav</th></tr></thead>
+<thead><tr><th>Katastrální území</th><th>Obec</th><th>Zařazeno</th><th>Proč je sporné</th><th>Stav</th></tr></thead>
 <tbody>{sp_html}</tbody></table></div></details>
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí? Právě takové místní
 znalosti mapa potřebuje.</p>

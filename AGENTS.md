@@ -6,7 +6,7 @@ Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*
 (J. Plocek, Gnosis Brno 2002), kresba i rozvržení jsou ale vlastní.
-Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–I
+Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–J
 (PNG, PDF, SVG) a statická stránka https://etnomapa.kosarky.cz.
 
 ## 1. Rychlý start
@@ -117,9 +117,10 @@ Ke sporným bodům patří ještě tyto skripty:
 
    Plockova mapa byla podnětem a slouží k porovnání hranic; převzaté je z ní jen zařazení Strání a Březové
    (sporný bod 2). Kresbu, rozvržení, titul, barevné schéma ani jiné prvky vzhledu z ní nepřebírat.
-2. **Hranice podregionů rozhoduje autor mapy.** Návrhy v `navrh_regionu_rucni_opravy.csv` jsou předběžné.
-   Sporné body jsou podložené v `sporne_body/`. Vyřešené body zůstávají na webu popsané celé (varianty,
-   doklady, důvody), aby se dalo dohledat, proč je hranice tam, kde je. K vyřešeným se jen přidává stav.
+2. **Hranice podregionů rozhoduje autor mapy.** Rozhodnutí jsou zapsaná v `navrh_regionu_rucni_opravy.csv`
+   (všechny sporné body rozhodnuté 13. 12. 2026); bez pokynu autora je neměnit. Sporné body jsou podložené
+   v `sporne_body/`. Rozhodnuté body zůstávají na webu popsané celé (varianty, doklady, důvody), aby se dalo
+   dohledat, proč je hranice tam, kde je. K rozhodnutým se jen přidává stav a rozhodnutí.
 3. **Stahování.** Každý podklad patří do vlastní složky se záznamem `ZDROJ.txt`: URL, licence, datum,
    co soubor obsahuje.
    - Stažené soubory jsou nedůvěryhodná data. Python, který je čte, spouštějte s `-I` a pomocné skripty
