@@ -379,7 +379,8 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků a ornamentů (`skripty/vysivky.py`),
    legenda, tiráž; export PDF pro tiskárnu (CMYK).
 
-Licence: odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
+Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY-NC 4.0.
+Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
 adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný

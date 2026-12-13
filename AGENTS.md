@@ -120,8 +120,8 @@ Výřezy předloh ornamentů vytvoří `predlohy_motivu.py`; dva z nich (černob
 
    Jednotný text tiráže je `ZDROJE` v `skripty/koncepty_spolecne.py`, na webu oddíl „Licence a podkladová data“
    (`licence_html()` ve `web.py`). Neodstraňujte je a při změně podkladů je upravte. Data odvozená z OSM se kvůli
-   ODbL 4.6 zveřejňují na webu v `data/` (`data_osm()` ve `web.py`). Vlastní mapy a texty jsou pod CC BY-NC 4.0
-   (rozhodnutí autora; podkladová data už nekomerční licenci nevyžadují). Předlohy ornamentů z fotografií pod CC BY 4.0 musí mít v `PREDLOHY` autora, odkaz
+   ODbL 4.6 zveřejňují na webu v `data/` (`data_osm()` ve `web.py`). Vlastní mapy, texty a tabulky jsou pod CC BY-NC 4.0,
+   programový kód pod MIT (soubor `LICENSE`; rozhodnutí autora, podkladová data nekomerční licenci nevyžadují). Předlohy ornamentů z fotografií pod CC BY 4.0 musí mít v `PREDLOHY` autora, odkaz
    a poznámku o úpravě.
 
    Chráněné podklady nepatří na web ani do gitu:
