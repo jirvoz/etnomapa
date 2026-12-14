@@ -3,6 +3,7 @@
 
 Výstup: gis/podklad_mapy_TM.gpkg (vrstvy ku, obce, regiony, obrys, reky, nadrze,
         silnice, zeleznice, staty, sidla, vrcholy) a gis/relief_TM.npz (výšky + rozsah).
+        Vrstva ku má navíc sloupec obyv: počet obyvatel katastru podle sčítání 2021 (ČSÚ).
 
 Spuštění z kořene projektu:  .venv/bin/python -I skripty/priprav_podklad.py
 """
@@ -18,6 +19,7 @@ TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +uni
 OKRAJ = 32000  # m kolem Slovácka
 OUT = ROOT / "gis/podklad_mapy_TM.gpkg"
 RUIAN = ROOT / "gis/cuzk_ruian_cr_shp/rozbaleno/1"
+SLDB = ROOT / "gis/csu_sldb2021_zsj/sldb2021_obyv_byt_cob_zsj.csv"
 
 
 def uloz(gdf, vrstva):
@@ -55,11 +57,28 @@ def staty(ram):
     return gpd.GeoDataFrame([{"kod": kod, "nazev": nazvy[kod], "geometry": g} for kod, g in radky], crs=TM)
 
 
+def obyvatele_ku():
+    """Počet obyvatel katastrálních území (kód KÚ jako text → počet) podle sčítání 2021: součet obyvatel
+    s obvyklým pobytem v základních sídelních jednotkách, které RÚIAN přiřazuje ke katastru (ZSJ_P.KATUZE_KOD).
+    Jde o odvozený údaj; ČSÚ katastry samostatně neuvádí."""
+    import pandas as pd
+    d = pd.read_csv(SLDB, dtype=str, usecols=["hodnota", "ukaz_kod", "uzemi_kod", "uzemi_typ"])
+    d = d[(d["ukaz_kod"] == "3162") & (d["uzemi_typ"] == "základní sídelní jednotka")]
+    zsj = gpd.read_file(RUIAN / "ZSJ_P.shp", columns=["KOD", "KATUZE_KOD"], ignore_geometry=True).dropna()
+    zsj = zsj.set_index(zsj["KOD"].astype(int))["KATUZE_KOD"].astype(int).astype(str)
+    d["ku"] = d["uzemi_kod"].astype(int).map(zsj)
+    bez = d[d["ku"].isna()]
+    if len(bez):
+        print(f"  ZSJ ze sčítání bez katastru v RÚIAN: {len(bez)} ({bez['hodnota'].astype(int).sum()} obyvatel)")
+    return d.dropna(subset=["ku"]).groupby("ku")["hodnota"].apply(lambda h: h.astype(int).sum()).to_dict()
+
+
 VSTUPY_ZE_STAHNI = [
     "gis/zabaged_vodstvo/zabaged_vodni_tok.geojson",
     "gis/zabaged_vodstvo/zabaged_vodni_plocha.geojson",
     "gis/osm_hranice_statu/osm_hranice_sk_at.json",
     "gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json",
+    "gis/csu_sldb2021_zsj/sldb2021_obyv_byt_cob_zsj.csv",
 ]
 
 
@@ -70,7 +89,7 @@ def zkontroluj_vstupy():
     if chybi:
         raise SystemExit("chybí podklady:\n  " + "\n  ".join(chybi) +
                          "\nStáhněte je: .venv/bin/python -I skripty/stahni_podklady.py")
-    if not (RUIAN / "STATY_P.shp").exists():
+    if not (RUIAN / "STATY_P.shp").exists() or not (RUIAN / "ZSJ_P.shp").exists():
         raise SystemExit(f"chybí RÚIAN (SHP): {RUIAN.relative_to(ROOT)}/ – stáhněte ručně podle README.md, oddíl 2")
     if not (ROOT / "gis/osm_sidla/osm_sidla_vrcholy.json").exists():
         print("! chybí gis/osm_sidla/osm_sidla_vrcholy.json (stahni_podklady.py) – sídla se vezmou z bodů obcí, vrcholy budou chybět")
@@ -94,6 +113,7 @@ def main():
     okno_4326 = okno_g.to_crs(4326).total_bounds
     print("okno TM:", [round(v) for v in okno.bounds])
 
+    ku["obyv"] = ku["KOD"].astype(str).map(obyvatele_ku()).fillna(0).astype(int)
     uloz(ku, "ku")
     uloz(reg, "regiony")
     uloz(obrys, "obrys")

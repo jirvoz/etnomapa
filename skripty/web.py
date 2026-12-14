@@ -84,12 +84,13 @@ KONCEPTY = [
      "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
      "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
     ("J", "koncept_J_ze_jmen", "Ze jmen",
-     "Typografická mapa: každý katastr vyplňuje jméno jeho dědiny nebo města, tvar katastru určuje velikost a sklon "
-     "písma, barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél toku, kurzívou jsou "
-     "přechodná pásma a tradice přenesená po roce 1945.",
+     "Typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma odpovídá počtu obyvatel "
+     "katastru (sčítání 2021), barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél "
+     "toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945.",
      "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
-     "Velikost jména se řídí velikostí katastru, ne významem obce (Hluk nebo Strání jsou větší než Uherské Hradiště). "
-     "Na A3 jsou nejmenší jména drobná, koncept počítá s formátem A1 až A0. Krojové okrsky neukazuje."),
+     "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě "
+     "dědiny. Malé dědiny jsou napsané drobně: na A3 je nejmenší písmo 3,6 bodu, koncept počítá s formátem A1 až A0. "
+     "Krojové okrsky neukazuje."),
     ("K", "koncept_K_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
      "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
@@ -320,6 +321,12 @@ a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/slovacko_osm_od
 a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcholy</a>,
 <a href="data/dotaz_overpass_hranice_sk_at.txt">hranice Slovensko–Rakousko</a>) a
 <a href="data/priprav_podklad.py">skript zpracování</a>.</li>
+<li><strong>Počty obyvatel</strong> (koncept J): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 –
+<a href="https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data">otevřená data</a> (počet obyvatel základních
+sídelních jednotek), licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
+<a href="https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu">Podmínky pro využívání
+a další zveřejňování statistických údajů ČSÚ</a>. Upraveno: sečteno po katastrálních územích podle RÚIAN; jde o odvozený
+údaj, ne o oficiální statistiku ČSÚ.</li>
 <li><strong>Ikona stránky:</strong> vyšitý tulipán z mužské vesty z Vápenice (Moravské Kopanice), vektorový obtah podle
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence

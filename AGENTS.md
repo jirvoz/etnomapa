@@ -30,7 +30,8 @@ co by stáhl). Spusťte ho až po kroku 2 (`navrh_regionu.py`): výřez pro ZABA
 - `gis/zabaged_vodstvo/` – řeky a vodní plochy ze ZABAGED (ČÚZK);
 - `gis/copernicus_dem_glo30/` – 6 dlaždic výškového modelu;
 - `gis/osm_hranice_statu/` – hranice Slovensko–Rakousko z OSM (okolní státy = zbytek okna mimo ČR z RÚIAN);
-- `gis/osm_silnice_zeleznice/` a `gis/osm_sidla/` – výsledky dotazů Overpass jako JSON.
+- `gis/osm_silnice_zeleznice/` a `gis/osm_sidla/` – výsledky dotazů Overpass jako JSON;
+- `gis/csu_sldb2021_zsj/` – počty obyvatel ze sčítání 2021 po základních sídelních jednotkách (ČSÚ), sečtou se po katastrech.
 
 Ostatní podklady (literatura, skeny map) jsou potřeba jen pro rešerše a překryvy zdrojových map.
 

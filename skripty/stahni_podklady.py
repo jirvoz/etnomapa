@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stáhne podklady pro vykreslení map kromě RÚIAN (ZABAGED, OpenStreetMap přes Overpass, Copernicus DEM).
+"""Stáhne podklady pro vykreslení map kromě RÚIAN (ZABAGED, OpenStreetMap přes Overpass, Copernicus DEM, ČSÚ).
 
 - gis/zabaged_vodstvo/: vodní toky s názvem a vodní plochy nad 0,1 km² ze ZABAGED® (ČÚZK, CC BY 4.0),
   z mapové služby https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer
@@ -10,10 +10,13 @@
 
 - gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json a gis/osm_sidla/osm_sidla_vrcholy.json: výsledky dotazů
   Overpass; dotaz se bere ze sledovaného souboru dotaz_overpass.txt ve stejné složce;
-- gis/copernicus_dem_glo30/: 6 dlaždic Copernicus DEM GLO-30 z veřejného bucketu AWS (viz ZDROJ.txt).
+- gis/copernicus_dem_glo30/: 6 dlaždic Copernicus DEM GLO-30 z veřejného bucketu AWS (viz ZDROJ.txt);
+- gis/csu_sldb2021_zsj/: počty obyvatel a obydlených bytů ze Sčítání lidu, domů a bytů 2021 za části obcí
+  a základní sídelní jednotky (ČSÚ, otevřená data, CC BY 4.0) i se schématem (viz ZDROJ.txt).
 
 Existující soubory se přeskočí (smažte je, chcete-li je stáhnout znovu).
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/stahni_podklady.py [--suchy] [zabaged] [osm] [overpass] [dem]
+Spuštění z kořene projektu:
+    .venv/bin/python -I skripty/stahni_podklady.py [--suchy] [zabaged] [osm] [overpass] [dem] [csu]
 (`--suchy` jen vypíše, co by se stáhlo a kam; bez názvu části se stáhne vše.) RÚIAN se stahuje ručně (README.md).
 """
 from pathlib import Path
@@ -49,6 +52,11 @@ OVERPASS_DOTAZY = [
 ]
 DEM_URL = "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_{n}_00_{e}_00_DEM/Copernicus_DSM_COG_10_{n}_00_{e}_00_DEM.tif"
 DEM_DLAZDICE = [(n, e) for n in ("N48", "N49") for e in ("E016", "E017", "E018")]
+# SLDB 2021, počet obyvatel a obydlených bytů za části obcí a ZSJ (soubor a jeho schéma), ze stránky
+# https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data
+CSU_DOCS = "https://csu.gov.cz/docs/107508/"
+CSU_SOUBORY = [("91765d52-c844-dfb1-b086-91b8f1d6e758", "sldb2021_obyv_byt_cob_zsj.csv"),
+               ("aa14ade0-37be-89f0-e838-6e849986eb67", "sldb2021_obyv_byt_cob_zsj-metadata.json")]
 SUCHY = False  # --suchy: jen vypsat, nic nestahovat
 
 
@@ -156,10 +164,27 @@ def dem():
             print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024 // 1024} MB)")
 
 
+def csu():
+    d = ROOT / "gis/csu_sldb2021_zsj"
+    for uuid, nazev in CSU_SOUBORY:
+        url, ven = f"{CSU_DOCS}{uuid}/{nazev}?version=1.0", d / nazev
+        if ven.exists():
+            print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
+        elif SUCHY:
+            print(f"  stáhl bych: {url} → {ven.relative_to(ROOT)}")
+        else:
+            d.mkdir(exist_ok=True)
+            raw = stahni(url)
+            if raw.lstrip(b"\xef\xbb\xbf").lstrip()[:1] not in (b'"', b"{"):
+                raise SystemExit(f"nečekaný obsah (není CSV ani JSON): {url}")
+            ven.write_bytes(raw)
+            print(f"  → {ven.relative_to(ROOT)} ({len(raw) // 1024} kB)")
+
+
 if __name__ == "__main__":
     arg = sys.argv[1:]
     SUCHY = "--suchy" in arg
-    co = [a for a in arg if a != "--suchy"] or ["zabaged", "osm", "overpass", "dem"]
+    co = [a for a in arg if a != "--suchy"] or ["zabaged", "osm", "overpass", "dem", "csu"]
     if "zabaged" in co:
         zabaged()
     if "osm" in co:
@@ -168,3 +193,5 @@ if __name__ == "__main__":
         overpass()
     if "dem" in co:
         dem()
+    if "csu" in co:
+        csu()

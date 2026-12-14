@@ -66,14 +66,15 @@ a přechodových hranic.
 | `copernicus_dem_glo30/` | digitální model povrchu 30 m, dlaždice N48–49 / E016–018, pokrývá i SK a AT; na stínovaný reliéf (stahuje `skripty/stahni_podklady.py`) | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
 | `slovacko_KU_zdroje.gpkg` | **pracovní vrstva:** 850 KÚ v okresech HO, BV, UH, ZL, KM, VY, BO s atributy podle pramenů (viz kap. 3); otevřít v QGIS | vytvořeno skriptem `skripty/sparuj_obce.py` |
 | `slovacko_regiony_navrh.gpkg` | **pracovní návrh podregionů:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
-| `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ, obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
+| `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ (s počtem obyvatel 2021), obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
 | `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy; dotazy v `dotaz_overpass.txt`, výsledky stahuje `skripty/stahni_podklady.py` | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
+| `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku`, koncept J podle nich volí velikost jmen (stahuje `skripty/stahni_podklady.py`) | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
 
 Data200 (ČÚZK) se nepoužívají.
 Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN a ZABAGED je zastanou.
 
 `skripty/stahni_podklady.py` stáhne všechno kromě RÚIAN: vodstvo ze ZABAGED, hranici SK–AT, výsledky obou dotazů
-Overpass a šest dlaždic Copernicus DEM (z veřejného úložiště na AWS). Soubory, které už existují, přeskočí;
+Overpass, šest dlaždic Copernicus DEM (z veřejného úložiště na AWS) a počty obyvatel ze sčítání 2021 (ČSÚ). Soubory, které už existují, přeskočí;
 `--suchy` jen vypíše, co by stáhl a kam. RÚIAN (SHP do `gis/cuzk_ruian_cr_shp/rozbaleno/1/`) se stahuje ručně
 z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže na tento skript.
 
@@ -130,7 +131,7 @@ Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejv�
 | `koncept_G_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_H_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
 | `koncept_I_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
-| `koncept_J_ze_jmen` | typografická mapa: katastry vyplněné jmény dědin a měst, barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
+| `koncept_J_ze_jmen` | typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma podle počtu obyvatel (sčítání 2021), barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
 | `koncept_K_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).

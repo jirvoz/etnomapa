@@ -1471,8 +1471,9 @@ def koncept_I(D):
 
 
 # =====================================================================================
-# J – „Ze jmen“: typografická mapa. Každý katastr je vyplněný jménem své dědiny nebo města, velikost a sklon
-#     písma určuje tvar katastru, barvu podregion. Hranice se nekreslí: podregiony vzniknou z barvy písma.
+# J – „Ze jmen“: typografická mapa. Každý katastr nese jméno své dědiny nebo města, velikost písma určuje počet
+#     obyvatel katastru (sčítání 2021), barvu podregion. Jméno stojí ve svém katastru; kde se tam nevejde,
+#     přesahuje do volného místa kolem v témž podregionu. Hranice se nekreslí: podregiony vzniknou z barvy písma.
 # =====================================================================================
 BARVY_J = {"Podluží": "#c0392b", "Hanácké Slovácko": "#1e8573", "Kyjovsko": "#b9860b", "Strážnicko": "#2f62b5",
            "Uherskohradišťsko": "#5f8f1f", "Uherskobrodsko": "#d0651a", "Horňácko": "#6d4aa3",
@@ -1485,6 +1486,16 @@ POPISKY_J = {"Podluží": (40, 60, "left"), "Hanácké Slovácko": (42, 236, "le
              "Uherskobrodsko": (311, 118, "left"), "Horňácko": (262, 92, "left"),
              "Moravské Kopanice": (352, 146, "left"), "Luhačovské Zálesí": (340, 281, "left")}
 VODA_J, VODA_PISMO_J = "#a9cbe8", "#4f8fc6"
+# velikost jména podle počtu obyvatel katastru: mocninná stupnice daná dvěma body (obyvatel, pt), nejméně `min` pt
+VELIKOST_J = dict(body=((200, 4.5), (20000, 24.0)), min=3.6)
+VELIKOSTI_LEGENDA_J = (200, 1000, 5000, 20000)
+# jak daleko za hranici svého katastru (m) smí jméno přesáhnout; zkouší se postupně
+DOSAHY_J = (0, 500, 1000, 1800, 3000, 4500)
+# cena umístění: sklon (|úhel| / 90) ** 1,2, každý další řádek a přesah (za každou výšku písma, o kterou jméno
+# smí přesáhnout katastr); vyhraje nejlevnější umístění, při kterém se jméno vejde
+CENA_RADKU_J, CENA_PRESAHU_J = 0.45, 0.25
+MEZERA_J = 0.2           # volný pruh kolem jména v násobcích velikosti písma
+OKRAJ_PODREGIONU_J = 150  # jméno nesahá blíž než tolik metrů k hranici podregionu
 # řeky psané jménem: (název, od, do, odsun) – v jakém podílu délky toku se hledá místo pro jméno a jak daleko
 # od linky stojí účaří (v násobcích velikosti písma; záporně = pod linkou, tedy na vnější straně hraniční Moravy)
 REKY_J = (("Morava", 0.05, 0.50, -0.95), ("Morava", 0.55, 0.98, 0.3), ("Dyje", 0.0, 1.0, 0.3), ("Olšava", 0.0, 1.0, 0.3),
@@ -1495,10 +1506,10 @@ REKY_J = (("Morava", 0.05, 0.50, -0.95), ("Morava", 0.55, 0.98, 0.3), ("Dyje", 0
 def jmena_J(D):
     """Katastry Slovácka se jménem, které se do nich píše: jméno sídla (OSM), které v katastru leží, jinak název
     katastru bez přívlastku („u Kyjova“). Katastry bez vlastního sídla, které jsou jen další částí téže obce
-    (Předměstí, II), se spojí s jejím hlavním katastrem."""
+    (Předměstí, II), se spojí s jejím hlavním katastrem a přičtou se mu jejich obyvatelé."""
     import re
     ku = D["ku"]
-    sl = ku[ku["region"] != ""][["KOD", "NAZEV", "OBEC", "region", "prechod", "geometry"]].copy()
+    sl = ku[ku["region"] != ""][["KOD", "NAZEV", "OBEC", "region", "prechod", "obyv", "geometry"]].copy()
     s = D["sidla"]
     s = s[s["stat"] == "CZ"][["nazev", "place", "obyv", "geometry"]]
     j = gpd.sjoin(s, sl[["KOD", "geometry"]], predicate="within").sort_values("obyv", ascending=False)
@@ -1515,6 +1526,7 @@ def jmena_J(D):
         hl = sl.index[(sl["OBEC"] == r["OBEC"]) & (sl["region"] == r["region"]) & ~sl["bez"] & (sl["jmeno"] == r["OBEC"])]
         if len(hl):
             sl.at[hl[0], "geometry"] = sl.at[hl[0], "geometry"].buffer(1).union(r.geometry.buffer(1)).buffer(-1)
+            sl.at[hl[0], "obyv"] += r["obyv"]
             sl = sl.drop(i)
     return sl.reset_index(drop=True)
 
@@ -1551,18 +1563,11 @@ def _rozdeleni_J(jmeno, nejvic=3):
     return out
 
 
-def _vepis_J(g, obd, stredy=None, n=15, kroky=12):
+def _vepis_J(g, obd, stredy, kroky=12):
     """Největší velikost písma, při které se obdélníky řádků `obd` (násobky velikosti, od středu bloku) vejdou
-    do plochy g; zkouší středy v pravidelné síti. Vrací (velikost, x, y)."""
+    do plochy g, a ze `stredy` (pole x, pole y) ten, kde je největší. Vrací (velikost, x, y)."""
     b = g.bounds
-    if stredy is None:
-        X, Y = np.meshgrid(np.linspace(b[0], b[2], n + 2)[1:-1], np.linspace(b[1], b[3], n + 2)[1:-1])
-        m = shapely.contains_xy(g, X.ravel(), Y.ravel())
-        cx, cy = X.ravel()[m], Y.ravel()[m]
-        p = g.representative_point()
-        cx, cy = np.append(cx, p.x), np.append(cy, p.y)
-    else:
-        cx, cy = stredy
+    cx, cy = stredy
     sir = max(o[1] - o[0] for o in obd)
     vys = max(o[3] for o in obd) - min(o[2] for o in obd)
     lo = np.zeros(len(cx))
@@ -1577,61 +1582,104 @@ def _vepis_J(g, obd, stredy=None, n=15, kroky=12):
     return lo[i], cx[i], cy[i]
 
 
-def vepis_jmeno_J(geom, jmeno, fp, roztec=0.94, okraj=50):
-    """Najde rozdělení na řádky, sklon, velikost a místo, při kterých jméno vyplní plochu co největším písmem.
-    Vrací (velikost v metrech, úhel, [(text, x, y počátku účaří)], [obdélníky řádků])."""
+def velikost_J(obyv):
+    """Velikost písma jména (pt) pro katastr s `obyv` obyvateli."""
+    (p0, v0), (p1, v1) = VELIKOST_J["body"]
+    return max(VELIKOST_J["min"], v0 * (max(obyv, 1) / p0) ** (math.log(v1 / v0) / math.log(p1 / p0)))
+
+
+def umisti_jmeno_J(geom, jmeno, fp, vel, volno, roztec=0.94, okraj=50):
+    """Umístí jméno o velikosti `vel` (m) do katastru `geom`. Jméno smí jen do plochy `volno` (volná část
+    podregionu) a nejvýš o přesah z DOSAHY_J za hranici katastru; střed jména zůstává v katastru nebo nejvýš
+    o polovinu přesahu za ním. Ze sklonů, rozdělení na řádky a přesahů, při kterých se jméno vejde, vezme to
+    nejlevnější (CENA_RADKU_J, CENA_PRESAHU_J: velké jméno raději trochu přesáhne, než by se stočilo, malé zůstane
+    ve svém katastru) a postaví ho tam, kde má kolem sebe nejvíc místa. Kde se nevejde vůbec, zmenší se.
+    Vrací (velikost v metrech, úhel, [(text, x, y počátku účaří)], [obdélníky řádků], přesah v metrech
+    nebo None u zmenšeného jména)."""
     from shapely import affinity
-    if geom.geom_type == "MultiPolygon":
-        geom = max(geom.geoms, key=lambda q: q.area)
-    geom = geom.buffer(-okraj) if not geom.buffer(-okraj).is_empty else geom
-    if geom.geom_type == "MultiPolygon":
-        geom = max(geom.geoms, key=lambda q: q.area)
-    o = geom.centroid
-    c = list(geom.minimum_rotated_rectangle.exterior.coords)
+    jadro = max(geom.geoms, key=lambda q: q.area) if geom.geom_type == "MultiPolygon" else geom
+    o = jadro.centroid
+    c = list(jadro.minimum_rotated_rectangle.exterior.coords)
     e = max(((c[i], c[i + 1]) for i in range(4)), key=lambda p: math.dist(p[0], p[1]))
-    th = math.degrees(math.atan2(e[1][1] - e[0][1], e[1][0] - e[0][0]))
-    th = (th + 90) % 180 - 90
-    if abs(th) > 68:                                        # svislá jména se čtou vždy zdola nahoru
-        th = 90.0
-    nej = None
-    for uhel in sorted({float(round(th))} | {float(a) for a in range(-75, 91, 15)}):
-        g = affinity.rotate(geom, -uhel, origin=o)
-        shapely.prepare(g)
-        for radky in _rozdeleni_J(jmeno):
-            m = [_radek_J(t, fp) for t in radky]
-            nr = len(radky)
-            horni, dolni = m[0][3], -(nr - 1) * roztec + m[-1][2]
-            yc = (horni + dolni) / 2
-            obd = [(-(x1 - x0) / 2, (x1 - x0) / 2, -i * roztec + y0 - yc, -i * roztec + y1 - yc)
-                   for i, (x0, x1, y0, y1) in enumerate(m)]
-            s, cx, cy = _vepis_J(g, obd)
-            if s <= 0:
-                continue
-            body = s * (1 - 0.35 * (abs(uhel) / 90) ** 1.2)
-            if nej is None or body > nej[0]:
-                nej = (body, uhel, radky, m, obd, yc, g, (s, cx, cy))
+    th = (math.degrees(math.atan2(e[1][1] - e[0][1], e[1][0] - e[0][0])) + 90) % 180 - 90
+    uhly = sorted({0.0, float(round(th)) if abs(th) <= 68 else 90.0} | {float(a) for a in range(-75, 91, 15)},
+                  key=abs)                                  # svislá jména se čtou vždy zdola nahoru
+    varianty = []
+    for radky in _rozdeleni_J(jmeno):
+        m = [_radek_J(t, fp) for t in radky]
+        horni, dolni = m[0][3], -(len(radky) - 1) * roztec + m[-1][2]
+        yc = (horni + dolni) / 2
+        obd = [(-(x1 - x0) / 2, (x1 - x0) / 2, -i * roztec + y0 - yc, -i * roztec + y1 - yc)
+               for i, (x0, x1, y0, y1) in enumerate(m)]
+        varianty.append((radky, m, obd, yc))
+
+    def stredy(plocha, dosah, n=15):
+        """Kandidáti na střed jména: pravidelná síť v katastru (rozšířeném o polovinu přesahu) a ve volné ploše."""
+        kde = (jadro.buffer(-okraj) if dosah == 0 else jadro.buffer(dosah / 2)).intersection(plocha)
+        if kde.is_empty:
+            return None
+        bb = kde.bounds
+        X, Y = np.meshgrid(np.linspace(bb[0], bb[2], n + 2)[1:-1], np.linspace(bb[1], bb[3], n + 2)[1:-1])
+        X, Y = X.ravel(), Y.ravel()
+        v = shapely.contains_xy(kde, X, Y)
+        p = kde.representative_point()
+        return np.append(X[v], p.x), np.append(Y[v], p.y)
+
+    nej = nejvetsi = None                                   # nejlevnější umístění; záloha, když se nevejde nikam
+    for dosah in DOSAHY_J:
+        cena_presahu = CENA_PRESAHU_J * dosah / vel
+        if nej is not None and cena_presahu >= nej[0]:
+            break
+        plocha = volno.intersection(jadro.buffer(-okraj) if dosah == 0 else jadro.buffer(dosah))
+        if plocha.is_empty or (st := stredy(plocha, dosah)) is None:
+            continue
+        for uhel in uhly:
+            g = affinity.rotate(plocha, -uhel, origin=o)
+            shapely.prepare(g)
+            r = np.radians(-uhel)
+            cx = o.x + (st[0] - o.x) * np.cos(r) - (st[1] - o.y) * np.sin(r)
+            cy = o.y + (st[0] - o.x) * np.sin(r) + (st[1] - o.y) * np.cos(r)
+            for radky, m, obd, yc in varianty:
+                cena = (abs(uhel) / 90) ** 1.2 + CENA_RADKU_J * (len(radky) - 1) + cena_presahu
+                if nej is not None and cena >= nej[0]:
+                    continue
+                ok = np.ones(len(cx), bool)
+                for x0, x1, y0, y1 in obd:
+                    ok &= shapely.contains(g, shapely.box(cx + vel * x0, cy + vel * y0, cx + vel * x1, cy + vel * y1))
+                if ok.any():
+                    nej = (cena, uhel, radky, m, obd, yc, g, (cx[ok], cy[ok]), dosah)
+                elif nej is None and dosah == DOSAHY_J[-1]:
+                    s, sx, sy = _vepis_J(g, obd, (cx, cy))
+                    if nejvetsi is None or s > nejvetsi[0]:
+                        nejvetsi = (s, uhel, radky, m, obd, yc, g, (sx, sy))
     if nej is None:
-        return None
-    _, uhel, radky, m, obd, yc, g, (s, cx, cy) = nej
-    # zpřesnění: jemnější síť středů kolem nejlepšího místa
-    d = max(g.bounds[2] - g.bounds[0], g.bounds[3] - g.bounds[1]) / 16
-    X, Y = np.meshgrid(cx + np.linspace(-d, d, 9), cy + np.linspace(-d, d, 9))
-    s2, cx2, cy2 = _vepis_J(g, obd, stredy=(X.ravel(), Y.ravel()))
-    if s2 > s:
-        s, cx, cy = s2, cx2, cy2
+        if nejvetsi is None or nejvetsi[0] <= 0:
+            return None
+        s, uhel, radky, m, obd, yc, g, (cx, cy) = nejvetsi
+        vel, dosah = s, None
+    else:
+        _, uhel, radky, m, obd, yc, g, st, dosah = nej
+        # střed tam, kde má jméno kolem sebe nejvíc místa; pak zpřesnit jemnější sítí kolem něj
+        s, cx, cy = _vepis_J(g, obd, st)
+        d = vel / 2
+        X, Y = np.meshgrid(cx + np.linspace(-d, d, 9), cy + np.linspace(-d, d, 9))
+        s2, cx2, cy2 = _vepis_J(g, obd, (X.ravel(), Y.ravel()))
+        if s2 > s:
+            cx, cy = cx2, cy2
     out = []
     for i, (t, (x0, x1, y0, y1)) in enumerate(zip(radky, m)):
-        p = affinity.rotate(Point(cx - s * (x0 + x1) / 2, cy + s * (-i * roztec - yc)), uhel, origin=o)
+        p = affinity.rotate(Point(cx - vel * (x0 + x1) / 2, cy + vel * (-i * roztec - yc)), uhel, origin=o)
         out.append((t, p.x, p.y))
-    plochy = [affinity.rotate(box(cx + s * a0, cy + s * b0, cx + s * a1, cy + s * b1), uhel, origin=o)
+    plochy = [affinity.rotate(box(cx + vel * a0, cy + vel * b0, cx + vel * a1, cy + vel * b1), uhel, origin=o)
               for a0, a1, b0, b1 in obd]
-    return s, uhel, out, plochy
+    return vel, uhel, out, plochy, dosah
 
 
 def text_po_care_J(ax, cara, text, vel_pt, meritko, fp, rozsah=(0.0, 1.0), obsazeno=None, odsun=0.3, proklad=0.25, **kw):
     """Napíše text podél čáry znak po znaku, zleva doprava. Střed textu hledá v podílu délky `rozsah` tak, aby text
-    co nejméně zakryl plochu `obsazeno`; když by z ní zakryl víc než pětinu, nenapíše nic. `odsun` zvedá účaří
-    nad čáru (záporný ji spouští pod ni) a `proklad` rozšiřuje mezery mezi znaky (v násobcích velikosti písma)."""
+    co nejméně zakryl plochu `obsazeno`; když by z ní zakryl víc než 3 %, nenapíše nic. Místa, kde se čára mezi
+    sousedními znaky stočí o víc než 35°, vynechá (znaky by se v ohybu překryly). `odsun` zvedá účaří nad čáru
+    (záporný ji spouští pod ni) a `proklad` rozšiřuje mezery mezi znaky (v násobcích velikosti písma)."""
     from shapely.ops import substring
     from shapely.geometry import LineString
     from matplotlib.textpath import text_to_path
@@ -1642,10 +1690,24 @@ def text_po_care_J(ax, cara, text, vel_pt, meritko, fp, rozsah=(0.0, 1.0), obsaz
     konce = [text_to_path.get_text_width_height_descent(text[:i + 1], fp, False)[0] / vel for i in range(len(text))]
     zac = [0.0] + konce[:-1]
     delka = (konce[-1] + proklad * (len(text) - 1)) * k
+
+    def smery(d0):
+        """Počátek a úhel účaří každého znaku, když text začíná ve vzdálenosti d0 od začátku čáry."""
+        out = []
+        for i in range(len(text)):
+            p1 = cara.interpolate(d0 + (zac[i] + i * proklad) * k)
+            p2 = cara.interpolate(d0 + (konce[i] + i * proklad) * k)
+            out.append((p1, math.atan2(p2.y - p1.y, p2.x - p1.x)))
+        return out
+
     nej = None
     for kde in np.linspace(rozsah[0], rozsah[1], 60):
         d0 = kde * cara.length - delka / 2
         if d0 < 0 or d0 + delka > cara.length:
+            continue
+        uhly = [u for _, u in smery(d0)]
+        stoceni = [abs((b - a + math.pi) % (2 * math.pi) - math.pi) for a, b in zip(uhly, uhly[1:])]
+        if max(stoceni, default=0) > math.radians(35):
             continue
         zakryto = 0.0
         if obsazeno is not None:
@@ -1654,13 +1716,9 @@ def text_po_care_J(ax, cara, text, vel_pt, meritko, fp, rozsah=(0.0, 1.0), obsaz
         cena = (round(zakryto, 2), abs(kde - sum(rozsah) / 2))
         if nej is None or cena < nej[0]:
             nej = (cena, d0)
-    if nej is None or nej[0][0] > 0.2:
+    if nej is None or nej[0][0] > 0.03:
         return False
-    d0 = nej[1]
-    for i, z in enumerate(text):
-        p1 = cara.interpolate(d0 + (zac[i] + i * proklad) * k)
-        p2 = cara.interpolate(d0 + (konce[i] + i * proklad) * k)
-        uh = math.atan2(p2.y - p1.y, p2.x - p1.x)
+    for z, (p1, uh) in zip(text, smery(nej[1])):
         ax.text(p1.x - odsun * k * math.sin(uh), p1.y + odsun * k * math.cos(uh), z, fontsize=vel_pt, fontproperties=fp,
                 rotation=math.degrees(uh), rotation_mode="anchor", ha="left", va="baseline", clip_on=True, **kw)
     return True
@@ -1699,24 +1757,38 @@ def koncept_J(D):
         obsazene = [ton[j] for j in sousede.loc[[i], "index_right"] if j in ton]
         ton[i] = min(range(3), key=lambda t: (obsazene.count(t), t))
     TONY = (lambda c: ztmav(c, 0.80), lambda c: c, lambda c: zesvetli(ztmav(c, 0.95), 0.22))
-    obsazeno = []
-    for i, r in K.iterrows():
+    # jména od nejlidnatějšího katastru; každé zabere své místo ve volné ploše podregionu
+    volno = {r: reg.loc[r, "geometry"].buffer(-OKRAJ_PODREGIONU_J) for r in REGIONY}
+    obsazeno, presahy, zmensena = [], 0, []
+    pt = M / 1000 * 0.3528                                  # metrů na bod písma
+    for i in K["obyv"].sort_values(ascending=False, kind="stable").index:
+        r = K.loc[i]
         kurziva = r["prechod"] != ""
         fp = FontProperties(family=font, weight="bold", style="italic" if kurziva else "normal")
-        v = vepis_jmeno_J(r.geometry, r["jmeno"].upper(), fp)
+        vel = velikost_J(r["obyv"]) * pt
+        v = umisti_jmeno_J(r.geometry, r["jmeno"].upper(), fp, vel, volno[r["region"]])
         if v is None:
+            print("   jméno se nevešlo:", r["jmeno"])
             continue
-        s, uhel, radky, plochy = v
+        s, uhel, radky, plochy, dosah = v
+        if dosah is None:
+            zmensena.append(f"{r['jmeno']} ({s / vel:.0%})")
+        elif dosah:
+            presahy += 1
         obsazeno += plochy
-        fs = s / M * 1000 / 0.3528
+        volno[r["region"]] = volno[r["region"]].difference(shapely.union_all(plochy).buffer(MEZERA_J * s))
+        fs = s / pt
         barva = TONY[ton[i]](BARVY_J[r["region"]])
         if r["mesto"]:
             barva = ztmav(BARVY_J[r["region"]], 0.62)
         for t, x, y in radky:
             ax.text(x, y, t, fontsize=fs, fontproperties=fp, color=barva, rotation=uhel, rotation_mode="anchor",
                     ha="left", va="baseline", zorder=5, clip_on=True)
+    print(f"   za hranici katastru přesahuje {presahy} jmen z {len(K)}")
+    if zmensena:
+        print(f"   zmenšená jména ({len(zmensena)}): {', '.join(zmensena)}")
 
-    obsazeno = shapely.union_all(obsazeno)
+    obsazeno = shapely.union_all(obsazeno).buffer(0.4 * pt)       # jméno řeky nejblíž 0,4 bodu od jmen sídel
     fp_r = FontProperties(family="C059", style="italic")
     for nazev, od, do, odsun in REKY_J:
         g = shapely.line_merge(D["reky"][D["reky"]["nazev"] == nazev].geometry.union_all()).intersection(ok.buffer(-2500))
@@ -1737,8 +1809,7 @@ def koncept_J(D):
         c = BARVY_J[r]
         t1 = axv.text(x, y, r.upper(), ha=ha, va="bottom", fontsize=12.5, family=fnad, weight="demibold", color=ztmav(c, 0.8),
                       zorder=8)
-        n = int((K["region"] == r).sum())
-        dov = f"{n} jmen · {int((obce['region'] == r).sum())} obcí"
+        dov = f"{int((obce['region'] == r).sum())} obcí"
         if r in PRECHODNE_REGIONY:
             dov += " · " + PRECHODNE_REGIONY[r][0]
         axv.text(x, y - 1.2, dov, ha=ha, va="top", fontsize=6.2, family=font, color=tmava, zorder=8)
@@ -1754,7 +1825,7 @@ def koncept_J(D):
         axv.plot([kx, cx], [ky, cy], color=ztmav(c, 0.8), lw=0.6, zorder=7.5, solid_capstyle="round")
         axv.plot([cx], [cy], "o", ms=2.2, mfc=ztmav(c, 0.8), mec=PAPIR_J, mew=0.5, zorder=7.6)
 
-    Lw, Lh = 104, 49
+    Lw, Lh = 104, 54
     lx, ly = W - okr - Lw - 2, okr + pata + 2
     P.zaber_mm(axv, lx, ly, Lw, Lh)
     P.zaber_mm(axv, okr + 2, H - okr - 36, 132, 34)
@@ -1777,10 +1848,20 @@ def koncept_J(D):
     # --- legenda vpravo dole
     axv.text(lx + 2, ly + Lh - 4, "JAK MAPU ČÍST", ha="left", va="center", fontsize=7.6, family=fnad, weight="demibold",
              color=tmava, zorder=8)
-    yv = ly + Lh - 10.5
     vz = BARVY_J["Kyjovsko"]
-    radky = [("DĚDINA", "normal", vz, "jméno vyplňuje svůj katastr: čím větší katastr, tím větší písmo"),
-             ("MĚSTO", "normal", ztmav(vz, 0.62), "tmavším odstínem města"),
+    # stupnice: počty obyvatel napsané tou velikostí písma, kterou jméno s tolika obyvateli má na mapě
+    x, yv = lx + 2, ly + Lh - 14
+    for n in VELIKOSTI_LEGENDA_J:
+        t = axv.text(x, yv, f"{n:,}".replace(",", " "), ha="left", va="baseline", fontsize=velikost_J(n), family=font,
+                     weight="bold", color=vz, zorder=8)
+        x += sirka_mm(axv, t) + 3.2
+    axv.text(x - 1.2, yv, "obyvatel", ha="left", va="baseline", fontsize=5.4, family=font, color=tmava, zorder=8)
+    rt = zalom(axv, "velikost jména podle počtu obyvatel katastru (sčítání 2021); jméno stojí ve svém katastru, "
+               "kde se tam nevejde, přesahuje k sousedům", Lw - 4, 5.4, family=font)
+    axv.text(lx + 2, yv - 2.2, "\n".join(rt), ha="left", va="top", fontsize=5.4, family=font, color=tmava, zorder=8,
+             linespacing=1.12)
+    yv -= 10
+    radky = [("MĚSTO", "normal", ztmav(vz, 0.62), "tmavším odstínem města"),
              ("DĚDINA", "italic", vz, "kurzívou přechodné pásmo nebo tradice přenesená po roce 1945"),
              ("BARVA", "normal", BARVY_J["Strážnicko"],
               "barva písma je podregion; odstíny se střídají jen proto, aby se sousední jména nespojila")]
@@ -1790,7 +1871,7 @@ def koncept_J(D):
         rt = zalom(axv, text, Lw - 22, 5.4, family=font)
         axv.text(lx + 19, yv, "\n".join(rt), ha="left", va="center", fontsize=5.4, family=font, color=tmava, zorder=8,
                  linespacing=1.12)
-        yv -= 6.6
+        yv -= 6.4
     axv.text(lx + 2, yv, "Morava", ha="left", va="center", fontsize=7.6, family="C059", style="italic", color=VODA_PISMO_J,
              zorder=8)
     axv.text(lx + 19, yv, "řeky jsou napsané svým jménem · šedě města a oblasti mimo Slovácko", ha="left", va="center",
@@ -1802,7 +1883,9 @@ def koncept_J(D):
     axv.text(okr, okr + pata - 3.2, "KONCEPT J – „ze jmen“", fontsize=6.2, family=font, weight="bold", va="center",
              color=tmava)
     axv.text(okr + 36, okr + pata - 3.2, "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026) · jména sídel z OpenStreetMap, "
-             "u katastrů bez vlastního sídla název katastru", fontsize=3.6, family=font, color="#4a4136", va="center")
+             "u katastrů bez vlastního sídla název katastru · počty obyvatel: ČSÚ, Sčítání lidu, domů a bytů 2021, "
+             "CC BY 4.0, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu; "
+             "sečteno po katastrech (odvozený údaj)", fontsize=3.6, family=font, color="#4a4136", va="center")
     blok(axv, okr, okr + pata - 5.6, ZDROJE, (W - 2 * okr) * 0.94, 2.8, va="top", family=font, color="#555", lh=1.25)
     uloz(fig, "koncept_J_ze_jmen")
 
