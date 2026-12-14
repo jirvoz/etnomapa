@@ -319,9 +319,12 @@ měly by být kvůli souvislosti uvnitř i Oldřichovice.
 
 ### Co se nepodařilo získat
 
-- Bakalářská práce N. Černé o napajedelském souboru Radovan (UP Olomouc 2023) – podle vyhledávače popisuje „rozcestník“ tří regionů z roku 2001; staženo dodatečně, viz `literatura/sporne_body/dalsi/`.
 - *Vlastivěda moravská – Napajedelský okres* a *Kroměřížský okres* (1911, ČDK uuid:07aba81a-013a-420e-bd58-c68335f22c18) – neprošel jsem.
 - Vyjádření obcí Halenkovice, Žlutava, Pohořelice a Oldřichovice – weby obcí nic národopisného neuvádějí; články Wikipedie o Spytihněvi a Tlumačově nejsou projité.
+
+### Staženo dodatečně
+
+- Bakalářská práce N. Černé o napajedelském souboru Radovan (UP Olomouc 2023) – podle vyhledávače popisuje „rozcestník“ tří regionů z roku 2001; `literatura/sporne_body/dalsi/`, podrobně nečteno (`dalsi_prameny.md`).
 
 ---
 

@@ -124,14 +124,16 @@ HS = Hanácké Slovácko.
 
 ### Co se nepodařilo získat
 - M. Rybecká: Lidový oděv ve Velkých Bílovicích v minulosti a současnosti (BP) – https://theses.cz/id/mpmwo3 – theses.cz, nestaženo.
-- E. Rusňáková: Hodové slavnosti ve vybraných obcích hanáckého Slovácka – https://is.muni.cz/th/yb2fx/ – staženo dodatečně, viz `literatura/sporne_body/dalsi/` a `dalsi_prameny.md`.
-- Diplomová práce o kroji v Dolních Bojanovicích – https://is.muni.cz/th/t0t9n/ (K. Zigáčková) – staženo dodatečně, viz `literatura/sporne_body/dalsi/` a `dalsi_prameny.md`.
 - Německy psaná práce o krojích a hodech ve V. Bílovicích – https://utheses-gateway.univie.ac.at/api/document/get/file/22044 – nestaženo.
 - Současný vývoj kroje a lidového oděvu na Podluží – https://dspace.cuni.cz/handle/20.500.11956/202478 – nestaženo.
 - Seznam členů svazku Region Podluží (https://www.podluzi.cz/) je převzatý z Wikipedie, s webem svazku neověřený.
 - Celý katalog Zavádka na Hanáckém Slovácku (MZM 2024, 150 s., hesla V. Bílovice s. 112 a Mor. Žižkov s. 92) – jen tištěně; online je ukázka.
 - Z. Jelínková: Zavádka a skočná II (písně; OKS Břeclav 1984); Kovařík, Hudeček: Krajem zavádky (1987); Jeřábek, Frolec, Holý: Podluží (1962); J. Kružík: Kroje na Podluží (1977) – knihovna. První díl Zavádky a skočné je přečten (bod 3, tabulka pramenů).
 - Členství ve svazcích Čistý jihovýchod a Modré Hory jsem neověřil.
+
+### Staženo dodatečně
+- E. Rusňáková: Hodové slavnosti ve vybraných obcích hanáckého Slovácka (bakalářská práce MU) – https://is.muni.cz/th/yb2fx/ – `literatura/sporne_body/dalsi/`, shrnutí v `dalsi_prameny.md`.
+- K. Zigáčková: Lidový oděv a kroj v životě obyvatel Podluží na příkladu obce Dolní Bojanovice (diplomová práce MU) – https://is.muni.cz/th/t0t9n/ – `literatura/sporne_body/dalsi/`, shrnutí v `dalsi_prameny.md`.
 
 ---
 

@@ -43,7 +43,7 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 | A. Boháč, Moravské Slovensko II | 1922 | odborná literatura | Asi 18 osad při Karpatech zachovává uherskoslovenský ráz; jejich obyvatele nazývá souhrnně Kopaničáři. | MS II, kap. XI, s. 801 |
 | J. Folprecht, Moravské Slovensko II | 1922 | nářečí | Opakuje Bartošův výčet osad s *r* místo *ř*: … Súchov, Strání, Březová, Olšovec, Starý Hrozenkov, Žítková, Vápenice, Vyškovec, Lopeník; „dále“ Boršice, Blatnička, Bystřice. Ve Strání ale dokládá i obecně moravské tvary. | MS II, kap. VII |
 | F. Trávníček 1926, J. Bělič 1972 | 1926/1972 | nářečí | Kopaničářská nářečí = úzký pruh asi 20 obcí od Starého Hrozenkova k jihozápadu za Velkou; západní hranici tvoří mj. Strání, Březová, Olšovec, Lopeník, Bystřice a Žítková. Úsek tedy zahrnuje i Horňácko. | Seč, s. 45 |
-| J. Chloupek, V. Studnička (nářečí kopaničářská) | 1955 | nářečí | Jádro: Nová Lhota, Vápenky, Březová, Olšovec, Starý Hrozenkov s osadami. Ve Strání a západně odtud už je moravská koncovka *-ama*, na Březovsku a Hrozenkovsku *-mi*. **Neověřeno v originále** (jen výtah vyhledávače). | https://digilib.phil.muni.cz/_flysystem/fedora/pdf/100233.pdf (staženo dodatečně) |
+| J. Chloupek, A. Studnička (nářečí kopaničářská) | 1955 | nářečí | Jádro: Nová Lhota, Vápenky, Březová, Olšovec, Starý Hrozenkov s osadami. Ve Strání a západně odtud už je moravská koncovka *-ama*, na Březovsku a Hrozenkovsku *-mi*. Jádro je na mapce článku oblast IV. | SPFFBU A3 (1955), s. 44; https://hdl.handle.net/11222.digilib/100233 |
 | Z. Jelínková, Lidové tance VII – Slovácko 1. část | 1996 | tanec a hudba | Oddíl A se jmenuje „O tancích z Moravských Kopanic, Březové u Uh. Brodu, Strání a Květné“; k „horským oblastem“ počítá Kopanice, Březovou s Olšovcem a Strání s Květnou. Lopeník se tancem i krojem blíží Březové. Verbuňk se ve Strání netančí. | LT `…slovacko-1-cast.txt`, `…moravske-kopanice.txt`; https://www.lidovakultura.cz/lidove-tance/slovacko-1-cast/moravske-kopanice/ |
 | Z. Jelínková, Slovácko 2. část – Uherskobrodsko | 1996 | tanec a hudba | Okrsky Uherskobrodska končí Korytnou, Bánovem, Suchou Lozí a Bystřicí p. L. „ve směru k Moravským Kopanicím“; Strání a Březová mezi nimi nejsou. Mečové tance ze Strání ale zmiňuje právě v kapitole o Uherskobrodsku. | LT `…slovacko-2-cast_uherskobrodsko.txt` |
 | J. M. Krist, K. Pavlištík, Mužské taneční projevy V (NÚLK) | 2002 | tanec a hudba | Jelínková do Uherskobrodska Strání a Březovou nezahrnuje „ve shodě s převládajícím současným pojetím“; autoři také ne. Kam je řadí, neříkají. | V5, s. 10–11 |
@@ -94,7 +94,7 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 - Nejlépe odpovídá tomu, že prameny mluví o „Kopanicích, Březové a Strání“ jako o třech věcech vedle sebe (Jelínková; FolklorWeb: tři centra, tři kroje, tři nářečí; Klvaňa 1899: tři samostatné krojové okrsky č. 22–24).
 - Klvaňa vysvětluje i proč: Strání je od Březové i od Brodu odděleno hřbety a má spád jen do Uher (Klv99, dok. s. 1).
 - Straňanský soubor Javorina se nehlásí ke Kopanicím ani k Uherskobrodsku; repertoár staví na vlastních tancích a přibírá sousedy z obou stran i ze Slovenska (Hrozenkov, Korytná, Dolní Němčí, Myjava).
-- Chloupek–Studnička 1955 (neověřeno): i nářečně stojí Strání zvlášť od Březovska a Hrozenkovska.
+- Chloupek–Studnička 1955: i nářečně stojí Strání zvlášť od Březovska a Hrozenkovska.
 - Lopeník je přechod mezi oběma: osídlením kopanice, krojem a tancem Březová.
 
 **Proti dnešnímu návrhu** stojí Klvaňovo třídění z roku 1918 a muzejní praxe. **Pro něj** nářečí, tanec, Klvaňovo třídění z roku 1899 a Jeřábkova mapa.
@@ -103,11 +103,14 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 ### Co se nepodařilo získat
 
 - R. Jeřábek, hesla *Moravské Kopanice* a *Slovácko* v Národopisné encyklopedii (2007) a kapitola v *Lidová kultura na Moravě* (2000): online nejsou, jen v knihovně. Rozhodly by, jak Kopanice vymezuje autor mapy.
-- J. Chloupek, V. Studnička: nářečí kopaničářská (digilib FF MU 100233): staženo dodatečně, viz `literatura/sporne_body/dalsi/`.
 - A. Rolencová, DP ZČU 2021 (mluva Strání a Březové ve srovnání s Kopanicemi) a BP 2019 (repozitář `otik.zcu.cz`): nestaženo.
 - A. Jurčíková, Mluva nejstarší generace na Moravských Kopanicích (theses.cz/id/h8oux0): nezkoušeno.
 - Web obce Strání (strani.cz): oddíly „O obci“ a „Kultura“ neprojité.
 - J. Beneš, Vývoj lidových krojů na Uherskobrodsku (1957): jen v knihovně.
+
+### Staženo dodatečně
+
+- J. Chloupek, A. Studnička: K postavení kopaničářských dialektů mezi nářečími východomoravskými (1955, digilib FF MU 100233) – `literatura/sporne_body/dalsi/`, shrnutí v `dalsi_prameny.md`.
 
 ---
 
