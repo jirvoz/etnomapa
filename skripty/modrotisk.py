@@ -51,7 +51,7 @@ BEZ_VZORU = {"Podluží": "modrotisk v kroji\nnedoložen", "Luhačovské Záles�
 # část látky, a a b = vektory mřížky otisků (bez mrizka_pevna se zpřesní z nalezených otisků), mm = velikost
 # pixelu na mapě, prah = jas, od kterého je bod součástí vzoru (0–1), kanal = jak se jas počítá (bílý
 # nebo žlutý vzor), motiv = drobný motiv z průměru otisků, prumer = False: buňka z jednoho otisku (šablony),
-# rez = "orez" ořízne souvislé pruhy buňkou, svisle = srovná pootočenou fotografii (b do svislice).
+# rez = "orez" ořízne souvislé pruhy buňkou, srovnat = srovná šikmo vyfocenou látku (a do vodorovné, b do svislé).
 VZORY = {
     "radejov_kvety": dict(
         region="Strážnicko", obec="Radějov", predmet="sukně", sbirka="NÚLK", inv="38046", ku=737461,
@@ -71,12 +71,16 @@ VZORY = {
         foto=MEDIA + "63728941/subject-image/9ea7e53e74ee61cb588281ce6f587c9d.jpg",
         kanal="cervena", prah=0.35, motiv=True, mrizka_pevna=True, prah_shody=0.6,
         sablona=(463, 413, 473, 423), hledat=(300, 250, 900, 700), a=(7.5, 0), b=(-3, 12), mm=0.100),
+    # buňka: šest hvězdiček a tři řady v rovné části jednoho záhybu skládané sukně (mezi sklady); a a b jsou
+    # násobky kroku hvězdiček (9,39; −0,53) a řad (−2,80; 42,21) změřeného na 31 hvězdičkách, takže buňky na sebe
+    # navazují; látka je vyfocená šikmo, srovnat ji vyrovná
     "strani_hvezdicky": dict(
         region="Uherskobrodsko", obec="Strání", predmet="sukně", sbirka="NÚLK", inv="5297", ku=756113,
         stranka=ESB + "sukne-vrchni-nesesita-63728689",
         foto=MEDIA + "63728689/subject-image/a4154657887cb10497f443db37aeccc1.jpg",
-        kanal="cervena", prah=0.72, prumer=False, mrizka_pevna=True,
-        sablona=(1000, 640, 1045, 682), hledat=(850, 520, 1300, 950), a=(45, -8), b=(-1, 42), mm=0.085),
+        kanal="cervena", prah=0.76, prumer=False, mrizka_pevna=True, srovnat=True,
+        sablona=(967, 550, 1023, 677), hledat=(930, 480, 1050, 900), a=(56.33, -3.17), b=(-8.40, 126.62),
+        mm=0.085),
     "louka_kolecka": dict(
         region="Horňácko", obec="Louka", predmet="zástěra", sbirka="NÚLK", inv="4906", ku=687201,
         stranka=ESB + "zastera-zenska-63575468",
@@ -207,11 +211,10 @@ def vektorizuj(klic, v, mezi=None):
     if mezi is not None:
         mezi.update(soubor=soubor, P=P, a=a.copy(), b=b.copy(), Z=Z, lx=lx, ly=ly, n=len(vyrezy),
                     tvary=list(tvary), stred=stred if v.get("motiv") else np.zeros(2))
-    if v.get("svisle"):                                       # fotografie je pootočená: b srovnat do svislice
-        uhel = np.degrees(np.arctan2(b[0], b[1]))
-        rot = lambda x: affinity.rotate(x, uhel, origin=(0, 0))
-        tvary = [rot(g) for g in tvary]
-        a, b = (np.array(rot(Polygon([(0, 0), tuple(t), tuple(t * 1.001)])).exterior.coords[1]) for t in (a, b))
+    if v.get("srovnat"):                                      # látka vyfocená šikmo: a do vodorovné, b do svislé
+        T = np.diag([np.hypot(*a), np.hypot(*b)]) @ np.linalg.inv(np.column_stack([a, b]))
+        tvary = [affinity.affine_transform(g, [T[0, 0], T[0, 1], T[1, 0], T[1, 1], 0, 0]) for g in tvary]
+        a, b = T @ a, T @ b
     s = v["mm"]
     cesty = []
     for g in tvary:
@@ -369,7 +372,7 @@ def kresli_postup(klic, v, vzor, m):
     fig.canvas.draw()                                         # rozměr os po rozvržení: kolik jednotek je 1 mm
     sirka_mm = ax[3].get_window_extent().width / fig.dpi * 25.4
     vypln(ax[3], box(0, 0, 40, 40), vetsi, 40 / sirka_mm, "#fbf8f0")
-    ax[3].set_title(f"4  výsledek ({zv:.0f}× zvětšeno; buňka v mapě\n"
+    ax[3].set_title(f"4  výsledek ({'srovnáno, ' if v.get('srovnat') else ''}{zv:.0f}× zvětšeno; buňka v mapě\n"
                     f"{np.hypot(*vzor['a']):.1f} × {np.hypot(*vzor['b']):.1f} mm)", fontsize=8)
     for q in ax:
         q.set_xticks([]); q.set_yticks([])
@@ -392,6 +395,8 @@ def postup_html(vzory):
         pozn = "" if z_regionu(v) else f" Kus je z podregionu {v['region_obce']}; vlastní kus se nenašel."
         druh = ("drobný motiv: zprůměrované otisky, rozmístění v mřížce změřené na fotografii" if z.get("motiv")
                 else "celá buňka vzoru z jednoho místa, kde látka leží rovně")
+        if z.get("srovnat"):
+            druh += "; látka je na fotografii vyfocená šikmo, buňka se srovná tak, aby řady vzoru ležely vodorovně"
         radky.append(f"""<h2>{v['region']}: {v['predmet']}, {v['obec']}</h2>
 <p>{SBIRKY[v['sbirka']]}, inv. č. {v['inv']}, licence {v['licence']},
 <a href="{v['stranka']}">stránka předmětu v eSbírkách</a>. Postup: {druh}.{pozn}</p>

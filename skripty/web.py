@@ -351,7 +351,8 @@ fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <li><strong>Vzory modrotisku v konceptu L:</strong> vektorová kresba opakující se buňky vzoru podle fotografií sbírkových
 předmětů Národního ústavu lidové kultury, eSbírky, licence
 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>: {modrotisk_html()}.
-Upraveno: výřez rovné části látky, průměr opakovaných otisků, převod na křivky, změna velikosti.</li>
+Upraveno: výřez rovné části látky, průměr opakovaných otisků, srovnání šikmého záběru, převod na křivky, změna
+velikosti.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
