@@ -4,8 +4,8 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **třináct konceptů
-vzhledu mapy** (A–M, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
+Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **jedenáct konceptů
+vzhledu mapy** (A–K, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
 a spornými body. Hranice podregionů jsou rozhodnuté (body 1 a 2 11. 12., ostatní 13. 12. 2026; body 9b a 11 vyřešené
 podle pramenů; stav a stručné rozhodnutí jsou ve `STAV` a `ROZHODNUTI` ve `skripty/sporne_prehled.py`). Vzhled zatím
 rozhodnutý není; finální mapa nakreslená není. Popis a doklady zůstávají u všech bodů i na webu.
@@ -116,8 +116,8 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – třináct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
-Pořadí je od nejpraktičtějšího (rejstřík, všechny dědiny, úsporná) po nejvíc umělecký (šablona, modrotisk, řezy krajinou).
+### `koncepty/` – jedenáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
+Pořadí je od nejpraktičtějšího (rejstřík, všechny dědiny, úsporná) po nejvíc umělecký (stará mapa, ze jmen, řezy krajinou).
 
 | soubor | pojetí |
 |---|---|
@@ -126,14 +126,12 @@ Pořadí je od nejpraktičtějšího (rejstřík, všechny dědiny, úsporná) p
 | `koncept_C_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
 | `koncept_D_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
 | `koncept_E_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
-| `koncept_F_cernobila` | tatáž mapa jako L černě na bílém, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
+| `koncept_F_cernobila` | černě na bílém papíře, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
 | `koncept_G_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_H_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
 | `koncept_I_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
 | `koncept_J_ze_jmen` | typografická mapa: katastry vyplněné jmény dědin a měst, barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
-| `koncept_K_sablona` | obkreslovací šablona z plastu: hranice a řeky jako štěrbiny, města jako otvory, pravítko v km; k výrobě laserem |
-| `koncept_L_modrotiskova` | bílá kresba na indigu; pět podregionů vyplňují vzory modrotisku podle sukní a zástěr z nich ze sbírky NÚLK (`skripty/modrotisk.py`), čtyři bez doloženého vzoru jsou jednobarevné; jedna barva, pro sítotisk a textil |
-| `koncept_M_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
+| `koncept_K_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
 
@@ -265,10 +263,6 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
 3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
    stáhne `stahni_podklady.py`.
 4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 3 minuty.
-   Vzory modrotisku pro koncept L čte z `skripty/modrotisk_vzory.json` (v gitu). Ten vytváří `modrotisk.py`:
-   stáhne fotografie sukní a zástěr z eSbírek do `literatura/modrotisk/` (mimo git, záznam v `ZDROJE.md`),
-   najde opakované otisky vzoru, zprůměruje je a převede na křivky; náhled všech vzorů uloží do `koncepty/`
-   a obrázkovou ukázku postupu u každého vzoru do `literatura/modrotisk/postup/index.html` (mimo git).
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 
 Pomocné skripty ke sporným bodům:
@@ -372,7 +366,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 ---
 
 ## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–M) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
+1. **Vybrat koncept vzhledu** (A–K) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
    (jen města, nebo všechny dědiny). Krojové okrsky budou odstínem a popiskem (sporný bod 10).
 2. Sporné body jsou rozhodnuté (13. 12. 2026). Případné změny a opravy z `PREHLED.md` (oddíl „Co zbývá ověřit
    nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,

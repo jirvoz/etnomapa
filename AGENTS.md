@@ -6,7 +6,7 @@ Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*
 (J. Plocek, Gnosis Brno 2002), kresba i rozvržení jsou ale vlastní.
-Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–M
+Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–K
 (PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statická stránka https://etnomapa.kosarky.cz.
 
 ## 1. Rychlý start
@@ -71,7 +71,7 @@ Ke sporným bodům patří ještě tyto skripty:
 | šrafu přechodného pásma, popisek okrsku | v téže tabulce sloupce `prechod` a `okrsek` |
 | prameny, ze kterých se hranice odvozují | `seznamy_obci/zdrojove_seznamy_obci.csv`; pravidla a jejich pořadí jsou v `skripty/navrh_regionu.py`; pak kroky 1–4 |
 | názvy a pořadí podregionů | `REGIONY` (v `navrh_regionu.py` i `koncepty_spolecne.py`, musí se shodovat) a `LEGENDA` (pořadí v legendě) |
-| barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (D přebírá `BARVY_C`; F a L jsou jednobarevné, rastry podregionů konceptu F jsou v `RASTRY_F`) |
+| barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (D přebírá `BARVY_C`; F je černobílá, rastry jejích podregionů jsou v `RASTRY_F`) |
 | formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (A a H jsou na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
 | písma | parametry `family=` / `font=` ve funkcích konceptů |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |

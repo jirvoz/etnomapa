@@ -13,9 +13,6 @@ Repozitář má dvě licence podle druhu obsahu.
    a tabulky (seznamy_obci/*.csv, sporne_body/*.csv).
    Patří sem i ikona webu skripty/web_ikona.svg: vektorový obtah výšivky z mužské vesty z Vápenice podle
    fotografie Národního ústavu lidové kultury (inv. č. 1518, eSbírky, CC BY 4.0); původ je uvedený v souboru.
-   Patří sem i vzory modrotisku skripty/modrotisk_vzory.json (koncept L): vektorová kresba podle fotografií
-   sukní a zástěr ze sbírky Národního ústavu lidové kultury (eSbírky, CC BY-NC 4.0); u každého vzoru je
-   v souboru obec, inventární číslo a odkaz na předmět, seznam je i na webu v oddílu „Licence a podkladová data“.
    Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY-NC 4.0“ a údaj o případných úpravách.
 
 Licence projektu se nevztahuje na:

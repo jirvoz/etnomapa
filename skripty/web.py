@@ -6,7 +6,6 @@ Spuštění z kořene projektu:  .venv/bin/python -I skripty/web.py
 """
 from pathlib import Path
 import html
-import json
 import importlib.util
 import re
 import shutil
@@ -63,8 +62,8 @@ KONCEPTY = [
      "Dobře snese hodně popisků.",
      "Méně „folklorní“ nálada."),
     ("F", "koncept_F_cernobila", "Černobílá",
-     "Tatáž mapa jako modrotisková (L), ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
-     "mřížka, křížky, kroužky), ne barvou ani polotónem.",
+     "Mapa černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, mřížka, křížky, kroužky), "
+     "ne barvou ani polotónem.",
      "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
     ("G", "koncept_G_nastenna", "Nástěnná",
@@ -89,24 +88,7 @@ KONCEPTY = [
      "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
      "Velikost jména se řídí velikostí katastru, ne významem obce (Hluk nebo Strání jsou větší než Uherské Hradiště). "
      "Na A3 jsou nejmenší jména drobná, koncept počítá s formátem A1 až A0. Krojové okrsky neukazuje."),
-    ("K", "koncept_K_sablona", "Šablona",
-     "Mapa jako školní obkreslovací šablona z průhledného plastu: hranice podregionů a řeky jsou štěrbiny "
-     "s můstky, města otvory, názvy a šrafa přechodných pásem jsou ryté, spodní hrana je pravítko v kilometrech. "
-     "Tvar drží pohromadě jako jeden kus.",
-     "Mapu si každý nakreslí sám: hodí se do školy, pro dětské soubory a do muzejních dílen. Vyrábí se laserem "
-     "nebo řezacím plotrem.",
-     "Vyřezání zatím nikdo nezkoušel, šířky štěrbin a můstků jsou odhad a pro výrobu chybí samostatný export "
-     "řezů. Na šabloně jsou jen města."),
-    ("L", "koncept_L_modrotiskova", "Modrotisková",
-     "Bílá kresba na indigu jako modrotisk. Podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry z téhož "
-     "podregionu: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury (Radějov, "
-     "Syrovín, Buchlovice, Strání, Louka). V legendě je u každého vzoru obec a součást kroje.",
-     "Tematická a výrazná, tiskne se jednou barvou: sítotisk, textil (taška, utěrka), razítko. Vzory jsou převzaté "
-     "z dokladů, ne vymyšlené.",
-     "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Čtyři podregiony jsou jednobarevné: "
-     "na Podluží a na Luhačovském Zálesí modrotisk v kroji doložený není, na Hanáckém Slovácku a na Moravských "
-     "Kopanicích ano, ale fotografie kusu s otevřenou licencí zatím chybí."),
-    ("M", "koncept_M_rezy_krajinou", "Řezy krajinou",
+    ("K", "koncept_K_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
      "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
      "podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m).",
@@ -314,17 +296,8 @@ Kontakt: {KONTAKT}
 """, encoding="utf-8")
 
 
-def modrotisk_html():
-    vzory = json.loads((ROOT / "skripty/modrotisk_vzory.json").read_text(encoding="utf-8"))
-    kusy = {}
-    for v in vzory.values():                       # jeden kus může dát vzor víc podregionům
-        kusy.setdefault(v["inv"], (v, []))[1].append(v["region"])
-    return "; ".join(f'<a href="{e(v["stranka"])}">{e(v["predmet"])}, {e(v["obec"])}, inv. č. {e(v["inv"])}</a> '
-                     f'(vzor pro {e(", ".join(r))})' for v, r in kusy.values())
-
-
 def licence_html():
-    return f"""<h2 id="licence">Licence a podkladová data</h2>
+    return """<h2 id="licence">Licence a podkladová data</h2>
 <p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Kosárky.cz, licence
 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a> (uveďte zdroj, nepoužívejte komerčně).
 Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
@@ -349,11 +322,6 @@ a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcho
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
-<li><strong>Vzory modrotisku v konceptu L:</strong> vektorová kresba opakující se buňky vzoru podle fotografií sbírkových
-předmětů Národního ústavu lidové kultury, eSbírky, licence
-<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>: {modrotisk_html()}.
-Upraveno: výřez rovné části látky, průměr opakovaných otisků, srovnání šikmého záběru, převod na křivky, změna
-velikosti.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
@@ -645,8 +613,7 @@ skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod
 <p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkujeme.
 Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 <p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou rozhodnuté, vzhled mapy zatím ne.</p>
-<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus, vzory modrotisku podle fotografií ze sbírky
-Národního ústavu lidové kultury. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
+<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
 nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
 <nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
 <a href="#sporne">Sporné body a doklady</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
