@@ -166,7 +166,8 @@ def okoli_popisky(P, ax, font, barva="#777", fs=8, staty=True, hledat=0, hledat_
 
 
 # =====================================================================================
-# A – „Všechny dědiny“: katastry jednotlivě, krojové podoblasti odstínem, každá obec popsaná
+# A – „Podrobná“: katastry jednotlivě, Niederleho krojové okrsky odstínem, každá obec popsaná. Katastr, u kterého
+#     pramen krojový typ neuvádí, má jen šedavý tón podregionu a netvoří okrsek.
 # =====================================================================================
 BARVY_A = {"Podluží": "#e0584f", "Hanácké Slovácko": "#35a08c", "Kyjovsko": "#86b94a", "Strážnicko": "#4f84cf",
            "Uherskohradišťsko": "#e8bf2e", "Uherskobrodsko": "#e58a2f", "Horňácko": "#9c68b8",
@@ -175,6 +176,12 @@ BARVY_A = {"Podluží": "#e0584f", "Hanácké Slovácko": "#35a08c", "Kyjovsko":
 
 # u Podluží by nejsvětlejší odstín (Hodonín, Valticko) splýval s bílými hranicemi katastrů, proto užší rozpětí
 A_ROZPETI = {"Podluží": 0.38}
+A_BEZ_TYPU = ("#cfcfcb", 0.62)       # katastry bez krojového typu: barva podregionu smíchaná s šedou (podíl šedé)
+
+
+def bez_typu_A(barva):
+    s, k = to_rgb(A_BEZ_TYPU[0]), A_BEZ_TYPU[1]
+    return tuple(c * (1 - k) + sc * k for c, sc in zip(to_rgb(barva), s))
 
 
 def koncept_A(D):
@@ -189,13 +196,18 @@ def koncept_A(D):
     kresli(ob[ob["region"] == ""], ax, fc="#f4f4f2", ec="white", lw=0.35, zorder=1)
     ku = D["ku"][D["ku"]["region"] != ""].copy()
     pod = D["podoblasti"]
+    typy = pod[pod["podoblast"] != ""]
+    # krojový typ, který má víc katastrů v jiném podregionu (Niederle ho řadí k sousednímu), je v legendě s hvězdičkou
+    pocty = ku[ku["podoblast"] != ""].groupby(["podoblast", "region"]).size()
+    cizi = {(r, p) for (p, r), n in pocty.items() if pocty[p].max() > n}
     odstin = {}
     for r in REGIONY:
-        pp = sorted(pod[pod["region"] == r]["podoblast"].tolist(), key=lambda p: (p == "", p))
+        pp = sorted(typy[typy["region"] == r]["podoblast"])
         n = len(pp)
         for i, p in enumerate(pp):
             k = 0.0 if n == 1 else (i / (n - 1))
             odstin[(r, p)] = zesvetli(BARVY_A[r], 0.12 + A_ROZPETI.get(r, 0.52) * k)
+        odstin[(r, "")] = bez_typu_A(BARVY_A[r])
     ku["barva"] = [odstin[(r, p)] for r, p in zip(ku["region"], ku["podoblast"])]
     kresli(ku, ax, color=ku["barva"].tolist(), ec="white", lw=0.3, zorder=2)
     kresli(D["prechod_pas"], ax, fc="none", ec="white", hatch="////", lw=0, alpha=0.75, zorder=2.2)
@@ -203,8 +215,8 @@ def koncept_A(D):
     kresli(D["nadrze"], ax, fc="#b5d8f2", ec="#5b9bd5", lw=0.2, zorder=3)
     for t, lw in ((2, 0.3), (3, 0.5), (4, 0.7), (5, 1.1)):
         kresli(D["reky"][D["reky"]["trida"] == t], ax, color="#4a90d0", lw=lw, zorder=3, capstyle="round")
-    kresli(pod.boundary, ax, color="#ffffff", lw=0.9, zorder=3.4)
-    kresli(pod.boundary, ax, color="#555", lw=0.3, ls=(0, (2, 1.2)), zorder=3.5)
+    kresli(typy.boundary, ax, color="#ffffff", lw=0.9, zorder=3.4)
+    kresli(typy.boundary, ax, color="#555", lw=0.3, ls=(0, (2, 1.2)), zorder=3.5)
     reg = D["regiony"].set_index("region")
     for r in REGIONY:
         kresli(reg.loc[r, "geometry"].boundary, ax, color=ztmav(BARVY_A[r], 0.5), lw=1.0, zorder=4)
@@ -253,14 +265,16 @@ def koncept_A(D):
                      style="italic", va="center", color=ztmav(BARVY_A[r], 0.55))
         axv.text(px + pw, y, f"{n_obci} obcí", fontsize=5, family="Open Sans", va="center", ha="right", color="#666")
         y -= 5.2
-        pp = sorted(pod[pod["region"] == r]["podoblast"].tolist(), key=lambda p: (p == "", p))
+        pp = sorted(typy[typy["region"] == r]["podoblast"])
+        if ((ku["region"] == r) & (ku["podoblast"] == "")).any():
+            pp.append("")
         for j, p in enumerate(pp):
             xx = px + 7 + (j % 2) * 35.5
             if j % 2 == 0 and j > 0:
                 y -= 3.9
             axv.add_patch(Rectangle((xx, y - 1.3), 3, 2.6, fc=odstin[(r, p)], ec="#888", lw=0.25))
-            axv.text(xx + 4, y, p or "(u Niederleho bez typu)", fontsize=4.5, family="Open Sans", va="center",
-                     color="#333" if p else "#888", style="normal" if p else "italic")
+            axv.text(xx + 4, y, (p + " *" if (r, p) in cizi else p) or "typ v pramenu neuveden", fontsize=4.5,
+                     family="Open Sans", va="center", color="#333" if p else "#777", style="normal" if p else "italic")
         y -= 6.2
     y -= 1
     axv.add_patch(Rectangle((px, y - 2.2), 5, 4.4, fc="#bbb", ec="#888", hatch="//////", lw=0.3))
@@ -271,13 +285,14 @@ def koncept_A(D):
     axv.add_patch(Rectangle((px, y - 2.2), 5, 4.4, fc="#bbb", ec="#888", hatch="......", lw=0.3))
     axv.text(px + 7, y, "tradice přenesená nebo obnovená po roce 1945", fontsize=5.4, family="Open Sans", va="center")
     y -= 6.6
-    axv.text(px, y, "Krojové okrsky podle L. Niederleho a J. Klvani\n(Moravské Slovensko, 1918–1923).", fontsize=4.6,
+    axv.text(px, y, "Krojové okrsky podle L. Niederleho a J. Klvani\n(Moravské Slovensko, 1918–1923)."
+             + ("\n* typ, který Niederle řadí k sousednímu podregionu" if cizi else ""), fontsize=4.6,
              family="Open Sans", style="italic", va="top", color="#444", linespacing=1.3)
     meritko_graficke(axv, px, 24, M, km=(0, 5, 10, 20), font="Open Sans", fs=5)
-    axv.text(px, 14.5, "KONCEPT A – „všechny dědiny“", fontsize=6.2, family="Open Sans", weight="bold")
+    axv.text(px, 14.5, "KONCEPT A – „podrobná“", fontsize=6.2, family="Open Sans", weight="bold")
     axv.text(px, 11.6, "PRACOVNÍ NÁVRH VZHLEDU", fontsize=3.8, family="Open Sans", color="#333")
     blok(axv, px, 9.6, ZDROJE, W - px - 8, 2.8, va="top", family="Open Sans", color="#555", lh=1.25)
-    uloz(fig, "koncept_A_vsechny_dediny")
+    uloz(fig, "koncept_A_podrobna")
 
 
 # =====================================================================================

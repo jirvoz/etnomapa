@@ -27,11 +27,13 @@ SP = importlib.util.module_from_spec(_sp)
 _sp.loader.exec_module(SP)
 
 KONCEPTY = [
-    ("A", "koncept_A_vsechny_dediny", "Všechny dědiny",
-     "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani, všechny obce popsané, "
-     "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945.",
+    ("A", "koncept_A_podrobna", "Podrobná",
+     "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani (1918–1923), všechny obce "
+     "popsané, šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945. Katastry, u kterých pramen "
+     "krojový typ neuvádí, mají jen šedavý tón podregionu.",
      "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
-     "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější."),
+     "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější. Krojový typ "
+     "u Niederleho chybí zhruba pětině katastrů, hlavně na Hanáckém Slovácku."),
     ("B", "koncept_B_atlasova_s_reliefem", "Atlasová s reliéfem",
      "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
      "a všechny obce Slovácka.",
