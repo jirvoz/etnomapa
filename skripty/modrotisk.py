@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vzory modrotisku pro koncept I („modrotisková“).
+"""Vzory modrotisku pro koncept L („modrotisková“).
 
 Každý vzor je vektorová kresba jedné opakující se buňky (raportu) modrotisku podle fotografie skutečné
 součásti kroje ze Slovácka (sukně, zástěra) ve veřejné sbírce s otevřenou licencí. Velké vzory (květy,
@@ -404,13 +404,13 @@ img{{max-width:100%;border:1px solid #ccc}} h2{{margin-top:2em}}
 .galerie img{{width:340px}} figcaption{{font-size:.85em;color:#444}}
 table.souhrn{{border-collapse:collapse}} .souhrn td,.souhrn th{{border:1px solid #ccc;padding:.3em .6em;text-align:left}}
 h1#nalezy{{margin-top:2.5em;border-top:2px solid #1b2f6e;padding-top:1em}}</style></head><body>
-<h1>Jak vznikly vzory modrotisku v konceptu I</h1>
+<h1>Jak vznikly vzory modrotisku v konceptu L</h1>
 <p>Každý vzor je kresba podle fotografie modrotiskové sukně nebo zástěry ze sbírky NÚLK (eSbírky).
 Na fotografii se v rovné části látky vyhledají všechny otisky téhož vzoru (modrotisk se tiskl stále
 stejnou formou). Z jejich polohy vyjde velikost opakující se buňky. U velkých vzorů se na křivky převede jedna celá
 buňka, u drobných motivů průměr všech otisků; za vzor se považuje všechno, co je světlejší než zvolený práh.
 Výsledná buňka se v mapě opakuje jako dlaždice. Fotografie a výřezy z nich zůstávají jen místně.</p>
-<p>Celá mapa: <a href="../../../koncepty/koncept_I_modrotiskova.png">koncept_I_modrotiskova.png</a>,
+<p>Celá mapa: <a href="../../../koncepty/koncept_L_modrotiskova.png">koncept_L_modrotiskova.png</a>,
 všechny vzory vedle sebe: <a href="../../../koncepty/modrotisk_vzory.png">modrotisk_vzory.png</a>,
 seznam fotografií: <a href="../ZDROJE.md">ZDROJE.md</a>, postup v kódu: skripty/modrotisk.py.</p>
 {odkaz}

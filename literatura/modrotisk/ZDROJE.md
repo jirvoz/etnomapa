@@ -1,4 +1,4 @@
-# Fotografie modrotiskových součástí kroje (podklad pro vzory konceptu I)
+# Fotografie modrotiskových součástí kroje (podklad pro vzory konceptu L)
 
 Fotografie sbírkových předmětů Národního ústavu lidové kultury (NÚLK) z portálu eSbírky, licence CC BY-NC 4.0
 (https://creativecommons.org/licenses/by-nc/4.0/). Staženo 13. 12. 2026 skriptem `skripty/modrotisk.py`, který

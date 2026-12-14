@@ -6,8 +6,8 @@ Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*
 (J. Plocek, Gnosis Brno 2002), kresba i rozvržení jsou ale vlastní.
-Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–O
-(PNG, PDF, SVG) a statická stránka https://etnomapa.kosarky.cz.
+Mapu kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou koncepty vzhledu A–M
+(PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statická stránka https://etnomapa.kosarky.cz.
 
 ## 1. Rychlý start
 
@@ -71,14 +71,13 @@ Ke sporným bodům patří ještě tyto skripty:
 | šrafu přechodného pásma, popisek okrsku | v téže tabulce sloupce `prechod` a `okrsek` |
 | prameny, ze kterých se hranice odvozují | `seznamy_obci/zdrojove_seznamy_obci.csv`; pravidla a jejich pořadí jsou v `skripty/navrh_regionu.py`; pak kroky 1–4 |
 | názvy a pořadí podregionů | `REGIONY` (v `navrh_regionu.py` i `koncepty_spolecne.py`, musí se shodovat) a `LEGENDA` (pořadí v legendě) |
-| barvy podregionů | slovníky `BARVY_A` … `BARVY_E`, `BARVY_G`, `BARVY_H` v `skripty/koncepty.py` (F přebírá `BARVY_D`; I je jednobarevný, rastry podregionů jsou v `RASTRY_I`) |
-| jak silně se v konceptu H prolínají barvy v přechodných a sporných pásmech | funkce `clenstvi_H` v `skripty/koncepty.py` (váhy podle sloupců `prechod` a `sporne`) |
-| formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (D je na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
+| barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (D přebírá `BARVY_C`; F a L jsou jednobarevné, rastry podregionů konceptu F jsou v `RASTRY_F`) |
+| formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (A a H jsou na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
 | písma | parametry `family=` / `font=` ve funkcích konceptů |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |
 | výřez podkladu kolem Slovácka | `OKRAJ` v `skripty/priprav_podklad.py`; pak krok 3 |
 | texty na webu | `skripty/web.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným bodům a jejich stav jsou v `skripty/sporne_prehled.py` (`STAV`, `VYRESENE_KU`) |
-| nový koncept | funkce `koncept_X(D)` v `skripty/koncepty.py` a záznam ve slovníku `KONCEPTY`; společné funkce (popisky, reliéf, měřítko, růžice) jsou v `skripty/koncepty_spolecne.py` |
+| nový koncept | funkce `koncept_X(D)` v `skripty/koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `skripty/web.py` a řádek v README; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice) jsou v `skripty/koncepty_spolecne.py` |
 
 **Technické konvence:**
 

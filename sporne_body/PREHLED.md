@@ -63,7 +63,7 @@ Mapy: [pracovní návrh](mapy/01_veselsko_ostrozsko_0_navrh.png), [Plocek 2002](
 
 **Návrh:** Plochy nechat podle varianty a) a Veselsko s Ostrožskem odlišit odstínem a popiskem (viz bod 10). Tím se ukáže i varianta b), aniž by přibyl desátý region. Dvě opravy po obcích: **Moravský Písek** u Strážnicka nemá oporu v žádném prameni (Klvaňa: muži veselský, ženy hradišťský kroj; NÚLK: Bzenecko-Moravskopísecko; Plockova mapa: Uherskohradišťsko) – patří k Bzenecku, tedy ke Kyjovsku, nebo podle Plockovy mapy k Uherskohradišťsku. **Milokošť** má u Klvani 1899 kroj ostrožský; dnes je částí Veselí, takže ji lze nechat s městem.
 
-**V mapě zapracováno:** Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu E i vlastní odstín). Moravský Písek je přeřazen ke Kyjovsku (Bzenecko).
+**V mapě zapracováno:** Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu B i vlastní odstín). Moravský Písek je přeřazen ke Kyjovsku (Bzenecko).
 
 **Jistota:** střední – záleží na tom, zda má plakát sledovat nářečí a zvyklost map (a), kroj (b), nebo verbuňk (c)
 
@@ -724,9 +724,9 @@ Podrobné prameny: [podklady_D.md](podklady_D.md), bod 4.
 
 Přehledové práce i Plockova mapa znají čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko). Odborníci na kroj a tanec ze Slováckého muzea a NÚLK pracují i s Veselskem, Ostrožskem, severním a jižním Kyjovskem, Vracovem a Mutěnsko-Hovoranskem. Jediné členění se seznamem obcí pro celé Slovácko je Klvaňových 28 krojových okrsků (1899, přeskupeno 1918); Slovácké muzeum ho používá dodnes. Okrsek „Hlucko“ se nenašel v žádném prameni. R. Jeřábek (2000) připomíná, že název Dolňácko je umělý a vžil se až mezi válkami; mluví o uherskohradišťském, strážnickém a „popřípadě i kyjovském“ Dolňácku, kdežto Uherskobrodsko se dřív počítalo k Záhoří.
 
-**Návrh:** Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu E). Odstín umožní ukázat Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.
+**Návrh:** Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu B). Odstín umožní ukázat Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.
 
-**V mapě zapracováno:** Koncept E rozlišuje krojové okrsky odstínem; koncepty A, B, C a E mají navíc popisky okrsků (Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Kloboucko, Ždánicko).
+**V mapě zapracováno:** Koncept B rozlišuje krojové okrsky odstínem; koncepty B, E, G a I mají navíc popisky okrsků (Veselsko, Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Kloboucko, Ždánicko).
 
 Podrobné prameny: [podklady_A.md](podklady_A.md), bod 2.
 

@@ -27,52 +27,76 @@ SP = importlib.util.module_from_spec(_sp)
 _sp.loader.exec_module(SP)
 
 KONCEPTY = [
-    ("A", "koncept_A_nastenna", "Nástěnná",
-     "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
-     "tmavý titulní pás a legenda jako barevné karty podregionů.",
-     "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
-     "plochu listu, a proto působí klidně a území má dost místa.",
-     "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí."),
-    ("B", "koncept_B_atlasova_s_reliefem", "Atlasová s reliéfem",
-     "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
-     "a všechny obce Slovácka.",
-     "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). "
-     "Dobře snese hodně popisků.",
-     "Méně „folklorní“ nálada."),
-    ("C", "koncept_C_stara_mapa", "Stará mapa",
-     "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť.",
-     "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
-     "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
-    ("D", "koncept_D_moderni_plakat", "Moderní plakát",
-     "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů "
-     "s jejich středisky a tím, čím jsou známé.",
-     "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu.",
-     "Jen hlavní města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
-    ("E", "koncept_E_vsechny_dediny", "Všechny dědiny",
-     "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani, všechny obce popsané, "
-     "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945.",
-     "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
-     "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější."),
-    ("F", "koncept_F_vysivana", "Vyšívaná",
-     "Celá mapa z křížkových stehů na plátně (1 křížek = 900 m), řeky a hranice předním stehem.",
-     "Originální a tematická; šla by podle ní opravdu vyšít.",
-     "Hrubé rozlišení – hranice jsou jen přibližné a vejde se málo popisků."),
-    ("G", "koncept_G_s_rejstrikem", "S rejstříkem",
+    ("A", "koncept_A_s_rejstrikem", "S rejstříkem",
      "Formát na výšku: nahoře mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík všech měst a dědin "
      "Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě.",
      "Nejpraktičtější: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
      "Rejstřík je čitelný i na menším formátu.",
      "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
      "Výtvarně střízlivá."),
-    ("H", "koncept_H_plynule_prechody", "Plynulé přechody",
-     "Podregiony jako barevné skvrny bez ostrých hranic: jádra jsou sytá, v přechodných a sporných pásmech se barvy "
-     "sousedů prolínají a na okraji k Valašsku a Hané barva bledne. Dědiny v těchto pásmech jsou vypsané jménem, "
-     "pracovní hranice je jen tečkovaná.",
-     "Nejvěrněji ukazuje, že národopisné hranice nejsou čáry. Sporná místa jsou vidět na první pohled "
-     "a mapa působí jako akvarel.",
-     "Nedá se z ní přesně vyčíst, kam která obec patří. Míra prolnutí je schematická (pevné poměry podle toho, "
-     "jak je místo v tabulce označené), není to měření. Dědiny v jádrech popsané nejsou."),
-    ("I", "koncept_I_modrotiskova", "Modrotisková",
+    ("B", "koncept_B_vsechny_dediny", "Všechny dědiny",
+     "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani, všechny obce popsané, "
+     "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945.",
+     "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
+     "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější."),
+    ("C", "koncept_C_usporna", "Úsporná",
+     "Barevná mapa na bílém papíře: podregion má jen světlý tón a sytější lem podél hranice, okolí Slovácka zůstává "
+     "bílé. Všechny dědiny popsané, krojové okrsky čárkovanou hranicí a názvem, přechodná pásma šrafou v barvě "
+     "sousedního podregionu, tečkami obce s tradicí přenesenou po roce 1945.",
+     "Levný barevný tisk: potištěno je jen asi 40 % listu, většinou světlými tóny, zbytek zůstává bílý; tiskne se "
+     "proto jako barevná grafika, ne jako plnobarevný tisk. Černé popisky na téměř bílém podkladu se dobře čtou "
+     "a mapa snese i obyčejný papír.",
+     "Výtvarně střízlivá, bez reliéfu a silnic. Podregiony drží pohromadě hlavně lem, světlý tón plochy může na slabší "
+     "tiskárně skoro zmizet."),
+    ("D", "koncept_D_usporna_s_reliefem", "Úsporná s reliéfem",
+     "Tatáž mapa se šedým stínováním terénu a s vrcholy. Za hranicí Slovácka stíny během několika kilometrů "
+     "zeslábnou do bílé.",
+     "Ukazuje Chřiby, Bílé Karpaty i roviny Podluží a jejich pokračování za hranicí. Okolí zůstává převážně bílé, "
+     "potištěno je asi 45 % listu.",
+     "Stíny ubírají drobným popiskům na čitelnosti. Stínování je rastrový obrázek vložený do vektorové mapy, "
+     "při velkém zvětšení je měkčí než kresba."),
+    ("E", "koncept_E_atlasova_s_reliefem", "Atlasová s reliéfem",
+     "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
+     "a všechny obce Slovácka.",
+     "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). "
+     "Dobře snese hodně popisků.",
+     "Méně „folklorní“ nálada."),
+    ("F", "koncept_F_cernobila", "Černobílá",
+     "Tatáž mapa jako modrotisková (L), ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
+     "mřížka, křížky, kroužky), ne barvou ani polotónem.",
+     "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
+     "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
+    ("G", "koncept_G_nastenna", "Nástěnná",
+     "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
+     "tmavý titulní pás a legenda jako barevné karty podregionů.",
+     "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
+     "plochu listu, a proto působí klidně a území má dost místa.",
+     "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí."),
+    ("H", "koncept_H_moderni_plakat", "Moderní plakát",
+     "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů "
+     "s jejich středisky a tím, čím jsou známé.",
+     "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu.",
+     "Jen hlavní města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
+    ("I", "koncept_I_stara_mapa", "Stará mapa",
+     "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť.",
+     "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
+     "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
+    ("J", "koncept_J_ze_jmen", "Ze jmen",
+     "Typografická mapa: každý katastr vyplňuje jméno jeho dědiny nebo města, tvar katastru určuje velikost a sklon "
+     "písma, barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél toku, kurzívou jsou "
+     "přechodná pásma a tradice přenesená po roce 1945.",
+     "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
+     "Velikost jména se řídí velikostí katastru, ne významem obce (Hluk nebo Strání jsou větší než Uherské Hradiště). "
+     "Na A3 jsou nejmenší jména drobná, koncept počítá s formátem A1 až A0. Krojové okrsky neukazuje."),
+    ("K", "koncept_K_sablona", "Šablona",
+     "Mapa jako školní obkreslovací šablona z průhledného plastu: hranice podregionů a řeky jsou štěrbiny "
+     "s můstky, města otvory, názvy a šrafa přechodných pásem jsou ryté, spodní hrana je pravítko v kilometrech. "
+     "Tvar drží pohromadě jako jeden kus.",
+     "Mapu si každý nakreslí sám: hodí se do školy, pro dětské soubory a do muzejních dílen. Vyrábí se laserem "
+     "nebo řezacím plotrem.",
+     "Vyřezání zatím nikdo nezkoušel, šířky štěrbin a můstků jsou odhad a pro výrobu chybí samostatný export "
+     "řezů. Na šabloně jsou jen města."),
+    ("L", "koncept_L_modrotiskova", "Modrotisková",
      "Bílá kresba na indigu jako modrotisk. Podregion vyplňuje vzor skutečné modrotiskové sukně nebo zástěry z téhož "
      "podregionu: vektorová kresba podle fotografií sbírkových předmětů Národního ústavu lidové kultury (Radějov, "
      "Syrovín, Buchlovice, Strání, Louka). V legendě je u každého vzoru obec a součást kroje.",
@@ -81,26 +105,6 @@ KONCEPTY = [
      "Jen města a názvy podregionů, žádné dědiny ani přechodná pásma. Čtyři podregiony jsou jednobarevné: "
      "na Podluží a na Luhačovském Zálesí modrotisk v kroji doložený není, na Hanáckém Slovácku a na Moravských "
      "Kopanicích ano, ale fotografie kusu s otevřenou licencí zatím chybí."),
-    ("J", "koncept_J_cernobila", "Černobílá",
-     "Tatáž mapa jako modrotisková, ale černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, "
-     "mřížka, křížky, kroužky), ne barvou ani polotónem.",
-     "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
-     "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
-    ("K", "koncept_K_ze_jmen", "Ze jmen",
-     "Typografická mapa: každý katastr vyplňuje jméno jeho dědiny nebo města, tvar katastru určuje velikost a sklon "
-     "písma, barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél toku, kurzívou jsou "
-     "přechodná pásma a tradice přenesená po roce 1945.",
-     "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
-     "Velikost jména se řídí velikostí katastru, ne významem obce (Hluk nebo Strání jsou větší než Uherské Hradiště). "
-     "Na A3 jsou nejmenší jména drobná, koncept počítá s formátem A1 až A0. Krojové okrsky neukazuje."),
-    ("L", "koncept_L_skladacka", "Skládačka",
-     "Devět podregionů rozložených od sebe jako dílky skládačky, všechny ve stejném měřítku. Ve spárách je délka "
-     "společné hranice, uvnitř dílků krojové okrsky odstínem, přechodná pásma šrafou, města a dědiny. Tabulka uvádí "
-     "rozlohu, počet obcí, katastrů a sousedů a délku hranice se sousedy a vnější.",
-     "Názorně ukazuje, kdo s kým sousedí a jak velké podregiony jsou. Hodí se do školy, k souboru nebo do muzejního "
-     "programu; dílky se dají vystřihnout a složit.",
-     "Rozložené dílky neukazují souvislou krajinu. Spáry jsou různě široké a délky hranic jsou počítané ze "
-     "zjednodušených hranic, takže jsou přibližné."),
     ("M", "koncept_M_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
      "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
@@ -109,23 +113,6 @@ KONCEPTY = [
      "kresbu zvládne i kreslicí plotr.",
      "Tmavý podklad znamená při tisku hodně barvy. Za hřebeny je kresba zakrytá, takže z mapy nejde přesně vyčíst, "
      "kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."),
-    ("N", "koncept_N_plastev", "Plástev",
-     "Kartogram: každá dědina a každé město má jednu stejně velkou šestiúhelníkovou buňku, celkem 259. Buňky "
-     "vyplňují obrys Slovácka a leží co nejblíž svému skutečnému místu. Města jsou tmavší, krojové okrsky "
-     "světlejší, přechodná pásma šrafou; vedle je skutečná mapka a srovnání podílu podregionů podle rozlohy "
-     "a podle počtu buněk.",
-     "Každá dědina má stejnou váhu, takže je vidět, kolik dědin který podregion má. Hodí se do školy, k souboru "
-     "nebo jako hrací plán.",
-     "Tvar a vzdálenosti jsou jen přibližné. Buňka patří katastru, takže části měst mají vlastní buňku; po změně "
-     "hranic se buňky mohou přestěhovat. Jména okrsků jsou na A3 drobná."),
-    ("O", "koncept_O_sablona", "Šablona",
-     "Mapa jako školní obkreslovací šablona z průhledného plastu: hranice podregionů a řeky jsou štěrbiny "
-     "s můstky, města otvory, názvy a šrafa přechodných pásem jsou ryté, spodní hrana je pravítko v kilometrech. "
-     "Tvar drží pohromadě jako jeden kus.",
-     "Mapu si každý nakreslí sám: hodí se do školy, pro dětské soubory a do muzejních dílen. Vyrábí se laserem "
-     "nebo řezacím plotrem.",
-     "Vyřezání zatím nikdo nezkoušel, šířky štěrbin a můstků jsou odhad a pro výrobu chybí samostatný export "
-     "řezů. Na šabloně jsou jen města."),
 ]
 
 POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třináct", 14: "čtrnáct",
@@ -269,6 +256,10 @@ def e(s):
 def obrazky():
     (WEB / "img").mkdir(parents=True, exist_ok=True)
     (WEB / "pdf").mkdir(parents=True, exist_ok=True)
+    platne = {jm for _, jm, *_ in KONCEPTY}
+    for f in [*(WEB / "img").glob("koncept_*"), *(WEB / "pdf").glob("koncept_*")]:
+        if f.name.split(".")[0].removesuffix("_nahled") not in platne:     # koncept přejmenovaný nebo zrušený
+            f.unlink()
     for kod, jm, *_ in KONCEPTY:
         src = ROOT / "koncepty" / f"{jm}.png"
         subprocess.run(["magick", str(src), "-resize", "3000x3000", "-quality", "86", "-interlace", "Plane",
@@ -357,7 +348,7 @@ a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcho
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
-<li><strong>Vzory modrotisku v konceptu I:</strong> vektorová kresba opakující se buňky vzoru podle fotografií sbírkových
+<li><strong>Vzory modrotisku v konceptu L:</strong> vektorová kresba opakující se buňky vzoru podle fotografií sbírkových
 předmětů Národního ústavu lidové kultury, eSbírky, licence
 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>: {modrotisk_html()}.
 Upraveno: výřez rovné části látky, průměr opakovaných otisků, převod na křivky, změna velikosti.</li>
@@ -634,7 +625,7 @@ def stranka(stat, reg, sp):
 <meta property="og:description" content="{POCET.capitalize()} návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
-<meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
+<meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_E_atlasova_s_reliefem_nahled.jpg">
 <style>{CSS}</style>
 </head>
 <body>
@@ -655,7 +646,8 @@ Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 <main class="wrap">
 
 <h2 id="koncepty">{POCET.capitalize()} návrhů vzhledu</h2>
-<p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím.
+<p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím. Seřazené jsou od nejpraktičtějšího
+po nejvíc umělecký.
 Náhledy jsou ve formátu A3; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
 V mapách jsou zapracovaná rozhodnutí sporných míst (13. 12. 2026): šrafa značí přechodné pásmo nebo tradici
 přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
