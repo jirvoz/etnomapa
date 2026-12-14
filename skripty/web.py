@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 DATUM = "13. 12. 2026"
 KONTAKT = "etnomapa@kosarky.cz"
+REPO = "https://github.com/jirvoz/etnomapa"
 
 # texty ke sporným bodům (varianty, doklady, návrh) se píšou na jednom místě: skripty/sporne_prehled.py
 _sp = importlib.util.spec_from_file_location("sporne_prehled", ROOT / "skripty/sporne_prehled.py")
@@ -528,6 +529,7 @@ h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:0 0 .35em;letter-s
 h2{font-size:1.75rem;margin:2.6em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
 h3{font-size:1.15rem;margin:0 0 .3em}
 .lead{font-size:1.15rem;max-width:60em;margin:.2em 0 .8em}
+.uvod{max-width:60em;margin:.2em 0 .8em}
 .stav{display:inline-block;background:#fdeeba;border:1px solid #e3c65a;border-radius:6px;margin:.2em 0 .6em;padding:.3em .8em;font-size:.95rem}
 nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
 .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
@@ -617,13 +619,13 @@ def stranka(stat, reg, sp):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Etnografická mapa – národopisné regiony Slovácka (pracovní verze)</title>
-<meta name="description" content="Pracovní verze mapy národopisných regionů Slovácka: {POCET} návrhů vzhledu plakátu, zajímavosti a sporná místa hranic s doklady z pramenů.">
+<meta name="description" content="Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} návrhů vzhledu, zajímavosti a sporná místa hranic s doklady z pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
 <meta property="og:title" content="Etnografická mapa – národopisné regiony Slovácka">
-<meta property="og:description" content="{POCET.capitalize()} návrhů vzhledu mapy, zajímavosti a sporná místa hranic s doklady z pramenů. Pracovní verze.">
+<meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} návrhů vzhledu k tisku, zajímavosti a sporná místa hranic s doklady z pramenů.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
 <meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_E_atlasova_s_reliefem_nahled.jpg">
@@ -632,17 +634,23 @@ def stranka(stat, reg, sp):
 <body>
 <header><div class="wrap">
 <h1>Etnografická mapa</h1>
-<p class="lead">Chystáme velkou tištěnou mapu národopisných regionů Slovácka: Dolňácka s Uherskohradišťskem,
-Uherskobrodskem, Strážnickem a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic
-a Luhačovského Zálesí. Tady je {POCET} návrhů, jak by mohla vypadat, pár zajímavostí a místa,
-kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
+<p class="lead">Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem
+a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení
+pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Tady je {POCET} návrhů
+vzhledu s PDF pro tisk, pár zajímavostí a místa, kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
+<p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo potřebuje mapu
+s regiony rozdělenými jinak nebo jen v jiném vzhledu, najde v <a href="{REPO}">repozitáři projektu</a> data,
+skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
+<a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
+<p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkujeme.
+Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 <p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou rozhodnuté, vzhled mapy zatím ne.</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus, vzory modrotisku podle fotografií ze sbírky
-Národního ústavu lidové kultury. Podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.
-Návrhy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
+Národního ústavu lidové kultury. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
+nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
 <nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
 <a href="#sporne">Sporné body a doklady</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
-<a href="#licence">Licence</a><a href="#kontakt">Kontakt</a></nav>
+<a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na GitHubu</a></nav>
 </div></header>
 <main class="wrap">
 
@@ -701,7 +709,7 @@ Tabulka má dnes dvanáct pramenů včetně Klvaňových krojových okrsků z ro
 Na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
 <li>Návrh jsme porovnali se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
 kraje 2017 a Jeřábkova mapa): mapy jsme umístili do souřadnic a po katastrech přečetli, kam kterou obec kreslí.</li>
-<li>Další kroky: rozhodnout sporná místa a vybrat vzhled.</li>
+<li>Další krok: vybrat vzhled hotové mapy.</li>
 </ul>
 
 <h2 id="prameny">Prameny a podklady</h2>
@@ -714,13 +722,16 @@ a Březové k Uherskobrodsku (sporný bod 2).</p>
 {licence_html()}
 
 <h2 id="kontakt">Kontakt</h2>
-<p>Návrhy, opravy a dotazy k mapě posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>. Zvlášť nás zajímá, kam
-podle vás patří obce u sporných bodů a jestli znáte další doklady.</p>
+<p>Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.
+Zvlášť nás zajímá, kam podle vás patří obce u sporných bodů a jestli znáte další doklady.</p>
+<p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkujeme.
+Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>
 </main>
 <footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
 a texty pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
 podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
-návrhy a dotazy: <a href="mailto:{KONTAKT}">{KONTAKT}</a></div></footer>
+podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a> ·
+<a href="{REPO}">repozitář</a></div></footer>
 </body>
 </html>
 """
