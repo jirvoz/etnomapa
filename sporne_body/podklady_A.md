@@ -172,7 +172,7 @@ Prameny dělí Dolňácko třemi úrovněmi podrobnosti. Plakát může ukázat:
 
 - **a)** čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko) – dnešní návrh;
 - **b)** pět až sedm oblastí: navíc Veselsko a Ostrožsko (spolu nebo zvlášť), případně severní a jižní Kyjovsko;
-- **c)** velké oblasti plochou a krojové okrsky odstínem nebo popiskem (jako koncept B „Všechny dědiny“);
+- **c)** velké oblasti plochou a krojové okrsky odstínem nebo popiskem (jako koncept A „Všechny dědiny“);
 - **d)** všech 28 Klvaňových krojových typů jako rovnocenné plošky.
 
 ### Co říkají prameny

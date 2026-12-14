@@ -117,15 +117,15 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
 ### `koncepty/` – jedenáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
-Pořadí je od nejpraktičtějšího (rejstřík, všechny dědiny, úsporná) po nejvíc umělecký (stará mapa, ze jmen, řezy krajinou).
+Pořadí je od nejpraktičtějšího (všechny dědiny, atlasová, rejstřík) po nejvíc umělecký (stará mapa, ze jmen, řezy krajinou).
 
 | soubor | pojetí |
 |---|---|
-| `koncept_A_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
-| `koncept_B_vsechny_dediny` | každý katastr, krojové okrsky odstínem, šrafa na sporných místech |
-| `koncept_C_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
-| `koncept_D_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
-| `koncept_E_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
+| `koncept_A_vsechny_dediny` | každý katastr, krojové okrsky odstínem, šrafa na sporných místech |
+| `koncept_B_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
+| `koncept_C_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
+| `koncept_D_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
+| `koncept_E_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
 | `koncept_F_cernobila` | černě na bílém papíře, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
 | `koncept_G_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_H_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |

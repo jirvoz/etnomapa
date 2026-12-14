@@ -71,8 +71,8 @@ Ke sporným bodům patří ještě tyto skripty:
 | šrafu přechodného pásma, popisek okrsku | v téže tabulce sloupce `prechod` a `okrsek` |
 | prameny, ze kterých se hranice odvozují | `seznamy_obci/zdrojove_seznamy_obci.csv`; pravidla a jejich pořadí jsou v `skripty/navrh_regionu.py`; pak kroky 1–4 |
 | názvy a pořadí podregionů | `REGIONY` (v `navrh_regionu.py` i `koncepty_spolecne.py`, musí se shodovat) a `LEGENDA` (pořadí v legendě) |
-| barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (D přebírá `BARVY_C`; F je černobílá, rastry jejích podregionů jsou v `RASTRY_F`) |
-| formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (A a H jsou na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
+| barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (E přebírá `BARVY_D`; F je černobílá, rastry jejích podregionů jsou v `RASTRY_F`) |
+| formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (C a H jsou na výšku 297 × 420), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
 | písma | parametry `family=` / `font=` ve funkcích konceptů |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |
 | výřez podkladu kolem Slovácka | `OKRAJ` v `skripty/priprav_podklad.py`; pak krok 3 |
@@ -88,8 +88,8 @@ Ke sporným bodům patří ještě tyto skripty:
 - Automatické testy nejsou. Kontrola je vizuální: po každé změně vykreslete dotčený koncept a podívejte
   se na `koncepty/*.png`, u detailů i na výřez ve velkém rozlišení.
 - Neškodná hlášení, která se objevují:
-  - E a G vypisují `popisek okolí se nevešel: MIKULOVSKO`;
-  - C vypisuje varování k písmu Z003.
+  - A vypisuje `popisek okolí se nevešel: MIKULOVSKO`;
+  - I vypisuje varování k písmu Z003.
 
 ## 4. Pravidla projektu
 

@@ -508,7 +508,7 @@ OSTATNI = [
      "(1899, přeskupeno 1918); Slovácké muzeum ho používá dodnes. Okrsek „Hlucko“ se nenašel v žádném prameni. "
      "R. Jeřábek (2000) připomíná, že název Dolňácko je umělý a vžil se až mezi válkami; mluví o uherskohradišťském, "
      "strážnickém a „popřípadě i kyjovském“ Dolňácku, kdežto Uherskobrodsko se dřív počítalo k Záhoří.",
-     "Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu B). Odstín umožní ukázat Veselsko, "
+     "Čtyři velké oblasti barvou a okrsky odstínem nebo popiskem (jako v konceptu A). Odstín umožní ukázat Veselsko, "
      "Ostrožsko, Bzenecko, Osvětimansko, Buchlovsko, Kunovsko, Vracov, severní a jižní Kyjovsko, Mutěnsko-Hovoransko "
      "a Bojkovsko, aniž by se muselo rozhodovat, ke které velké oblasti každý okrsek „doopravdy“ patří. Klvaňovy okrsky "
      "z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`."),
@@ -525,7 +525,7 @@ OSTATNI = [
 
 # co je zapracováno v mapě (seznamy_obci/navrh_regionu_rucni_opravy.csv)
 HOTOVO = {
-    "1": "Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu B i vlastní odstín). Moravský Písek je "
+    "1": "Plochy beze změny; Veselsko a Ostrožsko mají popisek okrsku (v konceptu A i vlastní odstín). Moravský Písek je "
          "přeřazen ke Kyjovsku (Bzenecko).",
     "2": "Strání a Březová jsou podle Plockovy mapy (Folklorní mapa Moravy, Gnosis Brno 2002) přeřazeny "
          "k Uherskobrodsku a mají šrafu přechodného pásma ke Kopanicím; Lopeník je u Kopanic.",
@@ -545,7 +545,7 @@ HOTOVO = {
     "9a": "Otnice, Lovčičky, Bošovice a Starovice jsou vypuštěny. Hustopeče, Popice a Přítluky mají šrafu „po roce 1945“. "
           "Kurdějov má tutéž šrafu; leží uvnitř území a doklad o dnešním folkloru pro něj chybí. Zaječí zůstalo mimo.",
     "9b": "Oldřichovice jsou doplněny k Uherskohradišťsku.",
-    "10": "Koncept B rozlišuje krojové okrsky odstínem; koncepty B, E, G a I mají navíc popisky okrsků (Veselsko, Ostrožsko, "
+    "10": "Koncept A rozlišuje krojové okrsky odstínem; koncepty A, B, D, E, G, H a I mají navíc popisky okrsků (Veselsko, Ostrožsko, "
           "Bzenecko, Osvětimansko, Buchlovsko, Mutěnsko-Hovoransko, Bojkovsko, Kloboucko, Ždánicko).",
     "11": "Opraveno v seznamu pramenů.",
     "12": "Březnice u Zlína, Divnice a Starovice jsou vypuštěny, Kurdějov má šrafu; ostatní automaticky doplněné katastry zůstaly.",

@@ -27,19 +27,25 @@ SP = importlib.util.module_from_spec(_sp)
 _sp.loader.exec_module(SP)
 
 KONCEPTY = [
-    ("A", "koncept_A_s_rejstrikem", "S rejstříkem",
-     "Formát na výšku: nahoře mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík všech měst a dědin "
-     "Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě.",
-     "Nejpraktičtější: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
-     "Rejstřík je čitelný i na menším formátu.",
-     "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
-     "Výtvarně střízlivá."),
-    ("B", "koncept_B_vsechny_dediny", "Všechny dědiny",
+    ("A", "koncept_A_vsechny_dediny", "Všechny dědiny",
      "Každý katastr zvlášť, odstínem rozlišené krojové okrsky podle Niederleho a Klvani, všechny obce popsané, "
      "šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945.",
      "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
      "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější."),
-    ("C", "koncept_C_usporna", "Úsporná",
+    ("B", "koncept_B_atlasova_s_reliefem", "Atlasová s reliéfem",
+     "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
+     "a všechny obce Slovácka.",
+     "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). "
+     "Dobře snese hodně popisků.",
+     "Méně „folklorní“ nálada."),
+    ("C", "koncept_C_s_rejstrikem", "S rejstříkem",
+     "Formát na výšku: nahoře mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík všech měst a dědin "
+     "Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě.",
+     "Praktická: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
+     "Rejstřík je čitelný i na menším formátu.",
+     "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
+     "Výtvarně střízlivá."),
+    ("D", "koncept_D_usporna", "Úsporná",
      "Barevná mapa na bílém papíře: podregion má jen světlý tón a sytější lem podél hranice, okolí Slovácka zůstává "
      "bílé. Všechny dědiny popsané, krojové okrsky čárkovanou hranicí a názvem, přechodná pásma šrafou v barvě "
      "sousedního podregionu, tečkami obce s tradicí přenesenou po roce 1945.",
@@ -48,19 +54,13 @@ KONCEPTY = [
      "a mapa snese i obyčejný papír.",
      "Výtvarně střízlivá, bez reliéfu a silnic. Podregiony drží pohromadě hlavně lem, světlý tón plochy může na slabší "
      "tiskárně skoro zmizet."),
-    ("D", "koncept_D_usporna_s_reliefem", "Úsporná s reliéfem",
+    ("E", "koncept_E_usporna_s_reliefem", "Úsporná s reliéfem",
      "Tatáž mapa se šedým stínováním terénu a s vrcholy. Za hranicí Slovácka stíny během několika kilometrů "
      "zeslábnou do bílé.",
      "Ukazuje Chřiby, Bílé Karpaty i roviny Podluží a jejich pokračování za hranicí. Okolí zůstává převážně bílé, "
      "potištěno je asi 45 % listu.",
      "Stíny ubírají drobným popiskům na čitelnosti. Stínování je rastrový obrázek vložený do vektorové mapy, "
      "při velkém zvětšení je měkčí než kresba."),
-    ("E", "koncept_E_atlasova_s_reliefem", "Atlasová s reliéfem",
-     "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
-     "a všechny obce Slovácka.",
-     "Působí odborně a je vidět, jak podregiony souvisejí s krajinou (Chřiby, Bílé Karpaty, úval Moravy). "
-     "Dobře snese hodně popisků.",
-     "Méně „folklorní“ nálada."),
     ("F", "koncept_F_cernobila", "Černobílá",
      "Mapa černě na bílém papíře. Podregiony se liší technickým rastrem (tečky, čáry, mřížka, křížky, kroužky), "
      "ne barvou ani polotónem.",
@@ -596,7 +596,7 @@ def stranka(stat, reg, sp):
 <meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} návrhů vzhledu k tisku, zajímavosti a sporná místa hranic s doklady z pramenů.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
-<meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_E_atlasova_s_reliefem_nahled.jpg">
+<meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
 <style>{CSS}</style>
 </head>
 <body>
