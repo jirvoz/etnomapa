@@ -2,7 +2,7 @@
 
 Čtyři sporné body: (1) Podchřibí, (2) města bez krojového typu, (3) přechod Kyjovsko / Podluží / Hanácké Slovácko,
 (4) severní okraj Uherskohradišťska. Každé tvrzení má pramen; řádky po obcích jsou strojově v `sporne_body/dukazy_D.csv`
-(364 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
+(369 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
 
 **Zkratky pramenů**
 
@@ -18,6 +18,7 @@
 | Kondrová 2004 | Typologie textilní sbírky Slováckého muzea (Slovácko 46), tabulka krojových typů za s. 40 | `literatura/slovacko_sbornik_SM/slovacko-2004-01.pdf` |
 | Hrbáčová 2020 | Ženský lidový oděv na jižním Kyjovsku (Slovácko 62) | `literatura/slovacko_sbornik_SM/slovacko-2020-01.pdf` |
 | Tarcalová 2019 | L. Tarcalová: Podíl hodové chasy na kulturním a společenském životě Uherskohradišťska (sborník Slovácko 2019, s. 11–24) | `literatura/slovacko_sbornik_SM/slovacko-2019-01.pdf` |
+| Matuszková 2014 | J. Matuszková: Kroje na Podluží a Hodonínsku (MAS Dolní Morava), odborná studie; tištěně 2015 (Malovaný kraj) | `literatura/sporne_body/C/2014_Matuszkova_Kroje_na_Podluzi_a_Hodoninsku_odborna_studie.pdf` |
 | Teturová 2014 | Novodobá hodová tradice v Dobročkovicích (Národopisná revue 3/2014), s. 236 pozn. 25 | `literatura/narodopisna_revue/Narodopisna_revue_2014-3_…pdf` |
 | Šimša 2025 | přednášky Regionální typy lidového oděvu (FF MU) | `literatura/muni_is_prednasky/13_…`, `14_…`, `18_…Kyjovsko.pdf` |
 | Park Rochus | J. Blahůšek: Uherskohradišťské Dolňácko – rozvržení sídla v terénu (archiv 2021) | `literatura/sporne_body/D/ParkRochus_…txt` |
@@ -137,7 +138,8 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 | Jelínková | web | tanec a hudba | Dolňácko leží „od Napajedel až k Hodonínu“, Podluží „od Hodonína“ k soutoku; jinde jmenuje vedle sebe Podluží, Kyjovsko a Hodonínsko. Kyjovsko sahá na jihu „v okolí Hodonína a Rohatce“ téměř k Moravě. Bzenecko spojuje s Veselskem a Moravskopíseckem. | úvod 2. části; texty F, H, J |
 | UNESCO 2004 | 2004 | folklorní praxe | V seznamu obcí Slovácka: Hodonín (verbuňk se tančí), Bzenec (nedochoval se). **Koryčany v seznamu nejsou.** | s. 5 pozn. 8 |
 | Tarcalová (in Sečková) | 2005 | mapa | Rozsah slováckých krojů i verbuňku vede na severozápadě po hranici okresu; Koryčany nejsou popsány, podle polohy zůstávají vně. Schematické. | `mapy_hranic/seckova_2007/obr05-06_…png` |
-| Šimša | 2025 | krojový typ | K Podluží cituje J. Matuszkovou: *Kroje na Podluží a Hodonínsku* (2015) – Hodonínsko odlišeno už v názvu (obsah jsem neviděl). | Podluží sn. 3 |
+| Šimša | 2025 | krojový typ | K Podluží cituje J. Matuszkovou: *Kroje na Podluží a Hodonínsku* (2015) – Hodonínsko odlišeno už v názvu. | Podluží sn. 3 |
+| Matuszková | 2014 | krojový typ | Popisuje jen obce MAS Dolní Morava; město Hodonín mezi nimi není a do žádného okrsku ho neřadí. Rohatec je „svébytným krojovým okrskem“: kroj vstřebal prvky jihokyjovského a strážnického, nosí se jen v Rohatci; úvod k tomu přidává vlivy podlužácké. | úvod Krojové okrsky s. 3 a 7; heslo Rohatec s. 33 |
 | MAS Jižní Slovácko; Mikroregion Hodonínsko | 2026 | svazky obcí | MAS se sídlem v Hodoníně spojuje Region Podluží a Mikroregion Hodonínsko. Hodonínsko má 11 obcí: Hodonín, Rohatec, Dubňany, Ratíškovice, Čejkovice a šest obcí severního Podluží. Půjčovna MAS nabízí kroje „z národopisné oblasti Podluží“. | web MAS; Wikipedie |
 | Wikipedie | 2026 | sebeidentifikace | Hodonín: Podluží, na severu sousedí s Dolňáckem (bez citace). Koryčany: okres Kroměříž, do 1960 okres Kyjov, DSO Koryčanska a Zdounecka. | `wikipedie_vypisy/` |
 | DSO Kyjov | cca 2014 | svazky obcí | Bzenec je sídlem Mikroregionu Bzenecko v ORP Kyjov a členem MAS Kyjovské Slovácko v pohybu. | PDF s. 53 |
@@ -162,7 +164,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 **Hodonín mimo Podluží (Hodonínsko, Dolňácko):**
 - Ani Klvaňa 1899, ani NÚLK II (2001) Hodonín mezi obcemi podlužáckého kroje nejmenují.
 - NÚLK I a III mluví o „Hodonínsku“ a „hodonínském Dolňácku“ jako o zvláštní oblasti vedle Podluží a Kyjovska; Jelínková rovněž.
-- Název knihy Matuszkové (2015) odděluje Podluží a Hodonínsko. Nepřímý důkaz.
+- Matuszková (2014) odděluje Podluží a Hodonínsko už v názvu; město Hodonín ale nepopisuje, studie zahrnuje jen obce MAS Dolní Morava. Nepřímý důkaz.
 - Sousední obce na sever (Rohatec, Dubňany, Ratíškovice) podlužácké nejsou.
 
 **Bzenec ke Kyjovsku:** Bartošovo nářečí (kyjovský typ), správní a svazková příslušnost (ORP Kyjov, MAS Kyjovské Slovácko).
@@ -179,7 +181,6 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ### Co se nepodařilo získat
 
-- J. Matuszková: *Kroje na Podluží a Hodonínsku* (Malovaný kraj / MAS Dolní Morava 2015) – tištěná; rozhodla by Hodonín, Rohatec, Dubňany, Mutěnice.
 - *Vlastivěda moravská – Hodonský okres* (1926, volné dílo, ČDK uuid:3ffb22b9-dde8-4a93-b4f9-7eb3f9242f73) – neprojito celé; fulltextové hledání „Podluží AND kroj“ nic nenašlo.
 - Klvaňa: *Popis okresního hejtmanství kyjovského* (1909, ČDK uuid:f7fab7cc-9606-4513-a54d-a293e62c28b0) – přečetl jsem jen strany se zmínkou o Koryčanech (4, 13, 20, 21, 24: geologie, panství, průmysl, pošta); národopisná pasáž tam není, zbytek jsem neprošel.
 - Členové Regionu Podluží (seznam z Wikipedie, s webem podluzi.cz neověřený) – ověřit, zda jsou členy Hodonín a Mutěnice.
@@ -211,6 +212,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 | Teturová | 2014 | krojový typ | V rámci Kyjovska: typ severokyjovský a jihokyjovský, samostatné okrsky Vracov a Žeravice a okrsek mutěnicko-hovoranský se silným vlivem Podluží (červené nohavice). | s. 236 pozn. 25 |
 | Hrbáčová | 2020 | krojový typ | Jihokyjovský typ = šest obcí; raglánový střih rukávců ho spojuje s Podlužím a mutěnicko-hovoranským krojem. Ve 20. století naopak mutěnicko-hovoranský typ ovlivnil jižní Kyjovsko, nejvíc Svatobořice-Mistřín. | úvod, závěr (s. 25), pozn. 16 |
 | Šimša | 2025 | krojový typ | Kyjovsko dělí na jižní, severní, Chřibské Podhorácko a Vracov; mutěnsko-hovoranský typ v nadpisech nemá. | Kyjovsko sn. 6–9 |
+| Matuszková | 2014 | krojový typ | Mutěnicko-hovoranský okrsek (Čejč, Mutěnice, Terezín) je starší typ, mezistupeň mezi jihokyjovským a podlužáckým krojem; v dívčím kroji převládl vliv jihokyjovský, v chlapeckém podlužácký. Mutěnice přejímaly podlužácké prvky od přelomu 19. a 20. století a v 60. letech se k podlužáckému kroji „přiklonili zcela“; původní kroj dnes při slavnostech nosí několik dívek. V Terezíně dnes muži nosí červenice jako na Podluží, vdané ženy oděv podobný dubňanskému. Dubňany jsou jedinou obcí jihokyjovského okrsku v MAS. | úvod Krojové okrsky s. 3, 6–7; hesla Dubňany s. 13, Mutěnice s. 27–29, Terezín s. 38 |
 | Kondrová | 2004 | krojový typ | Mutěnicko-hovoranský (225 předmětů) a vracovský (112) jsou samostatné typy sbírky. | tabulka za s. 40 |
 | DSO Kyjov; MAS | cca 2014; 2026 | svazky obcí | Mikroregion Hovoransko: Hovorany, Čejč, Karlín, Šardice (Terezín podle Wikipedie) – v MAS Kyjovské Slovácko. Mutěnice: DSO Mutěnka s Kyjovem, Dubňany a Svatobořicemi-Mistřínem, ale MAS Jižní Slovácko (Podluží + Hodonínsko). Dubňany a Ratíškovice: Mikroregion Hodonínsko. | PDF kap. 3.2 a s. 24; weby |
 | Wikipedie | 2026 | sebeidentifikace | Šardice: střet kyjovského Dolňácka (tmavý kroj) s Podlužím (červené nohavice). | `wikipedie_vypisy/Šardice.txt` |
@@ -237,7 +239,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 **K Podluží nebo jako přechod:**
 - Klvaňa 1918 ho dal do jedné skupiny s podlužáckým krojem; ženský kroj se už 1899 klonil k Podluží; Bartoš uvádí nářeční shody Hovoran a Mutěnic s Podlužím.
-- NÚLK I vede Mutěnsko-Hovoransko jako oblast mimo národopisné Kyjovsko; Mutěnice podle NÚLK II nově nosí podlužácký kroj a jsou v MAS s Podlužím; k podlužáckému kroji se hlásí i text obce na portálu Kudy z nudy.
+- NÚLK I vede Mutěnsko-Hovoransko jako oblast mimo národopisné Kyjovsko; Mutěnice podle NÚLK II nově nosí podlužácký kroj (podle Matuszkové 2014 úplně od 60. let 20. století) a jsou v MAS s Podlužím; k podlužáckému kroji se hlásí i text obce na portálu Kudy z nudy.
 - Pozor: stejná skupina B zahrnuje i jižní Kyjovsko, které nikdo k Podluží neřadí. Skupina tedy sama o sobě Podluží neznamená.
 
 **Dělit jižní a severní Kyjovsko:** shodují se Klvaňa (1899 i 1918), NÚLK I, Hrbáčová, Teturová i Šimša; seznam obcí je ve všech stejný. Klvaňův výrok o tom, že severní obce se nepočítaly za Slováky, je vhodná zajímavost na plakát.

@@ -124,8 +124,8 @@ HS = Hanácké Slovácko.
 
 ### Co se nepodařilo získat
 - M. Rybecká: Lidový oděv ve Velkých Bílovicích v minulosti a současnosti (BP) – https://theses.cz/id/mpmwo3 – theses.cz, nestaženo.
-- E. Rusňáková: Hodové slavnosti ve vybraných obcích hanáckého Slovácka – https://is.muni.cz/th/yb2fx/ – is.muni.cz, nestaženo.
-- Diplomová práce o kroji v Dolních Bojanovicích – https://is.muni.cz/th/t0t9n/ – nestaženo.
+- E. Rusňáková: Hodové slavnosti ve vybraných obcích hanáckého Slovácka – https://is.muni.cz/th/yb2fx/ – staženo dodatečně, viz `literatura/sporne_body/dalsi/` a `dalsi_prameny.md`.
+- Diplomová práce o kroji v Dolních Bojanovicích – https://is.muni.cz/th/t0t9n/ (K. Zigáčková) – staženo dodatečně, viz `literatura/sporne_body/dalsi/` a `dalsi_prameny.md`.
 - Německy psaná práce o krojích a hodech ve V. Bílovicích – https://utheses-gateway.univie.ac.at/api/document/get/file/22044 – nestaženo.
 - Současný vývoj kroje a lidového oděvu na Podluží – https://dspace.cuni.cz/handle/20.500.11956/202478 – nestaženo.
 - Seznam členů svazku Region Podluží (https://www.podluzi.cz/) je převzatý z Wikipedie, s webem svazku neověřený.

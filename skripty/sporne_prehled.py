@@ -665,7 +665,7 @@ CHYBI_KNIHOVNA = [
     "Moravy a Slezska (2007), hesla Dolňácko, Strážnicko, Moravské Kopanice, Luhačovské Zálesí, Podluží, Hanácké Slovácko; "
     "L. Tarcalová, Kroj na Uherskohradišťsku (2013).",
     "**Jen tištěné, ale v katalogu MZK Brno** (ověřeno 11. 12. 2026): L. Tarcalová, Mapa krojů na Slovácku (Slovácké muzeum, "
-    "asi 2006; v MZK vedena jako mapa); J. Matuszková, Kroje na Podluží a Hodonínsku (2015); P. Hrbáčová a M. Vašulková, "
+    "asi 2006; v MZK vedena jako mapa); P. Hrbáčová a M. Vašulková, "
     "Lidový oděv na Kyjovsku (2021); katalog Zavádka na Hanáckém Slovácku (2024). Do Slováckého muzea by bylo nutné jen pro "
     "nedatovaný text R. Habartové Národopisné vymezení uherskohradišťského Dolňácka, který v katalogu MZK není.",
 ]

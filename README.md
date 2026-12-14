@@ -174,8 +174,8 @@ plyne, je v `podklady_B.md` až `podklady_D.md`, v tabulkách důkazů a v `PREH
 Jak se dostat ke zbylým pramenům (stav v digitálních knihovnách ověřen 2026-12-11): zbylé kapitoly Klvani 1918, *Veselsko* (1999)
 a *Podluží* (1962) jsou v režimu „díla nedostupná na trhu“ – čtou se online po přihlášení čtenáře
 zapojené knihovny (MZK, NK ČR, KFBZ Zlín…); *Národopisná encyklopedie* (2007) a Tarcalové *Kroj na Uherskohradišťsku*
-(2013) jen v budově knihovny; Tarcalové *Mapa krojů na Slovácku* (2006), Matuszkové *Kroje na Podluží a Hodonínsku*
-(2015) a *Lidový oděv na Kyjovsku* (2021) jen tištěné, všechny tři jsou v katalogu MZK Brno.
+(2013) jen v budově knihovny; Tarcalové *Mapa krojů na Slovácku* (2006) a *Lidový oděv na Kyjovsku* (2021) jen tištěné,
+obě jsou v katalogu MZK Brno.
 
 ### Podklady druhého kola (2026-12-11)
 Druhé kolo sběru doplnilo věci, které se při prvním přehlédly; všechno je staženo z veřejných stránek (vyhledávání
