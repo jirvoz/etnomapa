@@ -4,8 +4,8 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-15: sesbírané podklady, přehled sporných území s různými názory pramenů, přiřazení katastrů k podregionům, **jedenáct konceptů
-vzhledu mapy** (A–K, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
+Stav k 2026-12-15: sesbírané podklady, přehled sporných území s různými názory pramenů, přiřazení katastrů k podregionům, **dvanáct konceptů
+vzhledu mapy** (A–L, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
 a spornými územími. Zařazení katastrů v mapě určují pravidla ve `skripty/navrh_regionu.py` a ruční opravy
 v `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Výsledný vzhled zatím vybraný není; finální mapa nakreslená není.
 
@@ -67,7 +67,7 @@ a přechodových hranic.
 | `slovacko_regiony_navrh.gpkg` | **pracovní návrh podregionů:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
 | `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ (s počtem obyvatel 2021), obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
 | `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy; dotazy v `dotaz_overpass.txt`, výsledky stahuje `skripty/stahni_podklady.py` | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
-| `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku`, koncept J podle nich volí velikost jmen (stahuje `skripty/stahni_podklady.py`) | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
+| `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku`, koncept K podle nich volí velikost jmen (stahuje `skripty/stahni_podklady.py`) | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
 
 Data200 (ČÚZK) se nepoužívají.
 Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN a ZABAGED je zastanou.
@@ -116,7 +116,7 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – jedenáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3)
+### `koncepty/` – dvanáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3, koncept G A5)
 Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejvíc umělecký (stará mapa, ze jmen, řezy krajinou).
 
 | soubor | pojetí |
@@ -127,11 +127,12 @@ Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejv�
 | `koncept_D_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
 | `koncept_E_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
 | `koncept_F_cernobila` | černě na bílém papíře, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
-| `koncept_G_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
-| `koncept_H_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
-| `koncept_I_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
-| `koncept_J_ze_jmen` | typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma podle počtu obyvatel (sčítání 2021), barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
-| `koncept_K_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
+| `koncept_G_jednoducha` | pro malé formáty (A5, pohlednice, obrázek v článku nebo prezentaci): devět plných ploch s názvem uvnitř, bez legendy, patnáct měst, Morava, Dyje a Olšava, zjednodušené zaoblené hranice |
+| `koncept_H_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
+| `koncept_I_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
+| `koncept_J_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
+| `koncept_K_ze_jmen` | typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma podle počtu obyvatel (sčítání 2021), barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
+| `koncept_L_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
 
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
 
@@ -363,7 +364,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 ---
 
 ## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–K) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
+1. **Vybrat koncept vzhledu** (A–L) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
    (jen města, nebo všechny dědiny). Krojové okrsky jsou odstínem a popiskem.
 2. Případné změny zařazení obcí zapsat do `navrh_regionu_rucni_opravy.csv` a spustit skripty 2–5. Nové prameny
    ke sporným územím doplnit do textů ve `sporne_prehled.py`.

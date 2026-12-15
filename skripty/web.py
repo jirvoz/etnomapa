@@ -68,22 +68,29 @@ KONCEPTY = [
      "ne barvou ani polotónem.",
      "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
-    ("G", "koncept_G_nastenna", "Nástěnná",
+    ("G", "koncept_G_jednoducha", "Jednoduchá",
+     "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř, takže nepotřebuje legendu, patnáct měst "
+     "a řeky Morava, Dyje a Olšava. List je A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
+     "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, "
+     "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF se dá vytisknout i velká.",
+     "Jen nejdůležitější města, žádné dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí "
+     "k hledání konkrétní obce."),
+    ("H", "koncept_H_nastenna", "Nástěnná",
      "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
      "tmavý titulní pás a legenda jako barevné karty podregionů.",
      "Živá a z dálky přehledná; barvy vycházejí přímo ze slováckých krojů. Mapa zabírá celou "
      "plochu listu, a proto působí klidně a území má dost místa.",
      "Na tmavých plochách (Podluží, Horňácko, Uherskobrodsko) se hůř čtou drobné popisky obcí."),
-    ("H", "koncept_H_moderni_plakat", "Moderní plakát",
+    ("I", "koncept_I_moderni_plakat", "Moderní plakát",
      "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů "
      "s jejich středisky a tím, čím jsou známé.",
      "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu.",
      "Jen hlavní města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
-    ("I", "koncept_I_stara_mapa", "Stará mapa",
+    ("J", "koncept_J_stara_mapa", "Stará mapa",
      "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť.",
      "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
      "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
-    ("J", "koncept_J_ze_jmen", "Ze jmen",
+    ("K", "koncept_K_ze_jmen", "Ze jmen",
      "Typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma odpovídá počtu obyvatel "
      "katastru (sčítání 2021), barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél "
      "toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945.",
@@ -91,7 +98,7 @@ KONCEPTY = [
      "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě "
      "dědiny. Malé dědiny jsou napsané drobně: na A3 je nejmenší písmo 3,6 bodu, koncept počítá s formátem A1 až A0. "
      "Krojové okrsky neukazuje."),
-    ("K", "koncept_K_rezy_krajinou", "Řezy krajinou",
+    ("L", "koncept_L_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
      "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
      "podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m).",
@@ -312,7 +319,7 @@ a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/slovacko_osm_od
 a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcholy</a>,
 <a href="data/dotaz_overpass_hranice_sk_at.txt">hranice Slovensko–Rakousko</a>) a
 <a href="data/priprav_podklad.py">skript zpracování</a>.</li>
-<li><strong>Počty obyvatel</strong> (koncept J): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 –
+<li><strong>Počty obyvatel</strong> (koncept K): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 –
 <a href="https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data">otevřená data</a> (počet obyvatel základních
 sídelních jednotek), licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
 <a href="https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu">Podmínky pro využívání
@@ -587,7 +594,7 @@ nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a pod
 <h2 id="koncepty">{POCET.capitalize()} návrhů vzhledu</h2>
 <p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím. Seřazené jsou od nejpraktičtějšího
 po nejvíc umělecký.
-Náhledy jsou ve formátu A3; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
+Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
 Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="grid">
 {''.join(k_html)}

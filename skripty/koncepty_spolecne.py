@@ -286,9 +286,10 @@ def sirka_mm(axv, t):
 # Odkazy na licence a podmínky a odvozená data z OSM (ODbL 4.6) jsou na webu
 # v oddílu #licence (CC BY 4.0, čl. 3(a)(2) dovoluje splnit uvedení odkazem na stránku s těmito údaji).
 WEB = "etnomapa.kosarky.cz"
-ZDROJE_DAT = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: výběr území, generalizace, "
-              "převod zobrazení) · "
-              "mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright · reliéf: produced using Copernicus "
+ZDROJE_BEZ_RELIEFU = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: výběr území, generalizace, "
+                      "převod zobrazení) · "
+                      "mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright")
+ZDROJE_DAT = (ZDROJE_BEZ_RELIEFU + " · reliéf: produced using Copernicus "
               "WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by "
               "the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou "
               "odpovědnost za jakékoli užití Copernicus WorldDEM-30.")
