@@ -299,7 +299,7 @@ Kontakt: {KONTAKT}
 
 def licence_html():
     return """<h2 id="licence">Licence a podkladová data</h2>
-<p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Kosárky.cz, licence
+<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026 Etnomapa Kosárky.cz, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a> (uveďte zdroj; užít je smíte i komerčně).
 Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
 <ul class="fakta">
@@ -331,7 +331,8 @@ fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných území jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
-se kterými je zařazení porovnané, se tu nezveřejňují.</p>
+se kterými je zařazení porovnané, se tu nezveřejňují. Na sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ v tabulkách
+po katastrech (orientační strojové čtení těchto map) se licence CC BY 4.0 nevztahuje.</p>
 """
 
 

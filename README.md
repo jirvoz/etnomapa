@@ -373,11 +373,11 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
-adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
+adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
 text je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (sporné území 2).
-Sloupce se čtením cizích map v `seznamy_obci/cteni_map_KU.csv` (Plocek 2002, Jeřábek, Malach–Válka 2015) jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
+Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015) v `seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 
 ---
 
