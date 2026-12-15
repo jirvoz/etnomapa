@@ -300,7 +300,7 @@ Kontakt: {KONTAKT}
 def licence_html():
     return """<h2 id="licence">Licence a podkladová data</h2>
 <p><strong>Vlastní mapy a texty:</strong> © 2026 Etnomapa Kosárky.cz, licence
-<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a> (uveďte zdroj, nepoužívejte komerčně).
+<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a> (uveďte zdroj; užít je smíte i komerčně).
 Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
 <ul class="fakta">
 <li><strong>ČÚZK, 2026</strong> – RÚIAN (hranice obcí, katastrů a České republiky) a ZABAGED® (vodní toky a plochy), licence
@@ -581,8 +581,8 @@ skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod
 <a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkuji.
 Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
-<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
-nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
+<p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit a upravovat, i komerčně, pod licencí
+CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
 <nav><a href="#mapy">Mapy</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
 <a href="#sporne">Sporná území</a><a href="#postup">Jak mapa vznikla</a><a href="#prameny">Prameny</a>
 <a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na GitHubu</a></nav>
@@ -661,7 +661,7 @@ Zvlášť mě zajímá, kam podle vás patří obce ve sporných územích a jes
 Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>
 </main>
 <footer><div class="wrap">Etnomapa Slovácka · verze z {DATUM} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
-a texty pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
+a texty pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>;
 podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
 podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a> ·
 <a href="{REPO}">repozitář</a></div></footer>

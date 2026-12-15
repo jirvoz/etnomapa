@@ -7,13 +7,13 @@ Repozitář má dvě licence podle druhu obsahu.
    Texty map a webu, které jsou ve skriptech zapsané jako řetězce (např. popisy konceptů, sporných území
    a regionů ve skripty/web.py a skripty/sporne_prehled.py), patří pod bod 2.
 
-2. Mapy, texty a tabulky – Creative Commons Uveďte původ-Neužívejte komerčně 4.0 Mezinárodní (CC BY-NC 4.0)
-   https://creativecommons.org/licenses/by-nc/4.0/legalcode (shrnutí česky: .../by-nc/4.0/deed.cs)
+2. Mapy, texty a tabulky – Creative Commons Uveďte původ 4.0 Mezinárodní (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/legalcode (shrnutí česky: .../by/4.0/deed.cs)
    Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, sporne_body/*.md a texty map a webu)
    a tabulky (seznamy_obci/*.csv, sporne_body/*.csv).
    Patří sem i ikona webu skripty/web_ikona.svg: vektorový obtah výšivky z mužské vesty z Vápenice podle
    fotografie Národního ústavu lidové kultury (inv. č. 1518, eSbírky, CC BY 4.0); původ je uvedený v souboru.
-   Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY-NC 4.0“ a údaj o případných úpravách.
+   Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY 4.0“ a údaj o případných úpravách.
 
 Licence projektu se nevztahuje na:
    - podkladová data třetích stran a části z nich odvozené: ČÚZK – RÚIAN a ZABAGED® (CC BY 4.0),

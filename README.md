@@ -141,7 +141,7 @@ Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddí
 z textů ve `skripty/sporne_prehled.py` (názory pramenů a doklady) a z vlastních detailních map
 `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK
 v eSbírkách, CC BY 4.0) je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
-(CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
+(CC BY 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
 Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
 nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).
 Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
@@ -370,7 +370,7 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 - **Tisk:** PDF jsou vektorová a dají se zvětšit na A1 až B0; jen stínovaný reliéf a textura papíru jsou vložené
   obrázky, při velkém zvětšení měkčí než kresba. Barvy jsou v RGB; pokud tiskárna žádá CMYK, je potřeba PDF převést.
 
-Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY-NC 4.0.
+Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
 adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO

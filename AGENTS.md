@@ -106,8 +106,8 @@ Ke sporným územím patří ještě tyto skripty:
    Jednotný text tiráže je `ZDROJE` v `skripty/koncepty_spolecne.py` (mapa bez reliéfu smí místo něj použít
    `ZDROJE_BEZ_RELIEFU` a `LICENCE_MAPY`), na webu oddíl „Licence a podkladová data“
    (`licence_html()` ve `web.py`). Neodstraňujte je a při změně podkladů je upravte. Data odvozená z OSM se kvůli
-   ODbL 4.6 zveřejňují na webu v `data/` (`data_osm()` ve `web.py`). Vlastní mapy, texty a tabulky jsou pod CC BY-NC 4.0,
-   programový kód pod MIT (soubor `LICENSE`; rozhodnutí autora, podkladová data nekomerční licenci nevyžadují).
+   ODbL 4.6 zveřejňují na webu v `data/` (`data_osm()` ve `web.py`). Vlastní mapy, texty a tabulky jsou pod CC BY 4.0,
+   programový kód pod MIT (soubor `LICENSE`); obojí dovoluje i komerční užití.
 
    Chráněné podklady nepatří na web ani do gitu:
    - skeny a výřezy cizích map (`mapy_hranic/`, včetně Plockovy mapy `mapy_hranic/plocek_2002_folklorni_mapa_moravy/`;
