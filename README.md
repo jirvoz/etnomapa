@@ -64,7 +64,7 @@ a přechodových hranic.
 | `osm_hranice_statu/` | hranice Slovensko–Rakousko (cesty sdílené oběma státními relacemi); spolu s hranicí ČR z RÚIAN dává okolní státy (stahuje `skripty/stahni_podklady.py`) | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
 | `copernicus_dem_glo30/` | digitální model povrchu 30 m, dlaždice N48–49 / E016–018, pokrývá i SK a AT; na stínovaný reliéf (stahuje `skripty/stahni_podklady.py`) | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
 | `slovacko_KU_zdroje.gpkg` | **pracovní vrstva:** 850 KÚ v okresech HO, BV, UH, ZL, KM, VY, BO s atributy podle pramenů (viz kap. 3); otevřít v QGIS | vytvořeno skriptem `skripty/sparuj_obce.py` |
-| `slovacko_regiony_navrh.gpkg` | **pracovní návrh podregionů:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
+| `slovacko_regiony_navrh.gpkg` | **podregiony na mapě:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
 | `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ (s počtem obyvatel 2021), obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
 | `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy; dotazy v `dotaz_overpass.txt`, výsledky stahuje `skripty/stahni_podklady.py` | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
 | `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku`, koncept K podle nich volí velikost jmen (stahuje `skripty/stahni_podklady.py`) | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
@@ -250,7 +250,7 @@ a veřejná API).
 - `doplnky_seznamy_obci.csv`, `doplnky/` – druhé kolo: seznamy obcí z brožur NÚLK o verbuňku (2000–2003), z webu NÚLK
   Lidové tance (Jelínková), hranice podle Boháče 1922 a nářeční skupiny podle Bartoše 1886. Už jsou připojené
   k `zdrojove_seznamy_obci.csv` (1450 řádků, 12 zdrojů).
-- `navrh_prirazeni_KU.csv` – **pracovní návrh: KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
+- `navrh_prirazeni_KU.csv` – **zařazení KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
 - `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat zařazení obcí, které se má lišit od pravidel.
 - `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
   Hanácké Slovácko s hraniční linií podle Jelínkové 1984, Luhačovské Zálesí se seznamem obcí podle Václavíka …).
@@ -278,7 +278,7 @@ Pomocné skripty ke sporným územím:
 
 ---
 
-## 3. Co se zatím z pramenů ví o hranicích podregionů
+## 3. Co se z pramenů ví o hranicích podregionů
 
 | podregion | nejlepší podklady ve složce | shoda pramenů |
 |---|---|---|
@@ -287,9 +287,9 @@ Pomocné skripty ke sporným územím:
 | **Podluží** | Jaborník 2013 (syntéza), DSO Region Podluží, Niederle B9 | jádro jasné; **sporné jsou Velké Bílovice, Podivín, Moravský Žižkov, Nový Poddvorov, Čejkovice** (přechod k Hanáckému Slovácku) a západ (Lednice, Valtice, Hlohovec – dříve německé) |
 | **Hanácké Slovácko** | hraniční linie podle Jelínkové (wiki), Niederle H27/H28, Jeřábek NR 1996 | obrys dobře popsaný; ke Ždánsku a Klobucku přechází v Hanou |
 | **Luhačovské Zálesí** | Václavík (wiki), Niederle G25/G26 | jádro jasné; **slavičsko-bojkovská oblast (G26)** je přechodová k Valašsku |
-| **Dolňácko** a dělení na **Uherskohradišťsko, Strážnicko, Kyjovsko, Uherskobrodsko** | Niederle A, B7–B8, C, F; nominace verbuňku; Plockova mapa | dělení se opírá hlavně o kroje (Niederle); veřejný seznam obcí podle subregionů jsem nenašel. **Nejvíc ruční práce bude tady.** |
+| **Dolňácko** a dělení na **Uherskohradišťsko, Strážnicko, Kyjovsko, Uherskobrodsko** | Niederle A, B7–B8, C, F; nominace verbuňku; Plockova mapa | dělení se opírá hlavně o kroje (Niederle); veřejný seznam obcí podle subregionů jsem nenašel. |
 
-Návrh přiřazení Niederleho krojových typů k dnešním podregionům (jen pracovní, k posouzení):
+Orientační přiřazení Niederleho krojových typů k dnešním podregionům:
 A1–A3 → Uherskohradišťsko · A4 veselský → Uherskohradišťsko/Strážnicko (Veselsko) ·
 A5–A6 → Strážnicko · B7 → Kyjovsko · B8 mutěnsko-hovoranský → Kyjovsko/Podluží (přechod) ·
 B9 → Podluží · C10–C14 → Uherskobrodsko · C15–C16 → Uherskobrodsko / širší Kopanice ·

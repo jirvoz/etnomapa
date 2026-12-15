@@ -73,7 +73,7 @@ KONCEPTY = [
      "a obcí a řeky Morava, Dyje a Olšava. List je A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
      "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, "
      "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF se dá vytisknout i velká.",
-     "Jen nejdůležitější města, žádné dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí "
+     "Jen nejdůležitější města a obce, žádné další dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí "
      "k hledání konkrétní obce."),
     ("H", "koncept_H_nastenna", "Nástěnná",
      "Plochy podregionů v barvách krojových nití, podél hranic prošité předním stehem, pod nimi jemný reliéf; "
