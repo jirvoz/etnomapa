@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Detailní mapy ke sporným bodům.
+"""Detailní mapy ke sporným územím.
 
-Pro každé sporné místo vykreslí do sporne_body/mapy/:
-  <bod>_0_navrh.png         – pracovní návrh po katastrech (sporné katastry šrafou)
+Pro každé sporné území vykreslí do sporne_body/mapy/:
+  <bod>_0_navrh.png         – zařazení katastrů v mapě (katastry území tučně)
   <bod>_1_plocek.png        – výřez Plockovy mapy (2002) s hranicemi katastrů
   <bod>_2_malach_valka.png  – výřez mapy Malach–Válka 2015
   <bod>_3_jmk.png           – výřez Tematického atlasu JMK 2017 (jen kde mapa sahá)
@@ -52,27 +52,28 @@ BODY = {
     "02_strani_brezova_kopanice": ("Strání, Březová, Lopeník a Kopanice", [
         "Strání", ("Březová", "Uherské Hradiště"), "Lopeník", "Bystřice pod Lopeníkem", "Starý Hrozenkov", "Žítková",
         "Vápenice", "Vyškovec", "Korytná", "Horní Němčí"], 3),
-    "03_podluzi_hanacke_slovacko": ("Hranice Podluží a Hanáckého Slovácka", [
+    "03_podluzi_hanacke_slovacko": ("Rozhraní Podluží a Hanáckého Slovácka", [
         "Velké Bílovice", "Moravský Žižkov", "Čejkovice", "Nový Poddvorov", "Starý Poddvorov", "Rakvice", "Podivín",
         "Ladná", "Prušánky", ("Josefov", "Hodonín"), "Dolní Bojanovice", "Mutěnice", "Velké Pavlovice"], 2.5),
-    "04_bojkovsko_slavicinsko": ("Bojkovsko a Slavičínsko", [
+    "04_bojkovsko_slavicinsko": ("Bojkovsko, Slavičínsko a Vlachovsko", [
         "Bojkovice", "Pitín", "Hostětín", "Komňa", "Nezdenice", "Záhorovice", ("Šumice", "Uherské Hradiště"), "Slavičín",
         ("Rokytnice", "Zlín"), ("Šanov", "Zlín"), "Bohuslavice nad Vláří", "Vlachovice", "Vlachova Lhota", "Křekov",
         "Haluzice", ("Lipová", "Zlín"), "Rudimov", "Petrůvka", "Slopné"], 3),
     "05_luhacovske_zalesi": ("Luhačovské Zálesí", ["@Luhačovské Zálesí"], 4),
-    "06_podchribi": ("Podhůří Chřibů a Koryčansko", [
+    "06_podchribi": ("Podhůří Chřibů a Bzenecko", [
         "Osvětimany", ("Medlovice", "Uherské Hradiště"), ("Stříbrnice", "Uherské Hradiště"), ("Újezdec", "Uherské Hradiště"), ("Vážany", "Uherské Hradiště"),
         ("Ořechov", "Uherské Hradiště"), "Hostějov", "Domanín", "Syrovín", "Těmice", "Žeravice", "Ježov", "Buchlovice",
-        "Stupava", "Staré Hutě", "Koryčany", "Bzenec", "Polešovice"], 2.5),
+        "Stupava", "Staré Hutě", "Bzenec", "Moravský Písek", "Polešovice"], 2.5),
     "07_zapad_podluzi": ("Západ Podluží: Valticko, Lednice, Břeclav", [
         "Valtice", "Lednice", "Hlohovec", "Břeclav", "Podivín", "Ladná", "Bulhary", "Přítluky", "Lanžhot"], 2.5),
-    "08_hodonin_mutensko": ("Hodonín, Rohatec a přechod Kyjovsko / Podluží", [
+    "08_hodonin_mutensko": ("Hodonín, Rohatec a Mutěnsko-Hovoransko", [
         "Hodonín", "Rohatec", "Ratíškovice", "Dubňany", "Mutěnice", "Hovorany", "Čejč", ("Terezín", "Hodonín"),
         ("Karlín", "Hodonín"), "Šardice", "Lužice", "Mikulčice", "Vacenovice", "Milotice"], 2.5),
-    "09a_zapadni_okraj": ("Západní okraj: Hustopečsko, Kloboucko, Ždánicko", [
+    "09_korycansko": ("Koryčansko", ["Koryčany"], 4),
+    "10_zapadni_okraj": ("Západní okraj: Hustopečsko, Kloboucko, Ždánicko", [
         "Hustopeče", "Starovice", "Starovičky", "Kurdějov", "Nikolčice", "Diváky", "Boleradice", "Šakvice", "Zaječí",
         "Klobouky u Brna", "Ždánice", "Dambořice", "Žarošice", "Archlebov", "Želetice", "Bořetice", "Krumvíř"], 3),
-    "09b_severni_okraj": ("Severní okraj: Napajedelsko", [
+    "11_severni_okraj": ("Severní okraj: Napajedelsko", [
         "Napajedla", "Halenkovice", "Žlutava", "Spytihněv", ("Pohořelice", "Zlín"), ("Komárov", "Zlín"), "Topolná",
         ("Bílovice", "Uherské Hradiště"), "Nedachlebice", "Otrokovice", "Březolupy", "Šarovy"], 3),
 }
@@ -161,9 +162,9 @@ def navrh(kod, titul, bb, vyber):
     hnd = [Patch(facecolor=BARVY[r], edgecolor="#5c5a55", label=r) for r in reg]
     hnd += [Patch(facecolor="white", edgecolor="#2b2b2b", hatch="///", label="přechodné pásmo"),
             Patch(facecolor="white", edgecolor="#2b2b2b", hatch="..", label="tradice po roce 1945"),
-            Patch(facecolor="#f1efe9", edgecolor="#b9b4a8", label="mimo pracovní vymezení")]
-    fig.text(0.006, 1 - 0.07 / VY, f"{titul} – pracovní návrh po katastrech (stav po zapracování návrhů)", fontsize=11, fontweight="bold", va="top")
-    fig.text(0.006, 1 - 0.34 / VY, "tučně: katastry sporného bodu · černě: hranice regionů návrhu · "
+            Patch(facecolor="#f1efe9", edgecolor="#b9b4a8", label="mimo vymezení v mapě")]
+    fig.text(0.006, 1 - 0.07 / VY, f"{titul} – zařazení v mapě po katastrech", fontsize=11, fontweight="bold", va="top")
+    fig.text(0.006, 1 - 0.34 / VY, "tučně: katastry sporného území · černě: hranice podregionů v mapě · "
              "fialově čárkovaně: okresy · červeně: státní hranice", fontsize=7.5, va="top", color="#333")
     fig.legend(handles=hnd, loc="upper left", ncol=len(hnd), fontsize=7.2, frameon=False, columnspacing=1.0,
                handlelength=1.4, bbox_to_anchor=(0.0, 1 - 0.56 / VY))
@@ -234,7 +235,7 @@ def prekryv(kod, poradi, klic, titul, bb, vyber):
     ax.set_xlim(cx0, cx1); ax.set_ylim(cy1, cy0); ax.axis("off")
     fig.text(0.006, 0.995, f"{titul} – {g['nazev']}", fontsize=10, fontweight="bold", va="top")
     fig.text(0.006, 0.995 - 0.3 / (S * h / w + 0.55),
-             f"tence: hranice katastrů · čárkovaně: pracovní návrh regionů · modře: státní hranice · přesnost překryvu asi "
+             f"tence: hranice katastrů · čárkovaně: hranice podregionů v mapě · modře: státní hranice · přesnost překryvu asi "
              f"{max(200, int(round(g['rms_m'] * 1.5, -2)))} m · chráněné dílo, jen pro vlastní studium",
              fontsize=7.2, va="top", color="#333")
     fig.savefig(OUT / f"{kod}_{poradi}_{klic}.png", dpi=150)

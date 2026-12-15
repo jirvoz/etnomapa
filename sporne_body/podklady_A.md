@@ -4,15 +4,15 @@ Stav 2026-12-11. Rešerše z lokálních pramenů a z webu. Strojově čitelná 
 v `sporne_body/dukazy_A.csv` (351 řádků, jeden řádek = jeden pramen o jedné obci), stažené prameny
 v `literatura/sporne_body/A/` (9,7 MB, viz `ZDROJ.txt`). Chráněné texty jsou parafrázované, doslova jen krátké citace.
 
-Jak číst sílu důkazu: nejvýš kladu odborné práce, které otázku samy řeší (Krist 2002, Tarcalová, Kondrová, Jelínková, Šimša),
-pak staré primární prameny (Klvaňa 1899 a 1918, Bartoš 1886, Vlastivěda moravská 1914), pak dnešní praxi (soutěže, přehlídky) a nakonec svazky obcí
-a správní členění, které o národopisu vypovídají jen nepřímo.
+Druhy pramenů: odborné práce, které otázku samy řeší (Krist 2002, Tarcalová, Kondrová, Jelínková, Šimša), staré primární
+prameny (Klvaňa 1899 a 1918, Bartoš 1886, Vlastivěda moravská 1914), dnešní praxe (soutěže, přehlídky) a svazky obcí
+se správním členěním, které o národopisu vypovídají jen nepřímo.
 
 ---
 
 ## 1. Veselsko a Ostrožsko: vlastní oblast, nebo rozdělit?
 
-### Otázka a varianty
+### Otázka a názory
 
 Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí, které Klvaňa (1899, 1918) popsal jako vlastní krojové typy:
 
@@ -21,19 +21,18 @@ Mezi Strážnicí a Uherským Hradištěm leží dvě skupiny obcí, které Klva
 - **Ostrožsko** (kroj uherskoostrožský): Ostrožská Nová Ves s Chylicemi, Uherský Ostroh (Předměstí, Kvačice), Milokošť,
   Blatnice pod Sv. Antonínkem, Blatnička, Ostrožská Lhota a Hluk.
 
-Varianty pro mapu:
+Názory na zařazení:
 
-- **a)** Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku (dnešní návrh, shodné se Plockovou mapou).
+- **a)** Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku (shodné s Plockovou mapou).
 - **b)** samostatná desátá oblast „Veselsko a Ostrožsko“ (případně „uherskoostrožské a veselské Dolňácko“).
 - **c)** obojí ke Strážnicku (Strážnicko v širším smyslu), jen Hluk k Uherskohradišťsku.
-- **d)** jiné dělení po obcích: Hluk k Uherskohradišťsku, Blatnice a Blatnička podle zvoleného hlediska, Moravský Písek
+- **d)** jiné dělení po obcích: Hluk k Uherskohradišťsku, Blatnice a Blatnička různě podle hlediska, Moravský Písek
   k Bzenecku (Kyjovsku), Rohatec ke Strážnicku nebo k Podluží.
 
-Co která varianta mění v dnešním návrhu: 13 katastrů Veselska je teď u Strážnicka (Veselí n. M., Veselí-Předměstí,
+Veselsko má 13 katastrů (Veselí n. M., Veselí-Předměstí,
 Milokošť, Zarazice, Vnorovy, Lidéřovice, Hroznová Lhota, Kozojídky, Žeraviny, Tasov, Kněždub, Tvarožná Lhota, Moravský
-Písek), 9 katastrů Ostrožska u Uherskohradišťska (Uherský Ostroh, Ostrožské Předměstí, Kvačice, Ostrožská Nová Ves, Chylice,
-Ostrožská Lhota, Blatnice, Blatnička, Hluk). Varianta b) je všech 22 vyjme, varianta c) přesune 8 ostrožských katastrů
-(bez Hluku) ke Strážnicku.
+Písek), Ostrožsko 9 (Uherský Ostroh, Ostrožské Předměstí, Kvačice, Ostrožská Nová Ves, Chylice,
+Ostrožská Lhota, Blatnice, Blatnička, Hluk).
 
 ### Co říkají prameny
 
@@ -94,9 +93,9 @@ Zkratky: UH = Uherskohradišťsko, STR = Strážnicko, VES = Veselsko, OST = Ost
 | Radějov | STR | „uherskoslovenské“ (jako Horňácko) | STR | STR | okr. Strážnice | Strážnicko |
 | Rohatec | vlastní typ: přechod jižní Kyjovsko → STR (1899); „zamoravský“ (VM 1914) | se Sudoměřicemi | přechod k Podluží (název vrťák) | „nejblíže ke Strážnicku“; mapa 2004: STR | okr. Strážnice → ORP Hodonín | – |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
-**a) Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku (dnešní návrh)**
+**a) Veselsko ke Strážnicku, Ostrožsko k Uherskohradišťsku**
 
 - Nářečí (Bartoš 1886): hranice běží právě mezi Ostrohem a Veselím; Ostrožsko má tvary společné s Hradišťskem, Veselí, Vnorovy
   a Hroznová Lhota se Strážnickem.
@@ -108,7 +107,7 @@ Zkratky: UH = Uherskohradišťsko, STR = Strážnicko, VES = Veselsko, OST = Ost
   Vlastivěda moravská 1914 řadí Žeraviny, Hroznovou Lhotu, Kozojídky, Kněždub a Tvarožnou Lhotu ke kroji strážnickému
   (s odchylkami). Ostrožský kroj Klvaňa klade hned vedle hradišťského.
 - Shoda s nejběžnějším čtyřdílným členěním Dolňácka a s Plockovou mapou.
-- Proti: dělicí čára by rozřízla souvislou zástavbu Veselí – Uherský Ostroh a oddělila město Veselí od svazku, do kterého se
+- Naproti tomu: dělicí čára by rozřízla souvislou zástavbu Veselí – Uherský Ostroh a oddělila město Veselí od svazku, do kterého se
   samo hlásí. Milokošť (část Veselí) má kroj ostrožský. Jelínková Veselsko se Strážnickem nespojuje a jeho tance má za
   blízké hradišťským. Krist 2002 Ostrožsko z Uherskohradišťska výslovně vyřazuje.
 
@@ -120,7 +119,7 @@ Zkratky: UH = Uherskohradišťsko, STR = Strážnicko, VES = Veselsko, OST = Ost
 - NÚLK je jmenuje jako subregiony (díl IV) a na mapce Kyjovska kreslí souseda „Veselsko-Ostrožsko“ odděleně od Strážnicka;
   Šimšův katalog užívá Uherskoostrožsko a Veselsko jako samostatné jednotky.
 - Odpovídá tomu dnešní Mikroregion Ostrožsko–Veselsko a turistická jednotka „Veselsko a Ostrožsko“.
-- Proti: vlastní typ verbuňku nemá, v přehledových členěních chybí, nářečně není jednotná a na plakátu přibude desátý region.
+- Naproti tomu: vlastní typ verbuňku nemá, v přehledových členěních chybí a nářečně není jednotná.
   Už Klvaňa 1899 popisuje Veselsko jako místo, kde se střetá ostrožský a strážnický vliv, ne jako svébytný celek.
   Okraj je neostrý: východ Veselska se hlásí ke Strážnicku, Hluk tíhne k Hradišti.
 
@@ -130,18 +129,18 @@ Zkratky: UH = Uherskohradišťsko, STR = Strážnicko, VES = Veselsko, OST = Ost
 - Mapa subregionů v nominaci verbuňku (NÚLK 2004) vede „typ strážnický“ až po Uherský Ostroh, Ostrožskou Lhotu a Blatnici.
 - Jagošová 2018: tři subregiony se „nejčastěji“ sdružují pod jméno Strážnicko; soutěž verbířů nemá pro Veselsko ani
   Ostrožsko vlastní kolo.
-- Proti: opírá se jen o verbuňk. Kroj, nářečí, sedlcká, hody s právem i správní vazby táhnou Ostrožsko k Hradišti a sám Krist
+- Naproti tomu: opírá se jen o verbuňk. Kroj, nářečí, sedlcká, hody s právem i správní vazby táhnou Ostrožsko k Hradišti a sám Krist
   píše, že mladí tanečníci přebírají hradišťský styl.
 
 **d) Jednotlivé obce**
 
-- **Hluk**: krojem ostrožský, ale tancem i verbuňkem uherskohradišťský ve všech pramenech; k Uherskohradišťsku ho lze
-  dát v každé variantě kromě čistě krojové b).
+- **Hluk**: krojem ostrožský, ale tancem i verbuňkem uherskohradišťský ve všech pramenech; k Uherskohradišťsku
+  ho kladou všechny názory kromě čistě krojového b).
 - **Blatnice a Blatnička**: krojem Ostrožsko, novějším vymezením Veselsko (Krist 2002; Vlastivěda moravská 1999), správně
-  okres Hodonín, svazkem Ostrožsko. Ve variantě a) jsou nejspornějším místem čáry.
+  okres Hodonín, svazkem Ostrožsko. Při dělení podle a) jsou nejspornějším místem čáry.
 - **Moravský Písek**: Klvaňa ho dělí (muži veselský, ženy hradišťský kroj), Jelínková spojuje s Veselskem a Bzeneckem, NÚLK
-  kreslí „Bzenecko-Moravskopísecko“ jako vlastního souseda Kyjovska, dnes je v Mikroregionu Bzenecko. Zařazení ke Strážnicku
-  (dnešní návrh) nemá přímou oporu v žádném prameni; souvisí s bodem „Hodonín, Bzenec…“.
+  kreslí „Bzenecko-Moravskopísecko“ jako vlastního souseda Kyjovska, dnes je v Mikroregionu Bzenecko. Pro zařazení
+  ke Strážnicku se přímá opora v pramenech nenašla.
 - **Rohatec**: pro Strážnicko mluví Klvaňa (příbuzný kroj), Krist, Tarcalová 2014, mapa 2004, Bartoš i někdejší okres;
   pro Podluží jen Vencálek 1999 a název tance u Jelínkové. Klvaňa 1899 jeho kroj popisuje jako přechod od jižního
   Kyjovska (Dubňany, Ratíškovice) ke Strážnicku. Slovácké muzeum ho vede jako samostatný krojový ostrůvek.
@@ -160,20 +159,20 @@ Zkratky: UH = Uherskohradišťsko, STR = Strážnicko, VES = Veselsko, OST = Ost
   jsem nenašel (zeptat se NÚLK nebo pořadatelů kol).
 - Sebeidentifikace obcí: weby obcí jsem kromě Hluku neprošel; články na Wikipedii národopisné zařazení neuvádějí.
 - Upozornění: na mapě nominace verbuňku 2004 leží Strání mimo vybarvené subregiony a „Moravské Kopanice“
-  jsou vyznačeny zvlášť bez typu verbuňku (týká se bodu Strání a Březová).
+  jsou vyznačeny zvlášť bez typu verbuňku (týká se Strání a Březové).
 
 ---
 
 ## 2. Jak podrobně dělit Dolňácko
 
-### Otázka a varianty
+### Otázka a názory
 
-Prameny dělí Dolňácko třemi úrovněmi podrobnosti. Plakát může ukázat:
+Prameny dělí Dolňácko různě podrobně:
 
-- **a)** čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko) – dnešní návrh;
+- **a)** čtyři velké oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko);
 - **b)** pět až sedm oblastí: navíc Veselsko a Ostrožsko (spolu nebo zvlášť), případně severní a jižní Kyjovsko;
-- **c)** velké oblasti plochou a krojové okrsky odstínem nebo popiskem (jako koncept A „Podrobná“);
-- **d)** všech 28 Klvaňových krojových typů jako rovnocenné plošky.
+- **c)** velké oblasti a uvnitř nich krojové okrsky;
+- **d)** všech 28 Klvaňových krojových typů jako rovnocenné celky.
 
 ### Co říkají prameny
 
@@ -200,10 +199,10 @@ Prameny dělí Dolňácko třemi úrovněmi podrobnosti. Plakát může ukázat:
 | Hradišťsko v užším smyslu (4 odstíny: polešovský, velehradsko-spytihněvský, staroměstsko-jarošovský, bílovský) | Klvaňa, Kondrová | Uherskohradišťsko |
 | Kunovsko / Kunovicko | Klvaňa, Kondrová, Tarcalová, Šimša (přednášky) | Uherskohradišťsko |
 | Buchlovsko / Buchlovicko | Klvaňa (podhorácký typ), Tarcalová, Krist | Klvaňa: podhorácké kroje; Tarcalová 2014 a Krist 2002: Uherskohradišťsko |
-| Osvětimansko-domanínský | Klvaňa, Kondrová, Krist | Klvaňa: podhorácké; Krist 2002: Uherskohradišťsko (viz bod Podhůří Chřibů) |
+| Osvětimansko-domanínský | Klvaňa, Kondrová, Krist | Klvaňa: podhorácké; Krist 2002: Uherskohradišťsko (viz `podklady_D.md`, oddíl 1) |
 | Napajedelsko | Jelínková, Jagošová | Uherskohradišťsko |
-| Uherskoostrožsko / Ostrožsko | Klvaňa, Kondrová, Tarcalová, Krist, Šimša, Jelínková | sporné, viz bod 1 |
-| Veselsko | Klvaňa, Kondrová, Tarcalová, Krist, Šimša, Jelínková | sporné, viz bod 1 |
+| Uherskoostrožsko / Ostrožsko | Klvaňa, Kondrová, Tarcalová, Krist, Šimša, Jelínková | sporné, viz oddíl 1 |
+| Veselsko | Klvaňa, Kondrová, Tarcalová, Krist, Šimša, Jelínková | sporné, viz oddíl 1 |
 | „Hlucko“ | nenašel jsem pramen, který by ho vedl jako okrsek; Hluk je součást uherskoostrožského typu, město mluví o „hluckém kroji“ | – |
 | Rohatec | Klvaňa, Kondrová, Tarcalová („krojový ostrůvek“) | Strážnicko |
 | Bzenecko a Moravskopísecko | Jelínková, Krist (soused Kyjovska) | Jelínková: s Veselskem; běžně „širší Kyjovsko“ |
@@ -213,37 +212,37 @@ Prameny dělí Dolňácko třemi úrovněmi podrobnosti. Plakát může ukázat:
 | Žeravice, Bohuslavice (zaniklé kroje) | Klvaňa, Kondrová | Kyjovsko |
 | uherskobrodský, hradčovický, vlčnovský, nivnický, bánovský (+ straňanský, březovský) | Klvaňa, Kondrová, Tarcalová | Uherskobrodsko (Strání a Březová sporné) |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **a) Čtyři velké oblasti**
 
 - Je to členění všech přehledových prací (Vencálek, Sečková, nominace verbuňku, Wikipedie, výuka na MU) i Plockovy mapy.
 - Odpovídá typům verbuňku a regionálním kolům soutěže, tedy tomu, jak se oblasti samy prezentují.
-- Proti: zakrývá právě ta místa, kde se odborná literatura neshodne (Veselsko, Ostrožsko, Mutěnicko-Hovoransko).
+- Naproti tomu: zakrývá právě ta místa, kde se odborná literatura neshodne (Veselsko, Ostrožsko, Mutěnicko-Hovoransko).
 
 **b) Pět až sedm oblastí**
 
 - Odborníci na kroj a tanec ze Slováckého muzea a NÚLK (Tarcalová, Kondrová, Šimša, Krist, Jelínková) pracují s Veselskem
   a Ostrožskem jako s jednotkami; Tarcalová přidává i Mutěnicko-Hovoransko.
 - Severní a jižní Kyjovsko rozlišují všechny podrobnější prameny a NÚLK k nim dává seznamy obcí.
-- Proti: jednotky nejsou stejné váhy (Veselsko má 13 katastrů) a prameny se liší v tom, které ještě vydělit.
+- Naproti tomu: jednotky nejsou stejné váhy (Veselsko má 13 katastrů) a prameny se liší v tom, které ještě vydělit.
 
-**c) Velké oblasti plochou, okrsky odstínem nebo popiskem**
+**c) Velké oblasti a uvnitř nich krojové okrsky**
 
 - Klvaňových 28 typů (1899, přeskupeno 1918) je jediné členění se seznamem obcí pro celé Slovácko a Slovácké muzeum ho
-  používá dodnes (Kondrová 2004); odstínem se dá ukázat, aniž by se muselo rozhodovat, ke které velké oblasti okrsek patří.
+  používá dodnes (Kondrová 2004).
 - Jména okrsků v tabulce výše mají oporu aspoň ve dvou pramenech, s výjimkou „Hlucka“.
-- Proti: část okrsků je dnes historická (žeravský, bohuslavský, slavičsko-bojkovský kroj zanikl), několik má jedinou obec.
+- Naproti tomu: část okrsků je dnes historická (žeravský, bohuslavský, slavičsko-bojkovský kroj zanikl), několik má jedinou obec.
 
-**d) 28 rovnocenných plošek**
+**d) 28 rovnocenných okrsků**
 
 - Věrné Klvaňovi a Kondrové.
-- Proti: popisuje stav kolem roku 1900, ne dnešní pojetí regionů; novější badatelé okrsky seskupují.
+- Naproti tomu: popisuje stav kolem roku 1900, ne dnešní pojetí regionů; novější badatelé okrsky seskupují.
 
 ### Co se nepodařilo získat
 
-- Hesla *Národopisné encyklopedie* (2007) a kapitola R. Jeřábka ve *Vlastivědě moravské* (2000): stejně jako u bodu 1.
-- L. Tarcalová, *Mapa krojů na Slovácku* (2006): nejpřímější obrazový podklad pro variantu c); online není, Sečková 2007
+- Hesla *Národopisné encyklopedie* (2007) a kapitola R. Jeřábka ve *Vlastivědě moravské* (2000): stejně jako u oddílu 1.
+- L. Tarcalová, *Mapa krojů na Slovácku* (2006): nejpřímější obrazový podklad pro členění na okrsky; online není, Sečková 2007
   z ní převzala jen vnější obrys (`mapy_hranic/seckova_2007/obr05-06_…png`).
 - M. Šimša – starší verze přednášky „Uherskobrodsko, Uherskohradišťsko, Kyjovsko“ (IS MU, jaro 2023), která podle
   vyhledávače obsahovala výčty obcí okrsků: soubor už na IS MU není.

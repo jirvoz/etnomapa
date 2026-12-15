@@ -247,7 +247,7 @@ def main():
         for i, (r, d) in novy.items():
             region[i] = r
             duvod[i] = d
-            sporne[i] = (sporne[i] + "; " if sporne[i] else "") + "automaticky doplněno – ověřit"
+            sporne[i] = (sporne[i] + "; " if sporne[i] else "") + "prameny neuvádějí krojový typ, zařazeno podle sousedů"
             zmena = True
         if not zmena:
             break

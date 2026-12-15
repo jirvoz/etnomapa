@@ -4,15 +4,14 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-13: všechny sporné body jsou rozhodnuté a zapracované do mapy (viz `seznamy_obci/navrh_regionu_rucni_opravy.csv`), koncepty jsou překreslené. Dál: sesbírané podklady, podklady k rozhodnutí sporných bodů, pracovní přiřazení katastrů k podregionům, **jedenáct konceptů
+Stav k 2026-12-15: sesbírané podklady, přehled sporných území s různými názory pramenů, přiřazení katastrů k podregionům, **jedenáct konceptů
 vzhledu mapy** (A–K, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
-a spornými body. Hranice podregionů jsou rozhodnuté (body 1 a 2 11. 12., ostatní 13. 12. 2026; body 9b a 11 vyřešené
-podle pramenů; stav a stručné rozhodnutí jsou ve `STAV` a `ROZHODNUTI` ve `skripty/sporne_prehled.py`). Vzhled zatím
-rozhodnutý není; finální mapa nakreslená není. Popis a doklady zůstávají u všech bodů i na webu.
+a spornými územími. Zařazení katastrů v mapě určují pravidla ve `skripty/navrh_regionu.py` a ruční opravy
+v `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Výsledný vzhled zatím vybraný není; finální mapa nakreslená není.
 
-**Podklady k rozhodnutí sporných bodů** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html`
-(nebo `PREHLED.md`). Ke každému bodu jsou tam varianty s důkazy pro a proti, výřezy čtyř zdrojových map
-s hranicemi katastrů, návrh a tabulka po katastrech.
+**Sporná území** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html` (nebo `PREHLED.md`).
+Ke každému z dvanácti území jsou tam názory pramenů na jeho zařazení s doklady, výřezy čtyř zdrojových map s hranicemi
+katastrů a tabulka po katastrech. Přehled jen popisuje, kdo jak dělí; nic nedoporučuje.
 
 Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy)
 popisují oddíly „Podklady druhého kola“ (kap. 2) a „Co přineslo druhé kolo“ (kap. 3);
@@ -80,8 +79,8 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 
 ### `mapy_hranic/` – obrazové podklady hranic (rastry k georeferenci / porovnání)
 - `plocek_2002_folklorni_mapa_moravy/` – **Folklorní mapa Moravy** J. Plocka (Gnosis Brno 2002, `mapa moravy.png`,
-  3000 × 2223 px); dodal autor projektu. Byla podnětem k projektu, slouží k porovnání hranic, u bodu 2
-  i k rozhodnutí. Chráněné dílo, nepublikovat.
+  3000 × 2223 px); dodal autor projektu. Byla podnětem k projektu, slouží k porovnání hranic; je z ní
+  i zařazení Strání a Březové (sporné území 2). Chráněné dílo, nepublikovat.
 - `malach_valka_2015/` – **nejdůležitější odborný podklad.** R. Malach, M. Válka: *Etnografická
   a kulturně-geografická diferenciace a rajonizace Moravy a Slezska* (MU Brno 2015,
   1 : 900 000), 9919 × 7019 px, 600 dpi. Vyznačuje Slovácko a podoblasti Podluží, Horňácko,
@@ -137,8 +136,8 @@ Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejv�
 Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
 
 ### `web/` – statická stránka https://etnomapa.kosarky.cz
-Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporné body a doklady“ se skládá
-z textů ve `skripty/sporne_prehled.py` (varianty, doklady, návrh, rozhodnutí) a z vlastních detailních map
+Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporná území“ se skládá
+z textů ve `skripty/sporne_prehled.py` (názory pramenů a doklady) a z vlastních detailních map
 `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK
 v eSbírkách, CC BY 4.0) je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
 (CC BY-NC 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
@@ -146,13 +145,13 @@ Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@k
 nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).
 Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 
-### `sporne_body/` – podklady k rozhodnutí sporných bodů (třetí kolo, 2026-12-11)
+### `sporne_body/` – sporná území a názory pramenů (třetí kolo, 2026-12-11)
 | soubor | obsah |
 |---|---|
-| `index.html`, `PREHLED.md` | souhrn: rozhodovací list, 10 sporných míst s variantami, důkazy, mapami a návrhem; neztotožněné názvy a automaticky doplněné obce; co zbývá ověřit a co chybí. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
+| `index.html`, `PREHLED.md` | souhrn: přehledová tabulka, 12 sporných území s názory pramenů, doklady a mapami; které prameny jsou přečtené a které zatím ne. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
 | `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
-| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 824 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 195 pramenů |
-| `mapy/` | pro každé sporné místo detail návrhu a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
+| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 829 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 194 pramenů |
+| `mapy/` | pro každé sporné území (kromě členění Dolňácka) detail zařazení v mapě a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
 | `dalsi_prameny.md` | další prameny a co z nich plyne |
 
 Nové prameny třetího kola: J. Klvaňa, *Kroj lidu slovenského na Moravě* (1899, volné dílo, celý text v
@@ -251,14 +250,14 @@ a veřejná API).
   Lidové tance (Jelínková), hranice podle Boháče 1922 a nářeční skupiny podle Bartoše 1886. Už jsou připojené
   k `zdrojove_seznamy_obci.csv` (1450 řádků, 12 zdrojů).
 - `navrh_prirazeni_KU.csv` – **pracovní návrh: KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
-- `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat rozhodnutí o sporných obcích.
+- `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat zařazení obcí, které se má lišit od pravidel.
 - `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
   Hanácké Slovácko s hraniční linií podle Jelínkové 1984, Luhačovské Zálesí se seznamem obcí podle Václavíka …).
 
 ### `skripty/` – celý postup od pramenů po web
 Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` (prostředí má geopandas, rasterio, scipy, matplotlib):
 1. `sparuj_obce.py` – spáruje `zdrojove_seznamy_obci.csv` s KÚ → matice KÚ × zdroje a `gis/slovacko_KU_zdroje.gpkg`.
-2. `navrh_regionu.py` – pravidla přiřazení KÚ → podregion; ruční rozhodnutí (region, šrafa přechodu `prechod`, popisek `okrsek`)
+2. `navrh_regionu.py` – pravidla přiřazení KÚ → podregion; ruční opravy (region, šrafa přechodu `prechod`, popisek `okrsek`)
    čte z `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Dále: (pořadí: NÚLK verbuňk 2000–2003, NÚLK web, Niederle 1923,
    wiki a Jaborník), doplnění podle sousedů, ruční opravy → `gis/slovacko_regiony_navrh.gpkg`.
 3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
@@ -266,13 +265,13 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
 4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 3 minuty.
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 
-Pomocné skripty ke sporným bodům:
+Pomocné skripty ke sporným územím:
 - `seznamy_obci/doplnky/mkcsv_klvana1899.py` – doplní do seznamu pramenů Klvaňu 1899 a nominaci verbuňku 2004 (pak spustit krok 1);
   potřebuje místní výpis `literatura/sporne_body/D/Verbunk_nominace_UNESCO_2004_seznam_obci_vypis.txt`, který v gitu není.
 - `cti_mapy.py` – strojově přečte georeferencované mapy po katastrech → `seznamy_obci/cteni_map_KU_vse.csv`
   (plné čtení, jen místně; georeference je v `gis/georeference_zdrojovych_map.json`, přesnost 150–400 m).
   Z něj `sporne_prehled.py` zapíše zúženou `cteni_map_KU.csv` (jen katastry, které ukazuje web).
-- `sporne_mapy.py [bod …]` – detailní mapy a překryvy do `sporne_body/mapy/`.
+- `sporne_mapy.py [území …]` – detailní mapy a překryvy do `sporne_body/mapy/`.
 - `sporne_prehled.py` – souhrn `sporne_body/PREHLED.md` a `index.html`.
 
 
@@ -296,7 +295,7 @@ B9 → Podluží · C10–C14 → Uherskobrodsko · C15–C16 → Uherskobrodsko
 D17 → Horňácko · E18 → Kopanice · F19–F21, F23–F24 → Kyjovsko (podhorácké) · F22 buchlovský →
 Uherskohradišťsko · G25 → Luhačovské Zálesí · G26 → Zálesí/Valašsko (přechod) · H27–H28 → Hanácké Slovácko.
 
-Historické názvy (určeno 2026-12-11, viz i sporný bod 11): Derfla = Sady, Spytinov = Spytihněv,
+Historické názvy (určeno 2026-12-11): Derfla = Sady, Spytinov = Spytihněv,
 Zvolenov = část Petrova, Těšice = část Mikulčic, Roketnice = Rokytnice u Slavičína, Olšovec = osada u Březové,
 Znorovy = Vnorovy, Březovice = Vřesovice u Kyjova, Cerony = část Babic, Keprník = nejspíš Lopeník (úsudek z pořadí
 v seznamu), Mladotice = osada u Slavičína. Nejasné zůstávají Němčice a Kostelany na Kyjovsku.
@@ -314,7 +313,7 @@ v seznamu), Mladotice = osada u Slavičína. Nejasné zůstávají Němčice a K
   Tvarožná Lhota, Kněždub, Moravský Písek (zčásti); Jelínková spojuje Veselsko s Moravskopíseckem a Bzeneckem (Těmice, Bzenec).
 - **Uherskoostrožsko:** Uherský Ostroh (s Kvačicemi), Ostrožská Nová Ves (s Chylicemi), Ostrožská Lhota, Blatnice, Blatnička, Hluk.
   Krojem samostatné, verbuňkem tíhne k Veselsku/Strážnicku (kromě Hluku → UH); Jelínková je tancem řadí k Uherskohradišťsku.
-  → Na plakátu je to rozhodnutí: buď samostatná ploška „Veselsko a Ostrožsko“, nebo rozdělit mezi Strážnicko a UH (Plocek má jen Strážnicko a UH).
+  Plocek má jen Strážnicko a UH.
 - **Uherskohradišťsko:** 48 obcí od Napajedel a Halenkovic po Osvětimany, Hluk a Nedachlebice, včetně krojů buchlovského a
   osvětimansko-domanínského. **Uherskobrodsko:** 19 obcí (Bánov, Boršice u Bl., Bystřice p. L., Dolní a Horní Němčí, Drslavice,
   Hradčovice, Korytná, Nivnice, Pašovice, Prakšice, Rudice, Slavkov, Suchá Loz, Šumice, Uh. Brod, Újezdec, Veletiny, Vlčnov).
@@ -342,12 +341,9 @@ v seznamu), Mladotice = osada u Slavičína. Nejasné zůstávají Němčice a K
 Kyjovsko (severní/jižní), Strážnicko, Veselsko, Uherskoostrožsko, Uherskohradišťsko (48 obcí, včetně Buchlovska
 a podhůří Chřibů), Uherskobrodsko (19 obcí, bez Strání a Březové), Podluží (jižní/severní) a Hanácké Slovácko
 (Ždánicko, Kloboucko, jih včetně Velkých Bílovic, Moravského Žižkova, Čejkovic a Nového Poddvorova).
-Pracovní návrh se jimi řídí: 281 KÚ, 241 obcí, asi 3 200 km², 78 KÚ označených jako sporné nebo k ověření.
-V návrhu je Veselsko u Strážnicka, Ostrožsko u Uherskohradišťska, Strání a Březová u Kopanic (širší pojetí),
-Bojkovsko u Uherskobrodska a Slavičínsko jako přechod Zálesí/Valašsko. Tato pracovní zařazení nahradila rozhodnutí
-sporných bodů (11. a 13. 12. 2026): mimo jiné jsou Strání a Březová podle Plockovy mapy (Gnosis Brno 2002)
-u Uherskobrodska se šrafou ke Kopanicím (bod 2) a Slavičínsko je mimo Slovácko (bod 4); přehled je
-v `sporne_body/PREHLED.md`.
+Zařazení v mapě z nich vychází: 262 KÚ, asi 3 040 km², u 65 KÚ se prameny rozcházejí nebo zařazení neuvádějí.
+Strání a Březová jsou v mapě podle Plockovy mapy (Gnosis Brno 2002) u Uherskobrodska se šrafou ke Kopanicím. Odchylky
+od pravidel jsou v `navrh_regionu_rucni_opravy.csv`, různé názory na sporná území v `sporne_body/PREHLED.md`.
 
 ---
 
@@ -368,10 +364,9 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 
 ## 5. Další kroky
 1. **Vybrat koncept vzhledu** (A–K) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
-   (jen města, nebo všechny dědiny). Krojové okrsky budou odstínem a popiskem (sporný bod 10).
-2. Sporné body jsou rozhodnuté (13. 12. 2026). Případné změny a opravy z `PREHLED.md` (oddíl „Co zbývá ověřit
-   nebo doladit“) zapsat do `navrh_regionu_rucni_opravy.csv`,
-   spustit skripty 2–5 a opravit texty ve `sporne_prehled.py`.
+   (jen města, nebo všechny dědiny). Krojové okrsky jsou odstínem a popiskem.
+2. Případné změny zařazení obcí zapsat do `navrh_regionu_rucni_opravy.csv` a spustit skripty 2–5. Nové prameny
+   ke sporným územím doplnit do textů ve `sporne_prehled.py`.
 3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
    Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
 4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků,
@@ -383,13 +378,13 @@ CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpověd
 adresou openstreetmap.org/copyright). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
 text je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
-jen zařazení Strání a Březové (bod 2).
+jen zařazení Strání a Březové (sporné území 2).
 Sloupce se čtením cizích map v `seznamy_obci/cteni_map_KU.csv` (Plocek 2002, Jeřábek, Malach–Válka 2015) jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 
 ---
 
 ## 6. Verzování (git)
-V gitu je vlastní práce: skripty, tabulky obcí a katastrů (`seznamy_obci/`), doklady a přehledy ke sporným bodům
+V gitu je vlastní práce: skripty, tabulky obcí a katastrů (`seznamy_obci/`), doklady a přehledy ke sporným územím
 (`sporne_body/*.csv`, `*.md`), georeference zdrojových map, poznámky a `requirements.txt` (balíčky prostředí `.venv`).
 Textové výstupy skriptů (CSV, přehledy) v gitu jsou také, aby bylo v rozdílech vidět, co se změnilo
 (např. které katastry přešly do jiného podregionu v `navrh_prirazeni_KU.csv`).

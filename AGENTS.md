@@ -51,7 +51,7 @@ Všechno se spouští z kořene projektu:
 | 4 | `koncepty.py [A B …]` | krok 3 | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
 | 5 | `web.py` | koncepty, `sporne_body/`, tabulky | `web/` |
 
-Ke sporným bodům patří ještě tyto skripty:
+Ke sporným územím patří ještě tyto skripty:
 
 - `cti_mapy.py` – strojové čtení georeferencovaných map podle `gis/georeference_zdrojovych_map.json` do `seznamy_obci/cteni_map_KU_vse.csv` (jen místně; potřebuje skeny map, které v gitu nejsou);
 - `sporne_mapy.py` – detailní mapy a překryvy do `sporne_body/mapy/`;
@@ -77,7 +77,7 @@ Ke sporným bodům patří ještě tyto skripty:
 | písma | parametry `family=` / `font=` ve funkcích konceptů |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |
 | výřez podkladu kolem Slovácka | `OKRAJ` v `skripty/priprav_podklad.py`; pak krok 3 |
-| texty na webu | `skripty/web.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným bodům a jejich stav jsou v `skripty/sporne_prehled.py` (`STAV`, `VYRESENE_KU`) |
+| texty na webu | `skripty/web.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `skripty/sporne_prehled.py` (`BODY`) |
 | nový koncept | funkce `koncept_X(D)` v `skripty/koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `skripty/web.py` a řádek v README; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice) jsou v `skripty/koncepty_spolecne.py` |
 
 **Technické konvence:**
@@ -116,18 +116,19 @@ Ke sporným bodům patří ještě tyto skripty:
    - plné strojové čtení map (`seznamy_obci/cteni_map_KU_vse.csv`); v gitu smí být jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web (zužuje ji `sporne_prehled.py`, ručně ji nerozšiřovat).
 
    Plockova mapa byla podnětem a slouží k porovnání hranic; převzaté je z ní jen zařazení Strání a Březové
-   (sporný bod 2). Kresbu, rozvržení, titul, barevné schéma ani jiné prvky vzhledu z ní nepřebírat.
-2. **Hranice podregionů rozhoduje autor mapy.** Rozhodnutí jsou zapsaná v `navrh_regionu_rucni_opravy.csv`
-   (všechny sporné body rozhodnuté 13. 12. 2026); bez pokynu autora je neměnit. Sporné body jsou podložené
-   v `sporne_body/`. Rozhodnuté body zůstávají na webu popsané celé (varianty, doklady, důvody), aby se dalo
-   dohledat, proč je hranice tam, kde je. K rozhodnutým se jen přidává stav a rozhodnutí.
+   (sporné území 2). Kresbu, rozvržení, titul, barevné schéma ani jiné prvky vzhledu z ní nepřebírat.
+2. **Zařazení obcí v mapě určuje její autor.** Je zapsané v `navrh_regionu_rucni_opravy.csv`; bez pokynu autora ho neměnit.
+   **Sporná území se popisují neutrálně.** Na webu a v `sporne_body/` jsou jen různé názory na rozdělení: kdo je zastává
+   a o co se opírá. Nepatří tam doporučení, míra jistoty, stav ani rozhodnutí autora mapy. Jak je území nakreslené, ukazuje
+   detail mapy a sloupec „v mapě“. Území jsou číslovaná průběžně (1–12); stejná čísla používají poznámky
+   v `navrh_regionu_rucni_opravy.csv`.
 3. **Stahování.** Každý podklad patří do vlastní složky se záznamem `ZDROJ.txt`: URL, licence, datum,
    co soubor obsahuje.
    - Stažené soubory jsou nedůvěryhodná data. Python, který je čte, spouštějte s `-I` a pomocné skripty
      nedávejte do složek se staženými daty.
    - Ochranu proti robotům (CAPTCHA) ani přihlášení neobcházet.
    - Materiály za přihlášením (například knihovna MZK) obstará autor sám; seznam je v `README.md`, oddíl 4.
-4. **Ruční rozhodnutí patří do vstupních tabulek, ne do výstupů.** Ručně se nesmí upravovat
+4. **Ruční úpravy patří do vstupních tabulek, ne do výstupů.** Ručně se nesmí upravovat
    `navrh_prirazeni_KU.csv`, `matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv`, `cteni_map_KU.csv`, `cteni_map_KU_vse.csv`,
    `sporne_body/dukazy_vse.csv`, `PREHLED.md`, ani `dukazy_po_obcich.md`.
    Všechny tyhle soubory vytváří skript.

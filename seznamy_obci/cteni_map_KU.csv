@@ -1,6 +1,6 @@
 # Strojové čtení tří cizích map po katastrech (skripty/cti_mapy.py): J. Plocek, Folklorní mapa Moravy (Gnosis Brno 2002);
 # R. Jeřábek, K. Zpěvák, Národopisné oblasti Moravy a Slezska (NÚLK); R. Malach, M. Válka, Etnografická rajonizace
-# Moravy a Slezska (MU 2015). Jen katastry, které přehled a web ukazují u sporných bodů; plné čtení zůstává u autora.
+# Moravy a Slezska (MU 2015). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.
 # Orientační: přesnost překryvu 150–400 m, sloupce *_podil = podíl převažující barvy v katastru.
 # Nejsou to údaje autorů map; licence projektu se na tyto sloupce nevztahuje.
 KOD,NAZEV,OBEC,OKRES,Plocek2002,Plocek2002_podil,Jerabek,Jerabek_podil,MalachValka2015,MalachValka2015_podil
@@ -81,7 +81,6 @@ KOD,NAZEV,OBEC,OKRES,Plocek2002,Plocek2002_podil,Jerabek,Jerabek_podil,MalachVal
 692638,Medlovice u Uherského Hradiště,Medlovice,Uherské Hradiště,Kyjovsko,0.82,v oblasti,0.84,Slovácko (bez podoblasti),1.0
 694142,Mikulčice,Mikulčice,Hodonín,Podluží,0.97,v oblasti,0.87,Slovácko – Podluží,0.88
 695157,Milotice u Kyjova,Milotice,Hodonín,Kyjovsko,0.85,v oblasti,0.97,Slovácko (bez podoblasti),1.0
-696072,Javorovec,Mistřice,Uherské Hradiště,Uherskohradišťsko,0.7,v oblasti,0.7,Slovácko – Hanácké Slovácko,0.71
 699233,Moravský Písek,Moravský Písek,Hodonín,Uherskohradišťsko,0.71,v oblasti,0.98,Slovácko (bez podoblasti),1.0
 699250,Moravský Žižkov,Moravský Žižkov,Břeclav,Podluží,0.85,v oblasti,0.92,Slovácko – Podluží,0.88
 700444,Mutěnice,Mutěnice,Hodonín,Kyjovsko,0.61,v oblasti,0.97,Slovácko (bez podoblasti),0.98

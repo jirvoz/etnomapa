@@ -4,7 +4,7 @@ Repozitář má dvě licence podle druhu obsahu.
 
 1. Programový kód – licence MIT (plné znění níže)
    Skripty v Pythonu (skripty/*.py, seznamy_obci/doplnky/*.py) a další programový kód v repozitáři.
-   Texty map a webu, které jsou ve skriptech zapsané jako řetězce (např. popisy konceptů, sporných bodů
+   Texty map a webu, které jsou ve skriptech zapsané jako řetězce (např. popisy konceptů, sporných území
    a regionů ve skripty/web.py a skripty/sporne_prehled.py), patří pod bod 2.
 
 2. Mapy, texty a tabulky – Creative Commons Uveďte původ-Neužívejte komerčně 4.0 Mezinárodní (CC BY-NC 4.0)

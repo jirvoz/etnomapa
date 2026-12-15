@@ -1,12 +1,11 @@
 # Podklady C – jih a západ Slovácka (stav 2026-12-11)
 
-Tři sporné body: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** západ Podluží (Valticko, Lednice, někdejší charvátské obce), **(3)** západní a severozápadní okraj Slovácka (Hustopečsko, Kloboucko, Ždánicko, Mikulovsko).
+Tři sporná území: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** západ Podluží (Valticko, Lednice, někdejší charvátské obce), **(3)** západní a severozápadní okraj Slovácka (Hustopečsko, Kloboucko, Ždánicko, Mikulovsko).
 
 - Důkazy po obcích jsou v `sporne_body/dukazy_C.csv` (634 řádků, 73 obcí, 44 pramenů; jeden řádek = jeden pramen o jedné obci).
 - Nově stažené prameny jsou v `literatura/sporne_body/C/` (14 MB, seznam v `ZDROJ.txt`).
 - Chráněné texty parafrázuji; doslovně cituji jen krátce. Volná díla (Klvaňa, Boháč, Folprecht, Vlastivěda moravská) cituji volněji.
 - Mapy jsem četl z rastrů v `mapy_hranic/`. Jsou schematické, u obcí při hranici počítejte s chybou 2–3 km.
-- „Dnešní návrh“ = `seznamy_obci/navrh_prirazeni_KU.csv`.
 
 ## Zkratky pramenů
 
@@ -44,15 +43,15 @@ Tři sporné body: **(1)** hranice Podluží a Hanáckého Slovácka, **(2)** z�
 
 ## 1. Hranice Podluží a Hanáckého Slovácka
 
-### Otázka a varianty
+### Otázka a názory
 
 Kam patří pás obcí mezi Podivínem a Čejkovicemi: Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov, Rakvice a Podivín.
 
-- **A – podle odborné literatury (dnešní návrh):** Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov a Rakvice k jihu Hanáckého Slovácka; Podivín a Starý Poddvorov k Podluží.
+- **A – podle odborné literatury:** Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov a Rakvice k jihu Hanáckého Slovácka; Podivín a Starý Poddvorov k Podluží.
 - **B – podle dnešního kroje a svazku obcí:** k Podluží i Nový Poddvorov a Moravský Žižkov (členové DSO Region Podluží), případně další.
-- **C – přechod šrafou:** jádra barvou, sporné obce šrafou obou barev.
+- **C – přechodné pásmo** mezi oběma oblastmi.
 
-Oprava k textu na webu: ve svazku Region Podluží jsou z těchto obcí jen **Moravský Žižkov a Nový Poddvorov** (a Starý Poddvorov). Velké Bílovice, Čejkovice, Rakvice ani Podivín členy nejsou.
+Ve svazku Region Podluží jsou z těchto obcí jen **Moravský Žižkov a Nový Poddvorov** (a Starý Poddvorov). Velké Bílovice, Čejkovice, Rakvice ani Podivín členy nejsou.
 
 ### Co říkají prameny
 
@@ -89,38 +88,38 @@ Oprava k textu na webu: ve svazku Region Podluží jsou z těchto obcí jen **Mo
 
 ### Po obcích
 
-| obec | Klvaňa 1899 | Jeřábek 1996 / NÚLK 2001 | Matuszková 2014 | mapy JMK / M–V | Region Podluží | živá praxe | sami o sobě (Jaborník 2013) | dnešní návrh |
-|---|---|---|---|---|---|---|---|---|
-| Velké Bílovice | HS jih | HS / HS (ženy vdané oděv Podluží) | – (mimo MAS) | HS / nešrafováno | ne | zavádka, verbuňk za HS, žlutice | polovina „ne“, třetina „ano“ | HS |
-| Čejkovice | HS jih; „Hanáci“ | HS / HS | HS jih (černé nohavice, obršlák) | HS / nešrafováno | ne | zavádka nezaznamenána; mašle po vzoru Podluží | většina „ne“ | HS |
-| Rakvice | HS jih (1911) | HS / HS (ženy vdané oděv Podluží) | – | HS / nešrafováno | ne | verbuňk za HS, žluté kalhoty | tři čtvrtiny „ne“ | HS |
-| Moravský Žižkov | dvojí kroj | HS / HS | HS jih | – / okraj Podluží | **ano** | zavádka, chasa v kroji HS, vdané ženy v podlužáckém | nikdo „ne“, třetina „nevím“ | HS |
-| Nový Poddvorov | HS jih | HS / HS + přejatý kroj Podluží | HS jih, kroj Podluží | – | **ano** | kroj Podluží od 50. let | netázáni; sousedé: 2. pásmo Podluží | HS |
-| Starý Poddvorov | Podluží (farnost Čejkovice) | **HS** / Podluží sever | Podluží (dřív asi HS) | – | ano | kroj Podluží | netázáni; sousedé: 2. pásmo Podluží | Podluží |
-| Podivín | HS jih; krajní osada | HS / dřív HS, dnes kroj Podluží | – | Podluží okraj / nešrafováno | ne (je v DSO LVA) | hody od 1976 v kroji Podluží; zavádka ne | nejvíc „ne“, třetina „ano“ | Podluží |
-| Ladná | Podluží | – / Podluží jih | Podluží | – | ano | kroj starobřeclavského typu | – | Podluží |
-| Prušánky, Josefov, D. Bojanovice | Podluží (D. Bojanovice dřív po mutěnsku) | – / Podluží sever | Podluží | Podluží | ano | – | drtivá většina „ano“ | Podluží |
+| obec | Klvaňa 1899 | Jeřábek 1996 / NÚLK 2001 | Matuszková 2014 | mapy JMK / M–V | Region Podluží | živá praxe | sami o sobě (Jaborník 2013) |
+|---|---|---|---|---|---|---|---|
+| Velké Bílovice | HS jih | HS / HS (ženy vdané oděv Podluží) | – (mimo MAS) | HS / nešrafováno | ne | zavádka, verbuňk za HS, žlutice | polovina „ne“, třetina „ano“ |
+| Čejkovice | HS jih; „Hanáci“ | HS / HS | HS jih (černé nohavice, obršlák) | HS / nešrafováno | ne | zavádka nezaznamenána; mašle po vzoru Podluží | většina „ne“ |
+| Rakvice | HS jih (1911) | HS / HS (ženy vdané oděv Podluží) | – | HS / nešrafováno | ne | verbuňk za HS, žluté kalhoty | tři čtvrtiny „ne“ |
+| Moravský Žižkov | dvojí kroj | HS / HS | HS jih | – / okraj Podluží | **ano** | zavádka, chasa v kroji HS, vdané ženy v podlužáckém | nikdo „ne“, třetina „nevím“ |
+| Nový Poddvorov | HS jih | HS / HS + přejatý kroj Podluží | HS jih, kroj Podluží | – | **ano** | kroj Podluží od 50. let | netázáni; sousedé: 2. pásmo Podluží |
+| Starý Poddvorov | Podluží (farnost Čejkovice) | **HS** / Podluží sever | Podluží (dřív asi HS) | – | ano | kroj Podluží | netázáni; sousedé: 2. pásmo Podluží |
+| Podivín | HS jih; krajní osada | HS / dřív HS, dnes kroj Podluží | – | Podluží okraj / nešrafováno | ne (je v DSO LVA) | hody od 1976 v kroji Podluží; zavádka ne | nejvíc „ne“, třetina „ano“ |
+| Ladná | Podluží | – / Podluží jih | Podluží | – | ano | kroj starobřeclavského typu | – |
+| Prušánky, Josefov, D. Bojanovice | Podluží (D. Bojanovice dřív po mutěnsku) | – / Podluží sever | Podluží | Podluží | ano | – | drtivá většina „ano“ |
 
 HS = Hanácké Slovácko.
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
-**A – držet se odborné literatury (dnešní návrh)**
+**A – podle odborné literatury**
 - Velké Bílovice, Čejkovice a Rakvice řadí k Hanáckému Slovácku všechny odborné prameny od Klvani 1899 po MZM 2024 a také mapa JMK 2017. Nenašel jsem odborný text, který by je kladl do Podluží.
 - Živá praxe to potvrzuje: v Bílovicích se tančí zavádka, tanečníci z Bílovic a Rakvic soutěží ve verbuňku za Hanácké Slovácko, kroj je hanácko-slovácký (žlutice, obršlák, kotúč).
 - Obyvatelé těchto tří obcí se v Jaborníkově dotazníku většinou za obyvatele Podluží neoznačili. Vzorek je ale malý.
 - Žádná z nich není členem svazku Region Podluží.
 
-**B – řídit se dnešním krojem a svazkem obcí**
-- **Nový Poddvorov** má nejsilnější důvody pro přesun k Podluží: podlužácký kroj od poloviny 20. století (NÚLK II, Matuszková 2014, lednickykroj.cz), členství v Regionu Podluží, sousedé ho řadí do Podluží. K Hanáckému Slovácku ho pojí už jen historické zařazení.
+**B – podle dnešního kroje a svazku obcí**
+- **Nový Poddvorov** má k Podluží nejvíc vazeb: podlužácký kroj od poloviny 20. století (NÚLK II, Matuszková 2014, lednickykroj.cz), členství v Regionu Podluží, sousedé ho řadí do Podluží. K Hanáckému Slovácku ho pojí už jen historické zařazení.
 - **Moravský Žižkov** je doloženě dvojí od Klvani 1899: člen Regionu Podluží, vdané ženy v podlužáckém oděvu, obyvatelé se k Podluží hlásí. Chasa ale nosí kroj Hanáckého Slovácka a tančí zavádku; i dětský soubor Žižkovjánek se učí hlavně tance Hanáckého Slovácka (KBS 2023).
-- **Podivín** (dnes v návrhu k Podluží) má důvody i pro opak: Klvaňa, Jeřábek 1996 a Jelínková ho mají v Hanáckém Slovácku, MZM 2024 ho vede mezi jeho obcemi a podle lednickykroj.cz ho většina badatelů do Podluží neřadí. Pro Podluží mluví dnešní kroj, hody od 1976, LVA 2021 a mapa JMK.
+- **Podivín** má vazby na obě strany: Klvaňa, Jeřábek 1996 a Jelínková ho mají v Hanáckém Slovácku, MZM 2024 ho vede mezi jeho obcemi a podle lednickykroj.cz ho většina badatelů do Podluží neřadí. Pro Podluží mluví dnešní kroj, hody od 1976, LVA 2021 a mapa JMK.
 - Jaborníkova syntéza map dává k Podluží i V. Bílovice a Čejkovice; v téže práci ale autor píše, že zdrojové mapy V. Bílovice do Podluží neřadí.
 
-**C – přechod šrafou**
-- Skutečně rozporné důkazy mají tři obce: Moravský Žižkov, Nový Poddvorov a Podivín. Šrafa by tu odpovídala tomu, co píší NÚLK III („oba tyto procesy pokračují“) i Jeřábek 1998.
-- V. Bílovice, Čejkovice a Rakvice šrafu nepotřebují; vliv Podluží se tam týká jen jednotlivých prvků kroje.
-- **Starý Poddvorov** může zůstat v Podluží: proti stojí jen Jeřábkova hraniční řada z roku 1996 a Matuszkové domněnka o původním kroji.
+**C – přechodné pásmo**
+- Skutečně rozporné důkazy mají tři obce: Moravský Žižkov, Nový Poddvorov a Podivín. Odpovídá to tomu, co píší NÚLK III („oba tyto procesy pokračují“) i Jeřábek 1998.
+- Ve V. Bílovicích, Čejkovicích a Rakvicích se vliv Podluží týká jen jednotlivých prvků kroje.
+- **Starý Poddvorov** se řadí k Podluží; proti stojí jen Jeřábkova hraniční řada z roku 1996 a Matuszkové domněnka o původním kroji.
 
 ### Co se nepodařilo získat
 - M. Rybecká: Lidový oděv ve Velkých Bílovicích v minulosti a současnosti (BP) – https://theses.cz/id/mpmwo3 – theses.cz, nestaženo.
@@ -128,7 +127,7 @@ HS = Hanácké Slovácko.
 - Současný vývoj kroje a lidového oděvu na Podluží – https://dspace.cuni.cz/handle/20.500.11956/202478 – nestaženo.
 - Seznam členů svazku Region Podluží (https://www.podluzi.cz/) je převzatý z Wikipedie, s webem svazku neověřený.
 - Celý katalog Zavádka na Hanáckém Slovácku (MZM 2024, 150 s., hesla V. Bílovice s. 112 a Mor. Žižkov s. 92) – jen tištěně; online je ukázka.
-- Z. Jelínková: Zavádka a skočná II (písně; OKS Břeclav 1984); Kovařík, Hudeček: Krajem zavádky (1987); Jeřábek, Frolec, Holý: Podluží (1962); J. Kružík: Kroje na Podluží (1977) – knihovna. První díl Zavádky a skočné je přečten (bod 3, tabulka pramenů).
+- Z. Jelínková: Zavádka a skočná II (písně; OKS Břeclav 1984); Kovařík, Hudeček: Krajem zavádky (1987); Jeřábek, Frolec, Holý: Podluží (1962); J. Kružík: Kroje na Podluží (1977) – knihovna. První díl Zavádky a skočné je přečten (oddíl 3, tabulka pramenů).
 - Členství ve svazcích Čistý jihovýchod a Modré Hory jsem neověřil.
 
 ### Staženo dodatečně
@@ -139,14 +138,14 @@ HS = Hanácké Slovácko.
 
 ## 2. Západ Podluží: Valtice, Lednice, Hlohovec, Poštorná, Charvátská Nová Ves
 
-### Otázka a varianty
+### Otázka a názory
 
-- **A – celé k Podluží** včetně Valtic a Lednice (dnešní návrh).
+- **A – celé k Podluží** včetně Valtic a Lednice.
 - **B – jen někdejší charvátské obce** (Hlohovec, Poštorná, Charvátská Nová Ves) se Starou Břeclaví; Valtice a Lednice mimo.
 - **C – Lednice ano, Valtice ne** (Lednice má starou slováckou tradici, Valtice žádnou).
-- **D – vlastní značka „moravští Charváti“** pro tři obce.
+- **D – „moravští Charváti“ jako zvláštní skupina** (tři obce).
 
-Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poštornou, Charvátskou Novou Ves a Starou Břeclav. **Valtice a Lednice ve výčtu NÚLK ani na jeho mapce nejsou.** Úvaly (část Valtic), Nejdek (část Lednice), Bulhary a Přítluky v dnešním návrhu nejsou vůbec.
+NÚLK k jižnímu Podluží počítá jen Hlohovec, Poštornou, Charvátskou Novou Ves a Starou Břeclav. **Valtice a Lednice ve výčtu NÚLK ani na jeho mapce nejsou.**
 
 ### Co říkají prameny
 
@@ -176,18 +175,18 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 
 ### Po obcích
 
-| obec | před 1945 | Klvaňa 1899 | NÚLK II 2001 | mapy Jeřábek / M–V / JMK | dnešní folklor | dnešní návrh |
-|---|---|---|---|---|---|---|
-| Stará Břeclav | slovácká | Podluží | Podluží jih | jádro / Podluží / Podluží | hody, slovácký krúžek | Podluží |
-| Poštorná | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / Charváti / Podluží | hody, „Krobóti“ | Podluží |
-| Charvátská Nová Ves | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / Charváti / Podluží | hody | Podluží |
-| Hlohovec | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / okraj šrafy / – | dvojí hody, živý kroj | Podluží |
-| Lednice | z 96 % německá (1910), „slovácká Lednice“ jako menšina | Podluží, „poněmčilá“ | chybí | mimo / mimo / okraj Podluží | hody obnoveny nedávno | Podluží |
-| Valtice | německé město, Dolní Rakousy | – | chybí | mimo / mimo / okraj Podluží | krojovaná společnost od 1999 | Podluží |
-| Bulhary | německá obec | – | – | mimo | soubor od 2000, podlužácký kroj | mimo návrh |
-| Přítluky | německá obec | – | – | mimo | hody v kroji HS; verbuňk za HS | mimo návrh |
+| obec | před 1945 | Klvaňa 1899 | NÚLK II 2001 | mapy Jeřábek / M–V / JMK | dnešní folklor |
+|---|---|---|---|---|---|
+| Stará Břeclav | slovácká | Podluží | Podluží jih | jádro / Podluží / Podluží | hody, slovácký krúžek |
+| Poštorná | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / Charváti / Podluží | hody, „Krobóti“ |
+| Charvátská Nová Ves | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / Charváti / Podluží | hody |
+| Hlohovec | česká (pův. charvátská), Dolní Rakousy | týž kroj | Podluží jih | Charváti / okraj šrafy / – | dvojí hody, živý kroj |
+| Lednice | z 96 % německá (1910), „slovácká Lednice“ jako menšina | Podluží, „poněmčilá“ | chybí | mimo / mimo / okraj Podluží | hody obnoveny nedávno |
+| Valtice | německé město, Dolní Rakousy | – | chybí | mimo / mimo / okraj Podluží | krojovaná společnost od 1999 |
+| Bulhary | německá obec | – | – | mimo | soubor od 2000, podlužácký kroj |
+| Přítluky | německá obec | – | – | mimo | hody v kroji HS; verbuňk za HS |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **B – jen někdejší charvátské obce (a Stará Břeclav)**
 - NÚLK II je uvádí výslovně a Valtice s Lednicí vynechává; stejně Mračnová (západní hranice „Hlohovec, Ladná“).
@@ -197,18 +196,17 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 **C – Lednice ano, Valtice ne**
 - Lednice má doloženou starou slováckou vrstvu: Zeman 1811, Dudík 1873, Klvaňa 1899 (kroj podlužácký), dvojí hody do roku 1938.
 - Valtice žádnou takovou vrstvu nemají: město v Dolních Rakousích, do 1945 německé, folklor až od roku 1999. Stejně Bulhary (od 2000).
-- Proti Lednici: roku 1910 jen 99 Čechů, roku 1956 úředně „není součástí Podluží“, mapy Jeřábka i M–V ji nechávají mimo, obyvatelé jsou nerozhodní.
-- Dnešní lednický kroj na starou vrstvu nenavazuje: po roce 1945 se skládá z prvků celého Podluží i sousedních regionů a původní podoba se teprve obnovuje (Káňová, lednickykroj.cz). Odpovídá tomu šrafa, ne plná barva.
+- Lednice mimo Podluží: roku 1910 jen 99 Čechů, roku 1956 úředně „není součástí Podluží“, mapy Jeřábka i M–V ji nechávají mimo, obyvatelé jsou nerozhodní.
+- Dnešní lednický kroj na starou vrstvu nenavazuje: po roce 1945 se skládá z prvků celého Podluží i sousedních regionů a původní podoba se teprve obnovuje (Káňová, lednickykroj.cz).
 
-**A – celé k Podluží (dnešní návrh)**
+**A – celé k Podluží**
 - Mapa JMK 2017 a Jaborníkova syntéza map; Jelínková („až k Lednici a Valticím“); LVA 2021 (Valtice se „hlásí“).
 - Odpovídá dnešní praxi: ve Valticích i Bulharech se hoduje v podlužáckém kroji.
-- Slabina: u Valtic a Bulhar jde o tradici přenesenou po roce 1989, ne o národopisné vymezení.
+- Naproti tomu: u Valtic a Bulhar jde o tradici přenesenou po roce 1989, ne o národopisné vymezení.
 
-**D – značka „moravští Charváti“**
+**D – „moravští Charváti“ jako zvláštní skupina**
 - Jeřábkova mapa i mapa M–V tu Charváty vyznačují.
-- Texty ale shodně říkají, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století; skutečné charvátské obce (Jevišovka, Dobré Pole, Nový Přerov) leží u Mikulova, mimo mapu.
-- Hodí se spíš jako malý popisek nebo poznámka u Hlohovce, Poštorné a Ch. Nové Vsi než jako vlastní barva.
+- Texty ale shodně říkají, že Charváti u Břeclavi splynuli s Podlužím už v 18.–19. století; skutečné charvátské obce (Jevišovka, Dobré Pole, Nový Přerov) leží u Mikulova.
 
 ### Co se nepodařilo získat
 - BP o hodech na Podluží – https://dk.upce.cz/bitstreams/6ce7c0c9-113b-4006-8bbc-30b37810c119/download – nestaženo.
@@ -222,12 +220,12 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 
 ## 3. Západní a severozápadní okraj Slovácka
 
-### Otázka a varianty
+### Otázka a názory
 
 - **Úzká hranice (Klvaňa 1899, Boháč 1922):** jen obce se slováckým nářečím – Rakvice, Němčičky, Brumovice, Morkůvky, Krumvíř, Stavěšice, Strážovice. Klobouky, Ždánice, Hustopeče i Starovičky s Bořeticemi (u Boháče) mimo.
-- **Široká hranice (Jeřábek, NÚLK, dnešní návrh):** celé Kloboucko a Ždánicko, tedy i obce s hanáckým nářečím, ale hanácko-slováckým krojem.
+- **Široká hranice (Jeřábek, NÚLK):** celé Kloboucko a Ždánicko, tedy i obce s hanáckým nářečím, ale hanácko-slováckým krojem.
 - **Nejširší (dnešní praxe):** navíc obce dosídlené po roce 1945, které se k Hanáckému Slovácku přihlásily: Hustopeče, Popice, Přítluky, Zaječí, Starovice, Kurdějov.
-- **Mikulovsko a Pálava:** mimo, nebo jako „nově osídlené území“ zvláštní značkou.
+- **Mikulovsko a Pálava:** mimo Slovácko, nebo jako „nově osídlené území“.
 
 ### Co říkají prameny
 
@@ -260,67 +258,56 @@ Oprava k textu na webu: NÚLK k jižnímu Podluží počítá jen Hlohovec, Poš
 
 ### Po obcích
 
-| obec | do 1945 | Klvaňa 1899/1911 | Boháč 1922 | Jeřábek 1996 / NÚLK III | mapy | dnešní praxe | dnešní návrh |
-|---|---|---|---|---|---|---|---|
-| Hustopeče | německé město | – | mimo | mimo / „nově se hlásí“ | okraj (Jeřábek, JMK); mimo (M–V) | zavádka, verbuňk za HS; ženský kroj jihokyjovský | HS |
-| Popice | německá | – | – | – / – | – | zavádka od 2012 | HS |
-| Kurdějov | německá (95 %) | – | – | – | – | nezjištěno; v seznamu MZM není | HS (automaticky) |
-| Starovice | německá | – | – | – | – | MZM: obec HS bez zavádky | HS (automaticky) |
-| Zaječí, Přítluky | německé | – | – | – | – | Přítluky: kroj HS, verbuňk za HS; Zaječí: MZM bez zavádky | mimo návrh |
-| Nikolčice | česká | – | – | – | – | MZM: obec HS bez zavádky | HS (automaticky) |
-| Bohumilice | česká | – | – (VM 1909: nářečí hanácké/horácké) | – | – | MZM: obec HS bez zavádky | HS (automaticky) |
-| Starovičky | česká | HS jih | **mimo** | HS jih / HS jih | – | – | HS |
-| Bořetice | česká | HS jih | **mimo** | HS jih / HS jih | – | zavádka | HS |
-| Šakvice | česká | – | krajní obec | HS jih / HS jih | – | zavádka | HS |
-| Boleradice, Diváky | české | – (nářečí hanácké) | mimo (nepřímo) | „příbuzné“ / Kloboucko | – | Boleradice zavádka; Diváky ne | HS |
-| Klobouky u Brna | česká | kroj HS sever, nářečí hanácké | mimo (nepřímo) | HS / Kloboucko | HS na všech třech | zavádka | HS |
-| Brumovice, Morkůvky, Krumvíř | české | HS sever, nářečí slovácké | krajní obce | HS / Kloboucko | HS | zavádka | HS |
-| Želetice, Nenkovice, Stavěšice, Strážovice, Věteřov, Ostrovánky | české | HS sever, nářečí slovácké | krajní obce (část) | HS / Ždánicko | HS | Želetice zavádka | HS |
-| Ždánice, Archlebov, Žarošice, Dambořice, Uhřice | české | kroj HS sever, nářečí hanácké | mimo (nepřímo) | „nutno počítat“ / Ždánicko | HS | Archlebov zavádka; verbuňk za HS (Ždánice) | HS |
-| Násedlovice | česká | – | – | – / Ždánicko | – | MZM bez zavádky | HS |
-| Těšany, Bošovice, Otnice, Lovčičky, Šitbořice, Křepice, Borkovany | české | – (VM 1909: nářečí hanácké/horácké) | mimo | Borkovany „příbuzné“ / jen Borkovany | Těšany na okraji M–V | Bošovice kroj kyjovský; MZM bez zavádky | HS |
-| Mikulov, Pavlov | německé | – | – | mimo | mimo na všech třech | hody od 2008 po podlužácku; soubor Pálava | mimo návrh |
-| Bučovicko | české | – | – | – | mimo | nářečí středomoravské | mimo návrh |
+| obec | do 1945 | Klvaňa 1899/1911 | Boháč 1922 | Jeřábek 1996 / NÚLK III | mapy | dnešní praxe |
+|---|---|---|---|---|---|---|
+| Hustopeče | německé město | – | mimo | mimo / „nově se hlásí“ | okraj (Jeřábek, JMK); mimo (M–V) | zavádka, verbuňk za HS; ženský kroj jihokyjovský |
+| Popice | německá | – | – | – / – | – | zavádka od 2012 |
+| Kurdějov | německá (95 %) | – | – | – | – | nezjištěno; v seznamu MZM není |
+| Starovice | německá | – | – | – | – | MZM: obec HS bez zavádky |
+| Zaječí, Přítluky | německé | – | – | – | – | Přítluky: kroj HS, verbuňk za HS; Zaječí: MZM bez zavádky |
+| Nikolčice | česká | – | – | – | – | MZM: obec HS bez zavádky |
+| Bohumilice | česká | – | – (VM 1909: nářečí hanácké/horácké) | – | – | MZM: obec HS bez zavádky |
+| Starovičky | česká | HS jih | **mimo** | HS jih / HS jih | – | – |
+| Bořetice | česká | HS jih | **mimo** | HS jih / HS jih | – | zavádka |
+| Šakvice | česká | – | krajní obec | HS jih / HS jih | – | zavádka |
+| Boleradice, Diváky | české | – (nářečí hanácké) | mimo (nepřímo) | „příbuzné“ / Kloboucko | – | Boleradice zavádka; Diváky ne |
+| Klobouky u Brna | česká | kroj HS sever, nářečí hanácké | mimo (nepřímo) | HS / Kloboucko | HS na všech třech | zavádka |
+| Brumovice, Morkůvky, Krumvíř | české | HS sever, nářečí slovácké | krajní obce | HS / Kloboucko | HS | zavádka |
+| Želetice, Nenkovice, Stavěšice, Strážovice, Věteřov, Ostrovánky | české | HS sever, nářečí slovácké | krajní obce (část) | HS / Ždánicko | HS | Želetice zavádka |
+| Ždánice, Archlebov, Žarošice, Dambořice, Uhřice | české | kroj HS sever, nářečí hanácké | mimo (nepřímo) | „nutno počítat“ / Ždánicko | HS | Archlebov zavádka; verbuňk za HS (Ždánice) |
+| Násedlovice | česká | – | – | – / Ždánicko | – | MZM bez zavádky |
+| Těšany, Bošovice, Otnice, Lovčičky, Šitbořice, Křepice, Borkovany | české | – (VM 1909: nářečí hanácké/horácké) | mimo | Borkovany „příbuzné“ / jen Borkovany | Těšany na okraji M–V | Bošovice kroj kyjovský; MZM bez zavádky |
+| Mikulov, Pavlov | německé | – | – | mimo | mimo na všech třech | hody od 2008 po podlužácku; soubor Pálava |
+| Bučovicko | české | – | – | – | mimo | nářečí středomoravské |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **Úzká hranice (jen obce slováckého nářečí)**
 - Klvaňa 1899/1911, Vlastivěda moravská 1909 a Boháč 1922 se shodnou: v okrese klobouckém jsou slovácké jen Brumovice, Krumvíř a Morkůvky; od Klobouk po Ždánice se mluví hanácky.
 - Boháč výslovně vylučuje Starovičky a Bořetice, které Klvaňa krojem počítá k jižnímu typu.
 - Sám Klvaňa nazývá osady severního typu „hanácké, lépe řečeno brněnské“.
 
-**Široká hranice (celé Kloboucko a Ždánicko, dnešní návrh)**
+**Široká hranice (celé Kloboucko a Ždánicko)**
 - Jeřábek 1996, NÚLK III, Seifertová 2009 a všechny tři novější mapy.
 - Jednotícím znakem je kroj a zvyk, ne nářečí: zavádka žije v Kloboukách, Boleradicích, Archlebově, Dražůvkách i Lovčicích, tedy i v obcích hanáckého nářečí.
 - Ždánice se k Hanáckému Slovácku hlásí i praxí souborů: Chasa ze Ždánic zpracovává jeho písně a tance a vystupuje na jeho přehlídce (KBS 2023).
-- Severozápadní pás za Klobouky: Těšany, Šitbořice a Křepice jsou u Jelínkové (1984, s. 7) hraničními obcemi oblasti. Bošovice, Otnice a Lovčičky v jejím výčtu nejsou a oporu mají jen v mapě M–V a v seznamu MZM 2024. Jeřábek a NÚLK pás neuvádějí. Je to nejslabší část dnešního návrhu.
+- Severozápadní pás za Klobouky: Těšany, Šitbořice a Křepice jsou u Jelínkové (1984, s. 7) hraničními obcemi oblasti. Bošovice, Otnice a Lovčičky v jejím výčtu nejsou a oporu mají jen v mapě M–V a v seznamu MZM 2024. Jeřábek a NÚLK pás neuvádějí.
 
 **Nejširší (i obce dosídlené po 1945)**
 - Hustopeče a Popice dnes patří mezi 19 obcí se zavádkou; NÚLK III i MZM 2024 mluví o příklonu k Hanáckému Slovácku. Přítluky řadí k Hanáckému Slovácku LVA 2021.
-- Proti: do roku 1945 německé obce, tradice je přejatá. Hustopeče si kroj vybíraly (1919 kyjovský a vlčnovský), Popice ho dostaly návrhem z muzea (2006).
+- Naproti tomu: do roku 1945 německé obce, tradice je přejatá. Hustopeče si kroj vybíraly (1919 kyjovský a vlčnovský), Popice ho dostaly návrhem z muzea (2006).
 - Pro Kurdějov a Starovice jsem doklad o dnešním folkloru nenašel; Starovice jsou jen v seznamu MZM.
 
 **Mikulovsko a Pálava**
 - Žádná z map je ke Slovácku nepočítá; Jeřábek 1996 i Doležálek 2006 je vylučují.
-- Dnešní folklor je přenesený a smíšený (Podluží, Hanácké Slovácko, Charváti). Pokud má být na plakátu, tak jen jako „nově osídlené území“ mimo barvy podregionů.
+- Dnešní folklor je přenesený a smíšený (Podluží, Hanácké Slovácko, Charváti).
 - Říkají to o sobě i mikulovské soubory (KBS 2023). V Klentnici si dosídlenci zvolili kroj kyjovský: dnešní kroj v dosídlené obci tedy o národopisné příslušnosti nevypovídá.
 
 ### Co se nepodařilo získat
 - J. Bělič: Dolská nářečí na Moravě (1954) a Český jazykový atlas 5 (svazky izoglos) – přesný průběh nářeční hranice u Hustopečí, Klobouk a Ždánic; knihovna, ČJA online jsem nezkoušel.
-- Doklad, že se slovácká nářečí po roce 1945 rozšířila k Pavlovským vrchům (věta v zajímavostech na webu): v Šimečkové 2025 jsem ho nenašel. Nepřímo to říká jen Škubal 1995 přes Němečka (šíření nářečí i kroje při dosídlování).
+- Doklad, že se slovácká nářečí po roce 1945 rozšířila k Pavlovským vrchům: v Šimečkové 2025 jsem ho nenašel. Nepřímo to říká jen Škubal 1995 přes Němečka (šíření nářečí i kroje při dosídlování).
 - Národopisná encyklopedie (2007), hesla hanácké Slovácko, Podluží a Charváti – knihovna.
 - R. Jeřábek: Národopisné oblasti a skupiny (Vlastivěda moravská, Lidová kultura na Moravě, 2000) – knihovna.
 - M. Ludvíková o „brněnském Kloboucku“ a hranici s Brněnskem – nedohledáno.
 - Š. Prokešová: 4. odborný seminář v Hustopečích (RegioM 2014) – staženo, nečteno.
 - Weby obcí Kurdějov, Starovice, Nikolčice, Zaječí (hody, kroj) – nehledáno.
-
----
-
-## Nesrovnalosti v dnešním návrhu a textu webu
-
-1. Ve svazku Region Podluží jsou z pomezních obcí jen Moravský Žižkov, Nový Poddvorov a Starý Poddvorov; text webu to naznačuje i pro Velké Bílovice, Čejkovice a Rakvice.
-2. NÚLK neřadí Valtice ani Lednici k jižnímu Podluží; uvádí jen Hlohovec, Poštornou, Charvátskou Novou Ves a Starou Břeclav.
-3. Moravský Žižkov má v návrhu region Hanácké Slovácko, ale podoblast „podlužácký“.
-4. Podivín má region Podluží, ale podoblast „hanáckoslovácký jižní“.
-5. Přítluky, Zaječí, Bulhary, Úvaly a Nejdek v návrhu chybějí, ačkoli Popice, Starovice a Kurdějov (stejný typ dosídlených obcí) v něm jsou.
-6. Pro větu o rozšíření slováckých nářečí po roce 1945 k Pavlovským vrchům jsem nenašel přímý pramen.

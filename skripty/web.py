@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Vygeneruje statickou stránku web/ (index.html + obrázky + PDF) s koncepty mapy,
-zajímavostmi a seznamem sporných bodů.
+zajímavostmi a spornými územími, na jejichž zařazení mají prameny různé názory.
 
 Spuštění z kořene projektu:  .venv/bin/python -I skripty/web.py
 """
@@ -17,11 +17,11 @@ import shapely
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
-DATUM = "13. 12. 2026"
+DATUM = "15. 12. 2026"
 KONTAKT = "etnomapa@kosarky.cz"
 REPO = "https://github.com/jirvoz/etnomapa"
 
-# texty ke sporným bodům (varianty, doklady, návrh) se píšou na jednom místě: skripty/sporne_prehled.py
+# texty ke sporným územím (názory pramenů a doklady) se píšou na jednom místě: skripty/sporne_prehled.py
 _sp = importlib.util.spec_from_file_location("sporne_prehled", ROOT / "skripty/sporne_prehled.py")
 SP = importlib.util.module_from_spec(_sp)
 _sp.loader.exec_module(SP)
@@ -138,15 +138,6 @@ POPIS = {
 
 STREDISKA = {"Moravské Kopanice": "Starý Hrozenkov (obec)"}
 
-# úpravy textů ze sporne_prehled.py pro veřejnou stránku (bez odkazů na místní soubory, bez první osoby)
-WEB_NAHRADY = [
-    ("Bez šraf bych se držel Plockovy mapy a Klvani 1918, tedy b).", "Bez šraf se nabízí držet se Plockovy mapy a Klvani 1918, tedy b)."),
-    ("jen pokud se držíte Plockovy mapy", "jen při pojetí podle Plockovy mapy"),
-    (" Klvaňovy okrsky z roku 1899 jsou teď v matici pramenů jako sloupec `Klvana1899_kroje`.", ""),
-    ("Opraveno v `seznamy_obci/zdrojove_seznamy_obci.csv`; u Keprníku je to můj úsudek, ne doklad.",
-     "U Keprníku jde o úsudek z pořadí v seznamu, ne o doklad."),
-]
-
 ZAJIMAVOSTI = [
     "Slovácku se dřív říkalo <strong>Moravské Slovensko</strong>; tak se jmenuje i základní národopisná "
     "monografie z let 1918–1923, ze které vychází většina dnešních vymezení.",
@@ -224,7 +215,7 @@ PRAMENY = [
     ("O. Maňák: Kulturní tradice regionu Ostrožsko (diplomová práce)", "https://theses.cz/id/5be0rw/"),
     ("M. Němeček: Imaginativní geografie vybraného regionu – mentální mapy Slovácka (UP Olomouc 2018)",
      "https://theses.cz/id/vhathk/"),
-    ("Sborník Slovácko (Slovácké muzeum): O. Kondrová 2004 o krojových okrscích, L. Tarcalová aj.",
+    ("Sborník Slovácko (Slovácké muzeum): M. Kondrová 2004 o krojových okrscích, L. Tarcalová aj.",
      "https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2004-01.pdf"),
     ("Wikipedie: Slovácko, Dolňácko, Horňácko, Podluží, Moravské Kopanice, Hanácké Slovácko, Luhačovské Zálesí",
      "https://cs.wikipedia.org/wiki/Slov%C3%A1cko"),
@@ -332,14 +323,20 @@ fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
 </ul>
-<p class="pozn">Detailní mapy u sporných bodů jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
-se kterými jsme návrh porovnávali, se tu nezveřejňují.</p>
+<p class="pozn">Detailní mapy u sporných území jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
+se kterými jsme zařazení porovnávali, se tu nezveřejňují.</p>
 """
 
 
 def obrazky_sporne():
-    """Detaily pracovního návrhu ke sporným místům (vlastní kresba z otevřených dat; překryvy cizích map na web nepatří)."""
+    """Detaily zařazení ve sporných územích (vlastní kresba z otevřených dat; překryvy cizích map na web nepatří)."""
+    platne = {f"sporne_{b['kod']}" for b in SP.BODY if b["kod"]}
+    for f in (WEB / "img").glob("sporne_*"):
+        if f.stem.removesuffix("_nahled") not in platne:     # přejmenované nebo zrušené území
+            f.unlink()
     for b in SP.BODY:
+        if not b["kod"]:
+            continue
         src = ROOT / "sporne_body/mapy" / f"{b['kod']}_0_navrh.png"
         if not src.exists():
             print(f"! chybí {src.relative_to(ROOT)} – detail se vynechá (spusťte sporne_mapy.py)")
@@ -371,8 +368,6 @@ def favicon():
 
 def web_text(t):
     """Text ze sporne_prehled.py -> HTML pro veřejnou stránku."""
-    for a, b in WEB_NAHRADY:
-        t = t.replace(a, b)
     t = re.sub(r"\s*\(`[^`]*`\)", "", t)
     t = t.replace("`", "")
     return SP.md2html(t)
@@ -384,81 +379,47 @@ def tab_ku(kody, dku):
             "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in radky) + "</tbody></table></div>")
 
 
-def stav_bunka(c):
-    st, _ = SP.stav(c)
-    roz = SP.ROZHODNUTI.get(c, "")
-    return f'<td><span class="st {SP.TRIDA_STAVU[st]}">{e(st)}</span>{" " + e(roz) if roz else ""}</td>'
-
-
-def stav_odstavec(c):
-    st, t = SP.stav(c)
-    return f'<p class="stav {SP.TRIDA_STAVU[st]}"><strong>Stav: {e(st)}.</strong> {web_text(t)}</p>'
-
-
-def stav_uvod():
-    """Věta do úvodu sekce: které body jsou rozhodnuté nebo vyřešené."""
-    roz = [c for c, (st, _) in SP.STAV.items() if st == "rozhodnuto"]
-    cele = [c for c, (st, _) in SP.STAV.items() if st == "vyřešeno"]
-    otevrene = [c for c in [b["cislo"] for b in SP.BODY] + [o[0] for o in SP.OSTATNI] if SP.stav(c)[0] == "otevřené"]
-    a = lambda xs: ", ".join(xs[:-1]) + " a " + xs[-1] if len(xs) > 1 else xs[0]
-    return (f"Body {a(roz)} rozhodl autor mapy (11. a 13. 12. 2026), body {a(cele)} jsou vyřešené podle pramenů"
-            + (f"; otevřené {'zůstává bod' if len(otevrene) == 1 else 'zůstávají body'} {a(otevrene)}" if otevrene else "")
-            + ". Popis, varianty a doklady zůstávají u všech bodů, aby bylo vidět, proč je mapa nakreslená právě takto.")
-
-
-def stav_ku(kod, sporne):
-    c = SP.bod_vyreseneho_ku(kod, sporne)
-    return (f'<span class="st ok">{e(SP.stav(c)[0])} (bod {e(c)})</span>' if c else
-            '<span class="st otevrene">otevřené</span>')
+def uzemi_ku(kod, sporne):
+    """Odkaz na sporné území, do kterého katastr patří."""
+    c = SP.bod_ku(kod, sporne)
+    return f'<a href="#uzemi-{c}">{c}</a>' if c else "–"
 
 
 def sporne_html():
     nav = pd.read_csv(ROOT / "seznamy_obci/navrh_prirazeni_KU.csv", dtype=str).fillna("")
     mat = pd.read_csv(ROOT / "seznamy_obci/matice_KU_x_zdroje.csv", dtype=str).fillna("")
-    cm = SP.cteni_map(nav)
+    cm = SP.cteni_map()
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
     duk = pd.read_csv(ROOT / "sporne_body/dukazy_vse.csv", sep=";", dtype=str).fillna("")
-    h = ['<div class="tab"><table><thead><tr><th>Bod</th><th>Sporné místo</th><th>Návrh</th><th>Jistota</th>'
-         '<th>Rozhodnutí</th></tr></thead><tbody>']
+    h = ['<div class="tab"><table><thead><tr><th>Č.</th><th>Území</th><th>Názory v pramenech</th></tr></thead><tbody>']
     for b in SP.BODY:
-        h.append(f'<tr><td class="c"><a href="#bod-{b["cislo"]}">{b["cislo"]}</a></td><td>{e(b["nazev"])}</td>'
-                 f'<td>{e(SP.KRATCE[b["cislo"]])}</td><td>{e(b["jistota"].split(" –")[0])}</td>{stav_bunka(b["cislo"])}</tr>')
-    for c, n, _, _, _ in SP.OSTATNI:
-        h.append(f'<tr><td class="c"><a href="#bod-{c}">{c}</a></td><td>{e(n)}</td><td>{e(SP.KRATCE[c])}</td><td>–</td>'
-                 f'{stav_bunka(c)}</tr>')
+        kr = "<br>".join((f"<strong>{e(c)}:</strong> " if c else "") + e(n) for c, n in SP.nazory_kratce(b))
+        h.append(f'<tr><td class="c"><a href="#uzemi-{b["cislo"]}">{b["cislo"]}</a></td><td>{e(b["nazev"])}</td><td>{kr}</td></tr>')
     h.append("</tbody></table></div>")
     for b in SP.BODY:
-        _, obce, okraj = SP.SM.BODY[b["kod"]]
-        _, kody = SP.SM.okno(obce, okraj)
-        h.append(f'<article class="bod" id="bod-{b["cislo"]}"><h3><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h3>'
-                 f"{stav_odstavec(b['cislo'])}<p>{web_text(b['otazka'])}</p><div class=\"vars\">")
-        for oz, popis, pro, proti in b["varianty"]:
-            h.append(f'<div class="var"><h4><span>{e(oz)}</span>{e(popis)}</h4>' +
-                     ('<ul class="pro">' + "".join(f"<li>{web_text(x)}</li>" for x in pro) + "</ul>" if pro else "") +
-                     ('<ul class="proti">' + "".join(f"<li>{web_text(x)}</li>" for x in proti) + "</ul>" if proti else "") + "</div>")
+        h.append(f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h3><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h3>'
+                 f"<p>{web_text(b['uvod'])}</p>")
+        for cast, nazory in b["nazory"]:
+            if cast:
+                h.append(f'<h4 class="cast">{e(cast)}</h4>')
+            h.append('<div class="nazory">' + "".join(
+                f"<div class=\"nazor\"><h5>{e(nazor)}</h5><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
+                for nazor, doklady in nazory) + "</div>")
         mapka = ""
-        if (ROOT / "sporne_body/mapy" / f"{b['kod']}_0_navrh.png").exists():
+        if b["kod"] and (ROOT / "sporne_body/mapy" / f"{b['kod']}_0_navrh.png").exists():
             mapka = (f'<a class="mapka" href="img/sporne_{b["kod"]}.jpg"><img src="img/sporne_{b["kod"]}_nahled.jpg" '
-                     f'alt="Detail pracovního návrhu po katastrech: {e(b["nazev"])}" loading="lazy">'
-                     "<span>Detail pracovního návrhu po katastrech (kliknutím zvětšit)</span></a>")
-        h.append('</div><div class="dva"><div><h4>Co ukazují mapy</h4><ul>' +
-                 "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul></div>" + mapka + "</div>")
-        h.append(f'<div class="navrh"><p><strong>Návrh:</strong> {web_text(b["navrh"])}</p>'
-                 f'<p><strong>V mapě zapracováno:</strong> {web_text(SP.HOTOVO[b["cislo"]])}</p>'
-                 f'<p><strong>Jistota:</strong> {e(b["jistota"])}</p></div>')
-        h.append("<details><summary>Po katastrech: návrh, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
-                 '<p class="pozn">Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných '
-                 "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
-                 "barev).</p></details></article>")
-    for c, n, _, text, nv in SP.OSTATNI:
-        h.append(f'<article class="bod" id="bod-{c}"><h3><span class="kod">{c}</span>{e(n)}</h3>{stav_odstavec(c)}<p>{web_text(text)}</p>'
-                 f'<div class="navrh"><p><strong>Návrh:</strong> {web_text(nv)}</p>'
-                 f'<p><strong>V mapě zapracováno:</strong> {web_text(SP.HOTOVO[c])}</p></div>')
-        if c == "12":
-            auto = dku[dku["sporne"].str.contains("automaticky")]
-            h.append("<details><summary>Automaticky doplněné katastry a co o nich říkají nové prameny</summary>" +
-                     tab_ku(set(auto["KOD"]), dku) + "</details>")
+                     f'alt="Zařazení v mapě po katastrech: {e(b["nazev"])}" loading="lazy">'
+                     "<span>Zařazení v mapě po katastrech (kliknutím zvětšit)</span></a>")
+        mapy = "<h4>Co ukazují mapy</h4><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
+        h.append(f'<div class="dva"><div>{mapy}</div>{mapka}</div>')
+        if b["kod"]:
+            _, obce, okraj = SP.SM.BODY[b["kod"]]
+            _, kody = SP.SM.okno(obce, okraj)
+            h.append("<details><summary>Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
+                     '<p class="pozn">Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných '
+                     "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
+                     "barev).</p></details>")
         h.append("</article>")
     return "".join(h), len(duk), duk["pramen"].nunique(), duk["obec"].nunique()
 
@@ -479,8 +440,7 @@ def data():
     d3 = dem[::3, ::3]
     stat = {"plocha": sl.area.sum() / 1e6, "ku": len(sl), "obce": int((obce["region"] != "").sum()),
             "vyska_max": float(d3[m].max()), "vyska_min": float(d3[m].min()),
-            "sporne": int((sl["sporne"] != "").sum()),
-            "vyreseno": int(sum(bool(SP.bod_vyreseneho_ku(k, t)) for k, t in zip(sl["KOD"], sl["sporne"]) if t))}
+            "sporne": int((sl["sporne"] != "").sum())}
     reg = []
     for r in PORADI:
         k = sl[sl["region"] == r]
@@ -531,17 +491,15 @@ th{background:#f4efe3;font-weight:600;white-space:nowrap}
 tr:last-child td{border-bottom:0}
 td.c{white-space:nowrap;text-align:right}
 .chip{display:inline-block;width:.95em;height:.95em;border-radius:3px;margin-right:.45em;vertical-align:-.1em;border:1px solid rgba(0,0,0,.25)}
-.bod{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
-.bod>h3{font-size:1.25rem;margin-bottom:.45em}
-.bod>p{max-width:64em}
-.vars{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:.9em 0 1.1em}
-.var{border:1px solid var(--line);border-radius:8px;padding:10px 13px;background:#fdfbf6}
-.var h4{margin:0 0 .35em;font-size:.98rem;line-height:1.35}
-.var h4 span{display:inline-block;background:#6a635a;color:#fff;border-radius:4px;padding:0 .45em;margin-right:.45em;font-size:.84rem}
-.var ul{margin:.3em 0 0;padding-left:1.3em;font-size:.92rem}
-.var li{margin:.28em 0}
-ul.pro li::marker{content:"+ ";color:#2c7a3f;font-weight:700}
-ul.proti li::marker{content:"− ";color:#a33;font-weight:700}
+.uzemi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.uzemi>h3{font-size:1.25rem;margin-bottom:.45em}
+.uzemi>p{max-width:64em}
+.cast{margin:1.2em 0 0;font-size:1rem}
+.nazory{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:.7em 0 1.1em}
+.nazor{border:1px solid var(--line);border-radius:8px;padding:10px 13px;background:#fdfbf6}
+.nazor h5{margin:0 0 .35em;font-size:.98rem;line-height:1.35}
+.nazor ul{margin:.3em 0 0;padding-left:1.3em;font-size:.92rem}
+.nazor li{margin:.28em 0}
 .dva{display:grid;gap:18px;grid-template-columns:minmax(0,1.55fr) minmax(220px,1fr);align-items:start}
 .dva h4{margin:.1em 0 .3em;font-size:1rem}
 .dva ul{margin:0;padding-left:1.2em;font-size:.94rem}
@@ -549,13 +507,9 @@ ul.proti li::marker{content:"− ";color:#a33;font-weight:700}
 .mapka{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--mut);font-size:.86rem;background:#fff}
 .mapka img{display:block;width:100%;height:auto}
 .mapka span{display:block;padding:.35em .7em}
-.stav.ok,.st.ok{background:#e1f0e3}.stav.cast,.st.cast{background:#eef2d8}.stav.otevrene,.st.otevrene{background:#f5e9e5}
-.st{display:inline-block;padding:.05em .5em;border-radius:5px;font-size:.88rem;white-space:nowrap}
-.navrh{background:#fff7e0;border-left:4px solid #d9a441;border-radius:0 8px 8px 0;padding:.5em 1em;margin:1.1em 0 .4em}
-.navrh p{margin:.35em 0;font-size:.96rem}
 table.ku{font-size:.8rem}
 table.ku th{white-space:normal}
-@media (max-width:760px){.dva{grid-template-columns:1fr}.bod{padding:14px 14px}}
+@media (max-width:760px){.dva{grid-template-columns:1fr}.uzemi{padding:14px 14px}}
 details{margin:1.2em 0}
 summary{cursor:pointer;font-weight:600}
 .pozn{color:var(--mut);font-size:.92rem;max-width:62em}
@@ -587,7 +541,7 @@ def stranka(stat, reg, sp):
 <td class="c">{cislo(r['plocha'])}</td><td>{e(typy)}</td><td>{e(POPIS[r['region']])}</td></tr>""")
     sp_html = "".join(
         f"<tr><td>{e(r.NAZEV)}</td><td>{e(r.OBEC)}</td><td><span class=\"chip\" style=\"background:{BARVY[r.region]}\"></span>"
-        f"{e(r.region)}</td><td>{e(r.sporne)}</td><td>{stav_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
+        f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
     z_html = "".join(f"<li>{z}</li>" for z in ZAJIMAVOSTI)
     p_html = "".join(f'<li><a href="{e(u)}" rel="noopener">{e(t)}</a></li>' if u else f"<li>{e(t)}</li>" for t, u in PRAMENY)
     return f"""<!DOCTYPE html>
@@ -596,13 +550,13 @@ def stranka(stat, reg, sp):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Etnografická mapa – národopisné regiony Slovácka (pracovní verze)</title>
-<meta name="description" content="Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} návrhů vzhledu, zajímavosti a sporná místa hranic s doklady z pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.">
+<meta name="description" content="Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} návrhů vzhledu, zajímavosti a sporná území s různými názory pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
 <meta property="og:title" content="Etnografická mapa – národopisné regiony Slovácka">
-<meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} návrhů vzhledu k tisku, zajímavosti a sporná místa hranic s doklady z pramenů.">
+<meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} návrhů vzhledu k tisku, zajímavosti a sporná území s různými názory pramenů.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
 <meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
@@ -614,18 +568,18 @@ def stranka(stat, reg, sp):
 <p class="lead">Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem
 a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení
 pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Tady je {POCET} návrhů
-vzhledu s PDF pro tisk, pár zajímavostí a místa, kde se prameny neshodnou – ke každému s doklady pro a proti.</p>
+vzhledu s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů.</p>
 <p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo potřebuje mapu
 s regiony rozdělenými jinak nebo jen v jiném vzhledu, najde v <a href="{REPO}">repozitáři projektu</a> data,
 skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
 <a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkujeme.
 Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
-<p class="stav"><strong>Pracovní verze, {DATUM}.</strong> Hranice podregionů jsou rozhodnuté, vzhled mapy zatím ne.</p>
+<p class="stav"><strong>Pracovní verze, {DATUM}.</strong></p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
 nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
 <nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
-<a href="#sporne">Sporné body a doklady</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
+<a href="#sporne">Sporná území</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
 <a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na GitHubu</a></nav>
 </div></header>
 <main class="wrap">
@@ -634,8 +588,7 @@ nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a pod
 <p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím. Seřazené jsou od nejpraktičtějšího
 po nejvíc umělecký.
 Náhledy jsou ve formátu A3; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
-V mapách jsou zapracovaná rozhodnutí sporných míst (13. 12. 2026): šrafa značí přechodné pásmo nebo tradici
-přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
+Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="grid">
 {''.join(k_html)}
 </div>
@@ -647,8 +600,8 @@ přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="tile"><b>{stat['obce']}</b><span>obcí ({stat['ku']} katastrálních území)</span></div>
 <div class="tile"><b>28</b><span>krojových okrsků popsal J. Klvaňa (1899)</span></div>
 <div class="tile"><b>150–970 m</b><span>nadmořská výška: od soutoku Moravy a Dyje po Velkou Javořinu</span></div>
-<div class="tile"><b>{stat['sporne']}</b><span>katastrů, kde se prameny rozcházejí ({'všechny už rozhodnuté' if stat['sporne'] == stat['vyreseno'] else f"{stat['sporne'] - stat['vyreseno']} zatím otevřených"})</span></div>
-<div class="tile"><b>{cislo(n_duk)}</b><span>dokladů ze {n_pram} pramenů ke sporným místům</span></div>
+<div class="tile"><b>{stat['sporne']}</b><span>katastrů, u kterých se prameny rozcházejí nebo mlčí</span></div>
+<div class="tile"><b>{cislo(n_duk)}</b><span>dokladů ze {n_pram} pramenů ke sporným územím</span></div>
 </div>
 <ul class="fakta">{z_html}</ul>
 <p class="pozn">Rozloha a počty obcí jsou spočítané z pracovního návrhu hranic a změní se s ním.</p>
@@ -659,17 +612,17 @@ přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <tbody>{''.join(r_html)}</tbody></table></div>
 <p class="pozn">Počty platí pro pracovní návrh. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>
 
-<h2 id="sporne">Sporné body a doklady</h2>
-<p>Hranice národopisných oblastí nejsou čáry, ale přechodová pásma, a každý pramen je kreslí trochu jinak.
-Ke každému spornému místu jsme proto prošli další prameny: {cislo(n_duk)} jednotlivých dokladů ze {n_pram} pramenů
-pro {n_obci} obcí (kroj, nářečí, tanec, svazky obcí, dnešní folklorní praxe) a pracovní návrh jsme porovnali se čtyřmi
-odbornými a popularizačními mapami. U každého bodu jsou varianty s nejsilnějšími doklady pro (+) a proti (−),
-detail návrhu po katastrech, návrh řešení a rozhodnutí, které je <strong>zapracované do map
-výše</strong>. {stav_uvod()}</p>
+<h2 id="sporne">Sporná území: různé názory na rozdělení</h2>
+<p>Hranice národopisných oblastí nejsou čáry, ale přechodová pásma, a badatelé je vedou různě podle toho, zda vycházejí
+z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe. Tady je {len(SP.BODY)} území, na jejichž zařazení se
+prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z {cislo(n_duk)}
+dokladů ze {n_pram} pramenů pro {n_obci} obcí a ze čtyř map jiných autorů.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, ukazuje u každého
+území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>
 {sporne}
-<details><summary>Všech {len(sp)} katastrů, kde se prameny rozcházejí (rozhodnuto nebo vyřešeno {stat['vyreseno']})</summary>
+<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
 <div class="tab" style="margin-top:.8em"><table>
-<thead><tr><th>Katastrální území</th><th>Obec</th><th>Zařazeno</th><th>Proč je sporné</th><th>Stav</th></tr></thead>
+<thead><tr><th>Katastrální území</th><th>Obec</th><th>V mapě</th><th>V čem se prameny liší</th><th>Území</th></tr></thead>
 <tbody>{sp_html}</tbody></table></div></details>
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí? Právě takové místní
 znalosti mapa potřebuje.</p>
@@ -683,7 +636,7 @@ Niederleho krojové typy (1923) a další práce; kde se prameny rozcházejí, j
 Tabulka má dnes dvanáct pramenů včetně Klvaňových krojových okrsků z roku 1899 a seznamu obcí z nominace verbuňku.</li>
 <li>Mapa je v lokálním příčném Mercatorově zobrazení se středem na Slovácku, takže sever míří přesně nahoru.
 Na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
-<li>Návrh jsme porovnali se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
+<li>Zařazení jsme porovnali se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
 kraje 2017 a Jeřábkova mapa): mapy jsme umístili do souřadnic a po katastrech přečetli, kam kterou obec kreslí.</li>
 <li>Další krok: vybrat vzhled hotové mapy.</li>
 </ul>
@@ -692,14 +645,14 @@ kraje 2017 a Jeřábkova mapa): mapy jsme umístili do souřadnic a po katastrec
 <ul class="fakta">{p_html}</ul>
 <p class="pozn">Podnětem k mapě byla Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). Její kresbu ani rozvržení
 nepřebíráme.
-Pro porovnání jsme ji po katastrech přečetli (sloupec „Plocek 2002“ u sporných bodů) a podle ní je zařazení Strání
-a Březové k Uherskobrodsku (sporný bod 2).</p>
+Pro porovnání jsme ji po katastrech přečetli (sloupec „Plocek 2002“ u sporných území) a podle ní je zařazení Strání
+a Březové k Uherskobrodsku (sporné území 2).</p>
 
 {licence_html()}
 
 <h2 id="kontakt">Kontakt</h2>
 <p>Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.
-Zvlášť nás zajímá, kam podle vás patří obce u sporných bodů a jestli znáte další doklady.</p>
+Zvlášť nás zajímá, kam podle vás patří obce ve sporných územích a jestli znáte další doklady.</p>
 <p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkujeme.
 Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>
 </main>

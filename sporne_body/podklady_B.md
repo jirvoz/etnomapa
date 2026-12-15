@@ -1,6 +1,6 @@
-# Podklady ke sporným bodům – východ Slovácka (část B)
+# Podklady ke sporným územím – východ Slovácka (část B)
 
-Stav 2026-12-11; 2026-12-13 doplněno podle originálů Václavíka (1930), Klvani (1918) a sborníku Slovácko 1968–69, dále podle webů folklorních souborů. Tři sporné body: Strání a Březová, Bojkovsko a Slavičínsko, Luhačovské Zálesí.
+Stav 2026-12-11; 2026-12-13 doplněno podle originálů Václavíka (1930), Klvani (1918) a sborníku Slovácko 1968–69, dále podle webů folklorních souborů. Tři sporná území: Strání a Březová, Bojkovsko a Slavičínsko, Luhačovské Zálesí.
 Důkazy po obcích jsou strojově čitelně v `sporne_body/dukazy_B.csv` (475 řádků, 61 obcí), stažené prameny
 v `literatura/sporne_body/B/` (seznam v `ZDROJ.txt`). Mapy (Jeřábek, Malach–Válka, Plocek) se tu nečtou, porovnávají se
 zvlášť (`sporne_body/PREHLED.md`); kde se na mapu odvolávám, je to podle popisu v jiném prameni.
@@ -16,14 +16,14 @@ Zkratky lokálních souborů: **Seč** = `literatura/2007_Seckova_…pdf` · **B
 
 ## Strání, Březová a Lopeník: Kopanice, nebo Uherskobrodsko?
 
-### Otázka a varianty
+### Otázka a názory
 
-Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) nikdo nezpochybňuje. Sporné je, kam zakreslit
+Jádro Moravských Kopanic (Starý Hrozenkov, Žítková, Vápenice, Vyškovec) nikdo nezpochybňuje. Sporné je, kam zařadit
 Strání (s Květnou), Březovou a Lopeník.
 
-- **a) Kopanice v širším smyslu až po Strání** – dnešní pracovní návrh.
+- **a) Kopanice v širším smyslu až po Strání.**
 - **b) Strání a Březová k Uherskobrodsku** – podle Klvaňových krojových typů.
-- **c) Kopanice jen 4–5 obcí, Strání a Březová jako vlastní horský okrsek** (odstínem nebo šrafou), přiřazený buď ke Kopanicím, nebo k Uherskobrodsku.
+- **c) Kopanice jen 4–5 obcí, Strání a Březová jako vlastní horský okrsek**, přiřazený buď ke Kopanicím, nebo k Uherskobrodsku.
 
 Důležité zjištění: prameny se neliší v popisu, ale v tom, **podle čeho** třídí. Nářečím a tancem jdou Strání a Březová
 s Kopanicemi (a s Horňáckem), správou a muzejní praxí s Uherskobrodskem. U kroje záleží na tom, kterého Klvaňu čteme:
@@ -72,10 +72,10 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 | Bystřice pod Lopeníkem | kopaničářské, okrajové | bánovský | Uherskobrodsko | Uherskobrodsko | Východní Slovácko | Uherskobrodsko |
 | Korytná | slovácké | nivnický | Uherskobrodsko | Uherskobrodsko | Východní Slovácko | Uherskobrodsko |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **a) Kopanice v širším smyslu až po Strání**
-- Nářečí: Bartoš 1886, Folprecht 1922, Trávníček 1926 i Bělič 1972 řadí Strání a Březovou ke kopaničářským nářečím. Slabina: táž nářečí zahrnují i celé Horňácko a Bystřici p. L., takže nářečí samo Kopanice nevymezí.
+- Nářečí: Bartoš 1886, Folprecht 1922, Trávníček 1926 i Bělič 1972 řadí Strání a Březovou ke kopaničářským nářečím. Táž nářečí ale zahrnují i celé Horňácko a Bystřici p. L., takže nářečí samo Kopanice nevymezí.
 - Kroj: Klvaňa 1899 řadí straňanský a březovský okrsek spolu s veleckým a hrozenkovským mezi kroje „horňácké čili kopaničářské“, odděleně od uherskobrodských (Klv99, s. 6).
 - Niederle (text o hranicích) je jmenuje v jednom pásmu se Starým Hrozenkovem a odděluje je od Doláků i Záhoráků.
 - Jelínková popisuje jejich tance v jednom oddíle s Kopanicemi a do Uherskobrodska je neřadí; NÚLK 2002 to označuje za převládající pojetí.
@@ -91,18 +91,18 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 - Historicky jde o jiná panství: Březovou založil Uherský Brod (1615), Hrozenkovsko patřilo Světlovu.
 
 **c) Kopanice 4–5 obcí + vlastní horský okrsek Strání–Březová**
-- Nejlépe odpovídá tomu, že prameny mluví o „Kopanicích, Březové a Strání“ jako o třech věcech vedle sebe (Jelínková; FolklorWeb: tři centra, tři kroje, tři nářečí; Klvaňa 1899: tři samostatné krojové okrsky č. 22–24).
+- Prameny mluví o „Kopanicích, Březové a Strání“ jako o třech věcech vedle sebe (Jelínková; FolklorWeb: tři centra, tři kroje, tři nářečí; Klvaňa 1899: tři samostatné krojové okrsky č. 22–24).
 - Klvaňa vysvětluje i proč: Strání je od Březové i od Brodu odděleno hřbety a má spád jen do Uher (Klv99, dok. s. 1).
 - Straňanský soubor Javorina se nehlásí ke Kopanicím ani k Uherskobrodsku; repertoár staví na vlastních tancích a přibírá sousedy z obou stran i ze Slovenska (Hrozenkov, Korytná, Dolní Němčí, Myjava).
 - Chloupek–Studnička 1955: i nářečně stojí Strání zvlášť od Březovska a Hrozenkovska.
 - Lopeník je přechod mezi oběma: osídlením kopanice, krojem a tancem Březová.
 
-**Proti dnešnímu návrhu** stojí Klvaňovo třídění z roku 1918 a muzejní praxe. **Pro něj** nářečí, tanec, Klvaňovo třídění z roku 1899 a Jeřábkova mapa.
+Pro zařazení k Uherskobrodsku mluví hlavně Klvaňovo třídění z roku 1918 a muzejní praxe, pro širší Kopanice nářečí, tanec, Klvaňovo třídění z roku 1899 a Jeřábkova mapa.
 Žádný pramen neřadí Strání a Březovou k Uherskobrodsku beze zbytku a žádný novější odborný text je nenazývá přímo Kopanicemi.
 
 ### Co se nepodařilo získat
 
-- R. Jeřábek, hesla *Moravské Kopanice* a *Slovácko* v Národopisné encyklopedii (2007) a kapitola v *Lidová kultura na Moravě* (2000): online nejsou, jen v knihovně. Rozhodly by, jak Kopanice vymezuje autor mapy.
+- R. Jeřábek, hesla *Moravské Kopanice* a *Slovácko* v Národopisné encyklopedii (2007) a kapitola v *Lidová kultura na Moravě* (2000): online nejsou, jen v knihovně. Ukázaly by, jak Kopanice vymezuje autor mapy Národopisné oblasti.
 - A. Rolencová, DP ZČU 2021 (mluva Strání a Březové ve srovnání s Kopanicemi) a BP 2019 (repozitář `otik.zcu.cz`): nestaženo.
 - A. Jurčíková, Mluva nejstarší generace na Moravských Kopanicích (theses.cz/id/h8oux0): nezkoušeno.
 - Web obce Strání (strani.cz): oddíly „O obci“ a „Kultura“ neprojité.
@@ -116,11 +116,10 @@ v roce 1899 je měl u „horňáckých čili kopaničářských“ krojů, v roc
 
 ## Bojkovsko a Slavičínsko
 
-### Otázka a varianty
+### Otázka a názory
 
 Klvaňův zaniklý krojový typ „slavicko-bojkovský“ leží mezi Uherskobrodskem, Zálesím, Kopanicemi a Valašskem.
-Varianty: **Uherskobrodsko** · **Luhačovské Zálesí** · **Valašsko** (Jižní Valašsko, Valašskokloboucko) · **přechod šrafou**.
-Dnešní návrh: Bojkovsko (okres Uherské Hradiště) k Uherskobrodsku, Slavičínsko (okres Zlín) šrafou jako přechod Zálesí/Valašsko.
+Názory: **Uherskobrodsko** · **Luhačovské Zálesí** · **Valašsko** (Jižní Valašsko, Valašskokloboucko) · **přechodné území**.
 
 Podklady ukazují, že oblast není jednolitá. Rozpadá se na tři části: **Bojkovsko**, **západní Slavičínsko** (Slavičín, Nevšová,
 Lipová, Rudimov, Petrůvka) a **Vlachovsko s Povářím** (Vlachovice, Vrbětice, Vlachova Lhota, Křekov, Haluzice; Rokytnice, Šanov,
@@ -146,7 +145,7 @@ Bohuslavice nad Vláří).
 | Krist, Pavlištík (NÚLK) | 2002 | tanec a hudba | Bojkovsko a Luhačovské Zálesí leží mimo vymezené Uherskobrodsko (19 obcí); verbuňk se tam šíří až nově přes soubory. Rudice a Šumice mezi 19 obcemi jsou. | V5, s. 10–11 |
 | Nominace Slovácký verbuňk (UNESCO) | 2004 | folklorní praxe | Severní hranice Slovácka: čára Napajedla – Luhačovice – Bojkovice – Starý Hrozenkov. Na seznamu 194 obcí jsou Bojkovice, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice, Rudice, Šumice. Slavičín, Vlachovice, Rokytnice ani Šanov tam nejsou. | UN, s. 3–5 |
 | M. Kondrová (Slovácké muzeum) | 2004 | krojový typ | „Slavičínsko-Bojkovicko“ vede jako krojový okrsek Slovácka. Kroj zanikl v první polovině 20. století a pro soubory byl rekonstruován. | `literatura/slovacko_sbornik_SM/slovacko-2004-01.pdf` |
-| K. Tarcalová, mapa krojů na Slovácku | 2005 | mapa | Hranice Slovácka podle krojů dosahuje na severovýchodě k Vlachově Lhotě (popis u Sečkové; mapu ověřit vizuálně). | Seč, s. 62; `mapy_hranic/seckova_2007/obr05-06_…png` |
+| L. Tarcalová, mapa krojů na Slovácku | 2005 | mapa | Hranice Slovácka podle krojů dosahuje na severovýchodě k Vlachově Lhotě (popis u Sečkové; mapu ověřit vizuálně). | Seč, s. 62; `mapy_hranic/seckova_2007/obr05-06_…png` |
 | Trávníček 1926, Bělič 1972 | – | nářečí | Slovácká podskupina východomoravských nářečí sahá „daleko za Luhačovice“, téměř k Vizovicím, Vlachovicím a Štítné nad Vláří. | Seč, s. 62 |
 | Zlínský kraj, slovácký verbuňk – popis statku | b. r. | folklorní praxe | Verbuňk se rozšířil i „za hranicemi vlastního Uherskobrodska v Bojkovicích“. | `literatura/verbunk_UNESCO/ZLK_krajsky_seznam_…pdf` |
 | DSO Bojkovsko; MAS Bojkovska | 2014; 2021 | svazky obcí a MAS | Bojkovice, Hostětín, Komňa, Pitín, Nezdenice, Záhorovice, Rudice, Šumice, **Rokytnice, Šanov** + kopaničářské obce. Strategie MAS píše o území jako o „této části Kopanic“. | B/SMOCR_ORP_Uhersky_Brod_analyza_DSO.pdf; B/web/risy_MAS_21.html; B/MAS_Bojkovska_SCLLD_2014.pdf |
@@ -181,15 +180,15 @@ Bohuslavice nad Vláří).
 | Vlachova Lhota, Křekov, Haluzice | (farnost Vlachovice: Valašsko) | 1899 nejmenovány; 1918 slavicko-bojkovský (Haluzice bez typu) | krajní slovenské | ne | nejsou | Jižní Valašsko, Ploština | Valašsko (farnost) |
 | Loučka (okr. Zlín) | – | – | není | ne | není | Jižní Valašsko, Ploština | – |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
-**Bojkovsko k Uherskobrodsku (dnešní návrh)**
+**Bojkovsko k Uherskobrodsku**
 - Bartoš 1886: farnosti Bojkovice, Pitín a Komňa patří k Záhoří, tedy k uherskobrodským Slovákům. Klvaňa 1899: řečí se Bojkovsko od sousedních Slováků neliší; komenský mužský kroj tíhl ke slováckému.
 - UNESCO 2004 počítá všechny obce Bojkovska ke Slovácku a severní hranici vede právě přes Bojkovice.
 - Správně a spádově jde o Uherskobrodsko (ORP Uherský Brod); Zlínský kraj řadí komňanský fašank k Uherskobrodsku.
-- Proti: NÚLK 2002 a Zlínský kraj výslovně říkají, že Bojkovsko leží **mimo vlastní Uherskobrodsko**; Klvaňa 1896 i 1899 ho klade za hranici slováckého kroje a ke Slovácku ho jen „přidružuje“.
+- Naproti tomu: NÚLK 2002 a Zlínský kraj výslovně říkají, že Bojkovsko leží **mimo vlastní Uherskobrodsko**; Klvaňa 1896 i 1899 ho klade za hranici slováckého kroje a ke Slovácku ho jen „přidružuje“.
 
-**Bojkovsko jako vlastní přechodný okrsek (šrafou, v rámci Slovácka)**
+**Bojkovsko jako vlastní přechodný okrsek v rámci Slovácka**
 - Klvaňa 1899 i 1918 mu dává vlastní krojový okrsek ve skupině „valašsko-slováckých“, ne v uherskobrodské; uvnitř rozlišuje kroj komenský a bojkovský.
 - Kondrová 2004 vede „Slavičínsko-Bojkovicko“ jako samostatný krojový okrsek.
 - Místní soubory se opírají hlavně o Kopanice a Zálesí (Světlovan, Světlovánek, Pitíňánek); Uherskobrodsko jmenují až vedle nich a ne vždy. Valašsko je pro Světlovan jiný kraj. MAS mluví o „části Kopanic“.
@@ -211,17 +210,15 @@ Bohuslavice nad Vláří).
 - Dnešní slavičínská muzika (CM Slavičan) se hlásí nejdřív k jihovýchodnímu Valašsku a pořádá valašský bál; ke Slovácku se nehlásí.
 - Kroj tu zanikl dřív než jinde vinou zvěroklestičů (Klvaňa 1899, Peřinka 1905), takže o něm chybí pozdější doklady a dnešní kroje muzik a souborů jsou převzaté nebo rekonstruované.
 
-**Vlachovsko k Valašsku (silné)**
+**Vlachovsko k Valašsku**
 - Bartoš 1886 výslovně: Vlachovice jsou pohraniční *valašská* farnost; Peřinka 1905 to přebírá („poslední valašské osady“).
 - Obec se dnes jednoznačně hlásí k jižnímu Valašsku, včetně rekonstruovaného kroje.
 - Členství jen ve valašských svazcích (Jižní Valašsko, Ploština, Valašskokloboucko), v žádném „záleském“ ani slováckém.
-- Proti: Klvaňa 1899 i 1918 řadí Vlachovice a Vrbětice ke slavičínskému kroji a Boháč 1922 celé Vlachovsko k Moravskému Slovensku; Tarcalová 2005 vede hranici až k Vlachově Lhotě.
+- Naproti tomu: Klvaňa 1899 i 1918 řadí Vlachovice a Vrbětice ke slavičínskému kroji a Boháč 1922 celé Vlachovsko k Moravskému Slovensku; Tarcalová 2005 vede hranici až k Vlachově Lhotě.
 
-**Shrnutí pro rozhodnutí.** Nejvíc podkladů mluví pro odstupňování: Bojkovsko uvnitř Slovácka (ke Uherskobrodsku nebo vlastní
-odstín), západní Slavičínsko jako přechod Zálesí/Valašsko, Vlachovsko a Loučka spíš už mimo Slovácko. Rokytnice a Šanov jsou
-dnes napůl v Bojkovsku, napůl v Jižním Valašsku. Rudice a Šumice patří k Uherskobrodsku bez sporu (NÚLK), i když Rudice má Václavík u Zálesí.
-Václavík (1930) a Jeřábková (1968–69) kladou krojem k valašskému typu i Bojkovsko (stav kolem roku 1800); to mluví pro jeho
-označení jako přechodného okrsku, ne pro vyjmutí ze Slovácka, protože nářečí a dnešní příslušnost stojí na slovácké straně.
+**Shrnutí.** U Bojkovska ukazuje nářečí a dnešní příslušnost ke Slovácku, kroj k valašskému typu (Václavík 1930, Jeřábková 1968–69,
+stav kolem roku 1800). Rokytnice a Šanov jsou dnes napůl v Bojkovsku, napůl v Jižním Valašsku. Rudice a Šumice řadí NÚLK
+k Uherskobrodsku, Rudice má Václavík u Zálesí.
 
 ### Co se nepodařilo získat
 
@@ -235,10 +232,10 @@ označení jako přechodného okrsku, ne pro vyjmutí ze Slovácka, protože ná
 
 ## Patří Luhačovské Zálesí ke Slovácku celé?
 
-### Otázka a varianty
+### Otázka a názory
 
-- **a) Podregion Slovácka** jako ostatní (dnešní návrh; Niederle, Plockova mapa).
-- **b) Přechodná oblast** mezi Slováckem, Valašskem a Hanou – kreslit odlišně (šrafa, jiný rám, popisek „přechod“).
+- **a) Podregion Slovácka** jako ostatní (Niederle, Plockova mapa).
+- **b) Přechodná oblast** mezi Slováckem, Valašskem a Hanou.
 - **c) Samostatný region mimo Slovácko** (Doležálek 2006; „jižní Morava má 9 oblastí“ v přednášce FF MU).
 
 Vedle toho je otázka rozsahu: které okrajové obce k Zálesí patří.
@@ -288,12 +285,12 @@ Záhorovice, Vlachovice, Haluzice, Loučka a Maršov.
 | Rudice | uherskobrodský | ano | ano | ne (Bojkovsko) | NÚLK 2002: Uherskobrodsko |
 | Petrůvka | luhačovský | ano | krajní | ano + Jižní Valašsko | |
 | Nevšová, Lipová, Rudimov | slavicko-bojkovský | ano | krajní | Rudimov ano; Lipová v MAS | viz Slavičínsko |
-| Bohuslavice u Zlína | bez typu | ne | nejmenuje | ano | u Niederla bod Bartošovy jazykové hranice; v návrhu doplněno automaticky |
-| Březnice (u Zlína) | bez typu | ne | ne | ano | Bartoš: zlínské panství a nářečí; Jelínková: tanec blízký zlínské kúlané; v návrhu doplněno automaticky |
+| Bohuslavice u Zlína | bez typu | ne | nejmenuje | ano | u Niederla bod Bartošovy jazykové hranice |
+| Březnice (u Zlína) | bez typu | ne | ne | ano | Bartoš: zlínské panství a nářečí; Jelínková: tanec blízký zlínské kúlané |
 | Šarovy | bílovský (Uherskohradišťsko) | ne | krajní | ne | UNESCO: Slovácko |
 | Želechovice nad Dřevnicí | – | ne | ne | ano | Bartoš: zlínské panství; mimo Slovácko |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **a) Podregion Slovácka**
 - Niederle a Klvaňa 1918 ho do Moravského Slovenska zahrnuli a toto vymezení se podle Jeřábka „dosud respektuje“.
@@ -301,7 +298,7 @@ Záhorovice, Vlachovice, Haluzice, Loučka a Maršov.
 - NÚLK ho vydává a vystavuje jako součást Slovácka (Jelínková, skanzen Strážnice); FolklorWeb ho vede jako subregion Slovácka.
 - Drápala–Pavlicová 2014: dnes ke Slovácku tíhne čím dál víc.
 
-**b) Přechodná oblast (odlišně vyznačená, ale u Slovácka)**
+**b) Přechodná oblast**
 - Shodně to říkají skoro všichni: Václavík (podtitul knihy), Jelínková, Vencálek, Tarcalová, Petráková, mikroregion i MAS.
 - Klvaňa 1896, 1899 a 1918: kroj je „valašsko-slovácký“ a leží za hranicí vlastního Slovácka, ke kterému se jen „přidružuje“; starší vrstva karpatská, slovácké prvky až mladší.
 - Jeřábkova mapa ho podle čtení mapy kreslí mimo vybarvené jádro Slovácka.
@@ -315,8 +312,8 @@ Záhorovice, Vlachovice, Haluzice, Loučka a Maršov.
 - Drápala: název je badatelský, lidové povědomí o „Zálesí“ zaniklo.
 - Jeřábková (1968–69): luhačovický kroj patřil na počátku 19. století k valašskému typu; hraniční obce proti slováckému kroji jsou Zlámanec, Kelníky, Velký Ořechov, Kaňovice a Biskupice.
 
-**K rozsahu.** Proti dnešnímu návrhu mluví dvě automaticky doplněné obce: Březnice u Zlína (Bartoš: Zlínsko) a zčásti
-Bohuslavice u Zlína (jen dnešní mikroregion a Bartošova čára). Želechovice nad Dřevnicí k Zálesí patří jen členstvím v mikroregionu.
+**K rozsahu.** Nejméně dokladů mají dvě obce na severu: Březnice u Zlína (Bartoš: Zlínsko) a Bohuslavice u Zlína (jen dnešní
+mikroregion a Bartošova čára). Želechovice nad Dřevnicí k Zálesí patří jen členstvím v mikroregionu.
 Rudice má Václavík u Zálesí, Polichno jen „zčásti“; Klvaňa obě u Uherskobrodska. Březnici a Bohuslavice u Zlína uvádí
 Václavík jen mezi obcemi, které se k Zálesí řadí „někdy“.
 
@@ -335,4 +332,4 @@ píše „Slavičín s Mladoticemi a Hrádek“ (B/Perinka_1905_Val-Klobucky_okr
 
 Heslo *Dolňácko* na FolklorWebu (B/web/folklorweb_subregion_Dolnacko_id122654.html) vyjmenovává Napajedelsko, Uherskohradišťsko
 s Uherskoostrožskem, Veselsko s Moravskopíseckem a Bzeneckem a Strážnicko s Kyjovskem – Uherskobrodsko v něm chybí. Týká se
-bodu „Jak dělit Dolňácko“.
+vnitřního členění Dolňácka (`podklady_A.md`, oddíl 2).

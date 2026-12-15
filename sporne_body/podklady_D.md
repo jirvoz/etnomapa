@@ -1,6 +1,6 @@
 # Podklady D – okolí Kyjovska, Chřiby, Hodonín, Napajedelsko (2026-12-11)
 
-Čtyři sporné body: (1) Podchřibí, (2) města bez krojového typu, (3) přechod Kyjovsko / Podluží / Hanácké Slovácko,
+Čtyři sporná území: (1) Podchřibí, (2) města bez krojového typu, (3) přechod Kyjovsko / Podluží / Hanácké Slovácko,
 (4) severní okraj Uherskohradišťska. Každé tvrzení má pramen; řádky po obcích jsou strojově v `sporne_body/dukazy_D.csv`
 (369 řádků). Stažené prameny a výpisy stránek jsou v `literatura/sporne_body/D/` (+ `ZDROJ.txt`).
 
@@ -8,7 +8,7 @@
 
 | zkratka | pramen | kde |
 |---|---|---|
-| Bartoš 1886 | F. Bartoš: Dialektologie moravská I (volné dílo) | `literatura/stare_tisky_volna_dila/1886_Bartos_Dialektologie_moravska_I_OCR.txt` (uvádím řádky OCR; strany viz Nesrovnalosti) |
+| Bartoš 1886 | F. Bartoš: Dialektologie moravská I (volné dílo) | `literatura/stare_tisky_volna_dila/1886_Bartos_Dialektologie_moravska_I_OCR.txt` (uvádím řádky OCR; strany viz Poznámky k pramenům) |
 | Klvaňa 1899 | J. Klvaňa: Kroj lidu slovenského na Moravě (volné dílo) | `literatura/stare_tisky_volna_dila/Klvana_kroje/1899_…_OCR.txt`; strany podle značek `===== strana N (poř. M)` |
 | Klvaňa 1918 | J. Klvaňa in Niederle (ed.): Moravské Slovensko I – jen zprostředkovaně přes Sečkovou 2007, s. 26–34 a příl. 5–6 | `literatura/2007_Seckova_…pdf` |
 | Boháč 1922 | A. Boháč in Moravské Slovensko II, s. 800–801 (volné dílo) | `literatura/Moravske_Slovensko_II_1922_KFBZ_volne_dilo/kap_XI_…/OCR_text.txt` |
@@ -30,18 +30,18 @@
 
 ## 1. Podhůří Chřibů: Uherskohradišťsko, nebo Kyjovsko?
 
-### Otázka a varianty
+### Otázka a názory
 
 Jde o pás obcí pod jižním svahem Chřibů mezi Kyjovem a Uherským Hradištěm. Okresní (dnes i krajská) hranice ho dělí:
 Osvětimany, Medlovice, Hostějov, Újezdec, Stříbrnice, Vážany, Ořechov a Buchlovsko jsou v okrese Uherské Hradiště,
 Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 
-- **Varianta A – hranice po okresech (dnešní návrh, s výjimkou Újezdce):** uherskohradišťská část k Uherskohradišťsku,
+- **A – hranice po okresech:** uherskohradišťská část k Uherskohradišťsku,
   hodonínská ke Kyjovsku.
-- **Varianta B – celý osvětimansko-domanínský typ k Uherskohradišťsku** (podle kroje, Klvaňa 1899 a Bartoš 1886).
-- **Varianta C – celé Podchřibí ke Kyjovsku** („podhorácké“ kroje, Klvaňa 1918; „Chřibské Podhorácko“ u Šimši).
-- **Varianta D – Domanín, Syrovín, Těmice, Žeravice (a Bzenec) jako Bzenecko**, které NÚLK od národopisného Kyjovska
-  odděluje; na plakátu buď vlastní odstín, nebo přechod k Veselsku (souvisí s bodem Veselsko a Ostrožsko rešerše A).
+- **B – celý osvětimansko-domanínský typ k Uherskohradišťsku** (podle kroje, Klvaňa 1899 a Bartoš 1886).
+- **C – celé Podchřibí ke Kyjovsku** („podhorácké“ kroje, Klvaňa 1918; „Chřibské Podhorácko“ u Šimši).
+- **D – Domanín, Syrovín, Těmice, Žeravice (a Bzenec) jako Bzenecko**, které NÚLK od národopisného Kyjovska
+  odděluje a Jelínková spojuje s Veselskem.
 
 ### Co říkají prameny
 
@@ -68,19 +68,19 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 
 ### Po obcích
 
-| obec | okres | Klvaňa 1899 | Bartoš 1886 | NÚLK 2000–02 | další | návrh dnes |
-|---|---|---|---|---|---|---|
-| Osvětimany | UH | dom.-osvětimanský, „jako Hradišťsko“ | Dolák kroje slovenského | Uherskohradišťsko | Mikroregion Buchlov; Park Rochus neuvádí | Uherskohradišťsko |
-| Medlovice, Hostějov | UH | totéž | – | Uherskohradišťsko | Buchlov; Park Rochus UH | Uherskohradišťsko |
-| **Újezdec u Osvětiman** | UH | totéž | – | ve výčtu chybí | Staroměstsko; Park Rochus UH | **Kyjovsko (sporné)** |
-| Stříbrnice, Buchlovice, Břestek | UH | buchlovský (odchylný) | Buchlovice: Dolák kroje slovenského | Uherskohradišťsko | Buchlov | Uherskohradišťsko |
-| Vážany, Ořechov, Polešovice | UH | hradišťský – polešovský | Polešovice: Dolák kroje slovenského | Uherskohradišťsko | Staroměstsko | Uherskohradišťsko |
-| Domanín, Syrovín | HO | dom.-osvětimanský | Dolák kroje slovenského (s Osvětimany) | mimo Kyjovsko i mimo výčet UH | Bzenecko | Kyjovsko (sporné) |
-| Těmice | HO | dom.-osvětimanský | – | mimo; Jelínková: Veselsko–Bzenecko | Bzenecko | Kyjovsko (sporné) |
-| Žeravice | HO | žeravský (zaniklý) | 3. skupina s Osvětimany | mimo výčet Kyjovska | Bzenecko; Teturová: okrsek Kyjovska | Kyjovsko |
-| Ježov, Vřesovice | HO | kyjovský či podhorácký | Ježov: kroj polohanácký | Kyjovsko – severní | svazek Podchřibí | Kyjovsko |
+| obec | okres | Klvaňa 1899 | Bartoš 1886 | NÚLK 2000–02 | další |
+|---|---|---|---|---|---|
+| Osvětimany | UH | dom.-osvětimanský, „jako Hradišťsko“ | Dolák kroje slovenského | Uherskohradišťsko | Mikroregion Buchlov; Park Rochus neuvádí |
+| Medlovice, Hostějov | UH | totéž | – | Uherskohradišťsko | Buchlov; Park Rochus UH |
+| **Újezdec u Osvětiman** | UH | totéž | – | ve výčtu chybí | Staroměstsko; Park Rochus UH |
+| Stříbrnice, Buchlovice, Břestek | UH | buchlovský (odchylný) | Buchlovice: Dolák kroje slovenského | Uherskohradišťsko | Buchlov |
+| Vážany, Ořechov, Polešovice | UH | hradišťský – polešovský | Polešovice: Dolák kroje slovenského | Uherskohradišťsko | Staroměstsko |
+| Domanín, Syrovín | HO | dom.-osvětimanský | Dolák kroje slovenského (s Osvětimany) | mimo Kyjovsko i mimo výčet UH | Bzenecko |
+| Těmice | HO | dom.-osvětimanský | – | mimo; Jelínková: Veselsko–Bzenecko | Bzenecko |
+| Žeravice | HO | žeravský (zaniklý) | 3. skupina s Osvětimany | mimo výčet Kyjovska | Bzenecko; Teturová: okrsek Kyjovska |
+| Ježov, Vřesovice | HO | kyjovský či podhorácký | Ježov: kroj polohanácký | Kyjovsko – severní | svazek Podchřibí |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **Pro Uherskohradišťsko (uherskohradišťská část, případně celý typ):**
 - Klvaňa 1899 popisuje kroj jako zjednodušený starý hradišťský, tedy příbuzný na východ, ne ke Kyjovu.
@@ -95,14 +95,13 @@ Domanín, Syrovín, Těmice, Žeravice a Ježov v okrese Hodonín.
 - Domanín, Syrovín, Těmice a Žeravice jsou správně i svazkově na kyjovské straně (okres Hodonín, MAS Kyjovské Slovácko, kyjovský děkanát u Žeravic).
 - Babík a Viktorín (1936) vedou Osvětimany, Medlovice, Hostějov, Újezdec a Syrovín mezi sedmi skupinami kroje na Kyjovsku; podle Náplavové (1968–69) se v Osvětimanech po zániku původního kroje nosí při slavnostech kroj kyjovský.
 
-**Pro samostatné Bzenecko (varianta D):**
+**Pro samostatné Bzenecko:**
 - NÚLK I (2000) vede Bzenecko-Moravskopísecko jako sousední oblast, ne jako Kyjovsko; Jelínková řadí Těmice k Veselsku.
 - Dnešní Mikroregion Bzenecko má přesně tyto obce: Bzenec, Domanín, Moravský Písek, Syrovín, Těmice, Žeravice.
 
 **Újezdec u Osvětiman:** pro Kyjovsko mluví jen to, že chybí ve výčtu NÚLK, a starší třídění kroje (Babík a Viktorín 1936:
 skupina Syrovín, Újezdec, Hostějov, Medlovice), které ale platí stejně pro sousední Medlovice a Hostějov. Leží v okrese Uherské
-Hradiště, Park Rochus ho řadí k Uherskohradišťsku a obec je v mikroregionu Staroměstsko. Doporučuji přeřadit ho
-k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
+Hradiště, Park Rochus ho řadí k Uherskohradišťsku a obec je v mikroregionu Staroměstsko.
 
 ### Co se nepodařilo získat
 
@@ -117,11 +116,11 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ## 2. Hodonín, Bzenec, Koryčany a další města bez krojového typu
 
-### Otázka a varianty
+### Otázka a názory
 
-- **Hodonín:** (A) Podluží – dnešní návrh; (B) Kyjovsko; (C) vlastní Hodonínsko / „hodonínské Dolňácko“, případně s Rohatcem, Dubňany, Ratíškovicemi a Mutěnicemi; (D) nevybarvené město na rozhraní.
-- **Bzenec:** (A) Kyjovsko – dnešní návrh; (B) Bzenecko s Moravským Pískem jako část Veselska (Jelínková); (C) vlastní okrsek Bzenecko.
-- **Koryčany, Blišice, Lískovec, Jestřabice:** (A) Kyjovsko – dnešní návrh (ruční oprava); (B) mimo Slovácko (Haná); (C) šrafou jako zaniklý okraj.
+- **Hodonín:** (A) Podluží; (B) Kyjovsko; (C) vlastní Hodonínsko / „hodonínské Dolňácko“, případně s Rohatcem, Dubňany, Ratíškovicemi a Mutěnicemi; (D) město na rozhraní bez zařazení.
+- **Bzenec:** (A) Kyjovsko; (B) Bzenecko s Moravským Pískem jako část Veselska (Jelínková); (C) vlastní okrsek Bzenecko.
+- **Koryčany, Blišice, Lískovec, Jestřabice:** (A) Kyjovsko; (B) mimo Slovácko (Haná); (C) zaniklý okraj Slovácka.
 
 ### Co říkají prameny
 
@@ -146,16 +145,16 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ### Po obcích
 
-| obec | Klvaňa 1899 / 1918 | Bartoš 1886 | Boháč 1922 | NÚLK 2000–02 | UNESCO 2004 | dnes (svazky) | návrh dnes |
-|---|---|---|---|---|---|---|---|
-| Hodonín | bez typu; hranice Podluží „mezi Břeclavou a Hodonínem“ | – | uvnitř (okres hodonský) | Hodonínsko / hodonínské Dolňácko; v Podluží nejmenován | Slovácko | sídlo MAS Podluží + Hodonínsko | Podluží |
-| Bzenec | bez typu; město Mor. Slovenska | dolské nářečí kyjovského typu | uvnitř | Bzenecko – mimo národopisné Kyjovsko | Slovácko (verbuňk zanikl) | Bzenecko, MAS Kyjovské Slovácko | Kyjovsko |
-| Koryčany | 1899 mimo; 1918 krajní obec, kroj zaniklý | farnost v dolském nářečí, kroj poměštěný | krajní osada | „Jižní Haná“ (mapka) | chybí | okres Kroměříž, DSO se Zdounkami | Kyjovsko (ruční oprava) |
-| Blišice, Lískovec | 1899 mimo; 1918 krajní obce | (farnost Koryčany) | krajní osady | „Jižní Haná“ | chybí | části Koryčan | Kyjovsko |
-| Jestřabice | 1899 i 1918 krajní osada (uvnitř) | (farnost Koryčany) | krajní osada | „Jižní Haná“ | chybí | část Koryčan | Kyjovsko |
-| Rohatec | rohatecký: přechod od dubňansko-ratíškovského ke strážnickému | roh nářeční hranice | uvnitř | nejblíže Strážnicku | Slovácko | Hodonínsko, MAS Jižní Slovácko | Strážnicko |
+| obec | Klvaňa 1899 / 1918 | Bartoš 1886 | Boháč 1922 | NÚLK 2000–02 | UNESCO 2004 | dnes (svazky) |
+|---|---|---|---|---|---|---|
+| Hodonín | bez typu; hranice Podluží „mezi Břeclavou a Hodonínem“ | – | uvnitř (okres hodonský) | Hodonínsko / hodonínské Dolňácko; v Podluží nejmenován | Slovácko | sídlo MAS Podluží + Hodonínsko |
+| Bzenec | bez typu; město Mor. Slovenska | dolské nářečí kyjovského typu | uvnitř | Bzenecko – mimo národopisné Kyjovsko | Slovácko (verbuňk zanikl) | Bzenecko, MAS Kyjovské Slovácko |
+| Koryčany | 1899 mimo; 1918 krajní obec, kroj zaniklý | farnost v dolském nářečí, kroj poměštěný | krajní osada | „Jižní Haná“ (mapka) | chybí | okres Kroměříž, DSO se Zdounkami |
+| Blišice, Lískovec | 1899 mimo; 1918 krajní obce | (farnost Koryčany) | krajní osady | „Jižní Haná“ | chybí | části Koryčan |
+| Jestřabice | 1899 i 1918 krajní osada (uvnitř) | (farnost Koryčany) | krajní osada | „Jižní Haná“ | chybí | část Koryčan |
+| Rohatec | rohatecký: přechod od dubňansko-ratíškovského ke strážnickému | roh nářeční hranice | uvnitř | nejblíže Strážnicku | Slovácko | Hodonínsko, MAS Jižní Slovácko |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **Hodonín k Podluží:**
 - Klvaňa pojmenoval podlužácký kroj břeclavsko-hodonský a Podluží klade mezi Břeclav a Hodonín; Jelínková začíná Podluží u Hodonína.
@@ -190,10 +189,10 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ## 3. Přechod Kyjovsko / Podluží / Hanácké Slovácko (Mutěnice, Hovorany, Čejč, Šardice, jižní Kyjovsko, Vracov)
 
-### Otázka a varianty
+### Otázka a názory
 
-- **Mutěnsko-Hovoransko** (Mutěnice, Hovorany, Čejč, Terezín, Karlín, Šardice): (A) Kyjovsko – dnešní návrh; (B) Podluží; (C) vlastní přechodový okrsek (odstín nebo šrafa); (D) rozdělit – Mutěnice k Podluží, zbytek ke Kyjovsku.
-- **Jižní × severní Kyjovsko:** kreslit dělicí čáru (Dubňany, Milotice, Svatobořice-Mistřín, Ratíškovice, Vacenovice proti zbytku)?
+- **Mutěnsko-Hovoransko** (Mutěnice, Hovorany, Čejč, Terezín, Karlín, Šardice): (A) Kyjovsko; (B) Podluží; (C) vlastní přechodový okrsek; (D) rozdělit – Mutěnice k Podluží, zbytek ke Kyjovsku.
+- **Jižní × severní Kyjovsko:** Dubňany, Milotice, Svatobořice-Mistřín, Ratíškovice a Vacenovice proti zbytku.
 - **Vracov:** součást Kyjovska, vlastní okrsek, nebo k Bzenecku?
 
 ### Co říkají prameny
@@ -221,17 +220,17 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ### Po obcích
 
-| obec | Klvaňa 1899 | Klvaňa 1918 | Bartoš 1886 | NÚLK 2000–01 | dnes | návrh dnes |
-|---|---|---|---|---|---|---|
-| Mutěnice | mutěnsko-hovoranský (ženy k Podluží) | skupina B podlužácká | znaky jako Podluží | Mutěnsko-Hovoransko; nově kroj Podluží | MAS Jižní Slovácko; DSO Mutěnka | Kyjovsko (sporné) |
-| Hovorany | totéž | skupina B | farnost na mezi slovenského nářečí; znaky jako Podluží | Mutěnsko-Hovoransko | Hovoransko, MAS Kyjovské Slovácko | Kyjovsko (sporné) |
-| Čejč, Terezín, Karlín | totéž | skupina B | Čejč: nářečí celkem slovenské | Mutěnsko-Hovoransko; Karlín u Boháče krajní obec | Hovoransko | Kyjovsko (sporné) |
-| Šardice | totéž; dřív fěrtůšky jako na Kyjovsku | skupina B | kroj polohanácký | ve výčtu Kyjovska chybí; Jelínková: JZ Kyjovska | Hovoransko | Kyjovsko |
-| Dubňany, Ratíškovice | dubňansko-milotský | skupina B | Ratíškovice: mez slovenského nářečí | Kyjovsko – jižní | Hodonínsko (Ratíškovice i Nový Dvůr) | Kyjovsko |
-| Milotice, Vacenovice, Svatobořice-Mistřín | dubňansko-milotský | skupina B | mez slovenského nářečí | Kyjovsko – jižní | Nový Dvůr | Kyjovsko |
-| Vracov | vracovský (vlastní) | skupina F | kroj polohanácký | ve výčtu Kyjovska chybí | kyjovský děkanát | Kyjovsko |
+| obec | Klvaňa 1899 | Klvaňa 1918 | Bartoš 1886 | NÚLK 2000–01 | dnes |
+|---|---|---|---|---|---|
+| Mutěnice | mutěnsko-hovoranský (ženy k Podluží) | skupina B podlužácká | znaky jako Podluží | Mutěnsko-Hovoransko; nově kroj Podluží | MAS Jižní Slovácko; DSO Mutěnka |
+| Hovorany | totéž | skupina B | farnost na mezi slovenského nářečí; znaky jako Podluží | Mutěnsko-Hovoransko | Hovoransko, MAS Kyjovské Slovácko |
+| Čejč, Terezín, Karlín | totéž | skupina B | Čejč: nářečí celkem slovenské | Mutěnsko-Hovoransko; Karlín u Boháče krajní obec | Hovoransko |
+| Šardice | totéž; dřív fěrtůšky jako na Kyjovsku | skupina B | kroj polohanácký | ve výčtu Kyjovska chybí; Jelínková: JZ Kyjovska | Hovoransko |
+| Dubňany, Ratíškovice | dubňansko-milotský | skupina B | Ratíškovice: mez slovenského nářečí | Kyjovsko – jižní | Hodonínsko (Ratíškovice i Nový Dvůr) |
+| Milotice, Vacenovice, Svatobořice-Mistřín | dubňansko-milotský | skupina B | mez slovenského nářečí | Kyjovsko – jižní | Nový Dvůr |
+| Vracov | vracovský (vlastní) | skupina F | kroj polohanácký | ve výčtu Kyjovska chybí | kyjovský děkanát |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **Mutěnsko-Hovoransko ke Kyjovsku:**
 - Mužský kroj je podle Klvani blízký dubňansko-milotskému; Teturová (2014) okrsek počítá do Kyjovska.
@@ -242,7 +241,7 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 - NÚLK I vede Mutěnsko-Hovoransko jako oblast mimo národopisné Kyjovsko; Mutěnice podle NÚLK II nově nosí podlužácký kroj (podle Matuszkové 2014 úplně od 60. let 20. století) a jsou v MAS s Podlužím; k podlužáckému kroji se hlásí i text obce na portálu Kudy z nudy.
 - Pozor: stejná skupina B zahrnuje i jižní Kyjovsko, které nikdo k Podluží neřadí. Skupina tedy sama o sobě Podluží neznamená.
 
-**Dělit jižní a severní Kyjovsko:** shodují se Klvaňa (1899 i 1918), NÚLK I, Hrbáčová, Teturová i Šimša; seznam obcí je ve všech stejný. Klvaňův výrok o tom, že severní obce se nepočítaly za Slováky, je vhodná zajímavost na plakát.
+**Dělit jižní a severní Kyjovsko:** shodují se Klvaňa (1899 i 1918), NÚLK I, Hrbáčová, Teturová i Šimša; seznam obcí je ve všech stejný. Podle Klvani se severní obce nepočítaly za Slováky.
 
 **Vracov:** všechny prameny mu dávají vlastní typ; ke Kyjovsku ho řadí Teturová a Šimša, NÚLK I ho mezi obcemi Kyjovska nemá, historicky patřil k bzeneckému panství.
 
@@ -257,11 +256,11 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ## 4. Severní okraj Uherskohradišťska: kde končí Slovácko
 
-### Otázka a varianty
+### Otázka a názory
 
-- **Napajedla, Halenkovice, Žlutava, Spytihněv, Komárov, Šarovy, Košíky:** uvnitř (dnešní návrh), nebo přechod k Hané a Zlínsku?
-- **Pohořelice (automaticky doplněno) a Oldřichovice (dnes mimo návrh):** obě leží mezi Napajedly a Komárovem.
-- **Otrokovice, Kvasice, Tlumačov:** dnes mimo; mají zůstat mimo?
+- **Napajedla, Halenkovice, Žlutava, Spytihněv, Komárov, Šarovy, Košíky:** uvnitř, nebo přechod k Hané a Zlínsku?
+- **Pohořelice a Oldřichovice:** obě leží mezi Napajedly a Komárovem.
+- **Otrokovice, Kvasice, Tlumačov:** mimo, nebo na okraji?
 
 ### Co říkají prameny
 
@@ -284,34 +283,33 @@ k Uherskohradišťsku, ať se rozhodne zbytek jakkoli.
 
 ### Po obcích
 
-| obec | Klvaňa 1899 | Bartoš 1886 | Boháč 1922 | NÚLK V 2002 | UNESCO 2004 | návrh dnes |
-|---|---|---|---|---|---|---|
-| Napajedla | krajní osada | počátek slovenského nářečí na levém břehu | krajní (město) | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Halenkovice | krajní; velehradsko-spytinovský | slovenské nářečí | krajní | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Žlutava | krajní; velehradsko-spytinovský částečně | slovenské nářečí | krajní | chybí (Jelínková: Napajedelsko) | chybí | Uherskohradišťsko |
-| Spytihněv | velehradsko-spytinovský | první osada dolského nářečí | uvnitř | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Komárov, Šarovy | krajní; bilovský | – | krajní | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Košíky | krajní; velehradsko-spytinovský | – | krajní | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Pohořelice | – | nepřímo uvnitř (jižně od čáry Bohuslavice – Lhota; slabé) | nejmenována | chybí | chybí | Uherskohradišťsko (automaticky) |
-| Oldřichovice | – | nepřímo uvnitř | nejmenována | chybí | chybí | mimo návrh |
-| Topolná, Kněžpole, Bílovice, Nedachlebice | bilovský | levý břeh – slovenské | uvnitř | Uherskohradišťsko | Slovácko | Uherskohradišťsko |
-| Otrokovice | mimo (za Napajedly) | mimo | za ústím Dřevnice – mimo | chybí | chybí | mimo |
-| Kvasice, Tlumačov | mimo (Tlumačov jako mez řeči) | Nová Dědina u Kvasic ještě slovenská | mimo | chybí | chybí | mimo |
+| obec | Klvaňa 1899 | Bartoš 1886 | Boháč 1922 | NÚLK V 2002 | UNESCO 2004 |
+|---|---|---|---|---|---|
+| Napajedla | krajní osada | počátek slovenského nářečí na levém břehu | krajní (město) | Uherskohradišťsko | Slovácko |
+| Halenkovice | krajní; velehradsko-spytinovský | slovenské nářečí | krajní | Uherskohradišťsko | Slovácko |
+| Žlutava | krajní; velehradsko-spytinovský částečně | slovenské nářečí | krajní | chybí (Jelínková: Napajedelsko) | chybí |
+| Spytihněv | velehradsko-spytinovský | první osada dolského nářečí | uvnitř | Uherskohradišťsko | Slovácko |
+| Komárov, Šarovy | krajní; bilovský | – | krajní | Uherskohradišťsko | Slovácko |
+| Košíky | krajní; velehradsko-spytinovský | – | krajní | Uherskohradišťsko | Slovácko |
+| Pohořelice | – | nepřímo uvnitř (jižně od čáry Bohuslavice – Lhota; slabé) | nejmenována | chybí | chybí |
+| Oldřichovice | – | nepřímo uvnitř | nejmenována | chybí | chybí |
+| Topolná, Kněžpole, Bílovice, Nedachlebice | bilovský | levý břeh – slovenské | uvnitř | Uherskohradišťsko | Slovácko |
+| Otrokovice | mimo (za Napajedly) | mimo | za ústím Dřevnice – mimo | chybí | chybí |
+| Kvasice, Tlumačov | mimo (Tlumačov jako mez řeči) | Nová Dědina u Kvasic ještě slovenská | mimo | chybí | chybí |
 
-### Co svědčí pro kterou variantu
+### O co se jednotlivé názory opírají
 
 **Napajedla, Halenkovice, Spytihněv, Komárov, Šarovy, Košíky uvnitř:** shodují se všechny prameny od roku 1886 do 2004
 (nářečí, kroj, hranice Klvaňova i Boháčova, výčet NÚLK, seznam z nominace verbuňku, hody s právem). Žádný pramen je
-neklade k Hané. Tohle místo sporné není; sporný je jen ráz (valašské osídlení Halenkovic a Žlutavy, které Klvaňa
+neklade k Hané. Různě se hodnotí jen ráz (valašské osídlení Halenkovic a Žlutavy, které Klvaňa
 i Jelínková zmiňují jako dávno přizpůsobené).
 
 **Žlutava:** uvnitř podle Bartoše, Klvani (částečně), Boháče a Jelínkové; chybí ve výčtech NÚLK V a v seznamu z roku 2004.
-Nejspíš opomenutí malé obce, ale stojí za poznámku.
+Nejspíš jde o opomenutí malé obce.
 
 **Pohořelice a Oldřichovice:** žádný pramen je nejmenuje. Leží mezi Napajedly a Komárovem, které uvnitř jsou, a jižně
-od Bartošovy nářeční čáry Bohuslavice – Hrubá Lhota. Je to můj nepřímý a slabý závěr (Bartošovo „slovenské nářečí“
-zahrnuje i zlínské podřečí, užší „kmen slovenský“ začíná až u Napajedel); pokud zůstanou Pohořelice uvnitř,
-měly by být kvůli souvislosti uvnitř i Oldřichovice.
+od Bartošovy nářeční čáry Bohuslavice – Hrubá Lhota. Je to nepřímý a slabý doklad (Bartošovo „slovenské nářečí“
+zahrnuje i zlínské podřečí, užší „kmen slovenský“ začíná až u Napajedel).
 
 **Otrokovice, Kvasice, Tlumačov mimo:** Boháč končí hranici u ústí Dřevnice, výčty NÚLK je nemají, Malach a Válka
 řadí Otrokovice k Hané. Pro zařazení mluví jen nářečí (Wikipedie o Otrokovicích, Bartoš o Nové Dědině u Kvasic – v jeho
@@ -330,33 +328,14 @@ měly by být kvůli souvislosti uvnitř i Oldřichovice.
 
 Pozor: doména `mas-dolnimorava.cz` dnes nese cizí reklamní odkazy; MAS sídlí na `jiznislovacko.cz`.
 
-## Nesrovnalosti v dnešním návrhu a textu webu
+## Poznámky k pramenům
 
-1. **Újezdec u Osvětiman je v návrhu u Kyjovska**, zatímco všichni sousedé v okrese Uherské Hradiště jsou
-   u Uherskohradišťska. Text webu přitom říká, že se návrh u Podchřibí drží NÚLK. Výčet NÚLK Újezdec vynechal,
-   Park Rochus ho k Uherskohradišťsku řadí. Navrhuji ruční opravu na Uherskohradišťsko.
-2. **Text webu u Podchřibí jmenuje Stříbrnice jako obec osvětimansko-domanínského typu.** Stříbrnice mají typ buchlovský
-   (s Buchlovicemi a Břestkem); k osvětimansko-domanínskému patří Osvětimany, Medlovice, Hostějov, Újezdec, Syrovín,
-   Těmice, Domanín. V datech je to správně, chyba je jen ve větě na webu.
-3. **Tatáž věta říká, že typ je „ve skupině s kroji severního Kyjovska“.** To platí pro Klvaňu 1918; Klvaňa 1899 týž kroj
-   popisuje jako velmi podobný starému hradišťskému. Stojí za doplnění, protože to mění váhu důkazů.
-4. **Koryčany, Blišice a Lískovec** jsou v návrhu u Kyjovska s odůvodněním „u Niederleho hejtmanství Kyjov“. V Klvaňově
-   hranici z roku 1899 chybějí, NÚLK má na jejich místě „Jižní Hanou“ a seznam z roku 2004 je neuvádí. Web by měl
-   zařazení označit jako slabě podložené (zaniklý okraj), ne jen „bez krojového typu“.
-5. **Hodonín u Podluží:** ani Klvaňa, ani NÚLK II ho mezi podlužáckými obcemi nejmenují a NÚLK používá pojem
-   „Hodonínsko“ / „hodonínské Dolňácko“. Text webu zmiňuje Hodonínsko jen jako část „širšího Kyjovska“.
-6. **Mutěnsko-hovoranský typ je v návrhu u Kyjovska podle pravidla „Niederle B8“.** Klvaňova skupina B se ale jmenuje
-   břeclavsko-hodoňská čili podlužácká a NÚLK I oblast z národopisného Kyjovska vyjímá. Pravidlo tedy nevychází
-   z pramene, je to volba; web ji mezi prozatímními volbami neuvádí.
-7. **Oldřichovice u Napajedel v návrhu chybějí**, sousední Pohořelice jsou doplněny automaticky. Obě obce jsou na tom
-   pramenně stejně.
-8. **Strany u Bartoše v `zdrojove_seznamy_obci.csv`** (s. 46 a 48 pro dolské nářečí) nesouhlasí se značkami v OCR:
-   výčet „Doláků kroje slovenského“ končí arch značkou „4*“ a následuje záhlaví strany 52, takže je nejspíš na s. 51;
-   skupina „polohanáckého“ kroje a Bzenec s Koryčany jsou až za ní. Ověřit ve skenu.
-9. **„Cerony“ nejsou chyba přepisu Sečkové:** Klvaňa 1899 má „ve Spytinově, Babicích, Ceronech a Huštěnovicích“
-   (strana 5, poř. 6). Hledat je tedy mezi Babicemi a Huštěnovicemi.
-
-Dvě věci, které se hodí jiným bodům: (a) dokument Zlínského kraje o hodech s právem říká, že u Veselí
-nad Moravou „se etnograficky láme“ uherskohradišťské Dolňácko směrem ke Strážnici (k bodu Veselsko a Ostrožsko);
-(b) seznam obcí Slovácka z nominace verbuňku (2004) obsahuje i Mikulov a je použitelný jako další sloupec matice
-pro vnější hranici – není úplný (192 jmen ze 194 uváděných, chybí mj. Žlutava a téměř celé Luhačovské Zálesí).
+- **Strany u Bartoše v `zdrojove_seznamy_obci.csv`** (s. 46 a 48 pro dolské nářečí) nesouhlasí se značkami v OCR:
+  výčet „Doláků kroje slovenského“ končí arch značkou „4*“ a následuje záhlaví strany 52, takže je nejspíš na s. 51;
+  skupina „polohanáckého“ kroje a Bzenec s Koryčany jsou až za ní. Ověřit ve skenu.
+- **„Cerony“ nejsou chyba přepisu Sečkové:** Klvaňa 1899 má „ve Spytinově, Babicích, Ceronech a Huštěnovicích“
+  (strana 5, poř. 6).
+- Dokument Zlínského kraje o hodech s právem říká, že u Veselí nad Moravou „se etnograficky láme“ uherskohradišťské
+  Dolňácko směrem ke Strážnici (k území Veselsko a Ostrožsko).
+- Seznam obcí Slovácka z nominace verbuňku (2004) obsahuje i Mikulov. Není úplný: má 192 jmen ze 194 uváděných, chybí
+  mj. Žlutava a téměř celé Luhačovské Zálesí.
