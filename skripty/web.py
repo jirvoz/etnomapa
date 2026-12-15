@@ -70,7 +70,7 @@ KONCEPTY = [
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
     ("G", "koncept_G_jednoducha", "Jednoduchá",
      "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř, takže nepotřebuje legendu, patnáct měst "
-     "a řeky Morava, Dyje a Olšava. List je A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
+     "a obcí a řeky Morava, Dyje a Olšava. List je A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
      "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, "
      "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF se dá vytisknout i velká.",
      "Jen nejdůležitější města, žádné dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí "
@@ -96,7 +96,7 @@ KONCEPTY = [
      "toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945.",
      "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
      "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě "
-     "dědiny. Malé dědiny jsou napsané drobně: na A3 je nejmenší písmo 3,6 bodu, koncept počítá s formátem A1 až A0. "
+     "dědiny. Malé dědiny jsou napsané drobně: na A3 je nejmenší písmo 3,6 bodu, mapa počítá s formátem A1 až A0. "
      "Krojové okrsky neukazuje."),
     ("L", "koncept_L_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
@@ -119,12 +119,12 @@ PORADI = ["Uherskohradišťsko", "Uherskobrodsko", "Strážnicko", "Kyjovsko", "
 # krátké charakteristiky (orientační; zdroj: Wikipedie, přednášky M. Šimši, nominace verbuňku)
 POPIS = {
     "Uherskohradišťsko": "Střed Dolňácka: od Napajedel a Halenkovic přes Uherské Hradiště a Kunovice po Hluk, na západě "
-                         "Buchlovsko a podhůří Chřibů. V návrhu k němu patří i Ostrožsko. V Kunovicích a v Hluku "
+                         "Buchlovsko a podhůří Chřibů. Na mapě k němu patří i Ostrožsko. V Kunovicích a v Hluku "
                          "se jezdí jízda králů.",
     "Uherskobrodsko": "Dolňácko pod Bílými Karpatami: Uherský Brod, Vlčnov, Nivnice, Bánov. NÚLK sem řadí 19 obcí; "
-                      "návrh přidává Bojkovsko a podle Plockovy mapy Strání s Březovou (sporné, šrafou). Vlčnovská jízda králů "
+                      "na mapě k němu patří i Bojkovsko a podle Plockovy mapy Strání s Březovou (sporné, šrafou). Vlčnovská jízda králů "
                       "se koná každý rok.",
-    "Strážnicko": "Strážnice, Petrov, Sudoměřice a Radějov; v návrhu i Veselsko (Veselí nad Moravou, Vnorovy, "
+    "Strážnicko": "Strážnice, Petrov, Sudoměřice a Radějov; na mapě i Veselsko (Veselí nad Moravou, Vnorovy, "
                   "Kněždub, Hroznová Lhota). Od roku 1946 se tu koná Mezinárodní folklorní festival; ve Strážnici "
                   "pracuje modrotisková dílna.",
     "Kyjovsko": "Kyjovské Dolňácko: severní část kolem Kyjova a jižní kolem Dubňan, Milotic a Svatobořic-Mistřína; "
@@ -154,7 +154,7 @@ ZAJIMAVOSTI = [
     "<strong>jízdu králů</strong> (2011; Vlčnov, Hluk, Kunovice, Skoronice) a spolu s dalšími zeměmi "
     "<strong>modrotisk</strong> (2018; dílna ve Strážnici).",
     "Josef Klvaňa popsal už roku 1899 na Slovácku <strong>28 krojových okrsků</strong> a ke každému vyjmenoval obce; "
-    "v monografii Moravské Slovensko (1918) je seskupil do osmi skupin. Z jeho seznamů pracovní návrh hranic vychází.",
+    "v monografii Moravské Slovensko (1918) je seskupil do osmi skupin. Z jeho seznamů vycházejí i hranice na mapě.",
     "Podle Klvani platilo <strong>„jedna farnost, jeden kroj“</strong>: krojové okrsky se kryly s velkými farnostmi "
     "17. a 18. století, protože různé kroje v jednom kostele by budily posměch.",
     "V <strong>Moravském Žižkově</strong> se nosil dvojí kroj. Obec vznikla koncem 18. století, osadili ji zčásti "
@@ -278,7 +278,7 @@ def data_osm():
 
 slovacko_osm_odvozena_data.gpkg (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do map:
   sidla     – sídla (OSM place=*) s názvem a počtem obyvatel; přidané atributy: stat (kód státu podle vrstvy staty),
-              region (podregion Slovácka podle pracovního návrhu Etnomapy), status (status obce podle RÚIAN,
+              region (podregion, do kterého sídlo řadí Etnomapa Slovácka), status (status obce podle RÚIAN,
               ČÚZK, 2026, CC BY 4.0)
   silnice   – hlavní silnice (OSM highway=*), sloučené podle třídy a zjednodušené
   zeleznice – železnice (OSM railway=rail), sloučené a zjednodušené
@@ -292,7 +292,7 @@ Postup vzniku: dotazy Overpass API (instance overpass-api.de) v souborech
 dotaz_overpass_silnice_zeleznice.txt, dotaz_overpass_sidla_vrcholy.txt (staženo 2026-12-11)
 a dotaz_overpass_hranice_sk_at.txt (staženo 2026-12-12), zpracování ve skriptu priprav_podklad.py
 (výřez kolem Slovácka, převod do lokálního příčného Mercatoru, sloučení a zjednodušení linií, připojení atributů).
-Data vstupují do map na https://etnomapa.kosarky.cz/ (koncepty A–{KONCEPTY[-1][0]}, PNG a PDF).
+Data vstupují do map na https://etnomapa.kosarky.cz/ (mapy A–{KONCEPTY[-1][0]}, JPG a PDF).
 Kontakt: {KONTAKT}
 """, encoding="utf-8")
 
@@ -319,7 +319,7 @@ a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/slovacko_osm_od
 a železnice</a>, <a href="data/dotaz_overpass_sidla_vrcholy.txt">sídla a vrcholy</a>,
 <a href="data/dotaz_overpass_hranice_sk_at.txt">hranice Slovensko–Rakousko</a>) a
 <a href="data/priprav_podklad.py">skript zpracování</a>.</li>
-<li><strong>Počty obyvatel</strong> (koncept K): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 –
+<li><strong>Počty obyvatel</strong> (mapa K): Český statistický úřad, Výsledky Sčítání lidu, domů a bytů 2021 –
 <a href="https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data">otevřená data</a> (počet obyvatel základních
 sídelních jednotek), licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
 <a href="https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu">Podmínky pro využívání
@@ -331,7 +331,7 @@ fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>
 </ul>
 <p class="pozn">Detailní mapy u sporných území jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
-se kterými jsme zařazení porovnávali, se tu nezveřejňují.</p>
+se kterými je zařazení porovnané, se tu nezveřejňují.</p>
 """
 
 
@@ -474,7 +474,6 @@ h2{font-size:1.75rem;margin:2.6em 0 .6em;padding-top:.4em;border-top:1px solid v
 h3{font-size:1.15rem;margin:0 0 .3em}
 .lead{font-size:1.15rem;max-width:60em;margin:.2em 0 .8em}
 .uvod{max-width:60em;margin:.2em 0 .8em}
-.stav{display:inline-block;background:#fdeeba;border:1px solid #e3c65a;border-radius:6px;margin:.2em 0 .6em;padding:.3em .8em;font-size:.95rem}
 nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
 .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
@@ -534,8 +533,8 @@ def stranka(stat, reg, sp):
     sporne, n_duk, n_pram, n_obci = sporne_html()
     k_html = []
     for kod, jm, nazev, popis, plus, minus in KONCEPTY:
-        k_html.append(f"""<article class="card" id="koncept-{kod}">
-<a href="img/{jm}.jpg"><img src="img/{jm}_nahled.jpg" alt="Koncept {kod} – {e(nazev)}: náhled mapy Slovácka" loading="lazy"></a>
+        k_html.append(f"""<article class="card" id="mapa-{kod}">
+<a href="img/{jm}.jpg"><img src="img/{jm}_nahled.jpg" alt="Mapa {kod} – {e(nazev)}: náhled mapy Slovácka" loading="lazy"></a>
 <div class="in"><h3><span class="kod">{kod}</span>{e(nazev)}</h3>
 <p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p>
 <div class="odkazy"><a href="img/{jm}.jpg">Velký náhled</a><a href="pdf/{jm}.pdf">PDF pro tisk (vektor)</a></div></div>
@@ -556,14 +555,14 @@ def stranka(stat, reg, sp):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Etnografická mapa – národopisné regiony Slovácka (pracovní verze)</title>
-<meta name="description" content="Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} návrhů vzhledu, zajímavosti a sporná území s různými názory pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.">
+<title>Etnografická mapa – národopisné regiony Slovácka</title>
+<meta name="description" content="Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} podob mapy od podrobné po uměleckou, zajímavosti a sporná území s různými názory pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#b5121b">
 <meta property="og:title" content="Etnografická mapa – národopisné regiony Slovácka">
-<meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} návrhů vzhledu k tisku, zajímavosti a sporná území s různými názory pramenů.">
+<meta property="og:description" content="Mapa národopisných regionů Slovácka volně ke stažení: {POCET} podob mapy k tisku, zajímavosti a sporná území s různými názory pramenů.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://etnomapa.kosarky.cz/">
 <meta property="og:image" content="https://etnomapa.kosarky.cz/img/koncept_B_atlasova_s_reliefem_nahled.jpg">
@@ -574,26 +573,25 @@ def stranka(stat, reg, sp):
 <h1>Etnografická mapa</h1>
 <p class="lead">Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem
 a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení
-pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Tady je {POCET} návrhů
-vzhledu s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů.</p>
+pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu {POCET} podob
+mapy s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů.</p>
 <p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo potřebuje mapu
 s regiony rozdělenými jinak nebo jen v jiném vzhledu, najde v <a href="{REPO}">repozitáři projektu</a> data,
 skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
 <a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
-<p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkujeme.
+<p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkuji.
 Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
-<p class="stav"><strong>Pracovní verze, {DATUM}.</strong></p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit i upravovat pod licencí CC BY-NC 4.0 (uveďte zdroj,
 nepoužívejte komerčně); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>
-<nav><a href="#koncepty">Návrhy vzhledu</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
-<a href="#sporne">Sporná území</a><a href="#postup">Jak mapa vzniká</a><a href="#prameny">Prameny</a>
+<nav><a href="#mapy">Mapy</a><a href="#zajimavosti">Zajímavosti</a><a href="#regiony">Podregiony</a>
+<a href="#sporne">Sporná území</a><a href="#postup">Jak mapa vznikla</a><a href="#prameny">Prameny</a>
 <a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na GitHubu</a></nav>
 </div></header>
 <main class="wrap">
 
-<h2 id="koncepty">{POCET.capitalize()} návrhů vzhledu</h2>
-<p class="pozn">Všechny návrhy kreslí stejná data a stejné pracovní hranice, liší se jen výtvarným pojetím. Seřazené jsou od nejpraktičtějšího
-po nejvíc umělecký.
+<h2 id="mapy">{POCET.capitalize()} podob mapy</h2>
+<p class="pozn">Všechny mapy kreslí stejná data a stejné hranice, liší se jen pojetím. Seřazené jsou od nejpraktičtější
+po nejvíc uměleckou.
 Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
 Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="grid">
@@ -602,7 +600,7 @@ Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z ve
 
 <h2 id="zajimavosti">Slovácko v číslech a zajímavosti</h2>
 <div class="tiles">
-<div class="tile"><b>{cislo(stat['plocha'])} km²</b><span>rozloha pracovního vymezení</span></div>
+<div class="tile"><b>{cislo(stat['plocha'])} km²</b><span>rozloha Slovácka na mapě</span></div>
 <div class="tile"><b>9</b><span>podregionů na mapě</span></div>
 <div class="tile"><b>{stat['obce']}</b><span>obcí ({stat['ku']} katastrálních území)</span></div>
 <div class="tile"><b>28</b><span>krojových okrsků popsal J. Klvaňa (1899)</span></div>
@@ -611,13 +609,13 @@ Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z ve
 <div class="tile"><b>{cislo(n_duk)}</b><span>dokladů ze {n_pram} pramenů ke sporným územím</span></div>
 </div>
 <ul class="fakta">{z_html}</ul>
-<p class="pozn">Rozloha a počty obcí jsou spočítané z pracovního návrhu hranic a změní se s ním.</p>
+<p class="pozn">Rozloha a počty obcí jsou spočítané z hranic na mapě; při jiném vymezení by vyšly jinak.</p>
 
-<h2 id="regiony">Podregiony v pracovním návrhu</h2>
+<h2 id="regiony">Podregiony na mapě</h2>
 <div class="tab"><table>
 <thead><tr><th>Podregion</th><th>Města</th><th>Obcí</th><th>Katastrů</th><th>km²</th><th>Krojové typy (Niederle 1923)</th><th>Stručně</th></tr></thead>
 <tbody>{''.join(r_html)}</tbody></table></div>
-<p class="pozn">Počty platí pro pracovní návrh. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>
+<p class="pozn">Počty platí pro hranice na mapě. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>
 
 <h2 id="sporne">Sporná území: různé názory na rozdělení</h2>
 <p>Hranice národopisných oblastí nejsou čáry, ale přechodová pásma, a badatelé je vedou různě podle toho, zda vycházejí
@@ -631,39 +629,38 @@ dokladů ze {n_pram} pramenů pro {n_obci} obcí a ze čtyř map jiných autorů
 <div class="tab" style="margin-top:.8em"><table>
 <thead><tr><th>Katastrální území</th><th>Obec</th><th>V mapě</th><th>V čem se prameny liší</th><th>Území</th></tr></thead>
 <tbody>{sp_html}</tbody></table></div></details>
-<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí? Právě takové místní
-znalosti mapa potřebuje.</p>
+<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
+Napište mi na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 
-<h2 id="postup">Jak mapa vzniká</h2>
+<h2 id="postup">Jak mapa vznikla</h2>
 <ul class="fakta">
 <li>Podregiony se skládají z <strong>katastrálních území</strong>, ne z dnešních obcí: staré prameny jmenují
 vesnice, které jsou dnes sloučené, a velká města zasahují do více oblastí.</li>
 <li>Každý pramen je převedený do tabulky „katastr × pramen“. Přednost mají seznamy obcí NÚLK (2000–2003), pak
 Niederleho krojové typy (1923) a další práce; kde se prameny rozcházejí, je katastr označený jako sporný.
-Tabulka má dnes dvanáct pramenů včetně Klvaňových krojových okrsků z roku 1899 a seznamu obcí z nominace verbuňku.</li>
+Tabulka má dvanáct pramenů včetně Klvaňových krojových okrsků z roku 1899 a seznamu obcí z nominace verbuňku.</li>
 <li>Mapa je v lokálním příčném Mercatorově zobrazení se středem na Slovácku, takže sever míří přesně nahoru.
 Na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
-<li>Zařazení jsme porovnali se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
-kraje 2017 a Jeřábkova mapa): mapy jsme umístili do souřadnic a po katastrech přečetli, kam kterou obec kreslí.</li>
-<li>Další krok: vybrat vzhled hotové mapy.</li>
+<li>Zařazení je porovnané se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
+kraje 2017 a Jeřábkova mapa): každá je umístěná do souřadnic a po katastrech je z ní přečtené, kam kterou obec kreslí.</li>
 </ul>
 
 <h2 id="prameny">Prameny a podklady</h2>
 <ul class="fakta">{p_html}</ul>
 <p class="pozn">Podnětem k mapě byla Folklorní mapa Moravy (J. Plocek, Gnosis Brno 2002). Její kresbu ani rozvržení
-nepřebíráme.
-Pro porovnání jsme ji po katastrech přečetli (sloupec „Plocek 2002“ u sporných území) a podle ní je zařazení Strání
+nepřebírám.
+Pro porovnání je po katastrech přečtená (sloupec „Plocek 2002“ u sporných území) a podle ní je zařazení Strání
 a Březové k Uherskobrodsku (sporné území 2).</p>
 
 {licence_html()}
 
 <h2 id="kontakt">Kontakt</h2>
 <p>Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na <a href="mailto:{KONTAKT}">{KONTAKT}</a>.
-Zvlášť nás zajímá, kam podle vás patří obce ve sporných územích a jestli znáte další doklady.</p>
-<p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkujeme.
+Zvlášť mě zajímá, kam podle vás patří obce ve sporných územích a jestli znáte další doklady.</p>
+<p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkuji.
 Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>
 </main>
-<footer><div class="wrap">Etnomapa Slovácka · pracovní verze z {DATUM} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
+<footer><div class="wrap">Etnomapa Slovácka · verze z {DATUM} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
 a texty pod licencí <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.cs">CC BY-NC 4.0</a>;
 podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
 podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a> ·

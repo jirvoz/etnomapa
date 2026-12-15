@@ -1,7 +1,7 @@
 # AGENTS.md – jak pokračovat na Etnomapě Slovácka
 
 Návod pro každého, kdo chce na mapě pracovat dál nebo si ji upravit podle sebe, ať je to člověk,
-nebo AI agent. Co se zjistilo, odkud jsou podklady a co zbývá udělat, popisuje `README.md`.
+nebo AI agent. Co se zjistilo a odkud jsou podklady, popisuje `README.md`.
 Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet.
 
 Projekt: vektorová plakátová mapa národopisných podregionů Slovácka. Podnětem byla *Folklorní mapa Moravy*

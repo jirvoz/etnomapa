@@ -4,10 +4,10 @@ Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký p
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
-Stav k 2026-12-15: sesbírané podklady, přehled sporných území s různými názory pramenů, přiřazení katastrů k podregionům, **dvanáct konceptů
-vzhledu mapy** (A–L, seřazené od nejpraktičtějšího po nejvíc umělecký) (`koncepty/`) a veřejná stránka **https://etnomapa.kosarky.cz** s koncepty, zajímavostmi
-a spornými územími. Zařazení katastrů v mapě určují pravidla ve `skripty/navrh_regionu.py` a ruční opravy
-v `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Výsledný vzhled zatím vybraný není; finální mapa nakreslená není.
+Výsledek: **dvanáct podob mapy** (A–L, seřazené od nejpraktičtější po nejvíc uměleckou; `koncepty/`), přiřazení katastrů
+k podregionům, přehled sporných území s různými názory pramenů a veřejná stránka **https://etnomapa.kosarky.cz** s mapami
+ke stažení, zajímavostmi a spornými územími. Verze: prosinec 2026. Zařazení katastrů v mapě určují pravidla ve `skripty/navrh_regionu.py` a ruční opravy
+v `seznamy_obci/navrh_regionu_rucni_opravy.csv`.
 
 **Sporná území** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html` (nebo `PREHLED.md`).
 Ke každému z dvanácti území jsou tam názory pramenů na jeho zařazení s doklady, výřezy čtyř zdrojových map s hranicemi
@@ -116,8 +116,8 @@ z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže
 - `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
 - `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
 
-### `koncepty/` – dvanáct návrhů vzhledu (PNG náhled, PDF a SVG vektor, formát A3, koncept G A5)
-Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejvíc umělecký (stará mapa, ze jmen, řezy krajinou).
+### `koncepty/` – dvanáct podob mapy (PNG náhled, PDF a SVG vektor, formát A3, mapa G A5)
+Pořadí je od nejpraktičtější (podrobná, atlasová, rejstřík) po nejvíc uměleckou (stará mapa, ze jmen, řezy krajinou).
 
 | soubor | pojetí |
 |---|---|
@@ -127,7 +127,7 @@ Pořadí je od nejpraktičtějšího (podrobná, atlasová, rejstřík) po nejv�
 | `koncept_D_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
 | `koncept_E_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
 | `koncept_F_cernobila` | černě na bílém papíře, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
-| `koncept_G_jednoducha` | pro malé formáty (A5, pohlednice, obrázek v článku nebo prezentaci): devět plných ploch s názvem uvnitř, bez legendy, patnáct měst, Morava, Dyje a Olšava, zjednodušené zaoblené hranice |
+| `koncept_G_jednoducha` | pro malé formáty (A5, pohlednice, obrázek v článku nebo prezentaci): devět plných ploch s názvem uvnitř, bez legendy, patnáct měst a obcí, Morava, Dyje a Olšava, zjednodušené zaoblené hranice |
 | `koncept_H_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
 | `koncept_I_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
 | `koncept_J_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
@@ -363,15 +363,12 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
 
 ---
 
-## 5. Další kroky
-1. **Vybrat koncept vzhledu** (A–L) nebo kombinaci, formát (A1–B0, na šířku/na výšku) a míru podrobnosti
-   (jen města, nebo všechny dědiny). Krojové okrsky jsou odstínem a popiskem.
-2. Případné změny zařazení obcí zapsat do `navrh_regionu_rucni_opravy.csv` a spustit skripty 2–5. Nové prameny
-   ke sporným územím doplnit do textů ve `sporne_prehled.py`.
-3. Porovnání s mapami je hotové (`sporne_body/mapy/`, `seznamy_obci/cteni_map_KU_vse.csv`, mimo git). V knihovně zbývá ověřit
-   Jeřábka 2000, Národopisnou encyklopedii 2007, Klvaňu 1918 a Tarcalové Mapu krojů (seznam v `PREHLED.md`).
-4. Dotáhnout vybraný koncept do tiskové kvality: ruční doladění popisků,
-   legenda, tiráž; export PDF pro tiskárnu (CMYK).
+## 5. Úpravy, tisk a licence
+- **Jiné zařazení obcí:** zapsat do `navrh_regionu_rucni_opravy.csv` a spustit skripty 2–5. Nové prameny
+  ke sporným územím se doplňují do textů ve `sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
+- **Prameny:** které jsou přečtené a které ne, uvádí `sporne_body/PREHLED.md`.
+- **Tisk:** PDF jsou vektorová a dají se zvětšit na A1 až B0; jen stínovaný reliéf a textura papíru jsou vložené
+  obrázky, při velkém zvětšení měkčí než kresba. Barvy jsou v RGB; pokud tiskárna žádá CMYK, je potřeba PDF převést.
 
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY-NC 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,

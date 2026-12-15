@@ -5,7 +5,7 @@ Spuštění z kořene projektu:
     .venv/bin/python -I skripty/koncepty.py            # všechny
     .venv/bin/python -I skripty/koncepty.py A C        # jen vybrané (A–L)
 
-Hranice podregionů jsou PRACOVNÍ (viz skripty/navrh_regionu.py); koncepty slouží k výběru vzhledu.
+Všechny koncepty kreslí stejné hranice podregionů (viz skripty/navrh_regionu.py), liší se vzhledem.
 """
 import sys
 import math
@@ -30,7 +30,8 @@ from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad,
 A3 = (420, 297)
 STRED = (-9750, -3600)        # střed Slovácka v lokálním TM
 OKRESNI = {"Hodonín", "Břeclav", "Uherské Hradiště", "Zlín", "Kroměříž", "Vyškov", "Brno", "Vsetín"}
-POZN = ("PRACOVNÍ NÁVRH (prosinec 2026) · hranice podle NÚLK 2000–2003, J. Klvani 1899/1918 a dalších pramenů · "
+VERZE = "prosinec 2026"         # vydání map, píše se do tiráže
+POZN = (f"Verze {VERZE} · hranice podle NÚLK 2000–2003, J. Klvani 1899/1918 a dalších pramenů · "
         "šrafa: přechodné pásmo nebo tradice přenesená po roce 1945")
 
 
@@ -289,8 +290,8 @@ def koncept_A(D):
              + ("\n* typ, který Niederle řadí k sousednímu podregionu" if cizi else ""), fontsize=4.6,
              family="Open Sans", style="italic", va="top", color="#444", linespacing=1.3)
     meritko_graficke(axv, px, 24, M, km=(0, 5, 10, 20), font="Open Sans", fs=5)
-    axv.text(px, 14.5, "KONCEPT A – „podrobná“", fontsize=6.2, family="Open Sans", weight="bold")
-    axv.text(px, 11.6, "PRACOVNÍ NÁVRH VZHLEDU", fontsize=3.8, family="Open Sans", color="#333")
+    axv.text(px, 14.5, "MAPA A – „podrobná“", fontsize=6.2, family="Open Sans", weight="bold")
+    axv.text(px, 11.6, f"Verze {VERZE}", fontsize=3.8, family="Open Sans", color="#333")
     blok(axv, px, 9.6, ZDROJE, W - px - 8, 2.8, va="top", family="Open Sans", color="#555", lh=1.25)
     uloz(fig, "koncept_A_podrobna")
 
@@ -402,7 +403,7 @@ def koncept_B(D):
     meritko_graficke(axv, 285, 19.5, M, km=(0, 5, 10, 20, 30), font="Open Sans", fs=5.5)
     y = 1.6 + blok(axv, W - 9, 1.6, ZDROJE, 205, 3.0, ha="right", family="Open Sans", color="#555") + 0.9
     y += blok(axv, W - 9, y, POZN, 205, 3.4, ha="right", family="Open Sans", color="#333") + 0.9
-    axv.text(W - 9, y, "KONCEPT B – „atlasová“ s reliéfem", ha="right", fontsize=6.2, family="Open Sans", weight="bold")
+    axv.text(W - 9, y, "MAPA B – „atlasová“ s reliéfem", ha="right", fontsize=6.2, family="Open Sans", weight="bold")
     uloz(fig, "koncept_B_atlasova_s_reliefem")
 
 
@@ -529,7 +530,7 @@ def koncept_C(D):
              color="#1b1b1b")
     axv.text(xp, yt - 3.6, "mapa s rejstříkem měst a dědin", ha="left", va="center", fontsize=9.5, family=fnad,
              color="#555")
-    axv.text(W - okr, yt, "pracovní návrh\nprosinec 2026", ha="right", va="center", fontsize=8, family=fnad,
+    axv.text(W - okr, yt, f"verze\n{VERZE}", ha="right", va="center", fontsize=8, family=fnad,
              color="#555", linespacing=1.25)
     # označení sítě: písmena nad a pod mapou, čísla po stranách
     for i in range(nx):
@@ -600,8 +601,8 @@ def koncept_C(D):
         k += 1
     # měřítko a tiráž
     meritko_graficke(axv, okr + 0.3, okr + 7.2, M, km=(0, 5, 10, 20), font=font, fs=5, popis_meritka=False)
-    axv.text(okr, okr + 4.2, "KONCEPT C – „s rejstříkem“", fontsize=6.2, family=font, weight="bold", va="center")
-    axv.text(okr, okr + 1.2, "PRACOVNÍ NÁVRH VZHLEDU", fontsize=3.8, family=font, color="#333",
+    axv.text(okr, okr + 4.2, "MAPA C – „s rejstříkem“", fontsize=6.2, family=font, weight="bold", va="center")
+    axv.text(okr, okr + 1.2, f"Verze {VERZE}", fontsize=3.8, family=font, color="#333",
              va="center")
     blok(axv, okr + 74, okr + 12.4, ZDROJE, W - 2 * okr - 74, 2.8, va="top", family=font, color="#555", lh=1.25)
     uloz(fig, "koncept_C_s_rejstrikem")
@@ -855,9 +856,9 @@ def usporna(D, k):
     axv.text(Lx + 0.3 + 20e6 / M + 9, y - 5.6, f"1 : {M:,}".replace(",", " ") + " při tisku na A3", ha="left",
              va="center", fontsize=4.8, family=font, color="#555")
     nazev = "úsporná s reliéfem" if relief else "úsporná"
-    axv.text(Lx + Lw, y - 3.4, f"KONCEPT {k} – „{nazev}“", ha="right", va="center", fontsize=6.2, family=font,
+    axv.text(Lx + Lw, y - 3.4, f"MAPA {k} – „{nazev}“", ha="right", va="center", fontsize=6.2, family=font,
              weight="bold", color=TUS_D)
-    axv.text(Lx + Lw, y - 6.2, "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026)", ha="right", va="center", fontsize=3.8,
+    axv.text(Lx + Lw, y - 6.2, f"Verze {VERZE}", ha="right", va="center", fontsize=3.8,
              family=font, color="#444")
     blok(axv, Lx, y - 8.6, ZDROJE, Lw, 2.8, va="top", family=font, color="#666", lh=1.2)
     uloz(fig, "koncept_E_usporna_s_reliefem" if relief else "koncept_D_usporna")
@@ -1006,11 +1007,11 @@ def koncept_F(D):
                  weight="bold", color=KR, zorder=8, linespacing=1.0)
     meritko_graficke(axv, lx + 5, ly + 3.2, M, km=(0, 5, 10, 15), font=font, fs=5.2, barva=KR, svetla=POZ,
                      popis_meritka=False, vyska=1.3)
-    axv.text(lx + Lw - 5, ly + 4.4, "KONCEPT F – „černobílá“", ha="right",
+    axv.text(lx + Lw - 5, ly + 4.4, "MAPA F – „černobílá“", ha="right",
              va="center", fontsize=6, family=font, weight="bold", color=KR, zorder=8)
     # --- tiráž pod linkou
     axv.plot([okr, W - okr], [okr + pata + 0.6] * 2, color=KR, lw=0.6, zorder=7.2)
-    tiraz = "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026) · "
+    tiraz = f"Verze {VERZE} · "
     blok(axv, okr, okr + pata - 1.4, tiraz + ZDROJE, (W - 2 * okr) * 0.94, 2.6, va="top", family=font, color=KR,
          lh=1.2)
     for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):
@@ -1126,7 +1127,7 @@ def koncept_G(D):
              color=TUS_G)
     xt = 112                                                # blok měřítka a tiráže vpravo dole (mm)
     meritko_graficke(axv, xt, 23, M, km=(0, 10, 20), font=font, fs=6, barva=TUS_G, vyska=1.2, popis_meritka=False)
-    axv.text(xt, 18.4, "Koncept G – „jednoduchá“ · pracovní návrh (prosinec 2026)", ha="left", va="center", fontsize=4.6,
+    axv.text(xt, 18.4, f"Mapa G – „jednoduchá“ · verze {VERZE}", ha="left", va="center", fontsize=4.6,
              family=font, weight="semibold", color="#444")
     blok(axv, xt, 16.4, ZDROJE_BEZ_RELIEFU + " · " + LICENCE_MAPY, W - xt - 9, 3.6, va="top", family=font, color="#666",
          lh=1.25)
@@ -1253,7 +1254,7 @@ def koncept_H(D):
              family=fnad, color="#e7c98d", zorder=8)
     axv.text(okr + 152, yb + ban / 2 - 3.6, "krojové okrsky a přechodná pásma", ha="left", va="center",
              fontsize=9.5, family=fnad, color="#cbb89a", zorder=8)
-    axv.text(W - okr - 8, yb + ban / 2, "pracovní návrh\nprosinec 2026", ha="right", va="center", fontsize=8,
+    axv.text(W - okr - 8, yb + ban / 2, f"verze\n{VERZE}", ha="right", va="center", fontsize=8,
              family=fnad, color="#cbb89a", zorder=8, linespacing=1.25)
 
     # --- legenda: karty v barvě podregionu
@@ -1304,7 +1305,7 @@ def koncept_H(D):
     y += blok(axv, tx + 2, y, ZDROJE, sw, 3.0, family=font, color="#4a3d33", zorder=8) + 1.0
     y += blok(axv, tx + 2, y, POZN, sw, 3.4, family=font, color=NIT, zorder=8) + 2.6
     meritko_graficke(axv, tx + 4, y + 2.2, M, km=(0, 5, 10, 15), font=font, fs=5.5, barva=NIT, svetla=PLATNO)
-    axv.text(tx + tw - 2, y + 3.0, "KONCEPT H – „nástěnná“", ha="right", va="center", fontsize=6, family=font,
+    axv.text(tx + tw - 2, y + 3.0, "MAPA H – „nástěnná“", ha="right", va="center", fontsize=6, family=font,
              weight="bold", color=NIT, zorder=8)
     y += 8.6
     axv.add_patch(FancyBboxPatch((tx, okr + 2.5), tw, y - okr - 2.5, boxstyle="round,pad=0,rounding_size=2",
@@ -1321,7 +1322,7 @@ def koncept_H(D):
 BARVY_I = {"Podluží": "#cf1f2e", "Hanácké Slovácko": "#2c8c57", "Kyjovsko": "#f3b61a", "Strážnicko": "#1f4fa3",
            "Uherskohradišťsko": "#ee7a22", "Uherskobrodsko": "#8b1c3f", "Horňácko": "#232323",
            "Moravské Kopanice": "#28a3a3", "Luhačovské Zálesí": "#e7769c"}
-KARTY = {  # střediska; typické (jen ukázkový text pro rozvržení – před tiskem ověřit)
+KARTY = {  # střediska; typické
     "Podluží": ("Břeclav · Lanžhot · Hodonín", "vrtěná, červenice, malované žudro"),
     "Hanácké Slovácko": ("Klobouky · Hustopeče · Kobylí", "víno, zavádka a skočná"),
     "Kyjovsko": ("Kyjov · Vracov · Svatobořice-Mistřín", "Slovácký rok, skočná"),
@@ -1406,9 +1407,9 @@ def koncept_I(D):
                      color=ztmav(b, 0.7), va="center", zorder=7)
     meritko_graficke(axv, 17, 152.5, M, km=(0, 10, 20, 30), font=F, fs=5, barva="#555", svetla=krem, popis_meritka=False)
     y = 2.4 + blok(axv, W - 16, 2.4, ZDROJE, W - 32, 2.9, ha="right", family=F, color="#777") + 0.8
-    y += blok(axv, W - 16, y, POZN + " · texty na kartách jsou jen ukázka rozvržení", W - 32, 3.3, ha="right", family=F,
+    y += blok(axv, W - 16, y, POZN, W - 32, 3.3, ha="right", family=F,
               color="#555") + 0.9
-    axv.text(W - 16, y, "KONCEPT I – „moderní plakát“ (na výšku)", ha="right", fontsize=6, family=F, weight="bold", color="#1c1c1c")
+    axv.text(W - 16, y, "MAPA I – „moderní plakát“ (na výšku)", ha="right", fontsize=6, family=F, weight="bold", color="#1c1c1c")
     uloz(fig, "koncept_I_moderni_plakat")
 
 
@@ -1578,7 +1579,7 @@ def koncept_J(D):
                  color=SEPIE)
     meritko_graficke(axt, kx + 16, ky + 9, M, km=(0, 5, 10, 20), font="P052", fs=5.2, barva=SEPIE, svetla="#f6edd6",
                      popis_meritka=False)
-    axt.text(kx + kw_ / 2, ky + 4.2, f"měřítko 1 : {M:,} · koncept J – „stará mapa“ · pracovní návrh hranic".replace(",", " "),
+    axt.text(kx + kw_ / 2, ky + 4.2, f"měřítko 1 : {M:,} · mapa J – „stará mapa“ · verze {VERZE}".replace(",", " "),
              ha="center", va="center", fontsize=4, family="P052", style="italic", color=SEPIE)
     ruzice(axt, okr + 21, okr + 20, 13, barva=SEPIE, svetla="#f6edd6")
     blok(axt, W / 2, 1.4, ZDROJE, W - 2 * okr - 16, 3.0, ha="center", family="P052", color=SEPIE)
@@ -1995,9 +1996,9 @@ def koncept_K(D):
                      popis_meritka=False, vyska=1.3)
     # --- tiráž pod mapou
     axv.plot([okr, W - okr], [okr + pata + 0.3] * 2, color="#b5ada0", lw=0.4, zorder=7)
-    axv.text(okr, okr + pata - 3.2, "KONCEPT K – „ze jmen“", fontsize=6.2, family=font, weight="bold", va="center",
+    axv.text(okr, okr + pata - 3.2, "MAPA K – „ze jmen“", fontsize=6.2, family=font, weight="bold", va="center",
              color=tmava)
-    axv.text(okr + 36, okr + pata - 3.2, "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026) · jména sídel z OpenStreetMap, "
+    axv.text(okr + 36, okr + pata - 3.2, f"Verze {VERZE} · jména sídel z OpenStreetMap, "
              "u katastrů bez vlastního sídla název katastru · počty obyvatel: ČSÚ, Sčítání lidu, domů a bytů 2021, "
              "CC BY 4.0, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu; "
              "sečteno po katastrech (odvozený údaj)", fontsize=3.6, family=font, color="#4a4136", va="center")
@@ -2231,9 +2232,9 @@ def koncept_L(D):
 
     # --- tiráž pod mapou
     axv.plot([okr, W - okr], [okr + pata + 0.3] * 2, color="#3a3f49", lw=0.4, zorder=7)
-    axv.text(okr, okr + pata - 3.2, "KONCEPT L – „řezy krajinou“", fontsize=6.2, family=font, weight="bold", va="center",
+    axv.text(okr, okr + pata - 3.2, "MAPA L – „řezy krajinou“", fontsize=6.2, family=font, weight="bold", va="center",
              color=svetla)
-    axv.text(okr + 44, okr + pata - 3.2, "PRACOVNÍ NÁVRH VZHLEDU (prosinec 2026) · čárová kresba pro tisk i pro kreslicí "
+    axv.text(okr + 44, okr + pata - 3.2, f"Verze {VERZE} · čárová kresba pro tisk i pro kreslicí "
              "plotr", fontsize=3.6, family=font, color=seda, va="center")
     blok(axv, okr, okr + pata - 5.6, ZDROJE, (W - 2 * okr) * 0.94, 2.8, va="top", family=font, color="#8a909b", lh=1.25)
     uloz(fig, "koncept_L_rezy_krajinou")
