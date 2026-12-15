@@ -4,6 +4,7 @@ import math
 import numpy as np
 import geopandas as gpd
 import shapely
+from shapely import affinity
 from shapely.geometry import box
 import matplotlib
 matplotlib.use("Agg")
@@ -11,13 +12,15 @@ import matplotlib.pyplot as plt
 from matplotlib import patheffects as pe
 from matplotlib.colors import LightSource, to_rgb
 from matplotlib.patches import Rectangle, Polygon as MplPolygon
+from matplotlib.text import Text
 from pyproj import Transformer
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTDIR = ROOT / "koncepty"
 TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs"
 LL2TM = Transformer.from_crs(4326, TM, always_xy=True)
-plt.rcParams.update({"svg.fonttype": "none", "pdf.fonttype": 42, "axes.unicode_minus": False})
+# bez hintingu má text v PNG stejnou šířku jako v PDF a SVG (jinak se u drobného písma liší až o 5 %)
+plt.rcParams.update({"svg.fonttype": "none", "pdf.fonttype": 42, "axes.unicode_minus": False, "text.hinting": "no_hinting"})
 
 REGIONY = ["Podluží", "Hanácké Slovácko", "Kyjovsko", "Strážnicko", "Uherskohradišťsko",
            "Uherskobrodsko", "Horňácko", "Moravské Kopanice", "Luhačovské Zálesí"]
@@ -32,6 +35,11 @@ OKOLI = [
     (16.78, 48.62, "WEINVIERTEL", "AT"),
 ]
 STATY_POPIS = [(17.62, 48.635, "S L O V E N S K O"), (16.60, 48.66, "R A K O U S K O")]
+
+
+# Nejmenší písmo na listu (body), aby se dalo přečíst i vytištěné na A3 běžnou kancelářskou tiskárnou; platí pro popisky,
+# legendu i tiráž. `uloz` na menší písmo upozorní.
+MIN_PISMO = 5.0
 
 
 def mm(v):
@@ -183,6 +191,7 @@ class Popisovac:
         self.r = ax.figure.canvas.get_renderer()
         self.boxes = np.empty((0, 4))
         self.zakaz = []
+        self.nazvy = []                                      # plochy velkých názvů, kterým se popisky raději vyhnou
         self.pad = pad
         bb = ax.get_window_extent(self.r)
         self.axbb = (bb.x0, bb.y0, bb.x1, bb.y1)
@@ -207,6 +216,19 @@ class Popisovac:
         (x0, y0), (x1, y1) = axv.transData.transform([(x, y), (x + w, y + h)])
         self.zaber((x0, y0, x1, y1))
         self.zakaz.append((x0, y0, x1, y1))
+
+    def zaber_nazev(self, t, uhel, pevne=True):
+        """Zabere plochu velkého názvu `t`, který se teprve natočí o `uhel`: pevně (po kouscích podél textu, aby šikmý
+        název nezabral celý opsaný obdélník), nebo jen jako místo, kterému se `rozmisti` raději vyhne."""
+        bb = t.get_window_extent(self.r)
+        stred = ((bb.x0 + bb.x1) / 2, (bb.y0 + bb.y1) / 2)
+        dole = bb.y0 + 0.2 * t.get_fontsize() * self.ax.figure.dpi / 72      # názvy jsou verzálkami, pod účaří nic není
+        if not pevne:
+            self.nazvy.append(affinity.rotate(box(bb.x0, dole, bb.x1, bb.y1), uhel, origin=stred))
+            return
+        x = np.linspace(bb.x0, bb.x1, max(1, round(bb.width / bb.height * 4)) + 1 if abs(uhel) > 1 else 2)
+        for a, b in zip(x, x[1:]):
+            self.zaber(affinity.rotate(box(a, dole, b, bb.y1), uhel, origin=stred).bounds)
 
     def _bb(self, t):
         bb = t.get_window_extent(self.r)
@@ -245,30 +267,188 @@ class Popisovac:
         return t
 
 
-# popisky, které se kreslí vždy (i v konceptech bez popisků okrsků)
+    def _rozmer(self, text, kw):
+        """Šířka a výška textu v obrazovkových bodech; měří se písmem 10× větším, u drobného by zaokrouhlení
+        na pixely výsledek zkreslilo."""
+        pismo = {k: v for k, v in kw.items() if k in ("family", "weight", "style", "linespacing")}
+        t = self.ax.text(0, 0, text, fontsize=kw["fontsize"] * 10, transform=None, **pismo)
+        bb = t.get_window_extent(self.r)
+        t.remove()
+        return bb.width / 10, bb.height / 10
+
+    # polohy popisku u značky pro `rozmisti`: (vodorovně, svisle, posun podél značky v násobcích šířky, cena)
+    POLOHY = [(1, 0, 0, 0.0), (1, 1, 0, 0.15), (1, -1, 0, 0.2), (-1, 0, 0, 0.3), (0, 1, 0, 0.35), (0, -1, 0, 0.4),
+              (-1, 1, 0, 0.4), (-1, -1, 0, 0.45), (0, 1, 0.25, 0.4), (0, 1, -0.25, 0.45), (0, -1, 0.25, 0.45),
+              (0, -1, -0.25, 0.5)]
+
+    def rozmisti(self, polozky, cas=60):
+        """Rozmístí všechny popisky najednou tak, aby se nepřekrývaly a nezakrývaly cizí značky, co nejvíc jich bylo
+        popsaných a stály v co nejlepších polohách (celočíselná úloha, řeší HiGHS ze scipy).
+
+        Položka je slovník: `texty` [(text, cena)] jsou podoby popisku od nejlepší, `kw` parametry písma, `vaha` cena
+        za vynechání. Popisek u značky má `bod` (x, y v m), `znacka` (průměr v bodech), `odstup` (body) a může mít
+        `oblast`, ze které nemá přesahovat (`cena_presahu` za celý popisek mimo ni). Se `stala=True` se značka kreslí,
+        i když se popisek nevejde, a jiný popisek ji proto nikdy nezakryje. Popisek plochy má místo bodu `stredy`
+        [(x, y, cena)].
+        Vrací seznam vykreslených textů (None = nevešel se) ve stejném pořadí."""
+        from scipy.optimize import milp, LinearConstraint, Bounds
+        from scipy.sparse import coo_matrix
+        ax, px = self.ax, self.ax.figure.dpi / 72
+        pad = self.pad * px / 2                              # mezi dvěma popisky se okraje sečtou
+        kand, obdelniky, ceny, cisla = [], [], [], []        # (položka, text, argumenty kresby), obdélník, cena
+        znacky, znacky_cisla = [], []
+        for n, q in enumerate(polozky):
+            bod = "bod" in q
+            if bod:
+                sx, sy = ax.transData.transform(q["bod"])
+                rz = q["znacka"] / 2 * px
+                if q.get("stala"):
+                    znacky.append((sx - rz, sy - rz, sx + rz, sy + rz)); znacky_cisla.append(n)
+            for text, cena in q["texty"]:
+                w, h = self._rozmer(text, q["kw"])
+                if not bod:
+                    for x, y, c in q["stredy"]:
+                        cx, cy = ax.transData.transform((x, y))
+                        obdelniky.append((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2))
+                        kand.append((n, text, dict(xy=(x, y), xytext=(0, 0), ha="center", va="center")))
+                        ceny.append(cena + c); cisla.append(n)
+                    continue
+                for dal, cena_dal in ((0.0, 0.0), (1.5, 0.7)):
+                    o = q["odstup"] + dal
+                    for dx, dy, posun, c in self.POLOHY:
+                        ox, oy = dx * o * px + posun * w, dy * o * px
+                        x0 = sx + ox - {1: 0, 0: w / 2, -1: w}[dx]
+                        y0 = sy + oy - {1: 0, 0: h / 2, -1: h}[dy]
+                        b = (x0, y0, x0 + w, y0 + h)
+                        if not q.get("stala"):               # značka se kreslí jen s popiskem: patří k jeho ploše
+                            b = (min(b[0], sx - rz), min(b[1], sy - rz), max(b[2], sx + rz), max(b[3], sy + rz))
+                        obdelniky.append(b)
+                        kand.append((n, text, dict(xy=q["bod"], xytext=(ox / px, oy / px),
+                                                   ha={1: "left", 0: "center", -1: "right"}[dx],
+                                                   va={1: "bottom", 0: "center", -1: "top"}[dy])))
+                        ceny.append(cena + cena_dal + c); cisla.append(n)
+        B, ceny, cisla = np.array(obdelniky), np.array(ceny), np.array(cisla)
+        B = B + np.array([-pad, -pad, pad, pad])
+
+        def prekryvy(C):
+            """Dvojice (kandidát, obdélník z C), které se překrývají."""
+            i, j = shapely.STRtree(shapely.box(*np.asarray(C).T)).query(shapely.box(*B.T), predicate="intersects")
+            return i, j
+
+        ok = (B[:, 0] > self.axbb[0]) & (B[:, 1] > self.axbb[1]) & (B[:, 2] < self.axbb[2]) & (B[:, 3] < self.axbb[3])
+        if len(self.boxes):
+            ok[prekryvy(self.boxes)[0]] = False
+        if znacky:
+            zc = np.array(znacky_cisla)
+            i, j = prekryvy(znacky)
+            ok[i[cisla[i] != zc[j]]] = False
+            # těsně vedle cizí značky by nebylo jasné, ke které popisek patří
+            i, j = prekryvy(np.array(znacky) + 1.1 * px * np.array([-1, -1, 1, 1]))
+            blizko = np.unique(i[cisla[i] != zc[j]])
+            ceny[blizko] += 0.4
+        r = shapely.box(*B.T)
+        for g in self.nazvy:                                 # přes velký název podregionu jen z nouze
+            ceny += 0.9 * np.sqrt(shapely.area(shapely.intersection(r, g)) / shapely.area(r))
+        for n, q in enumerate(polozky):                      # přesah přes hranici vlastní oblasti
+            if q.get("oblast") is not None:
+                k = np.flatnonzero((cisla == n) & ok)
+                inv = ax.transData.inverted()
+                a, b = inv.transform(B[k, :2]), inv.transform(B[k, 2:])
+                r = shapely.box(a[:, 0], a[:, 1], b[:, 0], b[:, 1])
+                ceny[k] += q["cena_presahu"] * (1 - shapely.area(shapely.intersection(r, q["oblast"])) / shapely.area(r))
+        ok = np.flatnonzero(ok)
+        B, ceny, cisla, kand = B[ok], ceny[ok], cisla[ok], [kand[i] for i in ok]
+        vahy = np.array([q["vaha"] for q in polozky], float)
+        # nejvýš jedna poloha pro každou položku; poloha vylučuje všechny překrývající se polohy jiné položky
+        i, j = prekryvy(B)
+        m = cisla[i] < cisla[j]
+        i, j = i[m], j[m]
+        _, radek = np.unique(np.column_stack([i, cisla[j]]), axis=0, return_inverse=True)
+        radek = radek.ravel()
+        nr, nk, npol = (radek.max() + 1 if len(radek) else 0), len(kand), len(polozky)
+        prvni = np.zeros(nr, int)
+        prvni[radek] = i
+        A = coo_matrix((np.ones(nk + nr + len(j)),
+                        (np.r_[cisla, npol + np.arange(nr), npol + radek], np.r_[np.arange(nk), prvni, j])),
+                       shape=(npol + nr, nk)).tocsr()
+        res = milp(ceny - vahy[cisla], constraints=LinearConstraint(A, -np.inf, 1), integrality=np.ones(nk),
+                   bounds=Bounds(0, 1), options={"time_limit": cas, "mip_rel_gap": 1e-4})
+        out = [None] * npol
+        if res.x is None:
+            raise RuntimeError("rozmístění popisků se nepodařilo: " + res.message)
+        for k in np.flatnonzero(res.x > 0.5):
+            n, text, kde = kand[k]
+            out[n] = ax.annotate(text, textcoords="offset points", annotation_clip=True, **kde, **polozky[n]["kw"])
+            self.zaber(tuple(B[k]))
+        for z in znacky:
+            self.zaber(z)
+        return out
+
+
+# okrsky, jejichž popisek má přednost a píše se i v konceptech bez popisků okrsků
 POPISY_NUTNE = ("moravští Charváti",)
 # regiony, které jsou celé přechodnou oblastí (do legend)
 PRECHODNE_REGIONY = {"Luhačovské Zálesí": ("přechodná oblast", "přechodná oblast mezi Slováckem, Valašskem a Hanou")}
 
 
-def popisy_okrsku(P, ax, D, font="Open Sans", barva=lambda r: "#333", fs=5.2, vynech=("Strání a Březová",), jen=None,
-                  posun=(0, 0), zalomit=False, **kw):
-    """Malé kurzivní popisky okrsků (Veselsko, Ostrožsko, Bzenecko…) uprostřed jejich plochy; jen kde je volno.
-    Popisky z POPISY_NUTNE se kreslí vždy a jako první; `jen` omezí výběr na vyjmenované.
-    `posun` (m) odsune popisek od středu plochy, `zalomit` rozdělí víceslovný popisek na dva řádky."""
-    if zalomit:
-        kw.setdefault("linespacing", 0.95)
+def dva_radky(nazev):
+    """Rozdělení víceslovného názvu na dva řádky; předložka zůstává u slova za ní (Veselí / nad Moravou)."""
+    sl = nazev.split(" ")
+    return [" ".join(sl[:i]) + "\n" + " ".join(sl[i:]) for i in range(1, len(sl)) if sl[i - 1] not in ("nad", "pod", "u", "na")]
+
+
+def podoby_nazvu(nazev, uprava=str):
+    """Podoby názvu pro `Popisovac.rozmisti`: celý, na dva řádky, zkrácený; `uprava` mění písmo (např. str.upper)."""
+    podoby = [(nazev, 0.0)] + [(t, 0.5) for t in dva_radky(nazev)]
+    if zkrat(nazev) != nazev:
+        podoby += [(zkrat(nazev), 0.9)] + [(t, 1.2) for t in dva_radky(zkrat(nazev))]
+    return [(uprava(t), c) for t, c in podoby]
+
+
+def polozky_sidel(D, s, styl, cena_presahu=0.6, **spolecne):
+    """Popisky sídel pro `Popisovac.rozmisti`. `styl(r)` vrací pro řádek tabulky sídel slovník s průměrem značky `ms`,
+    případně s `uprava` názvu, a s parametry písma (`fontsize`, `color` …), nebo None, když se sídlo nepopisuje;
+    `spolecne` jsou parametry písma společné všem. Sídla Slovácka mají přednost, jejich značku nic nezakryje a jejich
+    popisek má zůstat ve svém podregionu (`cena_presahu`)."""
+    plochy = D["regiony"].set_index("region").geometry.simplify(60)
     out = []
-    radky = sorted(D["okrsky"].itertuples(), key=lambda r: r.okrsek not in POPISY_NUTNE)
-    for r in radky:
-        if r.okrsek in vynech or (jen is not None and r.okrsek not in jen):
+    for _, r in s.iterrows():
+        kw = styl(r)
+        if kw is None:
             continue
-        cx, cy, _ = stred_regionu(r.geometry)
-        t = P.volny(cx + posun[0], cy + posun[1], r.okrsek.replace(" ", "\n", 1) if zalomit else r.okrsek, fontsize=fs,
-                    family=font, style="italic", color=barva(r.region), jen_kdyz_volno=r.okrsek not in POPISY_NUTNE, **kw)
-        if t is not None:
-            out.append(t)
+        ms, uprava, uvnitr = kw.pop("ms"), kw.pop("uprava", str), r["region"] != ""
+        out.append(dict(r=r, bod=(r.geometry.x, r.geometry.y), znacka=ms, odstup=ms * 0.75 + 0.35, stala=uvnitr,
+                        texty=podoby_nazvu(r["nazev"], uprava), oblast=plochy[r["region"]] if uvnitr else None,
+                        cena_presahu=cena_presahu,
+                        vaha=(30 if r["rad"] >= 2 else 10) if uvnitr else (6 if r["rad"] == 3 else 2),
+                        kw=dict(linespacing=0.95, **spolecne, **kw)))
     return out
+
+
+def polozky_okrsku(D, barva, vynech=("Strání a Březová",), **kw):
+    """Kurzivní popisky krojových okrsků pro `Popisovac.rozmisti`: co nejblíž středu plochy okrsku, kde je volno."""
+    out = []
+    for r in D["okrsky"].itertuples():
+        if r.okrsek in vynech:
+            continue
+        cx, cy, polomer = stred_regionu(r.geometry)
+        x0, y0, x1, y1 = r.geometry.bounds
+        X, Y = (a.ravel() for a in np.meshgrid(np.arange(x0, x1, 700), np.arange(y0, y1, 700)))
+        v = shapely.contains_xy(r.geometry.buffer(-min(1200, polomer * 0.6)), X, Y)
+        stredy = [(cx, cy, 0.0)] + [(x, y, 0.15 + math.hypot(x - cx, y - cy) / 12000) for x, y in zip(X[v], Y[v])]
+        out.append(dict(stredy=stredy, texty=[(r.okrsek, 0.0)], vaha=30 if r.okrsek in POPISY_NUTNE else 5,
+                        kw=dict(style="italic", color=barva(r.region), **kw)))
+    return out
+
+
+def popisy_nutnych_okrsku(P, D, font, barva, fs, posun=(0, 0), **kw):
+    """Kurzivní popisky okrsků z POPISY_NUTNE, na dva řádky a odsunuté o `posun` (m) od středu plochy; pro mapy,
+    které ostatní okrsky nepopisují."""
+    for r in D["okrsky"].itertuples():
+        if r.okrsek in POPISY_NUTNE:
+            cx, cy, _ = stred_regionu(r.geometry)
+            P.volny(cx + posun[0], cy + posun[1], r.okrsek.replace(" ", "\n", 1), fontsize=fs, family=font, style="italic",
+                    color=barva(r.region), linespacing=0.95, **kw)
 
 
 def sirka_mm(axv, t):
@@ -364,12 +544,57 @@ def meritko_graficke(axv, x, y, meritko, km=(0, 10, 20, 30), vyska=1.6, barva="k
              family=font, color=barva, zorder=zorder)
     if popis_meritka:
         axv.text(x, y - 1.2, f"1 : {int(round(meritko, -3)):,}".replace(",", " ") + " (při tisku A3; na A0 2,83× větší)",
-                 ha="left", va="top", fontsize=fs * 0.8, family=font, color=barva, zorder=zorder)
+                 ha="left", va="top", fontsize=max(MIN_PISMO, fs * 0.9), family=font, color=barva, zorder=zorder)
+
+
+def odsun_nazev(P, t, geom, uhel, sidla, meritko, zmensit=False):
+    """Posune a pootočí název podregionu `t` uvnitř plochy `geom` tak, aby zakryl co nejméně sídel (města váží víc)
+    a zůstal co nejblíž svému místu; vrací nový úhel. Se `zmensit` název zmenší až na 70 %, pokud jinak nějaké
+    sídlo zakrývá. Když se název do plochy nevejde, nechá ho, jak je."""
+    ax = P.ax
+    x, y = t.get_position()
+    bb = t.get_window_extent(P.r)
+    px = abs(ax.transData.transform((1, 0))[0] - ax.transData.transform((0, 0))[0])      # obrazovkových bodů na metr
+    b = geom.bounds
+    X, Y, U = (q.ravel() for q in np.meshgrid(np.append(np.arange(b[0], b[2], 600), x),
+                                              np.append(np.arange(b[1], b[3], 600), y),
+                                              np.unique(np.clip(uhel + np.arange(-16, 17, 8), -48, 48))))
+    c, q = np.cos(np.radians(U)), np.sin(np.radians(U))
+    cena_odsunu = np.hypot(X - x, Y - y) / 5000 + np.abs(U - uhel) / 25
+    strom, vaha = shapely.STRtree(sidla.geometry.values), sidla["rad"].to_numpy() ** 1.5
+
+    def obdelnik(w, h):
+        """Obdélník w × h kolem každého středu (X, Y) natočený o U."""
+        return shapely.polygons(np.stack([np.stack([X + (i * w * c - j * h * q) / 2, Y + (i * w * q + j * h * c) / 2], axis=-1)
+                                          for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))], axis=1))
+
+    nej = None
+    for k in (1.0, 0.9, 0.8, 0.7) if zmensit else (1.0,):
+        w, h = k * bb.width / px, k * bb.height / px
+        uvnitr = shapely.contains(geom, obdelnik(w, h * (0.9 if zmensit else 0.75)))
+        if not uvnitr.any():
+            continue
+        # kolem názvu zbude proužek na značku a popisek
+        i, j = strom.query(obdelnik(w + 1.2e-3 * meritko, h + 1.6e-3 * meritko), predicate="contains")
+        zakryto = np.bincount(i, weights=vaha[j], minlength=len(X))
+        cena = np.where(uvnitr, (3 if zmensit else 1) * zakryto + cena_odsunu, np.inf)
+        n = int(np.argmin(cena))
+        if nej is None or cena[n] + 10 * (1 - k) < nej[0]:
+            nej = (cena[n] + 10 * (1 - k), k, n)
+        if zakryto[n] == 0:
+            break
+    if nej is None:
+        return uhel
+    _, k, n = nej
+    t.set(position=(X[n], Y[n]), fontsize=max(MIN_PISMO, t.get_fontsize() * k))
+    return float(U[n])
 
 
 def nazev_regionu(P, ax, geom, text, meritko, font="Open Sans", barva="#222", max_fs=15, min_fs=5.2, natocit=True,
-                  sirka_znaku=0.66, proklad=True, **kw):
-    """Název regionu uvnitř plochy; velikost písma podle místa. Vrací text."""
+                  sirka_znaku=0.66, proklad=True, zabrat=True, sidla=None, **kw):
+    """Název regionu uvnitř plochy; velikost písma podle místa. Přes název se `zabrat=False` smí ostatní popisky,
+    když se jim nevyhnou. Se `sidla` (tabulka sídel) se název posune tam, kde zakryje co nejméně sídel, nejradši
+    měst. Vrací text."""
     cx, cy, r = stred_regionu(geom)
     a = uhel_regionu(geom) if natocit else 0.0
     ar = math.radians(a)
@@ -387,8 +612,12 @@ def nazev_regionu(P, ax, geom, text, meritko, font="Open Sans", barva="#222", ma
     fs = max(min_fs, min(max_fs, fs, fs_h))
     mid = pr.interpolate(0.5, normalized=True)
     x, y = (cx + mid.x) / 2, (cy + mid.y) / 2
-    return P.volny(x, y, txt, fontsize=fs, family=font, color=barva, rotation=a, rotation_mode="anchor",
-                   linespacing=1.05, **kw)
+    t = P.volny(x, y, txt, zabrat=False, fontsize=fs, family=font, color=barva, linespacing=1.05, **kw)
+    if sidla is not None:
+        a = odsun_nazev(P, t, geom, a, sidla, meritko, zmensit=zabrat)
+    P.zaber_nazev(t, a, pevne=zabrat)
+    t.set(rotation=a, rotation_mode="anchor")
+    return t
 
 
 def ruzice(axv, x, y, r, barva="#3b2a1a", svetla="#f1e6c8", font="P052", fs=8):
@@ -419,6 +648,10 @@ def uloz(fig, jmeno, dpi=220):
     OUTDIR.mkdir(exist_ok=True)
     for a in fig.axes:
         a.set_xlabel(""); a.set_ylabel("")
+    male = sorted({(round(t.get_fontsize(), 2), t.get_text()[:30]) for t in fig.findobj(Text)
+                   if t.get_text().strip() and t.get_fontsize() < MIN_PISMO - 0.01})
+    if male:
+        print(f"   písmo menší než {MIN_PISMO} b.:", ", ".join(f"{t!r} {f}" for f, t in male[:8]))
     fig.savefig(OUTDIR / f"{jmeno}.png", dpi=dpi)
     fig.savefig(OUTDIR / f"{jmeno}.pdf", dpi=300)
     fig.savefig(OUTDIR / f"{jmeno}.svg", dpi=300)

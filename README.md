@@ -263,7 +263,7 @@ Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` 
    wiki a Jaborník), doplnění podle sousedů, ruční opravy → `gis/slovacko_regiony_navrh.gpkg`.
 3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
    stáhne `stahni_podklady.py`.
-4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), asi 3 minuty.
+4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), 3 až 4 minuty.
 5. `web.py` – vygeneruje `web/`; pak rsync na server.
 
 Pomocné skripty ke sporným územím:
@@ -368,7 +368,8 @@ Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
   ke sporným územím se doplňují do textů ve `sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
 - **Prameny:** které jsou přečtené a které ne, uvádí `sporne_body/PREHLED.md`.
 - **Tisk:** PDF jsou vektorová a dají se zvětšit na A1 až B0; jen stínovaný reliéf a textura papíru jsou vložené
-  obrázky, při velkém zvětšení měkčí než kresba. Barvy jsou v RGB; pokud tiskárna žádá CMYK, je potřeba PDF převést.
+  obrázky, při velkém zvětšení měkčí než kresba. Nejmenší písmo (popisky, legenda i tiráž) má na A3 5 bodů, aby se dalo
+  přečíst i z běžné kancelářské tiskárny; na A4 už je drobné, tam se hodí mapa G. Barvy jsou v RGB; pokud tiskárna žádá CMYK, je potřeba PDF převést.
 
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,

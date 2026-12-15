@@ -48,7 +48,7 @@ Všechno se spouští z kořene projektu:
 | 1 | `sparuj_obce.py` | `seznamy_obci/zdrojove_seznamy_obci.csv`, RÚIAN | `gis/slovacko_KU_zdroje.gpkg`, `seznamy_obci/matice_KU_x_zdroje.csv`, `parovani_zdroju_na_KU.csv` |
 | 2 | `navrh_regionu.py` | krok 1 + `seznamy_obci/navrh_regionu_rucni_opravy.csv` | `gis/slovacko_regiony_navrh.gpkg`, `seznamy_obci/navrh_prirazeni_KU.csv` |
 | 3 | `priprav_podklad.py` | krok 2 + stažená GIS data (kromě RÚIAN je předtím stáhne `stahni_podklady.py`) | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
-| 4 | `koncepty.py [A B …]` | krok 3 | `koncepty/koncept_*.png/pdf/svg` (10–50 s na koncept) |
+| 4 | `koncepty.py [A B …]` | krok 3 | `koncepty/koncept_*.png/pdf/svg` (5–60 s na koncept) |
 | 5 | `web.py` | koncepty, `sporne_body/`, tabulky | `web/` |
 
 Ke sporným územím patří ještě tyto skripty:
@@ -74,7 +74,8 @@ Ke sporným územím patří ještě tyto skripty:
 | názvy a pořadí podregionů | `REGIONY` (v `navrh_regionu.py` i `koncepty_spolecne.py`, musí se shodovat) a `LEGENDA` (pořadí v legendě) |
 | barvy podregionů | slovník `BARVY_` s písmenem konceptu v `skripty/koncepty.py` (E přebírá `BARVY_D`; F je černobílá, rastry jejích podregionů jsou v `RASTRY_F`) |
 | formát, měřítko, střed mapy | v `skripty/koncepty.py`: `A3 = (420, 297)` v mm (C a I jsou na výšku 297 × 420, G je na `A5`), `STRED` (střed v lokálním TM), `M` ve funkci konceptu (měřítko 1 : M); rozvržení legendy, titulu a tiráže je v mm a po změně formátu je potřeba ho posunout |
-| písma | parametry `family=` / `font=` ve funkcích konceptů |
+| písma | parametry `family=` / `font=` ve funkcích konceptů; nejmenší velikost na A3 je `MIN_PISMO` v `skripty/koncepty_spolecne.py` (5 bodů, i pro legendu a tiráž), na menší písmo vykreslení upozorní |
+| popisky sídel, okrsků a vrcholů (A–E, H–J) | velikost a barva písma a průměr značky podle druhu sídla: funkce `styl` uvnitř konceptu; polohu popisků najednou hledá `Popisovac.rozmisti` (`skripty/koncepty_spolecne.py`), názvy podregionů od sídel odsouvá `odsun_nazev` |
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `skripty/koncepty_spolecne.py` (zeměpisné souřadnice, text) |
 | výřez podkladu kolem Slovácka | `OKRAJ` v `skripty/priprav_podklad.py`; pak krok 3 |
 | texty na webu | `skripty/web.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `skripty/sporne_prehled.py` (`BODY`) |
@@ -88,6 +89,7 @@ Ke sporným územím patří ještě tyto skripty:
 - Identifikátory a komentáře jsou česky bez diakritiky, texty na mapě a webu česky s diakritikou.
 - Automatické testy nejsou. Kontrola je vizuální: po každé změně vykreslete dotčený koncept a podívejte
   se na `koncepty/*.png`, u detailů i na výřez ve velkém rozlišení.
+- Vykreslení vypíše, kolik sídel Slovácka zůstalo bez popisku (mapy s dědinami jich mají popsat všech 254).
 - Neškodná hlášení, která se objevují:
   - A vypisuje `popisek okolí se nevešel: MIKULOVSKO`;
   - J vypisuje varování k písmu Z003.

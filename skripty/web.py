@@ -32,7 +32,7 @@ KONCEPTY = [
      "popsané, šrafou přechodná pásma a tečkami obce s tradicí přenesenou po roce 1945. Katastry, u kterých pramen "
      "krojový typ neuvádí, mají jen šedavý tón podregionu.",
      "Nejvíc informací: každý si najde svou dědinu i krojový okrsek. Poctivě ukazuje, co je nejisté.",
-     "Na plakát je potřeba velký formát (A0), jinak jsou popisky drobné. Výtvarně nejstřízlivější. Krojový typ "
+     "Popisků je hodně, na A3 jsou proto drobné; na zeď je lepší A1 až A0. Výtvarně nejstřízlivější. Krojový typ "
      "u Niederleho chybí zhruba pětině katastrů, hlavně na Hanáckém Slovácku."),
     ("B", "koncept_B_atlasova_s_reliefem", "Atlasová s reliéfem",
      "Klasická kartografie: stínovaný reliéf, tlumené barvy s lemem podél hranic, řeky, silnice, vrcholy "
@@ -45,7 +45,7 @@ KONCEPTY = [
      "Slovácka (i těch, které jsou dnes částí jiné obce) s barvou podregionu a čtvercem sítě.",
      "Praktická: kdo hledá svou dědinu, najde ji v rejstříku a hned vidí, do kterého podregionu patří. "
      "Rejstřík je čitelný i na menším formátu.",
-     "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou drobné. "
+     "Mapa zabírá jen horní polovinu listu, je proto v menším měřítku a popisky dědin jsou hustě u sebe. "
      "Výtvarně střízlivá."),
     ("D", "koncept_D_usporna", "Úsporná",
      "Barevná mapa na bílém papíře: podregion má jen světlý tón a sytější lem podél hranice, okolí Slovácka zůstává "
@@ -96,7 +96,7 @@ KONCEPTY = [
      "toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945.",
      "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
      "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě "
-     "dědiny. Malé dědiny jsou napsané drobně: na A3 je nejmenší písmo 3,6 bodu, mapa počítá s formátem A1 až A0. "
+     "dědiny. Malé dědiny jsou napsané drobně, nejlíp mapa vynikne na A1 až A0. "
      "Krojové okrsky neukazuje."),
     ("L", "koncept_L_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
@@ -593,7 +593,8 @@ CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podk
 <h2 id="mapy">{POCET.capitalize()} podob mapy</h2>
 <p class="pozn">Všechny mapy kreslí stejná data a stejné hranice, liší se jen pojetím. Seřazené jsou od nejpraktičtější
 po nejvíc uměleckou.
-Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z vektorového PDF zvětší na A1 až B0. Kliknutím se otevře velký obrázek.
+Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z vektorového PDF zvětší na A1 až B0.
+Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím se otevře velký obrázek.
 Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
 <div class="grid">
 {''.join(k_html)}
