@@ -31,6 +31,16 @@ BARVY = {"Abov": "#e0cf6a", "Bratislava": "#6b9dc2", "Dolná Nitra": "#a8b85f", 
          "Podunajsko": "#9a82b8", "Spiš": "#e6b04a", "Stredné Pohronie": "#5fa8a0", "Stredné Ponitrie": "#b5758f",
          "Stredné Považie": "#e0cf6a", "Tekov": "#e6b04a", "Turiec": "#8fa8d6", "Zamagurie": "#c98f6b",
          "Záhorie": "#d995ad", "Šariš": "#d9705f", "Žitný ostrov": "#d9705f"}
+# tradiční etnografické regiony první poloviny 20. století (zařazení: seznamy_obci/pravidla_zarazeni.csv);
+# v podkladu sloupec region
+TRADICNI = ["Abov", "Dolný Zemplín", "Gemer", "Hont", "Horehronie", "Horný Zemplín", "Liptov", "Malokarpatsko", "Myjavsko",
+            "Nitriansko", "Novohrad", "Orava", "Spiš", "Tekov", "Trenčiansko", "Trnavsko", "Turiec", "Zamagurie",
+            "Zvolensko", "Záhorie", "Šariš", "Žilinsko a Kysuce"]
+BARVY_TRADICNI = {"Abov": "#e6b04a", "Dolný Zemplín": "#d995ad", "Gemer": "#6b9dc2", "Hont": "#b5758f", "Horehronie": "#a8b85f",
+                  "Horný Zemplín": "#c98f6b", "Liptov": "#e0cf6a", "Malokarpatsko": "#6b9dc2", "Myjavsko": "#e0cf6a",
+                  "Nitriansko": "#d9705f", "Novohrad": "#93c0a0", "Orava": "#d995ad", "Spiš": "#9a82b8", "Tekov": "#5fa8a0",
+                  "Trenčiansko": "#a8b85f", "Trnavsko": "#e6b04a", "Turiec": "#9a82b8", "Zamagurie": "#b5758f",
+                  "Zvolensko": "#c98f6b", "Záhorie": "#8fa8d6", "Šariš": "#6aa573", "Žilinsko a Kysuce": "#6aa573"}
 PO_1945 = ()
 PRECHODNE_REGIONY = {}
 POPISY_NUTNE = ()

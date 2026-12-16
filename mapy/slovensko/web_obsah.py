@@ -1,63 +1,141 @@
 """Obsah webové stránky mapy Slovenska (https://etnomapa.kosarky.cz/slovensko/). Mapa je slovensky, stránka česky.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
-popisuje záhlaví mapy/slovacko/web_obsah.py. Je na ní jen mapa dnešních regionů.
+popisuje záhlaví mapy/slovacko/web_obsah.py. Jsou na ní dvě členění téhož území: A tradiční regiony, B dnešní regiony.
 """
 from pathlib import Path
 import katalog
 import web_spolecne as W
+from web_spolecne import e
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
 PUBLIKACE = "https://www.scitanie.sk/analyzy/kulturne-regiony-slovenska"
+KNIHA = ("https://www.sav.sk/uploads/monography/40/119/fulltext/10121347Kulin%C3%A1rna%20kult%C3%BAra%20regi%C3%B3nov%20Slovenska.pdf")
+LEXIKON = ("https://slovak.statistics.sk/wps/wcm/connect/dfc58c55-73de-4f75-b408-6d5cae8fba71/"
+           "Historicko-demograficky_lexikon_obci_sr_1880_1910.pdf?MOD=AJPERES")
+ATLAS = "https://novalubovna.sk/resources/File/atlas-rozmanitosti-zamaguria.pdf"
+PRAVIDLA = f"{W.REPO}/blob/main/mapy/slovensko/seznamy_obci/pravidla_zarazeni.csv"
 
 KONCEPTY = [
-    ("B", "koncept_B_kulturne_regiony_2025", "Dnešní kulturní regiony",
+    ("A", "koncept_A_tradicne_regiony", "Tradiční regiony",
+     f"{len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století na stínovaném reliéfu, s městy a řekami. "
+     "List je A3 na šířku, v měřítku 1 : 1 080 000, texty jsou slovensky.",
+     "Odpovídá členění, se kterým pracuje národopisná literatura. Hodí se ke krojům, zvykům a lidové kultuře vůbec.",
+     "Literatura vymezuje regiony slovně, na okrajích jsou proto hranice přibližné a vedou převážně podle bývalých žup. "
+     "Popsaná jsou jen města."),
+    ("B", "koncept_B_kulturne_regiony_2025", "Dnešní regiony",
      f"{len(MAPA.REGIONY)} kulturních regionů Slovenska na stínovaném reliéfu, s městy a řekami. List je A3 na šířku, v měřítku "
      "1 : 1 080 000, texty jsou slovensky.",
      "Každá obec je zařazená podle soupisu z roku 2025. Hodí se k dnešnímu folklornímu dění, výuce a cestování.",
      "Historické stolice a župy nebere v úvahu, takže se od starších národopisných prací liší. Popsaná jsou jen města."),
 ]
 
-TITUL = "Etnografická mapa – kulturní regiony Slovenska"
+TITUL = "Etnografická mapa – tradiční a dnešní regiony Slovenska"
 NADPIS = "Etnografická mapa Slovenska"
-POPIS = (f"Mapa {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení a k tisku jako plakát: od Záhorie a Kysuc po Šariš "
-         "a Zemplín. Přehled regionů, prameny a postup.")
-POPIS_KRATCE = "Mapa dnešních kulturních regionů Slovenska volně ke stažení a k tisku."
-ROZCESTNIK = f"{len(MAPA.REGIONY)} dnešních kulturních regionů podle soupisu obcí z roku 2025. Texty na mapě jsou slovensky."
-NAHLED = "koncept_B_kulturne_regiony_2025"
-UVOD = f"""<p class="lead">Mapa dnešních kulturních regionů Slovenska – od Záhorie a Kysuc přes Liptov a Horehronie po Šariš a Zemplín – volně
-ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Texty na mapě jsou slovensky.</p>
-<p class="uvod">Regiony vymezil Ústav etnológie a sociálnej antropológie SAV se Štatistickým úřadem SR v publikaci
-<a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a> (2025). Kdo chce mapu rozdělit jinak, najde
-v <a href="{W.REPO}">repozitáři projektu</a> skripty i návod (soubor <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
-<p class="pozn">Mapa je kreslená z otevřených dat ZBGIS®, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
+POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
+         "a k tisku jako plakát: od Záhorie po Šariš a Zemplín. Přehled regionů, prameny a postup.")
+POPIS_KRATCE = "Mapy tradičních a dnešních regionů Slovenska volně ke stažení a k tisku."
+ROZCESTNIK = (f"Dvě členění: {len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století a {len(MAPA.REGIONY)} dnešních "
+              "kulturních regionů podle soupisu obcí z roku 2025. Texty na mapách jsou slovensky.")
+NAHLED = "koncept_A_tradicne_regiony"
+UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhorie přes Liptov a Horehronie po Šariš a Zemplín – volně
+ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech. Texty na mapách jsou slovensky.</p>
+<p class="uvod">Mapa A ukazuje tradiční etnografické regiony první poloviny 20. století, jak je popisuje národopisná literatura.
+Mapa B ukazuje kulturní regiony, ke kterým se obce hlásí dnes. V čem se liší, je v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
+Slovensko rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> skripty i návod (soubor
+<a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
+<p class="pozn">Mapy jsou kreslené z otevřených dat ZBGIS®, OpenStreetMap a Copernicus. Smíte je šířit a upravovat, i komerčně, pod
 licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
 
+# stručné vymezení tradičních regionů podle knihy z roku 2012
+VYMEZENI = {
+    "Abov": "severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku",
+    "Dolný Zemplín": "jih bývalé Zemplínské župy, Východoslovenská nížina",
+    "Gemer": "bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou",
+    "Hont": "bývalá Hontianska župa od Štiavnických vrchů po Ipeľ a dolní Hron",
+    "Horehronie": "horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; bývalá Zvolenská a Gemerská župa",
+    "Horný Zemplín": "sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy",
+    "Liptov": "bývalá Liptovská župa v Liptovské kotlině",
+    "Malokarpatsko": "vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou",
+    "Myjavsko": "Myjavská pahorkatina a podhůří Bílých Karpat, kraj kopanic",
+    "Nitriansko": "obě strany řeky Nitry; na severu a východě po hranici bývalé Nitrianské župy, na západě po Váh",
+    "Novohrad": "severní část bývalé Novohradské župy; jižní část je v Maďarsku",
+    "Orava": "bývalá Oravská župa v povodí řeky Oravy",
+    "Spiš": "bývalá Spišská župa mezi Vysokými Tatrami, Levočskými vrchy a Braniskem",
+    "Tekov": "bývalá Tekovská župa od Kremnických vrchů po dolní Hron",
+    "Trenčiansko": "střední Váh mezi Bílými Karpaty a Javorníky na jedné straně a Považským Inovcem a Strážovskými vrchy na druhé",
+    "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov",
+    "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa",
+    "Zamagurie": "obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy",
+    "Zvolensko": "bývalá Zvolenská župa bez Horehronia",
+    "Záhorie": "mezi Malými Karpaty a řekou Moravou",
+    "Šariš": "bývalá Šarišská župa mezi Spišem a Horným Zemplínem",
+    "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy",
+}
+
+# kde se obě členění liší nejvíc: (tradiční region, dnešní regiony)
+SROVNANI = [
+    ("Zvolensko", "Stredné Pohronie a Podpoľanie"),
+    ("Tekov", "jih je Tekov, sever Stredné Pohronie; západní okraj patří k Dolné a Horné Nitře a Strednému Ponitrí"),
+    ("Trenčiansko", "Stredné a Horné Považie, okolí Bánovců Stredné Ponitrie"),
+    ("Žilinsko a Kysuce", "Kysuce a část Horného Považí"),
+    ("Nitriansko", "Horná Nitra, Stredné Ponitrie, Dolná Nitra, Podunajsko a část Dolného Považí"),
+    ("Trnavsko", "Žitný ostrov, Dolné Považie, část Malokarpatska a Stredného Považí"),
+    ("Gemer, Abov, Malokarpatsko", "navíc samostatně Malohont, Košice a Bratislava"),
+    ("Myjavsko", "stejné území pod jménem Kopanice"),
+]
+
 PRAMENY = [
-    ("Z. Podmanická (ed.): Kultúrne regióny Slovenska (Štatistický úrad SR, Bratislava 2025) – vymezení regionů a soupis obcí", PUBLIKACE),
+    ("R. Stoličná-Mikolajová, K. Nováková: Kulinárna kultúra regiónov Slovenska (Ústav etnológie SAV, VEDA, Bratislava 2012) – "
+     "vymezení tradičních regionů", KNIHA),
+    ("J. Majo: Historicko-demografický lexikón obcí Slovenska 1880–1910 (Štatistický úrad SR, Bratislava 2012) – obce podle bývalých žup",
+     LEXIKON),
+    ("Á. Ravasz, Ľ. Kovács, A. Zamišková: Atlas rozmanitosti Zamaguria (2022) – obce Zamaguří", ATLAS),
+    ("Z. Podmanická (ed.): Kultúrne regióny Slovenska (Štatistický úrad SR, Bratislava 2025) – vymezení dnešních regionů a soupis obcí",
+     PUBLIKACE),
     ("M. Benža: Regionalizácia Slovenska (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
 ]
-LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí:</strong> <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a>,
-Štatistický úrad SR ve spolupráci s Ústavem etnológie a sociálnej antropológie SAV, 2025. Při dalším užití mapy uveďte i tento zdroj.</li>"""
+LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí, mapa A:</strong>
+<a href="{e(KNIHA)}" rel="noopener">Kulinárna kultúra regiónov Slovenska</a> (2012) a
+<a href="{e(LEXIKON)}" rel="noopener">Historicko-demografický lexikón obcí Slovenska 1880–1910</a> (2012), vlastní zařazení obcí.</li>
+<li><strong>Vymezení regionů a zařazení obcí, mapa B:</strong> <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a>,
+Štatistický úrad SR ve spolupráci s Ústavem etnológie a sociálnej antropológie SAV, 2025. Při dalším užití mapy B uveďte i tento zdroj.</li>"""
 
 
 def oddily():
-    regiony, _ = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
+    tradicni, _ = W.tabulka_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI)
+    dnesni, _ = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
     return [
-        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
+        ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
 terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
-        ("regiony", "Regiony", "Regiony na mapě", f"""{regiony}
-<p class="pozn">Počty platí pro hranice na mapě; za obce se počítají i městské části Bratislavy a Košic. Vojenský obvod Valaškovce
-žádný region nemá, na mapě je proto bez barvy.</p>"""),
+        ("srovnani", "Srovnání", "V čem se obě členění liší", f"""<p>Tradiční regiony vycházejí většinou z bývalých žup. Dnešní regiony
+se řídí tím, k jakému regionu se lidé hlásí, a terénem, povodím a cestami; župy neberou v úvahu. Hranice se liší hlavně na západě
+a ve středu Slovenska, jinde se obě členění v hlavních rysech kryjí.</p>
+{W.tabulka(["Mapa A – tradiční regiony", "Mapa B – dnešní regiony"], [(f"<strong>{e(a)}</strong>", e(b)) for a, b in SROVNANI])}"""),
 
-        ("postup", "Jak mapa vznikla", "Jak mapa vznikla", """<ul class="fakta">
-<li><strong>Regiony:</strong> publikace je vymezuje podle toho, k jakému regionu se lidé hlásí, a podle terénu, povodí a cest. Bratislava
-a Košice jsou samostatné regiony.</li>
-<li><strong>Zařazení obcí:</strong> každá obec má na mapě region podle soupisu v publikaci.</li>
-<li><strong>Hranice:</strong> spojil jsem katastry obcí z otevřených dat ZBGIS®. Kresba, barvy a rozvržení mapy jsou vlastní.</li>
-</ul>"""),
+        ("regiony", "Regiony", "Regiony na mapách", f"""<h3>A – tradiční regiony</h3>
+{tradicni}
+<h3 style="margin-top:1.6em">B – dnešní regiony</h3>
+{dnesni}
+<p class="pozn">Počty platí pro hranice na mapách; za obce se počítají i městské části Bratislavy a Košic a vojenské obvody. Vojenský
+obvod Valaškovce nemá v soupisu z roku 2025 žádný region, na mapě B je proto bez barvy.</p>"""),
+
+        ("postup", "Jak mapy vznikly", "Jak mapy vznikly", f"""<ul class="fakta">
+<li><strong>Mapa A, regiony:</strong> vymezuje je kniha Kulinárna kultúra regiónov Slovenska, a to slovně: bývalou župou, pohořími,
+řekami a u některých i jmenovanými obcemi.</li>
+<li><strong>Mapa A, zařazení obcí:</strong> vychází z okresů. Na okrajích jsem obce zařadil podle župy při sčítání 1910; kde kniha obec nebo
+oblast jmenuje jinde, platí kniha (například Horehronie nebo okolí Nového Mesta nad Váhom). Zamagurie je podle Atlasu rozmanitosti Zamaguria.
+O co se opírá zařazení okrajových obcí, je v <a href="{PRAVIDLA}">tabulce zařazení</a>.</li>
+<li><strong>Oddělené části:</strong> Večelkov, Studená a Slovenské Ďarmoty leží na mapě A mimo souvislý Novohrad. Se zbytkem bývalé župy
+souvisely přes území dnešního Maďarska.</li>
+<li><strong>Mapa B:</strong> každá obec má region podle soupisu v publikaci Kultúrne regióny Slovenska. Bratislava a Košice jsou samostatné
+regiony.</li>
+<li><strong>Hranice:</strong> spojil jsem katastry obcí z otevřených dat ZBGIS®. Kresba, barvy a rozvržení map jsou vlastní.</li>
+</ul>
+<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
+Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 

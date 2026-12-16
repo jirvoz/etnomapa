@@ -162,8 +162,7 @@ kresba i web naváží stejně jako u českých map. Tiráž má ve svém `konce
 Podle Slovenska se dá udělat i jiná mapa mimo ČR; `data_osm()` a tiráž je pro ni potřeba doplnit o její zdroj hranic. Licenci dat ověřte
 předem (oddíl 5, bod 1).
 
-**Morava, Česko a Slovensko** jsou na webu s jednou přehlednou podobou; Slovensko s dnešními regiony. Jeho mapa tradičních regionů je rozpracovaná:
-na web nepatří a co jí chybí, je v `mapy/slovensko/README.md`, oddíl 3. Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`
+**Morava, Česko a Slovensko** jsou na webu s přehlednou podobou; Slovensko se dvěma, pro tradiční a pro dnešní regiony. Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`
 každé mapy. Přehledné cizí mapy celé Moravy a Čech se k porovnání
 georeferencují podle zemské hranice (`skripty/georeference_obrysem.py`) a čtou po katastrech (`mapy/<mapa>/skripty/cti_mapy.py`);
 skeny ani plné čtení do gitu nepatří.
