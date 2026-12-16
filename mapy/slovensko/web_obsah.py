@@ -27,7 +27,7 @@ ROZCESTNIK = f"{len(MAPA.REGIONY)} dnešních kulturních regionů podle soupisu
 NAHLED = "koncept_B_kulturne_regiony_2025"
 UVOD = f"""<p class="lead">Mapa dnešních kulturních regionů Slovenska – od Záhorie a Kysuc přes Liptov a Horehronie po Šariš a Zemplín – volně
 ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Texty na mapě jsou slovensky.</p>
-<p class="uvod">Regiony vymezil Ústav etnológie a sociálnej antropológie SAV se Štatistickým úradom SR v publikaci
+<p class="uvod">Regiony vymezil Ústav etnológie a sociálnej antropológie SAV se Štatistickým úřadem SR v publikaci
 <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a> (2025). Kdo chce mapu rozdělit jinak, najde
 v <a href="{W.REPO}">repozitáři projektu</a> skripty i návod (soubor <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapa je kreslená z otevřených dat ZBGIS®, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
