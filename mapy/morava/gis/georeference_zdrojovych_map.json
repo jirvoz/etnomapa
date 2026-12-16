@@ -1,0 +1,46 @@
+{
+ "malach_valka": {
+  "soubor": "mapy_hranic/malach_valka_2015/Malach_Valka_2015_etnograficka_rajonizace_Moravy_a_Slezska_600dpi.png",
+  "nazev": "R. Malach, M. Válka: Etnografická rajonizace Moravy a Slezska (MU 2015)",
+  "crs": "EPSG:5514",
+  "M": [
+   [
+    0.02631772363896031,
+    7.026090388020123e-05
+   ],
+   [
+    1.4417321831584895e-05,
+    -0.026353911174802354
+   ],
+   [
+    19968.008840215076,
+    -25892.40508685906
+   ]
+  ],
+  "px_na_km": 26.34,
+  "median_m": 184,
+  "p90_m": 752
+ },
+ "jerabek": {
+  "soubor": "mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_morava.jpg",
+  "nazev": "R. Jeřábek, K. Zpěvák: Národopisné oblasti Moravy a Slezska (NÚLK)",
+  "crs": "EPSG:5514",
+  "M": [
+   [
+    0.01583000733657098,
+    -0.0013764927008480768
+   ],
+   [
+    -0.0013546661056156126,
+    -0.01598471336791364
+   ],
+   [
+    9914.292793505085,
+    -17078.680559286517
+   ]
+  ],
+  "px_na_km": 15.97,
+  "median_m": 147,
+  "p90_m": 508
+ }
+}

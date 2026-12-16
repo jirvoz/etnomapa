@@ -1,0 +1,6 @@
+[out:json][timeout:300];
+(
+  way["highway"~"^(motorway|trunk|primary|secondary)$"](48.2,14.5,50.85,19.5);
+  way["railway"="rail"]["usage"~"^(main|branch)$"](48.2,14.5,50.85,19.5);
+);
+out geom;

@@ -1,0 +1,5 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-16.
+Obsah: hranice mezi sousedy Slovenska (Česko–Polsko, Polsko–Ukrajina, Ukrajina–Maďarsko, Maďarsko–Rakousko, Rakousko–Česko, Ukrajina–Rumunsko, Rumunsko–Maďarsko); výřez 46,4–50,95° s. š., 15,3–24,1° v. d. (o 1° větší než mapa, aby čáry přesáhly její rám)
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

@@ -1,0 +1,11 @@
+[out:json][timeout:180];
+relation(14296)->.sk;
+relation(16239)->.at;
+relation(49715)->.pl;
+relation(51477)->.de;
+way(r.sk)->.a;
+way(r.at)->.b;
+way(r.pl)->.c;
+way(r.de)->.d;
+(way.a.b(47.1,10.4,52.4,20.6); way.a.c(47.1,10.4,52.4,20.6); way.c.d(47.1,10.4,52.4,20.6); way.b.d(47.1,10.4,52.4,20.6););
+out geom;

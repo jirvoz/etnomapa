@@ -1,0 +1,8 @@
+Geografické názvy (ZBGIS), CSV v kódování Windows-1250, stav k 20. 7. 2023. Používají se GNO.csv (obce a jejich kategorie)
+a GNO_obyv.csv (počty obyvatel obcí 2007–2022 převzaté z databáze Štatistického úradu SR). Autor: GKÚ Bratislava.
+Stránka: https://www.skgeodesy.sk/geoportal-en/zbgis/download (Geographical Names)
+URL: https://opendata.skgeodesy.sk/static/ZBGIS/gn/gn_csv.zip
+Staženo: 2026-12-16.
+Licence: CC BY 4.0, komerční užití dovoleno. Uvádět „GKÚ Bratislava, ZBGIS®, CC BY 4.0“.
+Použití: mapy/slovensko/skripty/priprav_podklad.py (velikost obcí). Počty za menší jednotky (ZSJ) jsou ve Štatistickom
+lexikóne obcí SR 2021, jeho podmínky ale rozmnožování pro komerční účely vážou na písemný souhlas; proto se nepoužívá.

@@ -35,6 +35,9 @@ __pycache__/
 # plné strojové čtení chráněných map (cti_mapy.py); v gitu je jen zúžená cteni_map_KU.csv (sporne_prehled.py)
 /mapy/*/seznamy_obci/cteni_map_KU_vse.csv
 
+# výstup skriptu; obsahuje celý soupis obcí z publikace Kultúrne regióny Slovenska (Štatistický úrad SR, 2025)
+/mapy/slovensko/seznamy_obci/navrh_prirazeni_KU.csv
+
 # ... kromě vlastních záznamů o tom, odkud a jak se podklady stáhly
 !/literatura/**/
 !/mapy_hranic/**/

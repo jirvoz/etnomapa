@@ -1,0 +1,5 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-16.
+Obsah: hranice mezi sousedy ČR (Slovensko–Rakousko, Slovensko–Polsko, Polsko–Německo, Německo–Rakousko); výřez 47,1–52,4° s. š., 10,4–20,6° v. d. (o 1° větší než mapa, aby čáry přesáhly její rám)
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

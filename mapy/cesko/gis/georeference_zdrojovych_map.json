@@ -1,0 +1,24 @@
+{
+ "vareka": {
+  "soubor": "mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_cechy_2.jpg",
+  "nazev": "J. Vařeka, K. Zpěvák: Národopisné oblasti v Čechách (NÚLK)",
+  "crs": "EPSG:5514",
+  "M": [
+   [
+    0.011412373589345786,
+    -0.0011770794741733173
+   ],
+   [
+    -0.0012278833946065774,
+    -0.01138958083941238
+   ],
+   [
+    9607.558300874132,
+    -11506.600599921449
+   ]
+  ],
+  "px_na_km": 11.46,
+  "median_m": 193,
+  "p90_m": 702
+ }
+}

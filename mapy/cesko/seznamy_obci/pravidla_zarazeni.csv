@@ -1,0 +1,255 @@
+# Pravidla zařazení katastrů Čech do širších oblastí (region) a uvnitř nich do národopisných oblastí J. Vařeky (podoblast).
+# Platí nejpodrobnější řádek: katastr, obec, obvod (správní obvod obce s pověřeným úřadem), okres. Co v tabulce není, zůstává
+# bez regionu. Morava a Slezsko se přebírají z mapy Moravy. Výjimky pro jednotlivé katastry lze psát i do zarazeni_KU.csv.
+uroven;jmeno;okres;region;podoblast;prechod;opora
+obvod;Bechyně;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Benešov;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Benátky nad Jizerou;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Beroun;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Bezdružice;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Blovice;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Brandýs nad Labem-Stará Boleslav;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Bílina;;Podkrušnohoří;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Březnice;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Cheb;;Západní Čechy;Chebsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Chlumec nad Cidlinou;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Chodov;;Západní Čechy;Chebsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Chomutov;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Chotěboř;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Chrastava;;Pojizeří;;;přehledná mapa Kartografie Praha
+obvod;Chvaletice;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Dobruška;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Dobřany;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Dobříš;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Domažlice;;Pošumaví;Chodsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Duchcov;;Podkrušnohoří;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Dvůr Králové nad Labem;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Havlíčkův Brod;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Hlavní město Praha;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Hlinsko;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Hluboká nad Vltavou;;Povltaví;Blata;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Hodkovice nad Mohelkou;;Pojizeří;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Holýšov;;Pošumaví;Chodsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Horažďovice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Horní Slavkov;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Hostinné;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Hostivice;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Hořovice;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Humpolec;;České Horácko;;;"Lidové tance (NÚLK); J. Vařeka 2007"
+obvod;Jesenice (okres Praha-západ);;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Jesenice (okres Rakovník);;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Jihlava;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Jilemnice;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Jirkov;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Jílové u Prahy;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Kadaň;;Podkrušnohoří;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Kamenice;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Karlovy Vary;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Kašperské Hory;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Kdyně;;Pošumaví;Chodsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Kladno;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Klatovy;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Klášterec nad Ohří;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Kolín;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Kostelec nad Černými lesy;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Kralovice;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Kralupy nad Vltavou;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Krupka;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Kynšperk nad Ohří;;Západní Čechy;Chebsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Křivoklát;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Letohrad;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Liberec;;Pojizeří;;;přehledná mapa Kartografie Praha
+obvod;Litvínov;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Lišov;;Povltaví;Blata;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Loket;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Lomnice nad Popelkou;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Lysá nad Labem;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Lázně Bohdaneč;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Manětín;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Mariánské Lázně;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Milevsko;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Mirotice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Mladá Vožice;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Mnichovo Hradiště;;Pojizeří;;;přehledná mapa Kartografie Praha
+obvod;Mníšek pod Brdy;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Most;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Mělník;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Městec Králové;;Polabí;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Město Touškov;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Nepomuk;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Neratovice;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Netolice;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Nová Paka;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Nové Město na Moravě;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Nové Město nad Metují;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Nymburk;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Náchod;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Nýrsko;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Nýřany;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Odolena Voda;;Kraj pražský;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Opočno;;Podkrkonoší a Podorlicko;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Ostrov;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Pardubice;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Pelhřimov;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Planá;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Plasy;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Plzeň;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Poděbrady;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Polička;;České Horácko;;;"Lidové tance (NÚLK); J. Vařeka 2007"
+obvod;Polná;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Počátky;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Prachatice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Protivín;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Písek;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Přelouč;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Přeštice;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Přibyslav;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Příbram;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Radnice;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Rakovník;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Rokycany;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Roudnice nad Labem;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Roztoky;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Rožmitál pod Třemšínem;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Rychnov nad Kněžnou;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Sadská;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Sedlčany;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Semily;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Sezimovo Ústí;;Povltaví;Kozácko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Slaný;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Soběslav;;Povltaví;Blata;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Sokolov;;Západní Čechy;Chebsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Spálené Poříčí;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Starý Plzenec;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Staňkov;;Pošumaví;Chodsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Stod;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Strakonice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Stříbro;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Sušice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Sázava;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Teplice;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Toužim;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Trhové Sviny;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Trutnov;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Turnov;;Pojizeří;;;přehledná mapa Kartografie Praha
+obvod;Tábor;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Týn nad Vltavou;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Týnec nad Labem;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Týnec nad Sázavou;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Třeboň;;Povltaví;Blata;;J. Vařeka 2007
+obvod;Třemošná;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Třešť;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Uhlířské Janovice;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Unhošť;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Vamberk;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Velvary;;Polabí;;;přehledná mapa Kartografie Praha
+obvod;Veselí nad Lužnicí;;Povltaví;Blata;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Vimperk;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Vlašim;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Vodňany;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Vojenský újezd Boletice;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Vojenský újezd Hradiště;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Volary;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Volyně;;Pošumaví;;;přehledná mapa Kartografie Praha
+obvod;Votice;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Vrchlabí;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Všeruby;;Západní Čechy;Plzeňsko;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Zbiroh;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Zliv;;Povltaví;Blata;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Zruč nad Sázavou;;Posázaví;;;přehledná mapa Kartografie Praha
+obvod;Úpice;;Podkrkonoší a Podorlicko;Podkrkonoší;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Ústí nad Labem;;Podkrušnohoří;;;přehledná mapa Kartografie Praha
+obvod;Úvaly;;Kraj pražský;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Čelákovice;;Polabí;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Černošice;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Červený Kostelec;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Česká Skalice;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;České Budějovice;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Český Brod;;Kraj pražský;;;"přehledná mapa Kartografie Praha; doplněno, aby oblast souvisela"
+obvod;Český Dub;;Pojizeří;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obvod;Český Krumlov;;Povltaví;;;přehledná mapa Kartografie Praha
+obvod;Říčany;;Kraj pražský;;;přehledná mapa Kartografie Praha
+obvod;Žamberk;;Podkrkonoší a Podorlicko;;;přehledná mapa Kartografie Praha
+obvod;Žlutice;;Západní Čechy;;;přehledná mapa Kartografie Praha
+obvod;Žďár nad Sázavou;;České Horácko;;;"přehledná mapa Kartografie Praha; J. Vařeka 2007"
+obec;Choustník;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Chrbonín;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Chýnov;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Dlouhá Lhota;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Krtov;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Krátošice;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Libějice;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Lom;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Mlýny;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Nová Ves u Chýnova;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Psárov;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Radenín;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Radimovice u Želče;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Skopytce;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Slapy;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Turovec;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Tábor;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Vlčeves;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Zhoř u Tábora;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Ústrašice;Tábor;Povltaví;Kozácko;;J. Vařeka 2007, okraj orientačně
+obec;Borovany;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Borovnice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Boršov nad Vltavou;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Dobrá Voda u Českých Budějovic;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Doubravice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Doudleby;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Habří;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Heřmaň;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Homole;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Hradce;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Kamenný Újezd;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Komařice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Ledenice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Lipí;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Litvínovice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Ločenice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Mokrý Lom;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Nedabyle;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Nová Ves;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Ostrolovský Újezd;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Planá;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Plav;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Roudné;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Slavče;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Srubec;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Staré Hodějovice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Strážkovice;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Střížov;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Svatý Jan nad Malší;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Trhové Sviny;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Vidov;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Vrábče;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Včelná;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Závraty;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Římov;České Budějovice;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Besednice;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Chlumec;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Dolní Třebonín;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Holubov;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Křemže;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Mirkovice;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Mojné;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Netřebice;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Přísečná;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Soběnov;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Srnín;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Velešín;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Zlatá Koruna;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Zvíkov;Český Krumlov;Povltaví;Doudlebsko;;J. Vařeka 2007, okraj orientačně
+obec;Borek;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Bošilec;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Chotýčany;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Drahotěšice;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Dynín;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Hosín;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Libníč;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Mazelov;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Neplachov;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Vitín;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Vlkov;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně
+obec;Ševětín;České Budějovice;Povltaví;Blata;;J. Vařeka 2007, okraj orientačně

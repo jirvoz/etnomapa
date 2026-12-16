@@ -1,0 +1,10 @@
+Lidové tance z Čech, Moravy a Slezska. Videoencyklopedie, Ústav lidové kultury Strážnice 1994–1997 (reedice na webu NÚLK).
+URL: https://www.lidovakultura.cz/lidove-tance/ (texty stránek jednotlivých oblastí, *.txt)
+Soubory v pdf/ jsou průvodní svazky, adresy https://www.lidovakultura.cz/wp-content/uploads/…:
+  Zapadni-Cechy (díl I, 1994; H. Laudová), JizniCechy (II, 1995), VychodniCechy (III, 1997), StredniCechy (IV, 1996),
+  Horacko-text.compressed (V, 1997), MalaHanaZahori (1997), Hana (1997), abbyFinal = Brno a Brněnsko (1997),
+  Valassko (VIII, 1994), Lassko (IX, 1996), Slezsko (X, 1997); *.txt = text z PDF.
+  Svazky o Slovácku jsou v literatura/lidovakultura_cz_regiony/.
+Staženo: 2026-12-16.
+© Národní ústav lidové kultury a autoři – studijní podklad, nepublikovat.
+Slovní vymezení oblastí z úvodů svazků je shrnuté v mapy/morava/README.md a mapy/cesko/README.md.

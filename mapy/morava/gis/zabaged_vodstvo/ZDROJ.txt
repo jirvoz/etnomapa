@@ -1,0 +1,5 @@
+ZABAGED® – Základní báze geografických dat ČR, ČÚZK: vodní toky s názvem (vrstva 93) a vodní plochy nad 0,1 km² (vrstva 132)
+ve výřezu mapy, S-JTSK (EPSG:5514), GeoJSON; čáry zjednodušené službou o 5 m (VODSTVO_ZJEDNODUSENI v mapa.py).
+URL: https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer
+Staženo: 2026-12-16 skriptem skripty/stahni_podklady.py morava zabaged: 76 942 úseků toků, 1 081 ploch.
+Licence: CC BY 4.0 (otevřená data ČÚZK); uvádět „ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: …)“.

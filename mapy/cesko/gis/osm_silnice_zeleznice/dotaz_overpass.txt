@@ -1,0 +1,8 @@
+[out:json][timeout:300];
+area["ISO3166-1"="CZ"]["admin_level"="2"]->.doma;
+(
+  way["highway"~"^(motorway|trunk)$"](48.1,11.4,51.4,19.6);
+  way["highway"="primary"](48.5,12.0,51.1,18.9)(area.doma);
+  way["railway"="rail"]["usage"="main"](48.1,11.4,51.4,19.6);
+);
+out tags geom qt;

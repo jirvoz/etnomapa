@@ -1,0 +1,9 @@
+Kultúrne regióny Slovenska. Štatistický úrad SR, Bratislava, október 2025, 110 s., ISBN 978-80-8304-030-4 (online).
+Editorka Zuzana Podmanická; regiony vymezil ve spolupráci s úřadem Ústav etnológie a sociálnej antropológie SAV
+(Z. Beňušková, M. Lukáč Kinčeš, J. Majo) seznamem obcí: každá z 2 926 obcí patří do jednoho z 31 regionů.
+Stránka: https://www.scitanie.sk/analyzy/kulturne-regiony-slovenska
+Soubory: publikace (PDF), Metodika/ (DOCX), Tabuľky/Zoznam_obci_KRS.xlsx (obec, zkratka okresu, region) a Prilohy_tabulky_KRS.xlsx.
+Staženo: 2026-12-16.
+Podmínky (tiráž): rozmnožování obsahu nebo jeho částí, i upravených, pro komerční účely jen s písemným souhlasem
+Štatistického úradu SR; údaje z publikace je možné použít s uvedením zdroje. Kontakt: info@statistics.sk.
+Použití: mapy/slovensko/skripty/navrh_regionu.py. Soupis obcí ani tabulka z něj odvozená nejsou v gitu.

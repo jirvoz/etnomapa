@@ -28,9 +28,10 @@ def mm(v):
     return v / 25.4
 
 
-def nacti(mapa, zjednoduseni=35):
+def nacti(mapa, zjednoduseni=35, cleneni=None):
     """Načte podklad mapy (nastavení `mapa` z katalog.py je pak v `D["mapa"]`); KÚ a obce zjednoduší jako souvislé
-    pokrytí (sdílené hranice zůstanou shodné)."""
+    pokrytí (sdílené hranice zůstanou shodné). Mapa s více členěními téhož území dostane v `cleneni` příponu toho, které se
+    má kreslit: „2025“ = sloupec region_2025 a seznam REGIONY_2025 z mapa.py."""
     D = {v: gpd.read_file(mapa.PODKLAD, layer=v) for v in
          ["ku", "obce", "okresy", "staty", "reky", "nadrze", "silnice", "zeleznice", "sidla", "vrcholy"]}
     D["mapa"] = mapa
@@ -38,6 +39,13 @@ def nacti(mapa, zjednoduseni=35):
         for c in D[v].columns:
             if D[v][c].dtype == object:
                 D[v][c] = D[v][c].fillna("")
+    regiony = mapa.REGIONY
+    if cleneni:
+        regiony = getattr(mapa, f"REGIONY_{cleneni}")
+        D["ku"]["region"] = D["ku"][f"region_{cleneni}"]
+        D["ku"]["podoblast"] = D["ku"]["okrsek"] = D["ku"]["prechod"] = ""
+        j = gpd.sjoin(D["sidla"][["geometry"]], D["ku"][["region", "geometry"]], how="left", predicate="within")
+        D["sidla"]["region"] = j["region"][~j.index.duplicated()].fillna("")
     for v in ("ku", "obce"):
         try:
             D[v]["geometry"] = shapely.coverage_simplify(D[v].geometry.values, zjednoduseni)
@@ -50,7 +58,7 @@ def nacti(mapa, zjednoduseni=35):
     sl = ku[ku["region"] != ""]
     reg = sl.dissolve("region", as_index=False)[["region", "geometry"]]
     reg["geometry"] = reg.geometry.buffer(1).buffer(-1)
-    D["regiony"] = reg.set_index("region").loc[mapa.REGIONY].reset_index()
+    D["regiony"] = reg.set_index("region").loc[regiony].reset_index()
     D["podoblasti"] = sl.dissolve(["region", "podoblast"], as_index=False)[["region", "podoblast", "geometry"]]
     D["obrys"] = sl.geometry.buffer(1).union_all().buffer(-1)
     pr = sl[sl["prechod"] != ""]

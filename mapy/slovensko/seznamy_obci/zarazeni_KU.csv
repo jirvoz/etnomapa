@@ -1,0 +1,3 @@
+# tabulka zařazení katastrů: KOD = kód katastru (navrh_prirazeni_KU.csv); region, podoblast, okrsek, prechod (= šrafa
+# přechodného pásma) se přenesou do mapy, NAZEV, OBEC, OKRES a poznamka jsou jen pro čtenáře
+KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka

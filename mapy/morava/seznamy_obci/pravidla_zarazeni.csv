@@ -1,0 +1,529 @@
+# Pravidla zařazení katastrů Moravy a Českého Slezska do regionů. Platí nejpodrobnější řádek: katastr, obec, obvod (správní
+# obvod obce s pověřeným úřadem), okres. Slovácko sem nepatří, přebírá se z mapy Slovácka. Výjimky pro jednotlivé katastry
+# lze psát i do zarazeni_KU.csv. prechod = region, ke kterému místo také tíhne (šrafa).
+uroven;jmeno;okres;region;podoblast;prechod;opora
+obvod;Adamov;;Brněnsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Blansko;;Drahansko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bořitov;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Brťov-Jeneč;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Býkovice;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dlouhá Lhota;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Křtiny;Blansko;Brněnsko;;;Lidové tance (NÚLK)
+obec;Lažany;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lipůvka;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lubě;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Malá Lhota;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Milonice;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Svinošice;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Závist;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Újezd u Černé Hory;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Černá Hora;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šebrov-Kateřina;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žernovník;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Bohumín;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Boskovice;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Benešov;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Boskovice;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Chrudichromy;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Jabloňany;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Knínice;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kořenec;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Krhov;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Lhota Rapotina;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Ludíkov;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Němčice;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Obora;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Okrouhlá;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sebranice;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Skalice nad Svitavou;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Suchý;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sudice;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Svitávka;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Světlá;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Valchov;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vanovice;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velenov;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Voděrady;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Vážany;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Újezd u Boskovic;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šebetov;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žerůtky;Blansko;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žďárná;Blansko;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Brno;;Brněnsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Brumov-Bylnice;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Bruntál;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Bučovice;;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Bystřice nad Pernštejnem;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Bystřice pod Hostýnem;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Blazice;Kroměříž;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Brusné;Kroměříž;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bystřice pod Hostýnem;Kroměříž;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Chomýž;Kroměříž;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Loukov;Kroměříž;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mrlínek;Kroměříž;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Osíčko;Kroměříž;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Slavkov pod Hostýnem;Kroměříž;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vítonice;Kroměříž;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obvod;Bílovec;;Kravařsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bílovec;Nový Jičín;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bítov;Nový Jičín;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Slatina;Nový Jičín;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tísek;Nový Jičín;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Břeclav;;Podyjí;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Chropyně;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Dačice;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Cizkrajov;Jindřichův Hradec;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Peč;Jindřichův Hradec;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Staré Hobzí;Jindřichův Hradec;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Český Rudolec;Jindřichův Hradec;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Frenštát pod Radhoštěm;;Lašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bordovice;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK)
+obec;Frenštát pod Radhoštěm;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK)
+obec;Lichnov;Nový Jičín;Lašsko;;Valašsko;Lidové tance (NÚLK)
+obec;Tichá;Nový Jičín;Lašsko;;Valašsko;Lidové tance (NÚLK)
+obec;Trojanovice;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK)
+obec;Veřovice;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK)
+obvod;Frýdek-Místek;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Baška;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Brušperk;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dobrá;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Fryčovice;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Frýdek-Místek;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Hukvaldy;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kozlovice;Frýdek-Místek;Lašsko;;Valašsko;Lidové tance (NÚLK)
+obec;Krmelín;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Krásná;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Lhotka;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Morávka;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Nižní Lhoty;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Nošovice;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Palkovice;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Paskov;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Pražmo;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Raškovice;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Sedliště;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Staré Město;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Staříč;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sviadnov;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vyšní Lhoty;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Řepiště;Frýdek-Místek;Lašsko;;;Lidové tance (NÚLK)
+obec;Žabeň;Frýdek-Místek;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Frýdlant nad Ostravicí;;Lašsko;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Kunčice pod Ondřejníkem;Frýdek-Místek;Lašsko;;Valašsko;Lidové tance (NÚLK)
+obvod;Fulnek;;Kravařsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Hanušovice;;Šumpersko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Branná;Šumperk;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jindřichov;Šumperk;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vikantice;Šumperk;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šléglov;Šumperk;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Havířov;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Hlubočky;;Jesenicko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Hlučín;;Hlučínsko;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Dobroslavice;Opava;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Děhylov;Opava;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Holešov;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Horní Benešov;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Horní Lideč;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Hranice;;Záhoří;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bělotín;Přerov;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jindřichov;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Luboměř pod Strážnou;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olšovec;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Partutovice;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Polom;Přerov;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Potštát;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Radíkov;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Střítež nad Ludinou;Přerov;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Hrotovice;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Hrušovany nad Jevišovkou;;Podyjí;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Hulín;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Hustopeče;;Podyjí;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Ivanovice na Hané;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Ivančice;;Podhorácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Dolní Kounice;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hlína;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kupařovice;Brno-venkov;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Moravské Bránice;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mělčany;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Neslovice;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Jablunkov;;Těšínské Slezsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Jaroměřice nad Rokytnou;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Javorník;;Javornicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Jemnice;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bačkovice;Třebíč;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lovčovice;Třebíč;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Jeseník;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Hradec-Nová Ves;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lipová-lázně;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Písečná;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Supíkovice;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velké Kunětice;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Česká Ves;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Jevíčko;;Malá Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Jihlava;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Jindřichův Hradec;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Karolinka;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Karviná;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Kojetín;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Konice;;Drahansko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bohuslavice;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Budětsko;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Polomí;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Přemyslovice;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Raková u Konice;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Stražisko;Prostějov;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Kopřivnice;;Lašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Ženklava;Nový Jičín;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Koryčany;;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Kravaře;;Hlučínsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Krnov;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Brantice;Bruntál;Krnovsko – Osoblažsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hošťálkovy;Bruntál;Krnovsko – Osoblažsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Krnov;Bruntál;Krnovsko – Osoblažsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Kroměříž;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Králíky;;Šumpersko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Kuřim;;Podhorácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Jinačovice;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Kuřim;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Lelekovice;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Moravské Knínice;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Rozdrojovice;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Čebín;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obec;Česká;Brno-venkov;Brněnsko;;;Lidové tance (NÚLK)
+obvod;Kyjov;;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Lanškroun;;Hřebečsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Cotkytle;Ústí nad Orlicí;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Letovice;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Deštná;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Horní Smržov;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Letovice;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Míchov;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Pamětice;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Roubanina;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Skrchov;Blansko;Malá Haná;;;Lidové tance (NÚLK)
+obec;Vísky;Blansko;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Lipník nad Bečvou;;Záhoří;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Bohuslávky;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Dolní Újezd;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Lipník nad Bečvou;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Osek nad Bečvou;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Veselíčko;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obvod;Litovel;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bouzov;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bílá Lhota;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mladeč;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Měrotín;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Pňovice;Olomouc;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Červenka;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Mikulov;;Podyjí;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Miroslav;;Podyjí;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Miroslavské Knínice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Skalice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Mohelnice;;Horní Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Krchleby;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Maletín;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mohelnice;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mírov;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Moravská Třebová;;Hřebečsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bezděčí u Trnávky;Svitavy;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Městečko Trnávka;Svitavy;Malá Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vranová Lhota;Svitavy;Malá Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Moravské Budějovice;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Moravský Beroun;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Moravský Krumlov;;Podhorácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Kadov;Znojmo;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kubšice;Znojmo;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olbramovice;Znojmo;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Morkovice-Slížany;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Město Albrechtice;;Krnovsko – Osoblažsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Heřmanovice;Bruntál;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Holčovice;Bruntál;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Nové Město na Moravě;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Nový Jičín;;Kravařsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Hodslavice;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK) a přehledné mapy
+obec;Hostašovice;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK) a přehledné mapy
+obec;Mořkov;Nový Jičín;Valašsko;;Lašsko;Lidové tance (NÚLK) a přehledné mapy
+obvod;Náměšť nad Oslavou;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Němčice nad Hanou;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Odry;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Mankovice;Nový Jičín;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vražné;Nový Jičín;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Olomouc;;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Mrsklesy;Olomouc;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Opava;;Opavské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bratříkovice;Opava;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Brumovice;Opava;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Chlebičov;Opava;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hněvošice;Opava;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jakartovice;Opava;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Oldřišov;Opava;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Služovice;Opava;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sosnová;Opava;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velké Heraltice;Opava;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velké Hoštice;Opava;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Orlová;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Osoblaha;;Krnovsko – Osoblažsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Otrokovice;;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Pohořelice;;Podyjí;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Polička;;Horácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Polná;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Počátky;;Horácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Prostějov;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bousín;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Buková;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Drahany;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Malé Hradisko;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Niva;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Otinoves;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Protivanov;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rozstání;Prostějov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Přerov;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bezuchov;Přerov;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dřevohostice;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Hradčany;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Křtomil;Přerov;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lipová;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Oprostovice;Přerov;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Radkova Lhota;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Radkovy;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Šišma;Přerov;Záhoří;;Haná;Lidové tance (NÚLK) a přehledné mapy
+obec;Žákovice;Přerov;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Příbor;;Lašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Mošnov;Nový Jičín;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Skotnice;Nový Jičín;Kravařsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Rosice;;Podhorácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Ostrovačice;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tetčice;Brno-venkov;Brněnsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Rousínov;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Olšany;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Rožnov pod Radhoštěm;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Rýmařov;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Slavičín;;Valašsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Slavkov u Brna;;Brněnsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Slavonice;;Podyjí;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Studénka;;Kravařsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Albrechtičky;Nový Jičín;Lašsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Svitavy;;Hřebečsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bohuňov;Svitavy;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rozhraní;Svitavy;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Študlov;Svitavy;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Telč;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Tišnov;;Podhorácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Borač;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Borovník;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Brumov;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Běleč;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Doubravník;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Drahonín;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Horní Loučky;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kaly;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Katov;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kuřimská Nová Ves;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kuřimské Jestřabí;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lomnice;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lubné;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Nedvědice;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Níhov;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Ochoz u Tišnova;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olší;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Osiky;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Pernštejnské Jestřabí;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rojetín;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Skryje;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Strhaře;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Synalov;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tišnovská Nová Ves;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vratislávka;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Újezd u Tišnova;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Černvír;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Řikonín;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žďárec;Brno-venkov;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Třebíč;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Třešť;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Třinec;;Těšínské Slezsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Uničov;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Lipinka;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Medlov;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Troubelice;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šumvald;Olomouc;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Valašské Klobouky;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Valašské Meziříčí;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Choryně;Vsetín;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kelč;Vsetín;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kladeruby;Vsetín;Záhoří;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Velká Bíteš;;Podhorácko;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Březí;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Heřmanov;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Milešín;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Nová Ves;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Radňoves;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rozseč;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Skřinářov;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vidonín;Žďár nad Sázavou;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Velké Meziříčí;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Dolní Heřmanice;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jabloňov;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Osové;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Petráveč;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Ruda;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tasov;Žďár nad Sázavou;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Velké Opatovice;;Malá Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Vizovice;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Vojenský újezd Březina;;Drahansko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Vojenský újezd Libavá;;Jesenicko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Vranov nad Dyjí;;Podyjí;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Chvalatice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vysočany;Znojmo;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Zblovice;Znojmo;Horácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Zálesí;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šumná;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Vratimov;;Lašsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Vrbno pod Pradědem;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Vsetín;;Valašsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Vyškov;;Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Ježkovice;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Krásensko;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Nové Sady;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Podomí;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Račice-Pístovice;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Ruprechtov;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Studnice;Vyškov;Drahansko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Vítkov;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Březová;Opava;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Větřkovice;Opava;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Zlaté Hory;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Mikulovice;Jeseník;Javornicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Zlín;;Valašsko;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Hostišová;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Machová;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mysločovice;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Racková;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sazovice;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tečovice;Zlín;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Znojmo;;Podyjí;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Blanné;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Blížkovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bojanovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Boskovštejn;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Běhařovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Citonice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Ctidružice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Grešlové Mýto;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hluboké Mašůvky;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Horní Dunajovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hostim;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jevišovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jiřice u Moravských Budějovic;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kravsko;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kuchařovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kyjovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Křepice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mašovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Medlice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Mikulovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Morašice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Němčičky;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olbramkostel;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Pavlice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Plaveč;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Plenkovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Prokopov;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Přeskače;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rozkoš;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rudlice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Slatina;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Střelice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Tvořihráz;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vevčice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Višňové;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vranovská Ves;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vítonice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Výrovice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Újezd;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Únanov;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Černín;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Želetice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žerotice;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žerůtky;Znojmo;Podhorácko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Zábřeh;;Horní Haná;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Drozdov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Horní Studénky;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hoštejn;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hynčina;Šumperk;Hřebečsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jedlí;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Kamenná;Šumperk;Jesenicko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Postřelmov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Postřelmůvek;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rovensko;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Svébohov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vyšehoří;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Zborov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Štíty;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Český Těšín;;Těšínské Slezsko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Šlapanice;;Brněnsko;;;Lidové tance (NÚLK) a přehledné mapy
+obvod;Šternberk;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bohuňovice;Olomouc;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Hnojice;Olomouc;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Lužice;Olomouc;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Strukov;Olomouc;Haná;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Štarnov;Olomouc;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Žerotín;Olomouc;Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Šumperk;;Jesenicko;;;přehledné mapy a Lidové tance (NÚLK)
+obec;Bludov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bohdíkov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bohutín;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bratrušov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Bušín;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Chromeč;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dlouhomilov;Šumperk;Horní Haná;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dolní Studénky;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Jakubovice;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Janoušov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olšany;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Petrov nad Desnou;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Písařov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rapotín;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Rejchartice;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Ruda nad Moravou;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Sudkov;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velké Losiny;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vikýřovice;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šumperk;Šumperk;Šumpersko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Židlochovice;;Brněnsko;;;Lidové tance (NÚLK) a přehledné mapy
+obec;Medlov;Brno-venkov;Podyjí;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obvod;Žďár nad Sázavou;;Horácko;;;přehledné mapy a Lidové tance (NÚLK)
+obvod;Ostrava;;Lašsko;;;Lidové tance (NÚLK) a přehledné mapy
+katastr;Stará Plesná;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Koblov;Ostrava-město;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Pustkovec;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Radvanice;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Krásné Pole;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Heřmanice;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Michálkovice;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Bartovice;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Kunčičky;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Petřkovice u Ostravy;Ostrava-město;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Třebovice ve Slezsku;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Poruba;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Martinov ve Slezsku;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Polanka nad Odrou;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Svinov;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Kunčice nad Ostravicí;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Muglinov;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Slezská Ostrava;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Hošťálkovice;Ostrava-město;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Lhotka u Ostravy;Ostrava-město;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Nová Plesná;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Poruba-sever;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Antošovice;Ostrava-město;Hlučínsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+katastr;Hrušov;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Dolní Lhota;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Horní Lhota;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Klimkovice;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Olbramice;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Velká Polom;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Václavovice;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Vřesina;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Zbyslavice;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Čavisov;Ostrava-město;Opavské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně
+obec;Šenov;Ostrava-město;Těšínské Slezsko;;;přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně

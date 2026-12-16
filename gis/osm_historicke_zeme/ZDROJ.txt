@@ -1,0 +1,9 @@
+Historické země na území ČR (hranice do roku 1928): Čechy, Morava a České Slezsko, z OpenStreetMap přes Overpass API
+(https://overpass-api.de/api/interpreter), relace 20275184, 20275185 a 20276496 (boundary=historic), staženo 2026-12-16.
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat). Data odvozená
+z těchto hranic se podle ODbL čl. 4.6 zveřejňují spolu s mapou.
+Kontrola: tři plochy dohromady pokrývají ČR z RÚIAN až na 0,4 km². Moravské enklávy leží uvnitř obrysu Slezska
+a skripty/uzemi.py je od něj odečítá.
+Použití: skripty/uzemi.py (země, ve které leží větší část katastru) a skripty/georeference_obrysem.py.

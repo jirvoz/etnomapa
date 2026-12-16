@@ -39,6 +39,7 @@ OVERPASS_DOTAZY = [
     ("osm_hranice_statu", "osm_hranice_statu.json"),
     ("osm_silnice_zeleznice", "osm_silnice_zeleznice.json"),
     ("osm_sidla", "osm_sidla_vrcholy.json"),
+    ("osm_vodstvo", "osm_vodstvo.json"),      # jen mapy mimo ČR, kde není ZABAGED
 ]
 DEM_URL = "https://copernicus-dem-30m.s3.amazonaws.com/{s}/{s}.tif"
 # SLDB 2021, počet obyvatel a obydlených bytů za části obcí a ZSJ (soubor a jeho schéma), ze stránky
@@ -67,6 +68,8 @@ def vrstva_zabaged(mapa, idv, where, pole, ven):
     zakl = {"where": where, "geometry": ",".join(str(round(v)) for v in b),
             "geometryType": "esriGeometryEnvelope", "inSR": "5514", "spatialRel": "esriSpatialRelIntersects",
             "outFields": pole, "outSR": "5514", "orderByFields": "OBJECTID", "f": "geojson"}
+    if zj := getattr(mapa, "VODSTVO_ZJEDNODUSENI", 0):      # velké mapy: hrubší čáry, jinak má celá ČR stovky MB
+        zakl |= {"maxAllowableOffset": zj, "geometryPrecision": 0}
     prvky, off = [], 0
     while True:
         q = dict(zakl, resultOffset=off, resultRecordCount=2000)
@@ -106,6 +109,8 @@ def overpass(mapa):
         if ven.exists():
             print(f"  existuje, přeskakuji: {ven.relative_to(ROOT)}")
         elif not dotaz.exists():
+            if slozka == "osm_vodstvo":
+                continue
             print(f"  ! chybí dotaz {dotaz.relative_to(ROOT)} – přeskakuji")
         elif SUCHY:
             print(f"  stáhl bych: POST {OVERPASS} (dotaz {dotaz.relative_to(ROOT)}) → {ven.relative_to(ROOT)}")

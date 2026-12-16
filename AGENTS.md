@@ -128,15 +128,24 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
      `podoblast`, `okrsek`, `prechod`, `sporne`; co mapa nepoužívá, zůstane prázdné;
    - `regiony_navrh` – regiony (`region`, `geometry`), `obrys` – celé mapované území.
 
+   Pro velká území je hotový společný základ `skripty/uzemi.py`: katastry celé ČR se zemí (Čechy, Morava, České Slezsko),
+   pravidla zařazení po okresech, správních obvodech, obcích a katastrech (`seznamy_obci/pravidla_zarazeni.csv`; platí
+   nejpodrobnější řádek), výjimky po katastrech `seznamy_obci/zarazeni_KU.csv` a zápis všech tří vrstev; o kolik metrů se zjednoduší hranice, říká
+   `ZJEDNODUSENI` v `mapa.py`. Katastry, které region zatím nemají, dostanou region „nezařazeno“.
+   Používají ho mapy `morava`, `cesko` a `slovensko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
+   a `region_2025`); které se kreslí, říká parametr `cleneni` funkce `nacti`.
+
    Pravidla a tabulky Slovácka (`sparuj_obce.py`, `navrh_regionu.py`, `seznamy_obci/`) jsou psané pro jeho prameny a dají
    se převzít jako postup, ne beze změny. Kde mapa zahrnuje Slovácko, vezměte jeho obrys nebo podregiony
    z `mapy/slovacko/gis/regiony_navrh.gpkg`, ať se hranice na mapách neliší.
 3. **Dotazy na OpenStreetMap.** Zkopírujte `gis/osm_*/dotaz_overpass.txt` a upravte v nich souřadnice výřezu, u velkých
    map i druhy silnic a sídel. `osm_hranice_statu` vrací hranice mezi sousedními státy (ne s ČR) a je potřeba, jen když
-   jsou ve výřezu aspoň dva; jejich body uveďte v `SOUSEDI`. Ke každé složce patří `ZDROJ.txt`.
+   jsou ve výřezu aspoň dva; jejich body uveďte v `SOUSEDI`. Výřez tohoto dotazu musí mapu přesahovat aspoň o 1°,
+   aby čáry dosáhly k okraji rámu. Ke každé složce patří `ZDROJ.txt`.
 4. **Podklad.** `skripty/stahni_podklady.py <mapa>` a `skripty/priprav_podklad.py <mapa>` (krok 3 v oddílu 2).
 5. **Kresba.** `mapy/<mapa>/skripty/koncepty.py` s funkcemi `koncept_X(D)`; hlavička a hlavní funkce podle Slovácka.
-   Rozvržení stránky je ruční, kreslicí nástroje jsou v `skripty/koncepty_spolecne.py`. Když se novější mapě hodí funkce
+   Rozvržení stránky je ruční, kreslicí nástroje jsou v `skripty/koncepty_spolecne.py`. Pro velká území je hotová společná
+   přehledná podoba `skripty/koncept_prehledny.py` (regiony, reliéf, města, řeky); skript mapy jí jen předá nastavení. Když se novější mapě hodí funkce
    z `koncepty.py` jiné mapy, přesuňte ji do `koncepty_spolecne.py`, nekopírujte ji.
 6. **Web.** `mapy/<mapa>/web_obsah.py` podle Slovácka: konstanty vypsané v jeho záhlaví a funkce `oddily()`. Oddíly si mapa
    volí sama (sporná území mít nemusí); `mapy`, `licence` a `kontakt` mít musí. Licence podkladových dat skládá z `LIC_…`
@@ -146,12 +155,16 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
 
 **Morava a celá ČR** vystačí se společnými skripty: RÚIAN, ZABAGED® i sčítání pokrývají celou republiku.
 
-**Slovensko** (a jiné mapy mimo ČR) tato data nemá. Katastry, vodstvo a počty obyvatel je potřeba vzít ze slovenských
-otevřených dat a podklad připravit vlastním skriptem v `mapy/slovensko/skripty/`. Když zapíše `gis/podklad_mapy_TM.gpkg`
-a `gis/relief_TM.npz` se stejnými vrstvami a sloupci jako `skripty/priprav_podklad.py`, naváže na něj kresba i web stejně
-jako u českých map. Upravit je potřeba ještě tiráž (`ZDROJE` v `skripty/koncepty_spolecne.py`), licence na webu (`LIC_…`
-ve `skripty/web_spolecne.py`) a `data_osm()` tamtéž, která k datům přikládá společný `priprav_podklad.py`. Licenci dat
-ověřte předem (oddíl 5, bod 1).
+**Slovensko** tato data nemá, a tak má vlastní skript `mapy/slovensko/skripty/priprav_podklad.py`: hranice a obyvatele bere
+ze ZBGIS® (`gis/ugkk_*/`), vodstvo z OpenStreetMap a zapisuje stejné vrstvy a sloupce jako `skripty/priprav_podklad.py`, takže na něj
+kresba i web naváží stejně jako u českých map. Podle něj se dá udělat i jiná mapa mimo ČR. Upravit je u ní potřeba ještě
+tiráž (`ZDROJE` v `skripty/koncepty_spolecne.py`), licence na webu (`LIC_…` ve `skripty/web_spolecne.py`) a `data_osm()` tamtéž,
+která k datům přikládá společný `priprav_podklad.py`. Licenci dat ověřte předem (oddíl 5, bod 1).
+
+**Rozpracované mapy:** `morava`, `cesko` a `slovensko` mají zařazené katastry, první podobu mapy a `NA_WEB = False`. Co je hotové, co
+říkají prameny a co je potřeba ověřit, je v `README.md` jejich složek. Přehledné cizí mapy celé Moravy a Čech se k porovnání
+georeferencují podle zemské hranice (`skripty/georeference_obrysem.py`) a čtou po katastrech (`mapy/<mapa>/skripty/cti_mapy.py`);
+skeny ani plné čtení do gitu nepatří.
 
 ## 5. Pravidla projektu
 
