@@ -7,7 +7,7 @@ Mapa regionů Slovenska (kód `slovensko`) ve dvou členěních téhož území:
 
 Obě jsou na stránce https://etnomapa.kosarky.cz/slovensko/.
 
-Hotové je zařazení všech obcí v obou členěních a první podoba obou map. Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
+Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 ## 1. Co je připravené
 
@@ -57,16 +57,16 @@ Jinde se obě členění v hlavních rysech kryjí.
 
 Rozhodnuto:
 
-- **Obě členění** se zpracují jako dvě mapy téhož území.
+- **Obě členění** jsou dvě mapy téhož území.
 - **Mapa B** uvádí zdroj: na mapě, v pramenech i v licencích. Z publikace přebírá jen údaje (do kterého regionu obec patří);
   ty tiráž dovoluje použít s uvedením zdroje, celé podmínky jsou v jejím `ZDROJ.txt`. Úplný soupis obcí v gitu ani v datech ke stažení není,
   skript ho čte z místní kopie publikace.
-- **Jazyk:** mapy celé slovensky (názvy, legenda, tiráž); texty ještě přečte rodilý mluvčí.
+- **Jazyk:** mapy celé slovensky (názvy, legenda, tiráž).
 
-Jak jsou vedené hranice v mapě A (doklad ke každé obci je ve sloupci `opora`):
+Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem tabulky je ve sloupci `opora`):
 
 - Kniha z roku 2012 vymezuje regiony slovně, většinou bývalou župou. Obce na okrajích se proto řadí podle župy při sčítání 1910;
-  obce v knize jmenované mají region podle ní. Nitriansko a Trnavsko dělí Váh. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
+  kde kniha vymezuje region jinak než župou, platí kniha (další bod); kde se prameny o obci rozcházejí, je v tabulce níže. Nitriansko a Trnavsko dělí Váh. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
 - Od župy se mapa záměrně liší tam, kde to říká kniha: Horehronie (gemerské obce od Polomky na východ, s. 89), Turniansko u Gemera (s. 11),
   Nové Mesto nad Váhom, Čachtice a 16 obcí v okolí u Trenčianska (Považí a Čachtický hrad, s. 316). Obce bývalé Ostrihomské župy
   vlastní region nemají a patří k Nitriansku a Tekovu.

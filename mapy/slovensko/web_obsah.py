@@ -52,7 +52,7 @@ VYMEZENI = {
     "Abov": "severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku",
     "Dolný Zemplín": "jih bývalé Zemplínské župy, Východoslovenská nížina",
     "Gemer": "bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou",
-    "Hont": "bývalá Hontianska župa od Štiavnických vrchů po Ipeľ a dolní Hron",
+    "Hont": "bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron",
     "Horehronie": "horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; bývalá Zvolenská a Gemerská župa",
     "Horný Zemplín": "sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy",
     "Liptov": "bývalá Liptovská župa v Liptovské kotlině",
@@ -67,7 +67,7 @@ VYMEZENI = {
     "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov",
     "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa",
     "Zamagurie": "obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy",
-    "Zvolensko": "bývalá Zvolenská župa bez Horehronia",
+    "Zvolensko": "bývalá Zvolenská župa bez horehronských obcí",
     "Záhorie": "mezi Malými Karpaty a řekou Moravou",
     "Šariš": "bývalá Šarišská župa mezi Spišem a Horným Zemplínem",
     "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy",
@@ -90,14 +90,15 @@ PRAMENY = [
      "vymezení tradičních regionů", KNIHA),
     ("J. Majo: Historicko-demografický lexikón obcí Slovenska 1880–1910 (Štatistický úrad SR, Bratislava 2012) – obce podle bývalých žup",
      LEXIKON),
-    ("Á. Ravasz, Ľ. Kovács, A. Zamišková: Atlas rozmanitosti Zamaguria (2022) – obce Zamaguří", ATLAS),
+    ("Á. Ravasz, Ľ. Kovács, A. Zamišková: Atlas rozmanitosti Zamaguria (2022) – obce regionu Zamagurie", ATLAS),
     ("Z. Podmanická (ed.): Kultúrne regióny Slovenska (Štatistický úrad SR, Bratislava 2025) – vymezení dnešních regionů a soupis obcí",
      PUBLIKACE),
     ("M. Benža: Regionalizácia Slovenska (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
 ]
 LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí, mapa A:</strong>
 <a href="{e(KNIHA)}" rel="noopener">Kulinárna kultúra regiónov Slovenska</a> (2012) a
-<a href="{e(LEXIKON)}" rel="noopener">Historicko-demografický lexikón obcí Slovenska 1880–1910</a> (2012), vlastní zařazení obcí.</li>
+<a href="{e(LEXIKON)}" rel="noopener">Historicko-demografický lexikón obcí Slovenska 1880–1910</a> (2012),
+Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</a> (2022), vlastní zařazení obcí.</li>
 <li><strong>Vymezení regionů a zařazení obcí, mapa B:</strong> <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a>,
 Štatistický úrad SR ve spolupráci s Ústavem etnológie a sociálnej antropológie SAV, 2025. Při dalším užití mapy B uveďte i tento zdroj.</li>"""
 
@@ -125,8 +126,9 @@ obvod Valaškovce nemá v soupisu z roku 2025 žádný region, na mapě B je pro
         ("postup", "Jak mapy vznikly", "Jak mapy vznikly", f"""<ul class="fakta">
 <li><strong>Mapa A, regiony:</strong> vymezuje je kniha Kulinárna kultúra regiónov Slovenska, a to slovně: bývalou župou, pohořími,
 řekami a u některých i jmenovanými obcemi.</li>
-<li><strong>Mapa A, zařazení obcí:</strong> vychází z okresů. Na okrajích jsem obce zařadil podle župy při sčítání 1910; kde kniha obec nebo
-oblast jmenuje jinde, platí kniha (například Horehronie nebo okolí Nového Mesta nad Váhom). Zamagurie je podle Atlasu rozmanitosti Zamaguria.
+<li><strong>Mapa A, zařazení obcí:</strong> vychází z okresů. Na okrajích jsem obce zařadil podle župy při sčítání 1910. Kde kniha vymezuje
+region jinak než župou, platí kniha (například Horehronie nebo okolí Nového Mesta nad Váhom). Zamagurie je podle Atlasu rozmanitosti Zamaguria.
+U několika obcí se prameny rozcházejí, jejich přehled je v <a href="{W.REPO}/blob/main/mapy/slovensko/README.md">podkladech mapy</a>.
 O co se opírá zařazení okrajových obcí, je v <a href="{PRAVIDLA}">tabulce zařazení</a>.</li>
 <li><strong>Oddělené části:</strong> Večelkov, Studená a Slovenské Ďarmoty leží na mapě A mimo souvislý Novohrad. Se zbytkem bývalé župy
 souvisely přes území dnešního Maďarska.</li>
