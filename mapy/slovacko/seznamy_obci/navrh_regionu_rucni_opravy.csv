@@ -1,9 +1,9 @@
-# Ruční opravy pracovního návrhu regionů (čte skripty/navrh_regionu.py).
+# Ruční opravy pracovního návrhu regionů (čte mapy/slovacko/skripty/navrh_regionu.py).
 # Sloupce: KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV   (text se středníkem musí být v uvozovkách)
 #   region: „-“ = vyřadit ze Slovácka, prázdné = neměnit
 #   prechod: sousední region nebo „po roce 1945“ – v mapě se kreslí šrafou; okrsek: jméno pro popisek
 #   podoblast / prechod / okrsek / sporne „-“ = vymazat; sloupec NAZEV je jen pro čtení
-# „bod“ = číslo sporného území v sporne_body/PREHLED.md; tam jsou názory pramenů na jeho zařazení.
+# „bod“ = číslo sporného území v mapy/slovacko/sporne_body/PREHLED.md; tam jsou názory pramenů na jeho zařazení.
 # Každý řádek je možné změnit nebo smazat; pak spustit skripty navrh_regionu → priprav_podklad → koncepty → web.
 KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV
 # Bod 6 – Bzenecko: Moravský Písek ke Kyjovsku

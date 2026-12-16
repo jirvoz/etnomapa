@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Sporná území – různé názory na jejich zařazení: sporne_body/PREHLED.md a sporne_body/index.html.
+Cesty jsou od složky mapy (mapy/slovacko/).
 
 Texty (úvod, názory s doklady, co ukazují mapy) jsou psané ručně níže a jen popisují, jak území dělí prameny;
 tabulky po katastrech se skládají z matice pramenů (seznamy_obci/matice_KU_x_zdroje.csv), ze zařazení v mapě
@@ -10,27 +11,28 @@ do sporne_body/dukazy_po_obcich.md.
 
 index.html obsahuje výřezy chráněných map: jen pro vlastní studium, NEPATŘÍ na web.
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/sporne_prehled.py
+Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovacko/skripty/sporne_prehled.py
 """
 import glob
 import html
-import importlib.util
 import pathlib
 import re
+import sys
 import warnings
 
 import pandas as pd
 
-warnings.filterwarnings("ignore")
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-SB = ROOT / "sporne_body"
-sp = importlib.util.spec_from_file_location("sporne_mapy", ROOT / "skripty/sporne_mapy.py")
-SM = importlib.util.module_from_spec(sp)
-sp.loader.exec_module(SM)
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "skripty"))
+import katalog
 
-DATUM = "15. 12. 2026"
-CTENI_VSE = ROOT / "seznamy_obci/cteni_map_KU_vse.csv"  # plne cteni map z cti_mapy.py, jen mistne (mimo git)
-CTENI = ROOT / "seznamy_obci/cteni_map_KU.csv"  # jen katastry, ktere ukazuje prehled a web (v gitu)
+warnings.filterwarnings("ignore")
+MAPA = katalog.mapa_skriptu(__file__)
+SB = MAPA.SPORNE
+SM = katalog.modul(MAPA.SKRIPTY / "sporne_mapy.py")
+
+DATUM = MAPA.DATUM
+CTENI_VSE = MAPA.SEZNAMY / "cteni_map_KU_vse.csv"  # plne cteni map z cti_mapy.py, jen mistne (mimo git)
+CTENI = MAPA.SEZNAMY / "cteni_map_KU.csv"  # jen katastry, ktere ukazuje prehled a web (v gitu)
 CTENI_SLOUPCE = ["KOD", "NAZEV", "OBEC", "OKRES", "Plocek2002", "Plocek2002_podil", "Jerabek", "Jerabek_podil",
                  "MalachValka2015", "MalachValka2015_podil"]
 CTENI_HLAVICKA = [
@@ -629,8 +631,8 @@ def zapis_cteni_map(cm):
 
 def main():
     # ---------- data ----------
-    nav = pd.read_csv(ROOT / "seznamy_obci/navrh_prirazeni_KU.csv", dtype=str).fillna("")
-    mat = pd.read_csv(ROOT / "seznamy_obci/matice_KU_x_zdroje.csv", dtype=str).fillna("")
+    nav = pd.read_csv(MAPA.SEZNAMY / "navrh_prirazeni_KU.csv", dtype=str).fillna("")
+    mat = pd.read_csv(MAPA.SEZNAMY / "matice_KU_x_zdroje.csv", dtype=str).fillna("")
     cm = cteni_map()
     if CTENI_VSE.exists():
         zapis_cteni_map(cm)
@@ -726,9 +728,9 @@ def main():
            "- `mapy/` – detail zařazení v mapě a překryvy čtyř zdrojových map pro každé sporné území (jen pro vlastní studium)",
            "- `../seznamy_obci/cteni_map_KU.csv` – strojové čtení tří map u katastrů z tohoto přehledu (plné čtení jen u autora)",
            "- `../seznamy_obci/matice_KU_x_zdroje.csv` – matice katastrů a 12 pramenů (nově Klvaňa 1899 a nominace verbuňku 2004)",
-           "- `../literatura/sporne_body/` – stažené prameny k jednotlivým územím (`dalsi/` = další prameny); "
-           "`../literatura/stare_tisky_volna_dila/Klvana_kroje/` – Klvaňa 1899",
-           "- `../mapy_hranic/atlas_krajiny_CR/` – mapa Národopisné regiony z Atlasu krajiny ČR (2009)", ""]
+           "- `../../../literatura/sporne_body/` – stažené prameny k jednotlivým územím (`dalsi/` = další prameny); "
+           "`../../../literatura/stare_tisky_volna_dila/Klvana_kroje/` – Klvaňa 1899",
+           "- `../../../mapy_hranic/atlas_krajiny_CR/` – mapa Národopisné regiony z Atlasu krajiny ČR (2009)", ""]
     (SB / "PREHLED.md").write_text("\n".join(md), encoding="utf-8")
     (SB / "index.html").write_text(HLAVA + "\n".join(ht) + "</main></body></html>", encoding="utf-8")
     print("zapsáno:", SB / "PREHLED.md", len(md), "řádků;", SB / "index.html")

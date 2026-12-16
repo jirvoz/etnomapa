@@ -2,15 +2,15 @@
 """Koncepty vzhledu mapy Slovácka (náhledy A3, vektorově PDF/SVG + PNG).
 
 Spuštění z kořene projektu:
-    .venv/bin/python -I skripty/koncepty.py            # všechny
-    .venv/bin/python -I skripty/koncepty.py A C        # jen vybrané (A–L)
+    .venv/bin/python -I mapy/slovacko/skripty/koncepty.py            # všechny
+    .venv/bin/python -I mapy/slovacko/skripty/koncepty.py A C        # jen vybrané (A–L)
 
-Všechny koncepty kreslí stejné hranice podregionů (viz skripty/navrh_regionu.py), liší se vzhledem.
+Všechny koncepty kreslí stejné hranice podregionů (viz navrh_regionu.py), liší se vzhledem.
 """
 import sys
 import math
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "skripty"))
 import numpy as np
 import geopandas as gpd
 import shapely
@@ -20,36 +20,21 @@ from matplotlib import patheffects as pe
 from matplotlib.patches import Rectangle, FancyBboxPatch, Polygon as MplPolygon
 from matplotlib.collections import LineCollection
 from matplotlib.colors import to_rgb, LinearSegmentedColormap
+import katalog
 from koncepty_spolecne import *  # noqa: F401,F403
 from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad, vyhlad2, stinovani, stin_rgba,
-                               Popisovac, HALO, zkrat, meritko_graficke, ruzice,
-                               papir, uloz, mm, LL2TM, REGIONY, LEGENDA,
-                               OKOLI, STATY_POPIS, popisy_nutnych_okrsku, polozky_okrsku, polozky_sidel, sirka_mm,
-                               PRECHODNE_REGIONY,
-                               ZDROJE, ZDROJE_BEZ_RELIEFU, LICENCE_MAPY, blok, zalom)
+                               Popisovac, HALO, zkrat, meritko_graficke, ruzice, papir, uloz, mm,
+                               popisy_nutnych_okrsku, polozky_okrsku, polozky_sidel, polozky_vrcholu, sirka_mm,
+                               ztmav, zesvetli, ctverec, jas, sidla_vyber, popis_reky, vyber_vrcholy, hlas_nepopsana,
+                               okoli_popisky, ZDROJE, ZDROJE_BEZ_RELIEFU, LICENCE_MAPY, blok, zalom)
 
+MAPA = katalog.mapa_skriptu(__file__)
+REGIONY, LEGENDA, PRECHODNE_REGIONY = MAPA.REGIONY, MAPA.LEGENDA, MAPA.PRECHODNE_REGIONY
+OKOLI, VERZE, lon_lat = MAPA.OKOLI, MAPA.VERZE, MAPA.lon_lat
 A3 = (420, 297)
 STRED = (-9750, -3600)        # střed Slovácka v lokálním TM
-OKRESNI = {"Hodonín", "Břeclav", "Uherské Hradiště", "Zlín", "Kroměříž", "Vyškov", "Brno", "Vsetín"}
-VERZE = "prosinec 2026"         # vydání map, píše se do tiráže
 POZN = (f"Verze {VERZE} · hranice podle NÚLK 2000–2003, J. Klvani 1899/1918 a dalších pramenů · "
         "šrafa: přechodné pásmo nebo tradice přenesená po roce 1945")
-
-
-def lon_lat(lon, lat):
-    return LL2TM.transform(lon, lat)
-
-
-def sidla_vyber(D, ax, jen_cz=False):
-    s = D["sidla"]
-    s = s[s.within(okno(ax))].copy()
-    if jen_cz:
-        s = s[s["stat"] == "CZ"]
-    rad = {"city": 3, "town": 2, "village": 1}
-    s["rad"] = s["place"].map(rad).fillna(1)
-    s.loc[s["nazev"].isin(OKRESNI), "rad"] = 3
-    s["vaha"] = s["rad"] * 1e6 + s["obyv"] + (s["region"] != "") * 3e5
-    return s.sort_values("vaha", ascending=False)
 
 
 # ---------------------------------------------------------------------- společné pro více konceptů
@@ -57,130 +42,11 @@ DVA_RADKY = {"Hanácké Slovácko": "HANÁCKÉ\nSLOVÁCKO", "Luhačovské Záles
              "Moravské Kopanice": "MORAVSKÉ\nKOPANICE"}
 
 
-def ztmav(barva, k=0.6):
-    r, g, b = to_rgb(barva)
-    return (r * k, g * k, b * k)
-
-
-def zesvetli(barva, k=0.5):
-    r, g, b = to_rgb(barva)
-    return (r + (1 - r) * k, g + (1 - g) * k, b + (1 - b) * k)
-
-
-def ctverec(ax, x, y, s, barva, okraj, z=8):
-    """Barevný čtvereček legendy se středem (x, y) a stranou s (mm)."""
-    ax.add_patch(FancyBboxPatch((x - s / 2, y - s / 2), s, s, boxstyle="round,pad=0,rounding_size=0.6", fc=barva,
-                                ec=okraj, lw=0.5, zorder=z))
-
-
-def jas(barva):
-    r, g, b = to_rgb(barva)
-    return 0.299 * r + 0.587 * g + 0.114 * b
-
-
-def popis_reky(P, ax, D, nazev, frac, odsun=650, **kw):
-    """Jméno řeky podél toku v podílu délky `frac`; když tam není volno, posouvá se po toku až o 0,16 délky."""
-    r = D["reky"][D["reky"]["nazev"] == nazev]
-    if not len(r):
-        return
-    casti = [g.intersection(okno(ax)) for g in r.geometry.explode(index_parts=False)]
-    casti = [c for g in casti for c in (g.geoms if g.geom_type.startswith("Multi") else [g]) if c.length > 0]
-    if not casti:
-        return
-    g = max(casti, key=lambda c: c.length)
-    for posun in (0, 0.02, -0.02, 0.04, -0.04, 0.06, -0.06, 0.08, -0.08, 0.1, -0.1, 0.12, -0.12, 0.14, -0.14, 0.16, -0.16):
-        d = g.length * min(max(frac + posun, 0.0), 1.0)
-        p, p1, p2 = g.interpolate(d), g.interpolate(max(0, d - 1500)), g.interpolate(min(g.length, d + 1500))
-        a = math.degrees(math.atan2(p2.y - p1.y, p2.x - p1.x))
-        if a > 90: a -= 180
-        if a < -90: a += 180
-        ar = math.radians(a + 90)
-        for strana in (1, -1):
-            if P.volny(p.x + strana * odsun * math.cos(ar), p.y + strana * odsun * math.sin(ar), nazev, rotation=a,
-                       rotation_mode="anchor", jen_kdyz_volno=True, **kw) is not None:
-                return
-
-
-def vyber_vrcholy(D, oblast, n=12, rozestup=8500):
-    v = D["vrcholy"]
-    v = v[v.within(oblast)].sort_values("vyska", ascending=False)
-    out = []
-    for _, r in v.iterrows():
-        if all(r.geometry.distance(o.geometry) > rozestup for o in out):
-            out.append(r)
-        if len(out) >= n:
-            break
-    return out
-
-
-def polozky_vrcholu(vrcholy, vyska=True, **kw):
-    """Popisky vrcholů pro `Popisovac.rozmisti`; trojúhelník se kreslí, jen když se popisek vejde."""
-    return [dict(bod=(v.geometry.x, v.geometry.y), znacka=2.2, odstup=2.0, vaha=3, kw=dict(style="italic", **kw),
-                 texty=[(f"{v['nazev']} {v['vyska']:.0f}" if vyska else v["nazev"], 0.0)]) for v in vrcholy]
-
-
-def hlas_nepopsana(polozky, texty):
-    """Vypíše sídla Slovácka, na jejichž popisek nezbylo místo."""
-    bez = [q["r"]["nazev"] for q, t in zip(polozky, texty) if t is None and q.get("stala")]
-    print(f"   sídla Slovácka: {sum(bool(q.get('stala')) for q in polozky)}, bez popisku {len(bez)}", ", ".join(bez))
-
-
 def VALASSKO_HLEDAT(D, navic=None):
     """Parametry pro okoli_popisky: Valašsko se hledá i tam, kde se na výchozí místo nevejde (u všech konceptů).
     `navic` = další plochy, kterým se má popisek vyhnout (např. kopečky ve staré mapě)."""
     mimo = D["obrys"].buffer(600)
     return dict(hledat=25000, hledat_jen=("VALAŠSKO",), mimo=mimo if navic is None else mimo.union(navic), cr=D["cz"])
-
-
-# kde smí ležet střed hledaného popisku okolní oblasti (lon0, lat0, lon1, lat1), aby nepřeskočil do jiné oblasti
-OKOLI_OBLAST = {"VALAŠSKO": (17.66, 49.08, 18.60, 49.60)}
-
-
-def okoli_popisky(P, ax, font, barva="#777", fs=8, staty=True, hledat=0, hledat_jen=None, jen=None, mimo=None, cr=None, **kw):
-    """Popisky okolních oblastí. S `hledat` (m) se popisek, který na svém místě překáží nebo leží mimo výřez, posouvá
-    po kružnicích kolem výchozího bodu, dokud nenajde volné místo uvnitř mapy, mimo plochu `mimo` (obrys Slovácka),
-    u českých oblastí celé uvnitř `cr` a se středem v OKOLI_OBLAST. `hledat_jen` omezí hledání na vyjmenované
-    popisky (ostatní se kreslí jen na svém místě), `jen` omezí, které popisky se kreslí vůbec."""
-    for lon, lat, t, st in OKOLI:
-        if jen is not None and t not in jen:
-            continue
-        x, y = lon_lat(lon, lat)
-        text = "\u2009".join(t) if "\n" not in t else t
-        if not hledat or (hledat_jen is not None and t not in hledat_jen):
-            if okno(ax).contains(Point(x, y)):
-                P.volny(x, y, text, fontsize=fs, family=font, color=barva, linespacing=1.1, **kw)
-            continue
-        kw2 = dict(kw, jen_kdyz_volno=True)
-        oblast = None
-        if t in OKOLI_OBLAST:
-            a0, b0, a1, b1 = OKOLI_OBLAST[t]
-            (ox0, oy0), (ox1, oy1) = lon_lat(a0, b0), lon_lat(a1, b1)
-            oblast = box(ox0, oy0, ox1, oy1)
-        kandidati = [(x, y)] + [(x + r * np.cos(a), y + r * np.sin(a)) for r in np.arange(1000, hledat + 1, 1000)
-                                for a in np.radians(np.arange(0, 360, 15))]
-        for cx, cy in kandidati:
-            if oblast is not None and not oblast.contains(Point(cx, cy)):
-                continue
-            if not okno(ax).contains(Point(cx, cy)):
-                continue
-            tt = P.volny(cx, cy, text, fontsize=fs, family=font, color=barva, linespacing=1.1, zabrat=False, **kw2)
-            if tt is None:
-                continue
-            b = P._bb(tt)
-            (x0, y0), (x1, y1) = ax.transData.inverted().transform([(b[0], b[1]), (b[2], b[3])])
-            bb = box(x0, y0, x1, y1)
-            if (mimo is not None and mimo.intersects(bb)) or (cr is not None and st == "CZ" and not cr.contains(bb)):
-                tt.remove()
-                continue
-            P.zaber(b)
-            break
-        else:
-            print("   popisek okolí se nevešel:", t.replace("\n", " "))
-    if staty:
-        for lon, lat, t in STATY_POPIS:
-            x, y = lon_lat(lon, lat)
-            if okno(ax).contains(Point(x, y)):
-                P.volny(x, y, t, fontsize=fs * 1.25, family=font, color=barva, **kw)
 
 
 # =====================================================================================
@@ -264,7 +130,7 @@ def koncept_A(D):
     for q, t in zip(sidla, texty):
         if t is not None or q["stala"]:
             ax.plot(*q["bod"], "o", ms=q["znacka"], mfc="#111" if q["stala"] else "#888", mec="white", mew=0.25, zorder=9)
-    okoli_popisky(P, ax, "Open Sans", barva="#9a9a9a", fs=8, weight="bold", zorder=5, jen_kdyz_volno=True, hledat=14000,
+    okoli_popisky(P, ax, D, "Open Sans", barva="#9a9a9a", fs=8, weight="bold", zorder=5, jen_kdyz_volno=True, hledat=14000,
                   mimo=D["obrys"].buffer(600), cr=D["cz"])
     # panel s legendou podoblastí
     axv = osy_volne(fig)
@@ -308,7 +174,7 @@ def koncept_A(D):
     axv.text(px, y, "MAPA A – „podrobná“", fontsize=6.4, family="Open Sans", weight="bold")
     axv.text(px + pw, y, f"Verze {VERZE}", ha="right", fontsize=5.2, family="Open Sans", color="#333")
     meritko_graficke(axv, px, y + 9, M, km=(0, 5, 10, 20), font="Open Sans", fs=5.6)
-    uloz(fig, "koncept_A_podrobna")
+    uloz(fig, MAPA.KONCEPTY / "koncept_A_podrobna")
 
 
 # =====================================================================================
@@ -392,7 +258,7 @@ def koncept_B(D):
                  ("Svratka", 0.6), ("Trkmanka", 0.5), ("Dřevnice", 0.5), ("Vlára", 0.5)):
         popis_reky(P, ax, D, n, f, fontsize=5.8, family="Noto Serif", style="italic", color="#1f5f9e", zorder=10,
                    path_effects=HALO("white", 1.0, 0.8))
-    okoli_popisky(P, ax, "Open Sans", barva="#6b6b6b", fs=8.5, weight="semibold", alpha=0.85, zorder=8,
+    okoli_popisky(P, ax, D, "Open Sans", barva="#6b6b6b", fs=8.5, weight="semibold", alpha=0.85, zorder=8,
                   path_effects=HALO("white", 1.2, 0.6), jen_kdyz_volno=True, **VALASSKO_HLEDAT(D))
 
     axv = osy_volne(fig)
@@ -416,7 +282,7 @@ def koncept_B(D):
     y = 5 + blok(axv, 9, 5, ZDROJE, W - 18, 5.0, family="Open Sans", color="#333", lh=1.2) + 0.7
     axv.text(9, y, POZN, fontsize=5.4, family="Open Sans", color="#222")
     axv.text(W - 9, y, "MAPA B – „atlasová“ s reliéfem", ha="right", fontsize=6.4, family="Open Sans", weight="bold")
-    uloz(fig, "koncept_B_atlasova_s_reliefem")
+    uloz(fig, MAPA.KONCEPTY / "koncept_B_atlasova_s_reliefem")
 
 
 # =====================================================================================
@@ -520,7 +386,7 @@ def koncept_C(D):
             ax.plot(*q["bod"], "o", ms=q["znacka"], mfc="#111" if q["stala"] else "#888", mec="white", mew=0.25, zorder=9)
         if q["stala"]:
             rejstrik.append((r["nazev"], r["region"], ctverec(*q["bod"]), r["rad"] >= 2))
-    okoli_popisky(P, ax, fnad, barva="#a2a2a2", fs=7.5, weight="demibold", zorder=5, jen_kdyz_volno=True, hledat=14000,
+    okoli_popisky(P, ax, D, fnad, barva="#a2a2a2", fs=7.5, weight="demibold", zorder=5, jen_kdyz_volno=True, hledat=14000,
                   mimo=D["obrys"].buffer(600), cr=D["cz"])
 
     axv = osy_volne(fig)
@@ -608,7 +474,7 @@ def koncept_C(D):
     axv.text(okr, okr + 1.8, f"Verze {VERZE}", fontsize=5.2, family=font, color="#222",
              va="center")
     blok(axv, okr + 70, okr + 13, ZDROJE, W - 2 * okr - 70, 5.2, va="top", family=font, color="#333", lh=1.25)
-    uloz(fig, "koncept_C_s_rejstrikem")
+    uloz(fig, MAPA.KONCEPTY / "koncept_C_s_rejstrikem")
 
 
 # =====================================================================================
@@ -768,7 +634,7 @@ def usporna(D, k):
                  ("Svratka", 0.6), ("Trkmanka", 0.5), ("Dřevnice", 0.5), ("Vlára", 0.5)):
         popis_reky(P, ax, D, n, f, fontsize=5.8, family=font, style="italic", color=ztmav(VODA_D, 0.75), zorder=10,
                    path_effects=halo)
-    okoli_popisky(P, ax, fnad, barva="#a6a6a6", fs=7.5, weight="medium", zorder=5, jen_kdyz_volno=True, staty=False,
+    okoli_popisky(P, ax, D, fnad, barva="#a6a6a6", fs=7.5, weight="medium", zorder=5, jen_kdyz_volno=True, staty=False,
                   hledat=25000, mimo=D["obrys"].buffer(600), cr=D["cz"])
     for lon, lat, t in STATY_D:
         P.volny(*lon_lat(lon, lat), t, fontsize=9.5, family=fnad, weight="medium", color="#a6a6a6", zorder=5,
@@ -849,7 +715,7 @@ def usporna(D, k):
     axv.text(Lx + Lw, y - 6.2, f"Verze {VERZE}", ha="right", va="center", fontsize=5.2,
              family=font, color="#333")
     blok(axv, Lx, y - 9, ZDROJE, Lw, 5.1, va="top", family=font, color="#444", lh=1.2)
-    uloz(fig, "koncept_E_usporna_s_reliefem" if relief else "koncept_D_usporna")
+    uloz(fig, MAPA.KONCEPTY / ("koncept_E_usporna_s_reliefem" if relief else "koncept_D_usporna"))
 
 
 # =====================================================================================
@@ -972,7 +838,7 @@ def koncept_F(D):
             ax.plot(x, y, "o", ms=ms, mfc=KR if uvnitr else POZ, mec=POZ if uvnitr else KR,
                     mew=0.9 if uvnitr else 0.6, zorder=8)
             P.zaber_bod(x, y, ms / 2)
-    okoli_popisky(P, ax, fnad, barva=KR, fs=7.5, zorder=5, jen_kdyz_volno=True, path_effects=obrys_tah,
+    okoli_popisky(P, ax, D, fnad, barva=KR, fs=7.5, zorder=5, jen_kdyz_volno=True, path_effects=obrys_tah,
                   **VALASSKO_HLEDAT(D))
 
     # --- titul vlevo nahoře (na čisté ploše)
@@ -1003,7 +869,7 @@ def koncept_F(D):
     blok(axv, okr, okr + pata - 0.6, tiraz + ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color=KR, lh=1.2)
     for d, lw in ((okr - 3.4, 1.1), (okr - 2.0, 0.35)):
         axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=KR, lw=lw, zorder=9))
-    uloz(fig, "koncept_F_cernobila")
+    uloz(fig, MAPA.KONCEPTY / "koncept_F_cernobila")
 
 
 # =====================================================================================
@@ -1117,7 +983,7 @@ def koncept_G(D):
     axv.text(xt, y + 1.2, f"Mapa G – „jednoduchá“ · verze {VERZE}", ha="left", va="bottom", fontsize=5.2,
              family=font, weight="semibold", color="#333")
     meritko_graficke(axv, xt, y + 5.6, M, km=(0, 10, 20), font=font, fs=6, barva=TUS_G, vyska=1.2, popis_meritka=False)
-    uloz(fig, "koncept_G_jednoducha", dpi=400)
+    uloz(fig, MAPA.KONCEPTY / "koncept_G_jednoducha", dpi=400)
 
 
 # =====================================================================================
@@ -1233,7 +1099,7 @@ def koncept_H(D):
                     path_effects=HALO(PLATNO, 1.0, 0.8)) is not None:
             znacka(bod, 1.3, 1, barva)
             P.zaber_bod(*bod, 0.65)
-    okoli_popisky(P, ax, fnad, barva="#9a8670", fs=8.5, weight="demibold", zorder=4, jen_kdyz_volno=True,
+    okoli_popisky(P, ax, D, fnad, barva="#9a8670", fs=8.5, weight="demibold", zorder=4, jen_kdyz_volno=True,
                   path_effects=HALO(PLATNO, 1.0, 0.6), **VALASSKO_HLEDAT(D))
 
     # --- titulní pás
@@ -1304,7 +1170,7 @@ def koncept_H(D):
     # rám stránky: dvojitá linka
     for d, lw in ((okr - 3.2, 1.2), (okr - 1.8, 0.4)):
         axv.add_patch(Rectangle((d, d), W - 2 * d, H - 2 * d, fc="none", ec=NIT, lw=lw, zorder=9))
-    uloz(fig, "koncept_H_nastenna")
+    uloz(fig, MAPA.KONCEPTY / "koncept_H_nastenna")
 
 
 # =====================================================================================
@@ -1384,7 +1250,7 @@ def koncept_I(D):
     for q, t in zip(sidla, texty):
         if t is not None:
             ax.plot(*q["bod"], "o", ms=q["znacka"], mfc=krem if q["stala"] else "#888", mec=q["kw"]["color"], mew=0.7, zorder=9)
-    okoli_popisky(P, ax, F, barva="#b3ab9b", fs=8, weight="bold", zorder=4, jen_kdyz_volno=True, **VALASSKO_HLEDAT(D))
+    okoli_popisky(P, ax, D, F, barva="#b3ab9b", fs=8, weight="bold", zorder=4, jen_kdyz_volno=True, **VALASSKO_HLEDAT(D))
     # karty regionů 3 × 3
     kw_, kh, x0, y0 = 86, 36, 16, 26
     for i, r in enumerate(LEGENDA):
@@ -1403,7 +1269,7 @@ def koncept_I(D):
     y = 5.5 + blok(axv, 16, 5.5, ZDROJE, W - 32, 5.0, family=F, color="#444", lh=1.2) + 0.8
     axv.text(16, y, POZN, fontsize=5.0, family=F, color="#333")
     axv.text(W - 16, y, "MAPA I – „moderní plakát“", ha="right", fontsize=6, family=F, weight="bold", color="#1c1c1c")
-    uloz(fig, "koncept_I_moderni_plakat")
+    uloz(fig, MAPA.KONCEPTY / "koncept_I_moderni_plakat")
 
 
 # =====================================================================================
@@ -1487,10 +1353,10 @@ def koncept_J(D):
     kresli(hr, ax, color=SEPIE, lw=0.8, ls=(0, (5, 1.5, 1, 1.5)), zorder=5.3)
     # zeměpisná síť po 10'
     for lon in np.arange(16.0, 18.6, 1 / 6):
-        xs, ys = LL2TM.transform(np.full(40, lon), np.linspace(48.3, 49.6, 40))
+        xs, ys = lon_lat(np.full(40, lon), np.linspace(48.3, 49.6, 40))
         ax.plot(xs, ys, color=SEPIE, lw=0.18, alpha=0.45, zorder=1.5)
     for lat in np.arange(48.5, 49.51, 1 / 6):
-        xs, ys = LL2TM.transform(np.linspace(16.0, 18.6, 60), np.full(60, lat))
+        xs, ys = lon_lat(np.linspace(16.0, 18.6, 60), np.full(60, lat))
         ax.plot(xs, ys, color=SEPIE, lw=0.18, alpha=0.45, zorder=1.5)
 
     P = Popisovac(ax, pad=0.5)
@@ -1532,20 +1398,20 @@ def koncept_J(D):
                  ("Svratka", 0.6)):
         popis_reky(P, ax, D, n, f, fontsize=6.5, family="Z003", color="#3d5869", zorder=10,
                    path_effects=HALO("#f4ead0", 1.0, 0.7))
-    okoli_popisky(P, ax, "P052", barva="#6d5a45", fs=9, style="italic", alpha=0.9, zorder=8, jen_kdyz_volno=True,
+    okoli_popisky(P, ax, D, "P052", barva="#6d5a45", fs=9, style="italic", alpha=0.9, zorder=8, jen_kdyz_volno=True,
                   **VALASSKO_HLEDAT(D, navic=hory))
 
     # rám, kartuš, růžice, měřítko
     for d, lw in ((0, 1.4), (1.6, 0.4)):
         axt.add_patch(Rectangle((okr - d, okr - d), W - 2 * okr + 2 * d, H - 2 * okr + 2 * d, fc="none", ec=SEPIE, lw=lw))
     for lon in np.arange(16.0, 18.6, 1 / 6):
-        xs, _ = LL2TM.transform(lon, 49.33)
+        xs, _ = lon_lat(lon, 49.33)
         xm = okr + (xs - ax.get_xlim()[0]) / M * 1000
         if okr + 6 < xm < W - okr - 6:
             d, m_ = int(lon + 1e-6), int(round((lon - int(lon + 1e-6)) * 60))
             axt.text(xm, H - okr + 2.6, f"{d}°{m_:02d}′", ha="center", va="bottom", fontsize=5.6, family="P052", color=SEPIE)
     for lat in np.arange(48.5, 49.51, 1 / 6):
-        _, ys = LL2TM.transform(17.45, lat)
+        _, ys = lon_lat(17.45, lat)
         ym = okr + (ys - ax.get_ylim()[0]) / M * 1000
         if okr + 6 < ym < H - okr - 6:
             d, m_ = int(lat + 1e-6), int(round((lat - int(lat + 1e-6)) * 60))
@@ -1572,7 +1438,7 @@ def koncept_J(D):
              ha="center", va="center", fontsize=5.4, family="P052", style="italic", color=SEPIE)
     ruzice(axt, okr + 21, okr + 20, 13, barva=SEPIE, svetla="#f6edd6")
     blok(axt, W / 2, 5.2, ZDROJE, W - 2 * okr, 5.2, ha="center", family="P052", color=SEPIE, lh=1.2)
-    uloz(fig, "koncept_J_stara_mapa")
+    uloz(fig, MAPA.KONCEPTY / "koncept_J_stara_mapa")
 
 
 # =====================================================================================
@@ -1949,7 +1815,7 @@ def koncept_K(D):
     for _, r in s[(s["region"] == "") & (s["rad"] >= 2)].iterrows():
         P.volny(r.geometry.x, r.geometry.y, zkrat(r["nazev"]).upper(), fontsize=7 if r["rad"] == 3 else 5.8, family=font,
                 color="#857c6e", jen_kdyz_volno=True, zorder=4)
-    okoli_popisky(P, ax, fnad, barva="#c9c2b4", fs=9, weight="demibold", zorder=3, jen_kdyz_volno=True,
+    okoli_popisky(P, ax, D, fnad, barva="#c9c2b4", fs=9, weight="demibold", zorder=3, jen_kdyz_volno=True,
                   **VALASSKO_HLEDAT(D))
 
     # --- titul vlevo nahoře
@@ -2001,7 +1867,7 @@ def koncept_K(D):
          "u katastrů bez vlastního sídla název katastru · počty obyvatel: ČSÚ, Sčítání lidu, domů a bytů 2021, "
          "CC BY 4.0, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu; "
          "sečteno po katastrech (odvozený údaj) · " + ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color="#444", lh=1.2)
-    uloz(fig, "koncept_K_ze_jmen")
+    uloz(fig, MAPA.KONCEPTY / "koncept_K_ze_jmen")
 
 
 # =====================================================================================
@@ -2234,7 +2100,7 @@ def koncept_L(D):
     axv.text(okr + 46, okr + pata - 3.2, f"Verze {VERZE} · čárová kresba pro tisk i pro kreslicí "
              "plotr", fontsize=5.4, family=font, color="#b4b9c2", va="center")
     blok(axv, okr, okr + pata - 5.2, ZDROJE, W - 2 * okr, 5.2, va="top", family=font, color="#b4b9c2", lh=1.2, zorder=8)
-    uloz(fig, "koncept_L_rezy_krajinou")
+    uloz(fig, MAPA.KONCEPTY / "koncept_L_rezy_krajinou")
 
 
 KONCEPTY = {"A": koncept_A, "B": koncept_B, "C": koncept_C, "D": koncept_D, "E": koncept_E, "F": koncept_F,
@@ -2242,7 +2108,7 @@ KONCEPTY = {"A": koncept_A, "B": koncept_B, "C": koncept_C, "D": koncept_D, "E":
 
 
 def main():
-    D = nacti()
+    D = nacti(MAPA)
     ktere = [a.upper() for a in sys.argv[1:]] or list(KONCEPTY)
     for k in ktere:
         KONCEPTY[k](D)

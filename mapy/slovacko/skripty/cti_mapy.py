@@ -6,7 +6,7 @@ seznamy_obci/cteni_map_KU_vse.csv (plné čtení, jen místně, mimo git; potře
 zúženou cteni_map_KU.csv pro git zapisuje sporne_prehled.py). Je to pomůcka: mapy jsou generalizované a překryv má přesnost
 150-400 m, takže u katastrů na hranici barev rozhoduje sloupec *_podil (podíl převažující třídy).
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/cti_mapy.py [--ladeni]
+Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovacko/skripty/cti_mapy.py [--ladeni]
 """
 import json
 import pathlib
@@ -19,13 +19,17 @@ import pandas as pd
 from PIL import Image, ImageDraw
 from shapely.ops import transform
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "skripty"))
+import katalog
+from katalog import ROOT
+
 warnings.filterwarnings("ignore")
 Image.MAX_IMAGE_PIXELS = None
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-GEO = json.loads((ROOT / "gis/georeference_zdrojovych_map.json").read_text())
+MAPA = katalog.mapa_skriptu(__file__)
+GEO = json.loads((MAPA.GIS / "georeference_zdrojovych_map.json").read_text())
 LADENI = "--ladeni" in sys.argv
 
-ku = gpd.read_file(ROOT / "gis/podklad_mapy_TM.gpkg", layer="ku")
+ku = gpd.read_file(MAPA.PODKLAD, layer="ku")
 ku["region"] = ku["region"].fillna("")
 
 
@@ -205,7 +209,7 @@ if LADENI:
         if nn in lad:
             print(f"  M–V {nn:22s}", lad[nn])
 
-vys.to_csv(ROOT / "seznamy_obci/cteni_map_KU_vse.csv", index=False)
+vys.to_csv(MAPA.SEZNAMY / "cteni_map_KU_vse.csv", index=False)
 sl = vys[vys["navrh"] != ""]
 print("zapsáno", len(vys), "KÚ; ve Slovácku", len(sl))
 for s in ["Plocek2002", "MalachValka2015", "Jerabek"]:

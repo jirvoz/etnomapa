@@ -1,10 +1,10 @@
 Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz),
-staženo 2026-12-12 skriptem skripty/stahni_podklady.py (osm).
+staženo 2026-12-12 skriptem skripty/stahni_podklady.py (část overpass).
 Obsah: cesty hranice Slovensko–Rakousko (sdílené relacemi 14296 Slovensko a 16239 Rakousko, admin_level=2), 50 cest.
 Dotaz: viz dotaz_overpass.txt
 Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
 Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).
-Podle ODbL čl. 4.6 jsou odvozená data (vrstva staty) a postup zveřejněné na https://etnomapa.kosarky.cz/data/
+Podle ODbL čl. 4.6 jsou odvozená data (vrstva staty) a postup zveřejněné na https://etnomapa.kosarky.cz/slovacko/data/
 (vytváří skripty/web.py).
 Použití: skripty/priprav_podklad.py, funkce staty(): ČR přesně z RÚIAN, zbytek okna mapy se touto hranicí rozdělí
 na Slovensko a Rakousko. Nahrazuje Eurostat GISCO, který nedovoluje komerční užití.

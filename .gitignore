@@ -2,6 +2,7 @@
 # Mimo git zůstávají stažené podklady a všechno, co skripty vykreslí (obrázky, PDF, HTML,
 # binární GIS mezivýsledky). Textové výstupy (CSV, přehledy .md) v gitu jsou: v rozdílech
 # je vidět, co se změnilo. Jak co znovu vytvořit, popisuje README.md (oddíl Verzování).
+# Pravidla s /mapy/*/ platí pro každou mapu projektu stejně.
 
 # --- Prostředí Pythonu (balíčky: requirements.txt) ---
 /.venv/
@@ -10,32 +11,36 @@ __pycache__/
 
 # --- Vykreslené výstupy ---
 # koncepty.py
-/koncepty/
+/mapy/*/koncepty/
 # web.py
 /web/
 # sporne_mapy.py (obsahuje i výřezy chráněných map, nesmí na web)
-/sporne_body/mapy/
+/mapy/*/sporne_body/mapy/
 # sporne_prehled.py
-/sporne_body/index.html
+/mapy/*/sporne_body/index.html
 # sparuj_obce.py, navrh_regionu.py, priprav_podklad.py (ze stažených dat RÚIAN, ZABAGED, DEM, OSM)
-/gis/*.gpkg
-/gis/*.npz
+/mapy/*/gis/*.gpkg
+/mapy/*/gis/*.npz
 
 # --- Stažené podklady ---
+# společné pro všechny mapy
 /literatura/**
 /mapy_hranic/**
 /gis/*/**
-/seznamy_obci/wikipedie/
-/seznamy_obci/doplnky/*.txt
-/seznamy_obci/Niederle1923_*.txt
-# plné strojové čtení tří chráněných map (cti_mapy.py); v gitu je jen zúžená cteni_map_KU.csv (sporne_prehled.py)
-/seznamy_obci/cteni_map_KU_vse.csv
+# výřezy a seznamy jednotlivých map
+/mapy/*/gis/*/**
+/mapy/*/seznamy_obci/wikipedie/
+/mapy/*/seznamy_obci/doplnky/*.txt
+/mapy/*/seznamy_obci/Niederle1923_*.txt
+# plné strojové čtení chráněných map (cti_mapy.py); v gitu je jen zúžená cteni_map_KU.csv (sporne_prehled.py)
+/mapy/*/seznamy_obci/cteni_map_KU_vse.csv
 
 # ... kromě vlastních záznamů o tom, odkud a jak se podklady stáhly
 !/literatura/**/
 !/mapy_hranic/**/
 !/gis/*/**/
+!/mapy/*/gis/*/**/
 !/**/ZDROJ*.txt
 !/**/ZDROJ*.md
 !/**/README.md
-!/gis/*/dotaz_*.txt
+!/mapy/*/gis/*/dotaz_*.txt

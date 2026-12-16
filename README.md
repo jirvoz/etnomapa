@@ -1,372 +1,100 @@
-# Etnomapa Slovácka – podklady pro vektorový plakát
+# Etnomapa – etnografické mapy
 
-Cíl: vektorová mapa etnografických podregionů Slovácka pro tisk na velký plakát. Podnětem byla „Folklorní mapa
-Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
-kresba a rozvržení jsou vlastní.
+Vektorové mapy národopisných regionů pro tisk na velký plakát, kreslené vlastním kódem v Pythonu z otevřených dat,
+a jejich stránka **https://etnomapa.kosarky.cz**. Každá mapa má vlastní složku v `mapy/` a vlastní část webu;
+kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 
-Výsledek: **dvanáct podob mapy** (A–L, seřazené od nejpraktičtější po nejvíc uměleckou; `koncepty/`), přiřazení katastrů
-k podregionům, přehled sporných území s různými názory pramenů a veřejná stránka **https://etnomapa.kosarky.cz** s mapami
-ke stažení, zajímavostmi a spornými územími. Verze: prosinec 2026. Zařazení katastrů v mapě určují pravidla ve `skripty/navrh_regionu.py` a ruční opravy
-v `seznamy_obci/navrh_regionu_rucni_opravy.csv`.
+| mapa | složka | stránka | obsah |
+|---|---|---|---|
+| **Slovácko** | [`mapy/slovacko/`](mapy/slovacko/README.md) | https://etnomapa.kosarky.cz/slovacko/ | devět podregionů po katastrech, dvanáct podob mapy (A–L), dvanáct sporných území s názory pramenů |
 
-**Sporná území** jsou v adresáři **`sporne_body/`**: otevřít `sporne_body/index.html` (nebo `PREHLED.md`).
-Ke každému z dvanácti území jsou tam názory pramenů na jeho zařazení s doklady, výřezy čtyř zdrojových map s hranicemi
-katastrů a tabulka po katastrech. Přehled jen popisuje, kdo jak dělí; nic nedoporučuje.
-
-Druhé kolo sběru podkladů (seznamy obcí NÚLK, Jeřábkova mapa, Boháč 1922, Bartoš 1886, staré mapy)
-popisují oddíly „Podklady druhého kola“ (kap. 2) a „Co přineslo druhé kolo“ (kap. 3);
-dřív to byl samostatný soubor `DOPLNKY_2.md`.
+Jak s projektem pracovat, jak si mapu upravit a jak přidat další (třeba Moravu, celou Českou republiku nebo Slovensko),
+popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.
 
 ---
 
-## 1. Doporučené mapové zobrazení
+## 1. Struktura projektu
 
-| zobrazení | sbíhavost poledníků uprostřed Slovácka | poznámka |
-|---|---|---|
-| **S-JTSK / Křovák East-North (EPSG:5514)** | −5,5° | nativní pro všechna česká data (RÚIAN, GISTRALIK, mapa Malach–Válka); vzhled českých atlasů včetně Plockovy mapy (Morava je mírně „pootočená“) |
-| **lokální příčný Mercator** `+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m` | 0,0° | sever přesně nahoru, zkreslení nulové; **doporučeno pro samostatný plakát Slovácka** |
-| UTM 33N (EPSG:32633) | +1,9° | standardní alternativa |
-| ETRS89-LAEA (EPSG:3035) | +5,7° | spíš pro celoevropské mapy |
+```
+mapy/<mapa>/             všechno, co patří jedné mapě (kód mapy = jméno složky, např. slovacko)
+  mapa.py                nastavení: název, střed zobrazení, výřez, regiony, barvy, popisky okolí, řeky; NA_WEB
+  web_obsah.py           texty a oddíly stránky mapy na webu
+  README.md              rešerše: prameny, co se ví o hranicích, obsah složky
+  skripty/               vlastní skripty: zařazení katastrů, kresba podob mapy, sporná území
+  seznamy_obci/          tabulky pramenů a zařazení katastrů
+  sporne_body/           sporná území: názory pramenů, doklady, přehled
+  gis/                   data ve výřezu mapy a mezivýsledky
+  koncepty/              vykreslené mapy (PNG, PDF, SVG; mimo git)
+skripty/                 společné skripty
+  katalog.py             seznam map, cesty a zobrazení
+  stahni_podklady.py     stáhne podklady jedné mapy
+  priprav_podklad.py     z podkladů připraví vrstvy pro kreslení
+  koncepty_spolecne.py   kreslicí nástroje: popisky, reliéf, měřítko, tiráž
+  web.py                 sestaví celý web (web_spolecne.py = kostra stránky, styl, licence)
+gis/                     stažená data společná všem mapám (RÚIAN, výškový model, sčítání)
+literatura/              prameny; mapy_hranic/ = cizí mapy k porovnání hranic (většinou pokrývají celou Moravu)
+web/                     vygenerovaný web (mimo git)
+```
 
-Na ploše asi 100 × 62 km se všechna konformní zobrazení liší jen pootočením. Délkové zkreslení
-je všude pod 0,05 %. Data proto zůstávají v S-JTSK (EPSG:5514) a koncepty se kreslí v lokálním příčném Mercatoru
-se středem 17,45° v. d. a 48,95° s. š. (`TM` ve `skripty/koncepty_spolecne.py`), takže sever míří přesně nahoru.
+## 2. Postup od pramenů po web
 
-**Rozsah a měřítko.** KÚ uvedená v pramenech zabírají ~2 980 km² (wiki uvádí 2 500–3 000 km²)
-a mají rozsah 99,8 × 62,3 km. Obdélník v S-JTSK: `-598715, -1227296, -498884, -1165018`.
-Měřítka při orientaci na šířku a okraji 6 cm na legendu:
+Spouští se z kořene projektu přes `.venv/bin/python -I …` (prostředí má geopandas, rasterio, scipy, matplotlib):
 
-| formát | měřítko | výška mapového pole |
-|---|---|---|
-| A1 841×594 | ~1 : 155 000 | 479 mm |
-| B1 1000×707 | ~1 : 127 000 | 584 mm |
-| A0 1189×841 | ~1 : 105 000 | 710 mm |
-| B0 1414×1000 | ~1 : 86 000 | 859 mm |
+1. `mapy/slovacko/skripty/sparuj_obce.py` – spáruje seznamy obcí z pramenů s katastry;
+2. `mapy/slovacko/skripty/navrh_regionu.py` – zařadí katastry do podregionů;
+3. `skripty/stahni_podklady.py slovacko` a `skripty/priprav_podklad.py slovacko` – podklad ve výřezu mapy;
+4. `mapy/slovacko/skripty/koncepty.py` – vykreslí podoby mapy;
+5. `mapy/slovacko/skripty/sporne_mapy.py` a `sporne_prehled.py` – detaily a přehled sporných území;
+6. `skripty/web.py` – sestaví `web/`.
 
-Pro A0/B0 stačí RÚIAN (hranice v plném rozlišení) a ZABAGED (vodstvo 1 : 10 000).
-Pro reliéf se hodí Copernicus DEM 30 m.
+Vstupy, výstupy a co spustit po které změně, je v `AGENTS.md` (oddíl 2).
 
-**Doporučený postup.** Podregiony skládat z **katastrálních území** (ne z obcí). Starší
-prameny uvádějí dnes sloučené vesnice a velká města (Uh. Brod, Kyjov, Břeclav) mají části
-v různých podregionech. Hranice pak vzniknou rozpuštěním (dissolve) KÚ podle přiřazení.
-Na plakátu je lze změkčit nebo „rozmazat“ do zubatých
-a přechodových hranic.
+## 3. Společná data (`gis/`)
 
----
-
-## 2. Obsah adresáře
-
-### `gis/` – mapová data
 | složka | obsah | zdroj / licence |
 |---|---|---|
 | `cuzk_ruian_cr_shp/rozbaleno/1/` | hranice celé ČR v plném rozlišení, S-JTSK: `OBCE_P`, `KATUZE_P` (katastrální území), `OKRESY_P`, `ORP_P`, `VUSC_P` (kraje), `STATY_P`, `ZSJ_P` … | ČÚZK RÚIAN, https://services.cuzk.gov.cz/shp/stat/epsg-5514/1.zip, CC BY 4.0 |
-| `zabaged_vodstvo/` | vodní toky s názvem a vodní plochy nad 0,1 km² v okně mapy, S-JTSK, GeoJSON (stahuje `skripty/stahni_podklady.py`) | ČÚZK ZABAGED®, https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer, CC BY 4.0 |
-| `osm_hranice_statu/` | hranice Slovensko–Rakousko (cesty sdílené oběma státními relacemi); spolu s hranicí ČR z RÚIAN dává okolní státy (stahuje `skripty/stahni_podklady.py`) | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
-| `copernicus_dem_glo30/` | digitální model povrchu 30 m, dlaždice N48–49 / E016–018, pokrývá i SK a AT; na stínovaný reliéf (stahuje `skripty/stahni_podklady.py`) | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
-| `slovacko_KU_zdroje.gpkg` | **pracovní vrstva:** 850 KÚ v okresech HO, BV, UH, ZL, KM, VY, BO s atributy podle pramenů (viz kap. 3); otevřít v QGIS | vytvořeno skriptem `skripty/sparuj_obce.py` |
-| `slovacko_regiony_navrh.gpkg` | **podregiony na mapě:** vrstvy `KU_navrh` (region, podoblast, sporné, důvod), `regiony_navrh`, `obrys_slovacka`; S-JTSK | `skripty/navrh_regionu.py` |
-| `podklad_mapy_TM.gpkg`, `relief_TM.npz` | podklad pro vykreslení v lokálním příčném Mercatoru: KÚ (s počtem obyvatel 2021), obce, řeky, nádrže, silnice, železnice, státy, sídla, vrcholy; výškový model 40 m | `skripty/priprav_podklad.py` |
-| `osm_silnice_zeleznice/`, `osm_sidla/` | hlavní silnice, železnice, sídla (i SK a AT) a pojmenované vrcholy; dotazy v `dotaz_overpass.txt`, výsledky stahuje `skripty/stahni_podklady.py` | OpenStreetMap přes Overpass API, © přispěvatelé OSM, ODbL |
-| `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku`, koncept K podle nich volí velikost jmen (stahuje `skripty/stahni_podklady.py`) | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
+| `copernicus_dem_glo30/` | digitální model povrchu 30 m na stínovaný reliéf, dlaždice 1° × 1°; stahují se jen ty, které mapa potřebuje (Slovácko N48–49 / E016–018) | Copernicus DEM GLO-30, © DLR/Airbus, volná licence Copernicus |
+| `csu_sldb2021_zsj/` | počet obyvatel a obydlených bytů ze sčítání 2021 za části obcí a základní sídelní jednotky celé ČR, CSV se schématem; `priprav_podklad.py` je sečte po katastrech (ZSJ → KÚ podle RÚIAN `ZSJ_P`) do sloupce `obyv` vrstvy `ku` | ČSÚ, Výsledky sčítání 2021 – otevřená data, https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data, CC BY 4.0 a podmínky ČSÚ (viz `ZDROJ.txt`) |
 
-Data200 (ČÚZK) se nepoužívají.
-Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN a ZABAGED je zastanou.
+Vodstvo ze ZABAGED a data z OpenStreetMap se stahují jen ve výřezu mapy do `mapy/<mapa>/gis/`.
+Všechno kromě RÚIAN stáhne `skripty/stahni_podklady.py <mapa>`. Soubory, které už existují, přeskočí; `--suchy` jen
+vypíše, co by stáhl a kam. RÚIAN (SHP do `gis/cuzk_ruian_cr_shp/rozbaleno/1/`) se stahuje ručně z adresy v tabulce.
+Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže na tento skript.
 
-`skripty/stahni_podklady.py` stáhne všechno kromě RÚIAN: vodstvo ze ZABAGED, hranici SK–AT, výsledky obou dotazů
-Overpass, šest dlaždic Copernicus DEM (z veřejného úložiště na AWS) a počty obyvatel ze sčítání 2021 (ČSÚ). Soubory, které už existují, přeskočí;
-`--suchy` jen vypíše, co by stáhl a kam. RÚIAN (SHP do `gis/cuzk_ruian_cr_shp/rozbaleno/1/`) se stahuje ručně
-z adresy v tabulce. Chybí-li něco, `priprav_podklad.py` to vypíše a odkáže na tento skript.
+Data200 (ČÚZK) se nepoužívají. Jsou na https://geoportal.cuzk.gov.cz (vrstva Vodstvo, Sídla, Reliéf); RÚIAN a ZABAGED
+je zastanou.
 
-### `mapy_hranic/` – obrazové podklady hranic (rastry k georeferenci / porovnání)
-- `plocek_2002_folklorni_mapa_moravy/` – **Folklorní mapa Moravy** J. Plocka (Gnosis Brno 2002, `mapa moravy.png`,
-  3000 × 2223 px); dodal autor projektu. Byla podnětem k projektu, slouží k porovnání hranic; je z ní
-  i zařazení Strání a Březové (sporné území 2). Chráněné dílo, nepublikovat.
-- `malach_valka_2015/` – **nejdůležitější odborný podklad.** R. Malach, M. Válka: *Etnografická
-  a kulturně-geografická diferenciace a rajonizace Moravy a Slezska* (MU Brno 2015,
-  1 : 900 000), 9919 × 7019 px, 600 dpi. Vyznačuje Slovácko a podoblasti Podluží, Horňácko,
-  Kopanice, Hanácké Slovácko a Luhačovské Zálesí (šrafy). Hranice odpovídají stavu
-  2. pol. 19. a začátku 20. stol. Dolňácko na Kyjovsko, Strážnicko apod. nedělí.
-  Obsahuje i hranici oblasti německy mluvícího obyvatelstva. `vyrez_Slovacko.png` = detail.
-- `seckova_2007/` – mapy z DP L. Sečkové (UP Olomouc 2007): vymezení podle Koristky 1861,
-  Dudíka 1873, **podoblasti podle kroje (Niederle 1923)**, rozšíření krojů (Tarcalová 2005),
-  oblast verbuňku (NÚLK), nářečí (Trávníček 1926), mentální mapy, vinařská podoblast aj.
-- `jabornik_2013_podluzi/` – DP L. Jaborníka (JČU 2013): Podluží podle respondentů,
-  **syntéza etnografických map** (superpozice) a 6 zdrojových map Podluží.
-- `nareci/` – mapy moravských nářečí z Wikimedia Commons (slovácká podskupina).
-- `wikimedia_commons/` – schéma Slovácka, regiony Moravy podle Plocka (**SVG**), Haná, MAS
-  Východní Slovácko; licence v `ZDROJE_licence.txt`.
-- `historicke_mapy/` – Komenského mapa Moravy 1627 (8575 px, public domain; historické názvy krajů,
-  např. Zálesí). Hodí se i jako ozdoba plakátu.
-- `nahled_KU_Niederle_a_pocet_zdroju.png` – kontrolní náhled pracovní vrstvy.
+## 4. Web
 
-### `literatura/`
-- `2007_Seckova_…pdf` – *Slovácko a moravští Slováci: pokus o vymezení pojmu* (DP UPOL); přehled
-  všech historických vymezení, přílohy s Niederleho seznamy obcí.
-- `2013_Jabornik_…pdf` – *Geograficko-etnografická charakteristika regionu Podluží* (DP JČU).
-- `Gistralik_02_Malach_Valka_2015_…pdf` – mapa rajonizace s doprovodným textem.
-- `narodopisna_revue/` – Národopisná revue (NÚLK):
-  - 2014/3 Drápala & Pavlicová, *Etnografická rajonizace* (Slovácko a moravské Záhoří);
-  - 1996/1 Jeřábek, *Hanácké Slovácko a hanáčtí Slováci* (vymezení podle *Moravského Slovenska*);
-  - 1998/1 číslo věnované Podluží;
-  - 2015/1 Charváti a Podluží;
-  - 2007/3 etnografické oblasti a rajonizace;
-  - 2025/2 Šimečková, *Hranice tzv. hanáckých nářečí* (severozápadní hranice Slovácka).
-- `verbunk_UNESCO/` – nominace slováckého verbuňku (NÚLK). Obsahuje slovní vymezení Slovácka
-  a šest typů verbuňku podle subregionů. Mapy příloh v PDF nejsou.
-- `bibliografie/` – seznam literatury k *Lidová kultura na Moravě* (Jančář 2000) a bibliografie V. Frolce.
-- `2015_Mracnova_…pdf` – BP o folklorním festivalu v Tvrdonicích (okrajové).
+`skripty/web.py` vytvoří pro každou mapu s `NA_WEB = True` složku `web/<mapa>/` (stránka, zmenšené obrázky, PDF, data)
+a úvodní stránku `web/index.html`. Dokud je na webu jediná mapa, úvodní stránka na ni přesměruje; jakmile jsou dvě,
+stane se z ní rozcestník s kartou každé mapy a na stránkách map přibudou odkazy na ostatní. Adresy stránek map se tím
+nemění.
 
-### `koncepty/` – dvanáct podob mapy (PNG náhled, PDF a SVG vektor, formát A3, mapa G A5)
-Pořadí je od nejpraktičtější (podrobná, atlasová, rejstřík) po nejvíc uměleckou (stará mapa, ze jmen, řezy krajinou).
+- Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, kostra stránky, styl a texty licencí podkladových dat
+  ve `skripty/web_spolecne.py`.
+- Oddíl „Sporná území“ na stránce Slovácka se skládá z textů v `mapy/slovacko/skripty/sporne_prehled.py` (názory pramenů
+  a doklady) a z vlastních detailních map `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují.
+- Na mapách je vytištěná adresa `etnomapa.kosarky.cz/#licence`: oddíl `licence` proto musí mít úvodní stránka i stránka
+  každé mapy.
+- Ve složce `web/<mapa>/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy Overpass, skript
+  `priprav_podklad.py` a nastavení `mapa.py`.
+- `web/img`, `web/pdf` a `web/data` jsou odkazy do `web/slovacko/`, aby platily adresy z doby, kdy web nabízel jen
+  Slovácko.
+- Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK v eSbírkách, CC BY 4.0)
+  je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony.
 
-| soubor | pojetí |
-|---|---|
-| `koncept_A_podrobna` | každý katastr, krojové okrsky podle Niederleho odstínem (katastry bez krojového typu šedavým tónem podregionu), šrafa na sporných místech |
-| `koncept_B_atlasova_s_reliefem` | stínovaný reliéf, tlumené barvy, všechny obce, klasická kartografie |
-| `koncept_C_s_rejstrikem` | na výšku: mapa se sítí 10 × 10 km a všemi obcemi, pod ní abecední rejstřík měst a dědin (sídla z OSM) s barvou podregionu a čtvercem sítě |
-| `koncept_D_usporna` | barevná mapa na bílém papíře s malou spotřebou barvy (potištěno asi 40 % listu, většinou světlými tóny): světlý tón podregionu a sytější lem podél hranice, všechny dědiny, krojové okrsky, šrafa přechodných pásem v barvě sousedního podregionu; pro levný tisk v kopírovacím centru |
-| `koncept_E_usporna_s_reliefem` | tatáž mapa jako úsporná se šedým stínováním terénu a s vrcholy; za hranicí Slovácka stíny během několika kilometrů zeslábnou do bílé, potištěno je asi 45 % listu |
-| `koncept_F_cernobila` | černě na bílém papíře, podregiony odlišené technickým rastrem; pro černobílé tiskárny a kopírky |
-| `koncept_G_jednoducha` | pro malé formáty (A5, pohlednice, obrázek v článku nebo prezentaci): devět plných ploch s názvem uvnitř, bez legendy, patnáct měst a obcí, Morava, Dyje a Olšava, zjednodušené zaoblené hranice |
-| `koncept_H_nastenna` | barvy krojových nití, plochy prošité stehem, tmavý titulní pás, legenda jako barevné karty |
-| `koncept_I_moderni_plakat` | na výšku, ploché barvy, velká typografie, devět karet podregionů |
-| `koncept_J_stara_mapa` | pergamen, kopečky, akvarelové lemy hranic, kartuš, růžice |
-| `koncept_K_ze_jmen` | typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma podle počtu obyvatel (sčítání 2021), barva písma určuje podregion, hranice se nekreslí, řeky psané jménem |
-| `koncept_L_rezy_krajinou` | mapa jen z čar: výškové řezy terénem od západu k východu, barva čáry určuje podregion, legenda je graf nadmořských výšek |
-
-Všechny kreslí `skripty/koncepty.py` ze stejných dat; po změně hranic stačí skripty spustit znovu (viz níže).
-
-### `web/` – statická stránka https://etnomapa.kosarky.cz
-Generuje `skripty/web.py` (index.html, zmenšené obrázky, PDF, favicon). Oddíl „Sporná území“ se skládá
-z textů ve `skripty/sporne_prehled.py` (názory pramenů a doklady) a z vlastních detailních map
-`sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují. Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK
-v eSbírkách, CC BY 4.0) je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony. Oddíl „Licence a podkladová data“ uvádí zdroje podle licencí a licenci vlastních map
-(CC BY 4.0); ve složce `web/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy
-Overpass a skript `priprav_podklad.py`. Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/`
-nahrát na webový server, např. `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`).
-Stránka je veřejná a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
-
-### `sporne_body/` – sporná území a názory pramenů (třetí kolo, 2026-12-11)
-| soubor | obsah |
-|---|---|
-| `index.html`, `PREHLED.md` | souhrn: přehledová tabulka, 12 sporných území s názory pramenů, doklady a mapami; které prameny jsou přečtené a které zatím ne. Generuje `skripty/sporne_prehled.py`. `index.html` obsahuje výřezy chráněných map, a proto není v gitu ani na webu; `PREHLED.md` na obrázky jen odkazuje (vznikají místně skriptem `sporne_mapy.py`, překryvy cizích map jen ze skenů, které v gitu nejsou). V čistém klonu bez skenů a bez plného čtení map (`cteni_map_KU_vse.csv`) vyjde `PREHLED.md` jinak než v gitu. |
-| `podklady_A.md` … `podklady_D.md` | čtyři podrobné rešerše s tabulkami pramenů (strana, odkaz, lokální soubor) a tabulkami po obcích |
-| `dukazy_vse.csv`, `dukazy_po_obcich.md` | 1 829 jednotlivých důkazů (obec · pramen · rok · typ · tvrzení) ze 194 pramenů |
-| `mapy/` | pro každé sporné území (kromě členění Dolňácka) detail zařazení v mapě a překryv Plockovy mapy, mapy Malach–Válka, atlasu JMK a Jeřábkovy mapy hranicemi katastrů (`skripty/sporne_mapy.py`) |
-| `dalsi_prameny.md` | další prameny a co z nich plyne |
-
-Nové prameny třetího kola: J. Klvaňa, *Kroj lidu slovenského na Moravě* (1899, volné dílo, celý text v
-`literatura/stare_tisky_volna_dila/Klvana_kroje/`) – původní typologie 28 krojových okrsků se seznamy obcí
-a s vnější hranicí; seznam obcí z nominace slováckého verbuňku (2004); *Atlas krajiny ČR* (2009), mapa
-Národopisné regiony (`mapy_hranic/atlas_krajiny_CR/`); osm dalších prací a studií
-(`literatura/sporne_body/dalsi/`) a prameny čtyř rešerší (`literatura/sporne_body/A`–`D`); z digitální knihovny
-NÚLK volně dostupná *Lidová kultura na Moravě* (2000, s kapitolou R. Jeřábka o etnografických oblastech)
-a článek J. Pajera o strážnickém Dolňácku (1973) v `literatura/nulk_digitalni_knihovna/`.
-
-Čtvrté kolo (2026-12-13): v režimu „díla nedostupná na trhu“ (online po přihlášení čtenáře, jen ke čtení) přečteny
-A. Václavík, *Luhačovské Zálesí* (1930), Z. Jelínková, *Zavádka a skočná 1* (1984), Klvaňův přehled krojových typů
-a kroje valašsko-slovenské v *Moravském Slovensku I* (1918) a ze sborníku *Slovácko* 1968–69 články A. Jeřábkové
-(delimitace typů oděvu na rozhraní Valašska a Slovácka), M. Náplavové (Osvětimany) a úvod článku J. Beneše
-(Uherskobrodsko). Výpisky s čísly stran jsou v `literatura/sporne_body/B`–`D` (`*_vypisky.md`, mimo git); co z nich
-plyne, je v `podklady_B.md` až `podklady_D.md`, v tabulkách důkazů a v `PREHLED.md`.
-
-Jak se dostat ke zbylým pramenům (stav v digitálních knihovnách ověřen 2026-12-11): zbylé kapitoly Klvani 1918, *Veselsko* (1999)
-a *Podluží* (1962) jsou v režimu „díla nedostupná na trhu“ – čtou se online po přihlášení čtenáře
-zapojené knihovny (MZK, NK ČR, KFBZ Zlín…); *Národopisná encyklopedie* (2007) a Tarcalové *Kroj na Uherskohradišťsku*
-(2013) jen v budově knihovny; Tarcalové *Mapa krojů na Slovácku* (2006) a *Lidový oděv na Kyjovsku* (2021) jen tištěné,
-obě jsou v katalogu MZK Brno.
-
-### Podklady druhého kola (2026-12-11)
-Druhé kolo sběru doplnilo věci, které se při prvním přehlédly; všechno je staženo z veřejných stránek (vyhledávání
-a veřejná API).
-
-**Nejcennější nálezy:**
-
-1. **NÚLK – řada „Mužské taneční projevy“ (slovácký verbuňk), díly I–VI, 2000–2003.** Šest brožur, každá má kapitolu
-   *Územní vymezení* s **výčtem obcí** a schematickou mapku. Tím je poprvé pokryto **dělení Dolňácka po obcích**:
-   Kyjovsko (severní / jižní), Strážnicko, Veselsko, Uherskoostrožsko, Uherskohradišťsko (48 obcí), Uherskobrodsko (19 obcí),
-   plus Podluží (jižní / severní), Hanácké Slovácko (Ždánicko, Kloboucko, jih) a Horňácko.
-2. **Mapa R. Jeřábka „Národopisné oblasti Moravy a Slezska“** (kartografie K. Zpěvák) v rozlišení 4724 × 3406 px – mapa
-   z *Lidové kultury na Moravě* / *Národopisné encyklopedie*, kterou README dřív vedlo jako „není online“.
-3. **A. Boháč 1922 (Moravské Slovensko II, volné dílo): slovní popis vnější hranice** Moravského Slovenska „podle určení
-   prof. Niederla a řed. Klvani“ s výčtem všech krajních obcí (od Lanžhota přes Hustopečsko, Chřiby, Napajedla, Luhačovicko
-   po Vláru). Svazek II je v Krameriu KFBZ Zlín volně; svazek I (kroje, hranice) jen v DNNT.
-4. **F. Bartoš 1886, Dialektologie moravská I (volné dílo)** – nářeční členění s výčty obcí: Záhoří/Zálešáci
-   (Uherskobrodsko + Luhačovicko), 18 „uherskoslovenských“ osad (Horňácko, Kopanice, Strání, Březová, Radějov, Halenkovice…),
-   Doláci kroje slovenského a „polohanáckého“ (Kyjovsko + Hanácké Slovácko), západní mez slovenského nářečí.
-5. **Tematický atlas Jihomoravského kraje (2017), mapa „Národopisné oblasti“ 1 : 900 000** – výřez 4400 × 3230 px.
-6. **Staré mapy z MZK (volná díla) ve vysokém rozlišení** – Šembera 1881, Chytil 1907 (národnostní mapa), Lepař 1854.
-
-**Přidané soubory:**
-
-| cesta | co to je | zdroj | licence | k čemu |
-|---|---|---|---|---|
-| `seznamy_obci/doplnky_seznamy_obci.csv` | **382 řádků nových seznamů obcí** ve stejném formátu jako `zdrojove_seznamy_obci.csv` (zdroj · kategorie · název · poznámka · KU_explicitne); zdroje `NULK_verbunk_2000-2003`, `NULK_LidoveTance_Slovacko_web`, `Bohac1922_hranice_MS`, `Bartos1886_Dialektologie`. Všechny názvy ověřeny proti KÚ v `matice_KU_x_zdroje.csv` (0 nespárovaných). | přepis z níže uvedených pramenů | vlastní přepis faktů | už připojeno k `zdrojove_seznamy_obci.csv` |
-| `seznamy_obci/doplnky/mkcsv_doplnky.py` | skript, který CSV generuje a validuje (`.venv/bin/python -I seznamy_obci/doplnky/mkcsv_doplnky.py <out.csv> seznamy_obci/matice_KU_x_zdroje.csv`) | – | – | opravy přepisu |
-| `seznamy_obci/doplnky/NULK_verbunk_*_uvod_s1-14.txt` | text úvodních stran 6 brožur (kapitoly Územní vymezení) | viz další řádek | © NÚLK | citace, kontrola přepisu |
-| `seznamy_obci/doplnky/lidovakultura_*.txt` | texty webu NÚLK k 10 tanečním oblastem Slovácka (Z. Jelínková) + stránka Etnografické regiony | https://www.lidovakultura.cz/lidove-tance/slovacko-2-cast/ aj. | © NÚLK | slovní vymezení Kyjovska, Veselska, UH, UB, Zálesí, Kopanic |
-| `literatura/lidovakultura_cz_regiony/*.pdf` (7 PDF, 92 MB) | *Lidové tance z Čech, Moravy a Slezska, řada druhá: Mužské taneční projevy*, díl I Kyjovsko, II Podluží, III Hanácké Slovácko, IV Strážnicko–Veselsko–Uherskoostrožsko, V Uherskohradišťsko a Uherskobrodsko, VI Horňácko; + *Slovácko 3* (popisy tanců) | https://www.lidovakultura.cz/wp-content/uploads/2026/02/kyjovsko.pdf (a obdobně `podluzi`, `hanacke-slovacko`, `straznicko-veselsko-a-uherskoostrozsko`, `uherskohradistsko-a-uherskobrodsko`, `hornacko`); https://www.lidovakultura.cz/wp-content/uploads/2019/07/Slovacko3.pdf | © NÚLK, studijní | hlavní pramen pro dělení Dolňácka |
-| `mapy_hranic/nulk_verbunk_2000-2003/*.png` (6) | schematické mapky regionů z těchto brožur, 300 dpi (Kyjovsko sev./již. se sousedy, Podluží, Hanácké Slovácko A/B, Strážnicko–Veselsko–Ostrožsko, UH/UB, Horňácko) | tamtéž | © NÚLK, studijní | tvar a sousedství podregionů |
-| `mapy_hranic/nulk_lidovakultura_cz/mapa_regiony_morava.jpg` | **Jeřábek: Národopisné oblasti Moravy a Slezska**, 4724 × 3406 | https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_morava.jpg | © autoři/NÚLK, studijní | druhá odborná mapa vedle Malach–Válka; vyznačuje i „Zálesí (do pol. 19. stol.)“ na Uherskobrodsku a Charváty |
-| `mapy_hranic/nulk_lidovakultura_cz/etnografické-oblasti-page-001.jpg`, `Cesko_EtnoOblasti.cz_.jpg`, `mapa_regiony_cechy_2.jpg` | přehledové mapy etnografických oblastí ČR | https://www.lidovakultura.cz/lidova-kultura/lidova-kultura-v-cr/etnograficke-regiony/ | © NÚLK | kontext, sousedé |
-| `mapy_hranic/jmk_tematicky_atlas_2017/*.png` + `literatura/Tematicky_atlas_JMK_3_vydani.pdf` | mapa Národopisné oblasti 1 : 900 000 (celá strana 300 dpi, výřez mapy 600 dpi) | https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf | © JMK / Kartografie Praha | třetí nezávislá mapa; Dolňácko, Hanácké Slovácko, Podluží, Horňácko, Luhačovické Zálesí |
-| `literatura/Moravske_Slovensko_II_1922_KFBZ_volne_dilo/` (91 MB; skeny stran + `OCR_text.txt`) | Niederle (ed.): *Moravské Slovensko II* – kap. XI Boháč (statistika, **hranice**), XIII Klvaňa (Moravští Hrvati), VII Folprecht (nářečí), seznamy tabulek a obsah | https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7 , …/uuid:e5c53ef5-4e28-4a03-b0d2-bada300c5213 | volné dílo (Kramerius „public“) | vnější hranice |
-| `literatura/stare_tisky_volna_dila/1886_Bartos_Dialektologie_moravska_I_*.pdf` + `_OCR.txt` | F. Bartoš: *Dialektologie moravská I* (nářečí slovenské, dolské, valašské, lašské) | https://archive.org/details/dialektologiemor01bartuoft | volné dílo | nářeční hranice a výčty obcí z r. 1886 |
-| `mapy_hranic/historicke_mapy/1881_Sembera_*_HR.jpg` (4 listy), `1907_Chytil_*_HR.jpg` (mapa + 4 listy příloh), `1854_Lepac_*_HR.jpg` (2) | A. V. Šembera: *Mapa země Moravské* 1881, 1 : 288 000 (**Slovácko je na listu 4**); A. Chytil: *Národnostní mapa Moravy* 1907; J. Lepař: *Národopisná mapka Moravy* 1854 (jen česko-německá hranice). Delší strana 9000 px (originály skenů až 23923 px) | Kramerius MZK: uuid:04f156c1-3b5f-469b-83b9-54d331e984ec, uuid:85de9983-2456-41c0-9441-8e9f049f29db, uuid:30a8f15c-dda6-4992-91a5-aa9b226c2703 (https://www.digitalniknihovna.cz/mzk/uuid/…) | volná díla | hranice německých obcí u Podluží a Hanáckého Slovácka; dekorativní podklad |
-| `literatura/clanky_regiony/2007_Siwek_Bogdova_*.pdf` | České kulturně-historické regiony ve vědomí svých obyvatel (Sociologický časopis 2007) | https://sreview.soc.cas.cz/pdfs/csr/2007/05/09.pdf | © autoři, volně přístupné | vnímání regionů |
-| `literatura/clanky_regiony/2013_Sery_Simacek_*.pdf` | Vnímání hranic obyvatelstvem regionů (Geografie 2013) | https://geografie.cz/media/pdf/geo_2013118040392.pdf | © ČGS | metodika mentálních hranic |
-| `literatura/clanky_regiony/2020_Holubec_Mocickova_*.pdf` | Národnostní hranice na mapách 1820–1940 (Historická geografie) | https://www.hiu.cas.cz/user_uploads/…/holubec_mocickova_narodnostni_hranice_web.pdf | © HÚ AV ČR | kontext k národnostním mapám |
-| `literatura/clanky_regiony/2009_Seifertova_*.pdf` | Rekonstrukce slavnostního kroje na hanáckém Slovácku (RegioM 2009) | https://www.rmm.cz/regiom/2009/seifertova_kroj.pdf | © RMM | Klvaňovo dělení Hanáckého Slovácka |
-| `literatura/slovacko_sbornik_SM/*.pdf` (6) | články sborníku *Slovácko* (Kondrová 2004 – krojové okrsky ve sbírce; Habartová 2006; Floriánová 2007 – Kopanice; Tarcalová 2014; Hrbáčová 2020 – jižní Kyjovsko) | https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2004-01.pdf aj. (viz `ZDROJ.txt`) | © Slovácké muzeum | krojové okrsky, jižní Kyjovsko |
-| `literatura/SlovackeMuzeum_Lidove_stavby_zname_nezname_Uherskohradistsko.pdf` | Lidové stavby známé neznámé – Uherskohradišťsko (88 s.) | https://www.slovackemuzeum.cz/cardfiles/card-slovackemuzeum/card-4265/files/lidove-stavby-zname-nezname-uherskohradistsko.pdf | © Slovácké muzeum | regionální charakteristiky, ilustrace |
-| `literatura/2021_Gabrhelova_BP_UK_*.pdf` | BP UK: Tradiční aspekty života na Moravských Kopanicích | https://dspace.cuni.cz/bitstream/20.500.11956/172939/1/130328021.pdf | © autorka | vymezení Kopanic (4 obce, dříve i Lopeník) |
-| `literatura/verbunk_UNESCO/ZLK_krajsky_seznam_Slovacky_verbunk_popis_statku.pdf` | popis statku pro krajský seznam (6 typů verbuňku, regionální kola UH/UB) | https://zlinskykraj.cz/file/641c23b454915632a60d88dc | veřejný dokument | doplněk k nominaci |
-
-**Použité zdroje (URL):**
-
-- https://www.lidovakultura.cz/lidova-kultura/lidova-kultura-v-cr/etnograficke-regiony/
-- https://www.lidovakultura.cz/lidove-tance/slovacko-2-cast/kyjovsko/ (a sousední stránky sekce Lidové tance)
-- https://www.lidovakultura.cz/wp-content/uploads/2026/02/kyjovsko.pdf (a 5 dalších dílů)
-- https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf
-- https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7 (Moravské Slovensko II/2)
-- https://archive.org/details/dialektologiemor01bartuoft
-- https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2020-01.pdf
-- https://sreview.soc.cas.cz/pdfs/csr/2007/05/09.pdf
-- https://geografie.cz/media/pdf/geo_2013118040392.pdf
-- https://dspace.cuni.cz/bitstream/20.500.11956/172939/1/130328021.pdf
-
-### `seznamy_obci/`
-- `Niederle1923_kroje_a_obce_dle_Seckova2007_prilohy5-7.txt` (mimo git) – přepis Niederleho
-  (*Moravské Slovensko*, 1923): **28 krojových typů s obcemi** (skupiny A–H), Klvaňova západní hranice
-  a úplný seznam obcí Moravského Slovenska podle hejtmanství. Pravopis je původní. Přepis se na třech místech liší
-  od originálu (Klvaňa 1918, s. 108–109): v typu 18 chybí Žítková, v typu 26 Hrádek a v typu 19 má být Nětčice
-  místo „Němčice“. V `zdrojove_seznamy_obci.csv` jsou tato místa opravena podle originálu.
-- `zdrojove_seznamy_obci.csv` – **všechny seznamy obcí z pramenů v jedné tabulce**
-  (zdroj · kategorie · název · poznámka). Historické názvy jsem při přepisu převedl na dnešní
-  (Lanštorf → Ladná, Potvorov → Poddvorov, Velká → Velká nad Veličkou, Hor./Dolněmčí → Horní/Dolní Němčí …).
-  Ručně určená KÚ jsou ve sloupci `KU_explicitne`, pochybnosti ve sloupci `poznamka_parovani`.
-- `parovani_zdroju_na_KU.csv` – výsledek párování každého řádku na KÚ RÚIAN.
-- `matice_KU_x_zdroje.csv` – KÚ × zdroje (co o kterém KÚ říká který pramen); totéž je v `gis/slovacko_KU_zdroje.gpkg`.
-- `doplnky_seznamy_obci.csv`, `doplnky/` – druhé kolo: seznamy obcí z brožur NÚLK o verbuňku (2000–2003), z webu NÚLK
-  Lidové tance (Jelínková), hranice podle Boháče 1922 a nářeční skupiny podle Bartoše 1886. Už jsou připojené
-  k `zdrojove_seznamy_obci.csv` (1450 řádků, 12 zdrojů).
-- `navrh_prirazeni_KU.csv` – **zařazení KÚ → podregion**, s podoblastí (krojový typ), důvodem a poznámkou u sporných.
-- `navrh_regionu_rucni_opravy.csv` – ruční opravy návrhu (KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV). Sem zapisovat zařazení obcí, které se má lišit od pravidel.
-- `wikipedie/` (mimo git) – wikitext článků cs/en/de Wikipedie (Slovácko, Dolňácko, Horňácko, Podluží, Kopanice,
-  Hanácké Slovácko s hraniční linií podle Jelínkové 1984, Luhačovské Zálesí se seznamem obcí podle Václavíka …).
-
-### `skripty/` – celý postup od pramenů po web
-Spouští se z kořene projektu přes `.venv/bin/python -I skripty/<jméno>.py` (prostředí má geopandas, rasterio, scipy, matplotlib):
-1. `sparuj_obce.py` – spáruje `zdrojove_seznamy_obci.csv` s KÚ → matice KÚ × zdroje a `gis/slovacko_KU_zdroje.gpkg`.
-2. `navrh_regionu.py` – pravidla přiřazení KÚ → podregion; ruční opravy (region, šrafa přechodu `prechod`, popisek `okrsek`)
-   čte z `seznamy_obci/navrh_regionu_rucni_opravy.csv`. Dále: (pořadí: NÚLK verbuňk 2000–2003, NÚLK web, Niederle 1923,
-   wiki a Jaborník), doplnění podle sousedů, ruční opravy → `gis/slovacko_regiony_navrh.gpkg`.
-3. `priprav_podklad.py` – podklad v lokálním TM (řeky, silnice, sídla, státy, reliéf). Data kromě RÚIAN předtím
-   stáhne `stahni_podklady.py`.
-4. `koncepty.py [A B …]` – vykreslí koncepty (společné funkce v `koncepty_spolecne.py`), 3 až 4 minuty.
-5. `web.py` – vygeneruje `web/`; pak rsync na server.
-
-Pomocné skripty ke sporným územím:
-- `seznamy_obci/doplnky/mkcsv_klvana1899.py` – doplní do seznamu pramenů Klvaňu 1899 a nominaci verbuňku 2004 (pak spustit krok 1);
-  potřebuje místní výpis `literatura/sporne_body/D/Verbunk_nominace_UNESCO_2004_seznam_obci_vypis.txt`, který v gitu není.
-- `cti_mapy.py` – strojově přečte georeferencované mapy po katastrech → `seznamy_obci/cteni_map_KU_vse.csv`
-  (plné čtení, jen místně; georeference je v `gis/georeference_zdrojovych_map.json`, přesnost 150–400 m).
-  Z něj `sporne_prehled.py` zapíše zúženou `cteni_map_KU.csv` (jen katastry, které ukazuje web).
-- `sporne_mapy.py [území …]` – detailní mapy a překryvy do `sporne_body/mapy/`.
-- `sporne_prehled.py` – souhrn `sporne_body/PREHLED.md` a `index.html`.
-
-
----
-
-## 3. Co se z pramenů ví o hranicích podregionů
-
-| podregion | nejlepší podklady ve složce | shoda pramenů |
-|---|---|---|
-| **Horňácko** | Wiki (9 obcí), Niederle D17, Malach–Válka | výborná (Velká n. V., Javorník, Nová Lhota, Kuželov, Hrubá a Malá Vrbka, Lipov, Louka, Suchov) |
-| **Moravské Kopanice** | Wiki (užší i širší vymezení), Niederle E18 | užší: St. Hrozenkov, Vápenice, Žítková, Vyškovec, Lopeník; **sporné jsou Březová a Strání** (Niederle je řadí ke kroji uherskobrodskému) |
-| **Podluží** | Jaborník 2013 (syntéza), DSO Region Podluží, Niederle B9 | jádro jasné; **sporné jsou Velké Bílovice, Podivín, Moravský Žižkov, Nový Poddvorov, Čejkovice** (přechod k Hanáckému Slovácku) a západ (Lednice, Valtice, Hlohovec – dříve německé) |
-| **Hanácké Slovácko** | hraniční linie podle Jelínkové (wiki), Niederle H27/H28, Jeřábek NR 1996 | obrys dobře popsaný; ke Ždánsku a Klobucku přechází v Hanou |
-| **Luhačovské Zálesí** | Václavík (wiki), Niederle G25/G26 | jádro jasné; **slavičsko-bojkovská oblast (G26)** je přechodová k Valašsku |
-| **Dolňácko** a dělení na **Uherskohradišťsko, Strážnicko, Kyjovsko, Uherskobrodsko** | Niederle A, B7–B8, C, F; nominace verbuňku; Plockova mapa | dělení se opírá hlavně o kroje (Niederle); veřejný seznam obcí podle subregionů jsem nenašel. |
-
-Orientační přiřazení Niederleho krojových typů k dnešním podregionům:
-A1–A3 → Uherskohradišťsko · A4 veselský → Uherskohradišťsko/Strážnicko (Veselsko) ·
-A5–A6 → Strážnicko · B7 → Kyjovsko · B8 mutěnsko-hovoranský → Kyjovsko/Podluží (přechod) ·
-B9 → Podluží · C10–C14 → Uherskobrodsko · C15–C16 → Uherskobrodsko / širší Kopanice ·
-D17 → Horňácko · E18 → Kopanice · F19–F21, F23–F24 → Kyjovsko (podhorácké) · F22 buchlovský →
-Uherskohradišťsko · G25 → Luhačovské Zálesí · G26 → Zálesí/Valašsko (přechod) · H27–H28 → Hanácké Slovácko.
-
-Historické názvy (určeno 2026-12-11): Derfla = Sady, Spytinov = Spytihněv,
-Zvolenov = část Petrova, Těšice = část Mikulčic, Roketnice = Rokytnice u Slavičína, Olšovec = osada u Březové,
-Znorovy = Vnorovy, Březovice = Vřesovice u Kyjova, Cerony = část Babic, Keprník = nejspíš Lopeník (úsudek z pořadí
-v seznamu), Mladotice = osada u Slavičína. Nejasné zůstávají Němčice a Kostelany na Kyjovsku.
-
-### Co přineslo druhé kolo
-
-**Dělení Dolňácka (NÚLK, verbuňk I, IV, V; vymezení autorů J. M. Krista a K. Pavlištíka s odkazy na Klvaňu a Jelínkovou):**
-- **Kyjovsko – jižní:** Dubňany, Milotice, Svatobořice-Mistřín, Ratíškovice, Vacenovice.
-  **Severní:** Bukovany, Čeložnice, Hýsly, Ježov, Kelčany, Kostelec, Labuty, Moravany, Skalka, Skoronice, Sobůlky, Vlkoš,
-  Vřesovice, Žádovice, Kyjov (s Bohuslavicemi, Boršovem, Nětčicemi). Sousedé podle mapky: A jižní Haná, B Bzenecko–Moravskopísecko,
-  C Veselsko–Ostrožsko, D Strážnicko, E Mutěnsko-Hovoransko, F Hanácké Slovácko sever. „Širší Kyjovsko“ zahrnuje i Bzenecko,
-  Moravskopísecko, Hodonínsko a Ždánsko, ale ty národopisně patří jinam. Web NÚLK přidává Šardice (jihozápad).
-- **Strážnicko:** Strážnice, Petrov (se Zvolenovem), Sudoměřice, Radějov; Rohatec „má nejblíže ke Strážnicku“.
-- **Veselsko:** Veselí n. M. (s Milokoští a Zarazicemi), Hroznová Lhota, Kozojídky, Žeraviny, Tasov, Vnorovy (s Lidéřovicemi),
-  Tvarožná Lhota, Kněždub, Moravský Písek (zčásti); Jelínková spojuje Veselsko s Moravskopíseckem a Bzeneckem (Těmice, Bzenec).
-- **Uherskoostrožsko:** Uherský Ostroh (s Kvačicemi), Ostrožská Nová Ves (s Chylicemi), Ostrožská Lhota, Blatnice, Blatnička, Hluk.
-  Krojem samostatné, verbuňkem tíhne k Veselsku/Strážnicku (kromě Hluku → UH); Jelínková je tancem řadí k Uherskohradišťsku.
-  Plocek má jen Strážnicko a UH.
-- **Uherskohradišťsko:** 48 obcí od Napajedel a Halenkovic po Osvětimany, Hluk a Nedachlebice, včetně krojů buchlovského a
-  osvětimansko-domanínského. **Uherskobrodsko:** 19 obcí (Bánov, Boršice u Bl., Bystřice p. L., Dolní a Horní Němčí, Drslavice,
-  Hradčovice, Korytná, Nivnice, Pašovice, Prakšice, Rudice, Slavkov, Suchá Loz, Šumice, Uh. Brod, Újezdec, Veletiny, Vlčnov).
-  **Strání a Březová do Uherskobrodska výslovně nepatří** („ve shodě s převládajícím současným pojetím“).
-
-**Ostatní podregiony:**
-- **Podluží (díl II):** jižní – Hlohovec, Hrušky, Charvátská Nová Ves, Ladná, Lanžhot, Kostice, Mor. Nová Ves, Poštorná,
-  Stará Břeclav, Tvrdonice, Týnec; severní – Dolní Bojanovice, Josefov, Lužice, Mikulčice (s Těšicemi), Prušánky, Starý Poddvorov.
-  Podlužácký kroj nově i v Mutěnicích, Novém Poddvorově a Podivíně (přechod).
-- **Hanácké Slovácko (díl III, podle Jeřábka):** Ždánicko 16 obcí, Kloboucko 9 obcí, jih 12 obcí (Kobylí, Vrbice, Bořetice, Němčičky,
-  Velké Pavlovice, **Velké Bílovice, Moravský Žižkov, Čejkovice, Nový Poddvorov**, Šakvice, Starovičky, Rakvice). Podivín dříve
-  sem, dnes kroj Podluží; Hustopeče se hlásí nově. → sporné obce z prvního kola tím mají odborné zařazení k Hanáckému Slovácku.
-- **Horňácko:** potvrzeno 9 obcí (Vápenky jsou součást Nové Lhoty).
-- **Kopanice:** jádro Starý Hrozenkov, Žítková, Vápenice, Vyškovec; Lopeník se tancem i krojem blíží Březové.
-- **Luhačovské Zálesí (Jelínková):** od vlárské trati (Újezdec u Luhačovic – Bojkovice) na sever po trať Otrokovice–Vizovice,
-  na východě ke Slavičínu, na západě k Uh. Brodu.
-- **Vnější hranice (Boháč 1922):** krajní obce Ladná, Podivín, Rakvice – Šakvice, Velké Pavlovice, Vrbice, Němčičky, Kobylí –
-  Morkůvky, Brumovice, Krumvíř – Karlín, Nenkovice, Želetice, Ostrovánky – Bukovany, Bohuslavice, Jestřabice, Koryčany, Blišice,
-  Lískovec, Stupava – Staré Hutě, Salaš, Jankovice – Košíky, Halenkovice, Žlutava, Napajedla, Komárov, Šarovy – Doubravy, Březůvky,
-  Pradlisko, Řetechov, Podhradí, Pozlovice, Petrůvka – Nevšová, Lipová, Haluzice, Vlachova Lhota, Slopné – Křekov, Vlachovice,
-  Vrbětice, Bohuslavice n. Vl., Divnice, Rokytnice, Šanov. Starovičky a Bořetice v r. 1922 *mimo*. To je **užší západní hranice**
-  než u Jeřábka (ten Ždánicko a Kloboucko zahrnuje).
-
-**Shrnutí:** brožury NÚLK o verbuňku dávají seznamy obcí pro
-Kyjovsko (severní/jižní), Strážnicko, Veselsko, Uherskoostrožsko, Uherskohradišťsko (48 obcí, včetně Buchlovska
-a podhůří Chřibů), Uherskobrodsko (19 obcí, bez Strání a Březové), Podluží (jižní/severní) a Hanácké Slovácko
-(Ždánicko, Kloboucko, jih včetně Velkých Bílovic, Moravského Žižkova, Čejkovic a Nového Poddvorova).
-Zařazení v mapě z nich vychází: 262 KÚ, asi 3 040 km², u 65 KÚ se prameny rozcházejí nebo zařazení neuvádějí.
-Strání a Březová jsou v mapě podle Plockovy mapy (Gnosis Brno 2002) u Uherskobrodska se šrafou ke Kopanicím. Odchylky
-od pravidel jsou v `navrh_regionu_rucni_opravy.csv`, různé názory na sporná území v `sporne_body/PREHLED.md`.
-
----
-
-## 4. Materiály, které nejsou volně online
-
-Knihy a mapy, které nejsou volně online (knihovna / DNNT / koupě):
-- L. Niederle (ed.): *Moravské Slovensko* I–II (1918, 1922–23). V Krameriu MZK je pod licencí DNNT,
-  přístup s průkazem čtenáře na https://dnnt.nkp.cz. Kapitola Niederle *Hranice Moravského Slovenska*
-  a Klvaňa *Lidové kroje*. Přetisk Kyjov 2014.
-- J. Jančář a kol.: *Lidová kultura na Moravě* (Vlastivěda moravská, 2000), včetně mapy národopisných oblastí.
-- R. Jeřábek: *Etnické a etnografické skupiny a oblasti*. In: *Etnografický atlas Čech, Moravy a Slezska IV* (EÚ AV ČR 2004).
-- *Lidová kultura. Národopisná encyklopedie Čech, Moravy a Slezska* (2007) – hesla regionů se seznamy obcí.
-- L. Tarcalová: *Mapa krojů na Slovácku* (Slovácké muzeum 2006).
-- V. Frolec: *Horňácko* (1966); A. Václavík: *Luhačovské Zálesí* (1930); Z. Jelínková: *Zavádka a skočná* (1984).
-- Data200 (ČÚZK) – viz výše.
+Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/` nahrát na webový server, např.
+`rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`). Stránka je veřejná
+a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 
 ---
 
 ## 5. Úpravy, tisk a licence
-- **Jiné zařazení obcí:** zapsat do `navrh_regionu_rucni_opravy.csv` a spustit skripty 2–5. Nové prameny
-  ke sporným územím se doplňují do textů ve `sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
-- **Prameny:** které jsou přečtené a které ne, uvádí `sporne_body/PREHLED.md`.
+- **Jiné zařazení obcí:** zapsat do `mapy/slovacko/seznamy_obci/navrh_regionu_rucni_opravy.csv` a spustit kroky 2–6. Nové
+  prameny ke sporným územím se doplňují do textů v `mapy/slovacko/skripty/sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
+- **Prameny:** které jsou přečtené a které ne, uvádí `mapy/slovacko/sporne_body/PREHLED.md`.
 - **Tisk:** PDF jsou vektorová a dají se zvětšit na A1 až B0; jen stínovaný reliéf a textura papíru jsou vložené
   obrázky, při velkém zvětšení měkčí než kresba. Nejmenší písmo (popisky, legenda i tiráž) má na A3 5 bodů, aby se dalo
   přečíst i z běžné kancelářské tiskárny; na A4 už je drobné, tam se hodí mapa G. Barvy jsou v RGB; pokud tiskárna žádá CMYK, je potřeba PDF převést.
@@ -376,29 +104,30 @@ Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „�
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
 adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
-text je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
-jen zařazení Strání a Březové (sporné území 2).
-Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015) v `seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
+text pro mapy z těchto dat je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
+jen zařazení Strání a Březové (sporné území 2 na mapě Slovácka).
+Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015) v `mapy/slovacko/seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `mapy/slovacko/sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 
 ---
 
 ## 6. Verzování (git)
-V gitu je vlastní práce: skripty, tabulky obcí a katastrů (`seznamy_obci/`), doklady a přehledy ke sporným územím
-(`sporne_body/*.csv`, `*.md`), georeference zdrojových map, poznámky a `requirements.txt` (balíčky prostředí `.venv`).
+V gitu je vlastní práce: skripty, nastavení a texty map (`mapa.py`, `web_obsah.py`), tabulky obcí a katastrů
+(`mapy/*/seznamy_obci/`), doklady a přehledy ke sporným územím (`mapy/*/sporne_body/*.csv`, `*.md`), georeference
+zdrojových map, poznámky a `requirements.txt` (balíčky prostředí `.venv`).
 Textové výstupy skriptů (CSV, přehledy) v gitu jsou také, aby bylo v rozdílech vidět, co se změnilo
 (např. které katastry přešly do jiného podregionu v `navrh_prirazeni_KU.csv`).
 
-Mimo git (viz `.gitignore`):
-- **stažené podklady** – `literatura/`, `mapy_hranic/`, surová data v `gis/*/`,
-  texty stránek a Wikipedie v `seznamy_obci/`; z nich je v gitu jen záznam,
+Mimo git (viz `.gitignore`, pravidla platí pro každou mapu stejně):
+- **stažené podklady** – `literatura/`, `mapy_hranic/`, surová data v `gis/*/` a `mapy/*/gis/*/`,
+  texty stránek a Wikipedie v `mapy/*/seznamy_obci/`; z nich je v gitu jen záznam,
   odkud jsou (`ZDROJ*.txt`, `ZDROJE*`, dotazy Overpass `dotaz_overpass.txt`);
-- **vykreslené výstupy** – `koncepty/`, `web/`, `sporne_body/mapy/`, `sporne_body/index.html`;
-- **odvozená binární GIS data** – `gis/*.gpkg`, `gis/relief_TM.npz`;
-- **plné strojové čtení chráněných map** – `seznamy_obci/cteni_map_KU_vse.csv`; v gitu je jen zúžená `cteni_map_KU.csv` s katastry, které ukazuje web.
+- **vykreslené výstupy** – `web/`, `mapy/*/koncepty/`, `mapy/*/sporne_body/mapy/`, `mapy/*/sporne_body/index.html`;
+- **odvozená binární GIS data** – `mapy/*/gis/*.gpkg`, `mapy/*/gis/*.npz`;
+- **plné strojové čtení chráněných map** – `mapy/*/seznamy_obci/cteni_map_KU_vse.csv`; v gitu je jen zúžená
+  `cteni_map_KU.csv` s katastry, které ukazuje web.
 
 Repozitář se zveřejňuje jen přes `git push` nebo z čistého klonu, nikdy kopií složky: ve složce leží i skeny map, plné čtení map a další místní soubory. Před zveřejněním projít `git ls-files`.
 
 Obnova na novém stroji: stáhnout podklady podle záznamů o zdrojích, `python3 -m venv .venv &&
-.venv/bin/pip install -r requirements.txt`, pak skripty v pořadí podle oddílu `skripty/` výše
-(`sparuj_obce.py` → `navrh_regionu.py` → `stahni_podklady.py` → `priprav_podklad.py` → `sporne_mapy.py` → `sporne_prehled.py` →
-`koncepty.py` → `web.py`). `web.py` potřebuje ImageMagick (`magick`).
+.venv/bin/pip install -r requirements.txt`, pak skripty v pořadí podle oddílu 2 výše. `web.py` potřebuje ImageMagick
+(`magick`).

@@ -1,58 +1,81 @@
 #!/usr/bin/env python3
-"""Připraví společný podklad pro koncepty mapy v lokálním příčném Mercatoru.
+"""Připraví podklad pro vykreslení jedné mapy v jejím místním příčném Mercatoru.
 
+Platí pro mapy na území ČR (katastry a obce z RÚIAN, vodstvo ze ZABAGED®). Co se u map liší (střed zobrazení, výřez,
+sousední státy, řeky, rozlišení), je v mapy/<mapa>/mapa.py; ostatní cesty jsou od složky mapy.
+
+Vstup : gis/regiony_navrh.gpkg (zařazení katastrů: vrstvy KU_navrh, regiony_navrh, obrys) a stažená data
+        (stahni_podklady.py; RÚIAN ručně podle README.md)
 Výstup: gis/podklad_mapy_TM.gpkg (vrstvy ku, obce, regiony, obrys, reky, nadrze,
         silnice, zeleznice, staty, sidla, vrcholy) a gis/relief_TM.npz (výšky + rozsah).
         Vrstva ku má navíc sloupec obyv: počet obyvatel katastru podle sčítání 2021 (ČSÚ).
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/priprav_podklad.py
+Spuštění z kořene projektu:  .venv/bin/python -I skripty/priprav_podklad.py slovacko
 """
 from pathlib import Path
 import json
+import math
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import numpy as np
 import geopandas as gpd
 from shapely.geometry import LineString, Point, box
 from shapely.ops import linemerge, polygonize, unary_union
-
-ROOT = Path(__file__).resolve().parent.parent
-TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs"
-OKRAJ = 32000  # m kolem Slovácka
-OUT = ROOT / "gis/podklad_mapy_TM.gpkg"
-RUIAN = ROOT / "gis/cuzk_ruian_cr_shp/rozbaleno/1"
-SLDB = ROOT / "gis/csu_sldb2021_zsj/sldb2021_obyv_byt_cob_zsj.csv"
+import katalog
+from katalog import ROOT, RUIAN, SLDB
 
 
-def uloz(gdf, vrstva):
-    gdf.to_file(OUT, layer=vrstva, driver="GPKG")
-    print(f"  {vrstva}: {len(gdf)}")
+def okno_mapy(mapa, navic=0):
+    """Výřez mapy v jejím TM: obrys mapovaného území s okrajem OKRAJ (a `navic`) metrů na každou stranu."""
+    b = gpd.read_file(mapa.REGIONY_GPKG, layer="obrys").to_crs(mapa.TM).total_bounds
+    k = mapa.OKRAJ + navic
+    return box(b[0] - k, b[1] - k, b[2] + k, b[3] + k)
 
 
-def staty(ram):
-    """Státy v rámu: ČR přesně z RÚIAN; zbytek rámu rozdělí hranice SK–AT z OSM (prodloužená o 2 km do ČR,
-    aby přetnula českou hranici i při drobném nesouladu trojmezí). Strana se pozná podle kontrolních bodů."""
+def dlazdice_dem(mapa):
+    """Dlaždice Copernicus DEM (1° × 1°), které výřez mapy s rezervou 3 km potřebuje: [("N48", "E016"), …]."""
+    x0, y0, x1, y1 = gpd.GeoSeries([okno_mapy(mapa, 3000)], crs=mapa.TM).to_crs(4326).total_bounds
+    return [(f"N{n:02d}", f"E{e:03d}") for n in range(math.floor(y0), math.floor(y1) + 1)
+            for e in range(math.floor(x0), math.floor(x1) + 1)]
+
+
+def soubor_dem(n, e):
+    return katalog.DEM / f"Copernicus_DSM_COG_10_{n}_00_{e}_00_DEM.tif"
+
+
+def spoj(g):
+    """Spojí navazující části čáry."""
+    return linemerge(g) if g.geom_type == "MultiLineString" else g
+
+
+def staty(mapa, ram):
+    """Státy v rámu: ČR přesně z RÚIAN; zbytek rámu rozdělí hranice mezi sousedními státy z OSM. Každá z nich začíná
+    na trojmezí s ČR a o 2 km se do ČR prodlouží, aby přetnula českou hranici i při drobném nesouladu trojmezí.
+    Který díl je který stát, se pozná podle bodů v SOUSEDI."""
+    TM = mapa.TM
     cz = gpd.read_file(RUIAN / "STATY_P.shp").to_crs(TM).geometry.union_all().intersection(ram)
     zbytek = ram.difference(cz)
-    js = json.load(open(ROOT / "gis/osm_hranice_statu/osm_hranice_sk_at.json"))
-    cary = [LineString([(p["lon"], p["lat"]) for p in e["geometry"]]) for e in js["elements"] if e["type"] == "way"]
-    hr = gpd.GeoSeries([linemerge(cary)], crs=4326).to_crs(TM).iloc[0]
-    if hr.geom_type != "LineString":
-        raise SystemExit(f"hranice SK–AT z OSM se nespojila do jedné linie ({hr.geom_type})")
-    k = list(hr.coords)
-    if Point(k[-1]).distance(cz) < Point(k[0]).distance(cz):
-        k = k[::-1]
-    (x0, y0), (x1, y1) = k[0], k[1]
-    d = np.hypot(x1 - x0, y1 - y0)
-    k = [(x0 - (x1 - x0) / d * 2000, y0 - (y1 - y0) / d * 2000)] + k
-    plochy = [g for g in polygonize(unary_union([zbytek.boundary, LineString(k)]))
-              if zbytek.contains(g.representative_point())]
-    kontrola = {"SK": Point(17.37, 48.68), "AT": Point(16.70, 48.45)}  # Senica, Weinviertel (WGS84)
-    kontrola = {kod: gpd.GeoSeries([p], crs=4326).to_crs(TM).iloc[0] for kod, p in kontrola.items()}
-    hlavni = {kod: next(g for g in plochy if g.contains(p)) for kod, p in kontrola.items()}
-    casti = {"SK": [], "AT": []}
+    cary = []
+    if len(mapa.SOUSEDI) > 1:
+        js = json.load(open(mapa.GIS / "osm_hranice_statu/osm_hranice_statu.json"))
+        cesty = [LineString([(p["lon"], p["lat"]) for p in e["geometry"]]) for e in js["elements"] if e["type"] == "way"]
+        hr = gpd.GeoSeries([linemerge(cesty)], crs=4326).to_crs(TM).iloc[0]
+        for h in getattr(hr, "geoms", [hr]):
+            k = list(h.coords)
+            if Point(k[-1]).distance(cz) < Point(k[0]).distance(cz):
+                k = k[::-1]
+            if Point(k[0]).distance(cz) > 2000:
+                raise SystemExit("hranice sousedních států z OSM nezačíná u české hranice (přetržená čára?)")
+            (x0, y0), (x1, y1) = k[0], k[1]
+            d = np.hypot(x1 - x0, y1 - y0)
+            cary.append(LineString([(x0 - (x1 - x0) / d * 2000, y0 - (y1 - y0) / d * 2000)] + k))
+    plochy = [g for g in polygonize(unary_union([zbytek.boundary, *cary])) if zbytek.contains(g.representative_point())]
+    hlavni = {kod: next(g for g in plochy if g.contains(Point(mapa.lon_lat(*bod)))) for kod, (_, bod) in mapa.SOUSEDI.items()}
+    casti = {kod: [] for kod in mapa.SOUSEDI}
     for g in plochy:
         kod = min(hlavni, key=lambda c: hlavni[c].distance(g) if not hlavni[c].equals(g) else -1)
         casti[kod].append(g)
-    nazvy = {"CZ": "Česko", "SK": "Slovensko", "AT": "Rakousko"}
+    nazvy = {"CZ": "Česko", **{kod: nazev for kod, (nazev, _) in mapa.SOUSEDI.items()}}
     radky = [("CZ", cz)] + [(kod, unary_union(gg)) for kod, gg in casti.items()]
     return gpd.GeoDataFrame([{"kod": kod, "nazev": nazvy[kod], "geometry": g} for kod, g in radky], crs=TM)
 
@@ -73,41 +96,40 @@ def obyvatele_ku():
     return d.dropna(subset=["ku"]).groupby("ku")["hodnota"].apply(lambda h: h.astype(int).sum()).to_dict()
 
 
-VSTUPY_ZE_STAHNI = [
-    "gis/zabaged_vodstvo/zabaged_vodni_tok.geojson",
-    "gis/zabaged_vodstvo/zabaged_vodni_plocha.geojson",
-    "gis/osm_hranice_statu/osm_hranice_sk_at.json",
-    "gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json",
-    "gis/csu_sldb2021_zsj/sldb2021_obyv_byt_cob_zsj.csv",
-]
-
-
-def zkontroluj_vstupy():
-    chybi = [v for v in VSTUPY_ZE_STAHNI if not (ROOT / v).exists()]
-    if not list((ROOT / "gis/copernicus_dem_glo30").glob("*.tif")):
-        chybi.append("gis/copernicus_dem_glo30/*.tif")
+def zkontroluj_vstupy(mapa):
+    if not mapa.REGIONY_GPKG.exists():
+        raise SystemExit(f"chybí zařazení katastrů: {mapa.REGIONY_GPKG.relative_to(ROOT)} – vytvoří ho skript mapy (navrh_regionu.py)")
+    if not (RUIAN / "STATY_P.shp").exists() or not (RUIAN / "ZSJ_P.shp").exists():
+        raise SystemExit(f"chybí RÚIAN (SHP): {RUIAN.relative_to(ROOT)}/ – stáhněte ručně podle README.md, oddíl 3")
+    vstupy = [mapa.GIS / "zabaged_vodstvo/zabaged_vodni_tok.geojson", mapa.GIS / "zabaged_vodstvo/zabaged_vodni_plocha.geojson",
+              mapa.GIS / "osm_silnice_zeleznice/osm_silnice_zeleznice.json", SLDB, *(soubor_dem(*d) for d in dlazdice_dem(mapa))]
+    if len(mapa.SOUSEDI) > 1:
+        vstupy.append(mapa.GIS / "osm_hranice_statu/osm_hranice_statu.json")
+    chybi = [str(v.relative_to(ROOT)) for v in vstupy if not v.exists()]
     if chybi:
         raise SystemExit("chybí podklady:\n  " + "\n  ".join(chybi) +
-                         "\nStáhněte je: .venv/bin/python -I skripty/stahni_podklady.py")
-    if not (RUIAN / "STATY_P.shp").exists() or not (RUIAN / "ZSJ_P.shp").exists():
-        raise SystemExit(f"chybí RÚIAN (SHP): {RUIAN.relative_to(ROOT)}/ – stáhněte ručně podle README.md, oddíl 2")
-    if not (ROOT / "gis/osm_sidla/osm_sidla_vrcholy.json").exists():
-        print("! chybí gis/osm_sidla/osm_sidla_vrcholy.json (stahni_podklady.py) – sídla se vezmou z bodů obcí, vrcholy budou chybět")
+                         f"\nStáhněte je: .venv/bin/python -I skripty/stahni_podklady.py {mapa.KOD}")
+    if not (mapa.GIS / "osm_sidla/osm_sidla_vrcholy.json").exists():
+        print("! chybí osm_sidla/osm_sidla_vrcholy.json (stahni_podklady.py) – sídla se vezmou z bodů obcí, vrcholy budou chybět")
 
 
 def main():
-    zkontroluj_vstupy()
-    if OUT.exists():
-        OUT.unlink()
-    navrh = ROOT / "gis/slovacko_regiony_navrh.gpkg"
+    mapa = katalog.mapa_z_prikazu()
+    zkontroluj_vstupy(mapa)
+    TM, GIS, navrh = mapa.TM, mapa.GIS, mapa.REGIONY_GPKG
+    mapa.PODKLAD.unlink(missing_ok=True)
+
+    def uloz(gdf, vrstva):
+        gdf.to_file(mapa.PODKLAD, layer=vrstva, driver="GPKG")
+        print(f"  {vrstva}: {len(gdf)}")
+
     ku = gpd.read_file(navrh, layer="KU_navrh").to_crs(TM)
     for c in ku.columns:
         if ku[c].dtype == object:
             ku[c] = ku[c].fillna("")
     reg = gpd.read_file(navrh, layer="regiony_navrh").to_crs(TM)
-    obrys = gpd.read_file(navrh, layer="obrys_slovacka").to_crs(TM)
-    b = obrys.total_bounds
-    okno = box(b[0] - OKRAJ, b[1] - OKRAJ, b[2] + OKRAJ, b[3] + OKRAJ)
+    obrys = gpd.read_file(navrh, layer="obrys").to_crs(TM)
+    okno = okno_mapy(mapa)
     okno_g = gpd.GeoSeries([okno], crs=TM)
     okno_5514 = okno_g.to_crs(5514).total_bounds
     okno_4326 = okno_g.to_crs(4326).total_bounds
@@ -138,13 +160,12 @@ def main():
     okresy = gpd.read_file(RUIAN / "OKRESY_P.shp", bbox=tuple(okno_5514)).to_crs(TM)
     uloz(okresy[["KOD", "NAZEV", "geometry"]], "okresy")
 
-    # --- státy: ČR z RÚIAN, zbytek okna rozdělený hranicí Slovensko–Rakousko z OSM
-    #     (gis/osm_hranice_statu/, stahuje skripty/stahni_podklady.py); dřív Eurostat GISCO, ten nedovoluje komerční užití
-    st = staty(okno.buffer(20000))
+    # --- státy: ČR z RÚIAN, zbytek okna rozdělený hranicemi sousedů z OSM (osm_hranice_statu/)
+    st = staty(mapa, okno.buffer(20000))
     uloz(st, "staty")
 
-    # --- vodstvo ze ZABAGED® (ČÚZK, CC BY 4.0; gis/zabaged_vodstvo/, stahuje skripty/stahni_podklady.py)
-    reky = gpd.read_file(ROOT / "gis/zabaged_vodstvo/zabaged_vodni_tok.geojson").to_crs(TM)
+    # --- vodstvo ze ZABAGED® (ČÚZK, CC BY 4.0; zabaged_vodstvo/, stahuje stahni_podklady.py)
+    reky = gpd.read_file(GIS / "zabaged_vodstvo/zabaged_vodni_tok.geojson").to_crs(TM)
     reky = reky[reky.geometry.notna()].rename(columns={"jmeno": "nazev"})
     reky["idvt"] = reky["idvt"].fillna("")
     reky.loc[reky["idvt"] == "", "idvt"] = "n:" + reky["nazev"]
@@ -153,26 +174,24 @@ def main():
     reky["d"] = reky.length
     delky = reky.groupby("idvt")["d"].sum()
     reky["delka_km"] = reky["idvt"].map(delky) / 1000
-    reky = reky[reky["delka_km"] >= 9]
+    reky = reky[reky["delka_km"] >= mapa.REKY_MIN_KM]
     rd = reky.dissolve("idvt", as_index=False, aggfunc={"nazev": "first", "delka_km": "first"})
     # ZABAGED uvádí i druhé jméno v závorce, např. „Kyjovka (Stupava)“; na mapě stačí první
     rd["nazev_cely"] = rd["nazev"]
     rd["nazev"] = rd["nazev"].str.split(" (", regex=False).str[0]
-    rd["geometry"] = rd.geometry.apply(lambda g: linemerge(g) if g.geom_type == "MultiLineString" else g)
-    hlavni = {"Morava": 5, "Dyje": 5, "Svratka": 4, "Olšava": 3, "Bečva": 4, "Jihlava": 4, "Dřevnice": 3,
-              "Kyjovka": 3, "Velička": 3, "Vlára": 3, "Trkmanka": 3, "Litava": 3, "Haná": 3}
-    rd["trida"] = rd.apply(lambda r: hlavni.get(r["nazev"], 2 if r["delka_km"] > 18 else 1), axis=1)
+    rd["geometry"] = rd.geometry.apply(spoj)
+    rd["trida"] = rd.apply(lambda r: mapa.REKY_TRIDY.get(r["nazev"], 2 if r["delka_km"] > 18 else 1), axis=1)
     uloz(rd[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]], "reky")
-    nad = gpd.read_file(ROOT / "gis/zabaged_vodstvo/zabaged_vodni_plocha.geojson").to_crs(TM)
+    nad = gpd.read_file(GIS / "zabaged_vodstvo/zabaged_vodni_plocha.geojson").to_crs(TM)
     nad = nad.rename(columns={"jmeno": "nazev"})
     # „ostatní vodní plocha“ bez názvu jsou většinou koryta řek (dlouhé úzké plochy) – ty vynechat
     kompakt = 4 * np.pi * nad.area / nad.length ** 2
-    nad = nad[(nad.area > 120000) & ~((nad["typ_vp_p"] == "ostatní vodní plocha") & (kompakt < 0.03))]
+    nad = nad[(nad.area > mapa.NADRZE_MIN_M2) & ~((nad["typ_vp_p"] == "ostatní vodní plocha") & (kompakt < 0.03))]
     nad = nad[nad.intersects(okno)]
     uloz(nad[["nazev", "typ_vp_p", "geometry"]], "nadrze")
 
     # --- OSM silnice a železnice
-    js = json.load(open(ROOT / "gis/osm_silnice_zeleznice/osm_silnice_zeleznice.json"))
+    js = json.load(open(GIS / "osm_silnice_zeleznice/osm_silnice_zeleznice.json"))
     rows = []
     for e in js["elements"]:
         if e.get("type") != "way" or len(e.get("geometry", [])) < 2:
@@ -184,14 +203,14 @@ def main():
     osm["geometry"] = osm.geometry.intersection(okno)
     osm = osm[~osm.geometry.is_empty]
     sil = osm[osm["typ"] != "rail"].dissolve("typ", as_index=False)
-    sil["geometry"] = sil.geometry.apply(lambda g: linemerge(g) if g.geom_type == "MultiLineString" else g).simplify(15)
+    sil["geometry"] = sil.geometry.apply(spoj).simplify(15)
     uloz(sil[["typ", "geometry"]], "silnice")
     zel = osm[osm["typ"] == "rail"].dissolve("typ", as_index=False)
-    zel["geometry"] = zel.geometry.apply(lambda g: linemerge(g) if g.geom_type == "MultiLineString" else g).simplify(15)
+    zel["geometry"] = zel.geometry.apply(spoj).simplify(15)
     uloz(zel[["typ", "geometry"]], "zeleznice")
 
     # --- sídla a vrcholy (OSM), jinak náhradou body obcí
-    sp = ROOT / "gis/osm_sidla/osm_sidla_vrcholy.json"
+    sp = GIS / "osm_sidla/osm_sidla_vrcholy.json"
     ok = False
     if sp.exists():
         try:
@@ -247,16 +266,15 @@ def main():
     from rasterio.merge import merge
     from rasterio.warp import reproject, Resampling
     from rasterio.transform import from_origin
-    tifs = sorted((ROOT / "gis/copernicus_dem_glo30").glob("*.tif"))
-    srcs = [rasterio.open(t) for t in tifs]
+    srcs = [rasterio.open(soubor_dem(*d)) for d in dlazdice_dem(mapa)]
     mos, tr = merge(srcs, bounds=tuple(okno_g.buffer(3000).to_crs(4326).total_bounds))
-    krok = 40.0
+    krok = mapa.RELIEF_KROK
     x0, y0, x1, y1 = okno.bounds
     w, h = int((x1 - x0) / krok), int((y1 - y0) / krok)
     dst = np.zeros((h, w), dtype="float32")
     reproject(mos[0], dst, src_transform=tr, src_crs=srcs[0].crs,
               dst_transform=from_origin(x0, y1, krok, krok), dst_crs=TM, resampling=Resampling.bilinear)
-    np.savez_compressed(ROOT / "gis/relief_TM.npz", dem=dst, extent=np.array([x0, x1, y0, y1]), krok=krok)
+    np.savez_compressed(mapa.RELIEF, dem=dst, extent=np.array([x0, x1, y0, y1]), krok=krok)
     print("  reliéf:", dst.shape, "výšky", float(dst.min()), float(dst.max()))
 
 

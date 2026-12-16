@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Pracovní (!) návrh přiřazení katastrálních území k podregionům Slovácka.
 
-Vstup : gis/slovacko_KU_zdroje.gpkg  (vytváří skripty/sparuj_obce.py)
+Cesty jsou od složky mapy (mapy/slovacko/).
+Vstup : gis/KU_zdroje.gpkg  (vytváří skripty/sparuj_obce.py)
         seznamy_obci/navrh_regionu_rucni_opravy.csv  (volitelné: KOD;region;podoblast;prechod;okrsek;poznamka;sporne;NAZEV)
-Výstup: gis/slovacko_regiony_navrh.gpkg   vrstvy KU_navrh, regiony_navrh, obrys_slovacka
+Výstup: gis/regiony_navrh.gpkg   vrstvy KU_navrh, regiony_navrh, obrys
         seznamy_obci/navrh_prirazeni_KU.csv
 
 Pravidla (v tomto pořadí): seznamy obcí NÚLK z brožur o verbuňku (2000–2003), web NÚLK
@@ -11,20 +12,19 @@ Lidové tance (Jelínková), Niederleho krojové typy (1923), wiki seznamy a Jab
 slouží hlavně k tomu, aby šlo vykreslit koncepty vzhledu mapy. Sporné KÚ mají
 vyplněný sloupec `sporne`.
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/navrh_regionu.py
+Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovacko/skripty/navrh_regionu.py
 """
 from pathlib import Path
 import re
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "skripty"))
 import pandas as pd
 import geopandas as gpd
 from shapely.strtree import STRtree
+import katalog
 
-ROOT = Path(__file__).resolve().parent.parent
-
-REGIONY = [
-    "Podluží", "Hanácké Slovácko", "Kyjovsko", "Strážnicko", "Uherskohradišťsko",
-    "Uherskobrodsko", "Horňácko", "Moravské Kopanice", "Luhačovské Zálesí",
-]
+MAPA = katalog.mapa_skriptu(__file__)
+REGIONY = MAPA.REGIONY
 
 # Niederleho krojový typ -> (region, podoblast, sporné?)
 KROJ = {
@@ -193,7 +193,7 @@ OKRSEK_Z_PODOBLASTI = {("Strážnicko", "veselský"): "Veselsko", ("Uherskohradi
 
 
 def main():
-    ku = gpd.read_file(ROOT / "gis/slovacko_KU_zdroje.gpkg", layer="KU_zdroje")
+    ku = gpd.read_file(MAPA.GIS / "KU_zdroje.gpkg", layer="KU_zdroje")
     for c in ku.columns:
         if ku[c].dtype == object:
             ku[c] = ku[c].fillna("")
@@ -260,7 +260,7 @@ def main():
 
     # --- ruční opravy: KOD;region;podoblast;prechod;okrsek;poznamka;sporne
     #     region "-" = vyřadit ze Slovácka, prázdný region = neměnit; podoblast/prechod/okrsek "-" = vymazat
-    opr = ROOT / "seznamy_obci/navrh_regionu_rucni_opravy.csv"
+    opr = MAPA.SEZNAMY / "navrh_regionu_rucni_opravy.csv"
     rucne = {}
     if opr.exists():
         o = pd.read_csv(opr, sep=";", dtype=str, comment="#").fillna("")
@@ -293,7 +293,7 @@ def main():
             ku.loc[ku["KOD"] == kod, c] = v
     ku.loc[ku["region"] == "", ["prechod", "okrsek"]] = ""
 
-    out = ROOT / "gis/slovacko_regiony_navrh.gpkg"
+    out = MAPA.REGIONY_GPKG
     if out.exists():
         out.unlink()
     ku.to_file(out, layer="KU_navrh", driver="GPKG")
@@ -305,13 +305,13 @@ def main():
     reg.to_file(out, layer="regiony_navrh", driver="GPKG")
     obrys = gpd.GeoDataFrame({"nazev": ["Slovácko (pracovní obrys)"]},
                              geometry=[sl.geometry.buffer(15).union_all().buffer(-15)], crs=ku.crs)
-    obrys.to_file(out, layer="obrys_slovacka", driver="GPKG")
+    obrys.to_file(out, layer="obrys", driver="GPKG")
     cols = ["KOD", "NAZEV", "OBEC", "OKRES", "region", "podoblast", "okrsek", "prechod", "sporne", "duvod",
             "NULK_verbunk_2000-2003", "NULK_LidoveTance_Slovacko_web", "Niederle1923_kroje", "Wikipedie_cs",
             "Jabornik2013_synteza_map", "Bohac1922_hranice_MS", "Bartos1886_Dialektologie",
             "Niederle1923_seznam_obci_MS"]
     sl.drop(columns="geometry")[cols].sort_values(["region", "OBEC", "NAZEV"]).to_csv(
-        ROOT / "seznamy_obci/navrh_prirazeni_KU.csv", index=False)
+        MAPA.SEZNAMY / "navrh_prirazeni_KU.csv", index=False)
     print(reg[["region", "pocet_KU", "plocha_km2"]].to_string(index=False))
     print("KÚ ve Slovácku:", len(sl), "| sporných:", (sl["sporne"] != "").sum(),
           "| plocha km2:", round(sl.area.sum() / 1e6))

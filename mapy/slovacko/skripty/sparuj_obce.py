@@ -1,17 +1,19 @@
 """Spáruje názvy obcí ze zdrojových seznamů (seznamy_obci/zdrojove_seznamy_obci.csv)
-s katastrálními územími RÚIAN a vytvoří:
+s katastrálními územími RÚIAN a vytvoří (cesty jsou od složky mapy mapy/slovacko/):
   seznamy_obci/parovani_zdroju_na_KU.csv   – každý řádek pramene + nalezená KÚ
   seznamy_obci/matice_KU_x_zdroje.csv      – každé KÚ v zájmovém území × zdroje
-  gis/slovacko_KU_zdroje.gpkg              – totéž jako vrstva pro QGIS (S-JTSK, EPSG:5514)
-Spuštění: .venv/bin/python skripty/sparuj_obce.py   (z kořene projektu)
+  gis/KU_zdroje.gpkg                       – totéž jako vrstva pro QGIS (S-JTSK, EPSG:5514)
+Spuštění: .venv/bin/python -I mapy/slovacko/skripty/sparuj_obce.py   (z kořene projektu)
 """
-import re, unicodedata
+import re, sys, unicodedata
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "skripty"))
 import geopandas as gpd
 import pandas as pd
+import katalog
+from katalog import RUIAN
 
-ROOT = Path(__file__).resolve().parent.parent
-RUIAN = ROOT / "gis/cuzk_ruian_cr_shp/rozbaleno/1"
+MAPA = katalog.mapa_skriptu(__file__)
 OKRESY = {3703: "Brno-venkov", 3704: "Břeclav", 3706: "Hodonín", 3705: "Zlín",
           3708: "Kroměříž", 3711: "Uherské Hradiště", 3712: "Vyškov"}
 
@@ -59,7 +61,7 @@ def find(name):
         return found[0]
     return ku.iloc[0:0], "NENALEZENO"
 
-src = pd.read_csv(ROOT / "seznamy_obci/zdrojove_seznamy_obci.csv")
+src = pd.read_csv(MAPA.SEZNAMY / "zdrojove_seznamy_obci.csv")
 out = []
 src = src.fillna("")
 for r in src.itertuples():
@@ -73,7 +75,7 @@ for r in src.itertuples():
                 "KU_kod": ";".join(m.KOD.astype(str)), "KU_nazev": ";".join(m.NAZEV),
                 "obec": ";".join(m.OBEC), "okres": ";".join(m.OKRES)})
 out = pd.DataFrame(out).drop(columns="Index")
-out.to_csv(ROOT / "seznamy_obci/parovani_zdroju_na_KU.csv", index=False)
+out.to_csv(MAPA.SEZNAMY / "parovani_zdroju_na_KU.csv", index=False)
 
 # matice KÚ × zdroj
 ku["KOD"] = ku.KOD.astype(str)
@@ -88,9 +90,9 @@ for col, d in cols.items():
     mat[col] = mat.KOD.map(lambda k: " | ".join(sorted(d.get(k, []))))
 mat["pocet_zdroju"] = (mat[list(cols)] != "").sum(axis=1)
 mat = mat.sort_values(["OKRES", "OBEC", "NAZEV"])
-mat.to_csv(ROOT / "seznamy_obci/matice_KU_x_zdroje.csv", index=False)
+mat.to_csv(MAPA.SEZNAMY / "matice_KU_x_zdroje.csv", index=False)
 g = ku[["KOD", "geometry"]].merge(mat, on="KOD")
-g.to_file(ROOT / "gis/slovacko_KU_zdroje.gpkg", layer="KU_zdroje", driver="GPKG")
+g.to_file(MAPA.GIS / "KU_zdroje.gpkg", layer="KU_zdroje", driver="GPKG")
 print(out.zpusob.value_counts().to_string())
 print("\nNENALEZENO:", sorted(set(out[out.zpusob == "NENALEZENO"].nazev)))
 amb = out[out.pocet_KU > 1][["nazev", "KU_nazev", "obec"]].drop_duplicates("nazev")

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Detailní mapy ke sporným územím.
 
-Pro každé sporné území vykreslí do sporne_body/mapy/:
+Pro každé sporné území vykreslí do sporne_body/mapy/ (cesty jsou od složky mapy mapy/slovacko/):
   <bod>_0_navrh.png         – zařazení katastrů v mapě (katastry území tučně)
   <bod>_1_plocek.png        – výřez Plockovy mapy (2002) s hranicemi katastrů
   <bod>_2_malach_valka.png  – výřez mapy Malach–Válka 2015
@@ -12,7 +12,7 @@ Výřezy zdrojových map jsou chráněná díla: jen pro vlastní studium, NEPAT
 Georeference (afinní transformace TM -> pixely) je v gis/georeference_zdrojovych_map.json;
 přesnost zhruba 150-400 m, hranice ve zdrojových mapách jsou navíc generalizované.
 
-Spuštění z kořene projektu:  .venv/bin/python -I skripty/sporne_mapy.py [bod ...]
+Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovacko/skripty/sporne_mapy.py [bod ...]
 """
 import json
 import pathlib
@@ -30,17 +30,18 @@ from PIL import Image
 from shapely.ops import transform
 import warnings
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "skripty"))
+import katalog
+from katalog import ROOT
+
 warnings.filterwarnings("ignore")
 
 Image.MAX_IMAGE_PIXELS = None
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-G = ROOT / "gis/podklad_mapy_TM.gpkg"
-OUT = ROOT / "sporne_body/mapy"
-GEO = json.loads((ROOT / "gis/georeference_zdrojovych_map.json").read_text())
-
-BARVY = {"Podluží": "#de7565", "Hanácké Slovácko": "#62b3a4", "Kyjovsko": "#9cc565", "Strážnicko": "#7aa0d8",
-         "Uherskohradišťsko": "#efd04f", "Uherskobrodsko": "#e99b45", "Horňácko": "#b385c4",
-         "Moravské Kopanice": "#a08064", "Luhačovské Zálesí": "#e68aae"}
+MAPA = katalog.mapa_skriptu(__file__)
+G = MAPA.PODKLAD
+OUT = MAPA.SPORNE / "mapy"
+GEO = json.loads((MAPA.GIS / "georeference_zdrojovych_map.json").read_text())
+BARVY = MAPA.BARVY
 
 # bod -> (titulek, obce určující výřez [(obec, okres) nebo obec], okraj v km)
 BODY = {

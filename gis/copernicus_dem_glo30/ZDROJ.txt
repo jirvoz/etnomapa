@@ -1,4 +1,5 @@
-Copernicus DEM GLO-30 (digitální model povrchu 30 m), 6 dlaždic N48–49 / E016–018 (Cloud Optimized GeoTIFF).
+Copernicus DEM GLO-30 (digitální model povrchu 30 m), dlaždice 1° × 1° (Cloud Optimized GeoTIFF), jen ty, které mapy
+potřebují: pro Slovácko 6 dlaždic N48–49 / E016–018.
 URL: https://copernicus-dem-30m.s3.amazonaws.com/ (readme: https://copernicus-dem-30m.s3.amazonaws.com/readme.html),
      soubory Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM/Copernicus_DSM_COG_10_N4x_00_E01x_00_DEM.tif
 Staženo: 2026-12-11.

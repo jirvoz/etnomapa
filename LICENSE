@@ -1,16 +1,17 @@
-Licence projektu Etnomapa Slovácka (https://etnomapa.kosarky.cz)
+Licence projektu Etnomapa (https://etnomapa.kosarky.cz)
 
 Repozitář má dvě licence podle druhu obsahu.
 
 1. Programový kód – licence MIT (plné znění níže)
-   Skripty v Pythonu (skripty/*.py, seznamy_obci/doplnky/*.py) a další programový kód v repozitáři.
+   Skripty v Pythonu (skripty/, mapy/*/*.py, mapy/*/skripty/, mapy/*/seznamy_obci/doplnky/) a další programový kód
+   v repozitáři.
    Texty map a webu, které jsou ve skriptech zapsané jako řetězce (např. popisy konceptů, sporných území
-   a regionů ve skripty/web.py a skripty/sporne_prehled.py), patří pod bod 2.
+   a regionů v mapy/*/web_obsah.py a mapy/*/skripty/sporne_prehled.py), patří pod bod 2.
 
 2. Mapy, texty a tabulky – Creative Commons Uveďte původ 4.0 Mezinárodní (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/legalcode (shrnutí česky: .../by/4.0/deed.cs)
-   Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, sporne_body/*.md a texty map a webu)
-   a tabulky (seznamy_obci/*.csv, sporne_body/*.csv).
+   Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, mapy/*/README.md, mapy/*/sporne_body/*.md
+   a texty map a webu) a tabulky (mapy/*/seznamy_obci/*.csv, mapy/*/sporne_body/*.csv).
    Patří sem i ikona webu skripty/web_ikona.svg: vektorový obtah výšivky z mužské vesty z Vápenice podle
    fotografie Národního ústavu lidové kultury (inv. č. 1518, eSbírky, CC BY 4.0); původ je uvedený v souboru.
    Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY 4.0“ a údaj o případných úpravách.
@@ -19,8 +20,8 @@ Licence projektu se nevztahuje na:
    - podkladová data třetích stran a části z nich odvozené: ČÚZK – RÚIAN a ZABAGED® (CC BY 4.0),
      OpenStreetMap (ODbL 1.0), Copernicus DEM GLO-30 (licence programu Copernicus), počty obyvatel ze sčítání 2021
      (ČSÚ, CC BY 4.0); povinná uvedení zdrojů jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;
-   - sloupce se strojovým čtením cizích map (Plocek 2002, Malach–Válka 2015, Jeřábek) v seznamy_obci/cteni_map_KU.csv,
-     v tabulkách „Po katastrech“ v sporne_body/PREHLED.md a na webu;
+   - sloupce se strojovým čtením cizích map (Plocek 2002, Malach–Válka 2015, Jeřábek) v mapy/slovacko/seznamy_obci/
+     cteni_map_KU.csv, v tabulkách „Po katastrech“ v mapy/slovacko/sporne_body/PREHLED.md a na webu;
    - citace z literatury a pramenů (patří jejich autorům, u každé je pramen).
 
 -------------------------------------------------------------------------------------------------------

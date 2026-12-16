@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Doplní do seznamy_obci/zdrojove_seznamy_obci.csv tři prameny (opakované spuštění je bezpečné):
+"""Doplní do ../zdrojove_seznamy_obci.csv tři prameny (opakované spuštění je bezpečné):
   Klvana1899_kroje       – 28 krojových okrsků z J. Klvaňa: Kroj lidu slovenského na Moravě (1899), s. 4–7
   Klvana1899_hranice_MS  – krajní osady Moravského Slovenska tamtéž, s. 3
   Verbunk_nominace_2004  – seznam obcí Slovácka z nominace slováckého verbuňku (NÚLK 2004)
 a opraví čtyři dříve neurčená jména (Březovice, Cerony, Keprník, Mladotice).
-Spuštění z kořene projektu: .venv/bin/python -I seznamy_obci/doplnky/mkcsv_klvana1899.py
+Spuštění z kořene projektu: .venv/bin/python -I mapy/slovacko/seznamy_obci/doplnky/mkcsv_klvana1899.py
 """
 import pathlib
 import pandas as pd
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-CSV = ROOT / "seznamy_obci/zdrojove_seznamy_obci.csv"
+ROOT = pathlib.Path(__file__).resolve().parents[4]      # kořen projektu
+CSV = pathlib.Path(__file__).resolve().parents[1] / "zdrojove_seznamy_obci.csv"
 K = "Klvana1899_kroje"
 # (kategorie, [obec | (obec, poznámka) | (obec, poznámka, KU_explicitne)])
 TYPY = [

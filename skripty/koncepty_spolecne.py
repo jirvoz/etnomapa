@@ -1,41 +1,23 @@
-"""Společné funkce pro koncepty mapy Slovácka (načtení podkladu, popisky, reliéf)."""
-from pathlib import Path
+"""Společné funkce pro vykreslení map (načtení podkladu, popisky, reliéf, tiráž).
+
+Všechno, čím se mapy liší, je v mapy/<kód>/mapa.py; funkce to berou z `D["mapa"]` (viz `nacti`).
+"""
 import math
 import numpy as np
 import geopandas as gpd
 import shapely
 from shapely import affinity
-from shapely.geometry import box
+from shapely.geometry import box, Point
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import patheffects as pe
 from matplotlib.colors import LightSource, to_rgb
-from matplotlib.patches import Rectangle, Polygon as MplPolygon
+from matplotlib.patches import Rectangle, FancyBboxPatch, Polygon as MplPolygon
 from matplotlib.text import Text
-from pyproj import Transformer
 
-ROOT = Path(__file__).resolve().parent.parent
-OUTDIR = ROOT / "koncepty"
-TM = "+proj=tmerc +lat_0=48.95 +lon_0=17.45 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs"
-LL2TM = Transformer.from_crs(4326, TM, always_xy=True)
 # bez hintingu má text v PNG stejnou šířku jako v PDF a SVG (jinak se u drobného písma liší až o 5 %)
 plt.rcParams.update({"svg.fonttype": "none", "pdf.fonttype": 42, "axes.unicode_minus": False, "text.hinting": "no_hinting"})
-
-REGIONY = ["Podluží", "Hanácké Slovácko", "Kyjovsko", "Strážnicko", "Uherskohradišťsko",
-           "Uherskobrodsko", "Horňácko", "Moravské Kopanice", "Luhačovské Zálesí"]
-LEGENDA = ["Horňácko", "Moravské Kopanice", "Hanácké Slovácko", "Kyjovsko", "Strážnicko",
-           "Uherskobrodsko", "Uherskohradišťsko", "Podluží", "Luhačovské Zálesí"]
-
-# okolní oblasti (lon, lat, text, stát)
-OKOLI = [
-    (17.30, 49.285, "HANÁ", "CZ"), (18.02, 49.235, "VALAŠSKO", "CZ"), (16.78, 49.17, "BRNĚNSKO", "CZ"),
-    (16.62, 48.90, "MIKULOVSKO", "CZ"), (17.22, 48.66, "ZÁHORIE", "SK"),
-    (17.66, 48.735, "MYJAVSKÉ\nKOPANICE", "SK"), (18.02, 48.90, "POVAŽIE", "SK"),
-    (16.78, 48.62, "WEINVIERTEL", "AT"),
-]
-STATY_POPIS = [(17.62, 48.635, "S L O V E N S K O"), (16.60, 48.66, "R A K O U S K O")]
-
 
 # Nejmenší písmo na listu (body), aby se dalo přečíst i vytištěné na A3 běžnou kancelářskou tiskárnou; platí pro popisky,
 # legendu i tiráž. `uloz` na menší písmo upozorní.
@@ -46,11 +28,12 @@ def mm(v):
     return v / 25.4
 
 
-def nacti(zjednoduseni=35):
-    """Načte podklad; KÚ a obce zjednoduší jako souvislé pokrytí (sdílené hranice zůstanou shodné)."""
-    g = ROOT / "gis/podklad_mapy_TM.gpkg"
-    D = {v: gpd.read_file(g, layer=v) for v in
+def nacti(mapa, zjednoduseni=35):
+    """Načte podklad mapy (nastavení `mapa` z katalog.py je pak v `D["mapa"]`); KÚ a obce zjednoduší jako souvislé
+    pokrytí (sdílené hranice zůstanou shodné)."""
+    D = {v: gpd.read_file(mapa.PODKLAD, layer=v) for v in
          ["ku", "obce", "okresy", "staty", "reky", "nadrze", "silnice", "zeleznice", "sidla", "vrcholy"]}
+    D["mapa"] = mapa
     for v in ("ku", "obce", "sidla"):
         for c in D[v].columns:
             if D[v][c].dtype == object:
@@ -67,7 +50,7 @@ def nacti(zjednoduseni=35):
     sl = ku[ku["region"] != ""]
     reg = sl.dissolve("region", as_index=False)[["region", "geometry"]]
     reg["geometry"] = reg.geometry.buffer(1).buffer(-1)
-    D["regiony"] = reg.set_index("region").loc[REGIONY].reset_index()
+    D["regiony"] = reg.set_index("region").loc[mapa.REGIONY].reset_index()
     D["podoblasti"] = sl.dissolve(["region", "podoblast"], as_index=False)[["region", "podoblast", "geometry"]]
     D["obrys"] = sl.geometry.buffer(1).union_all().buffer(-1)
     pr = sl[sl["prechod"] != ""]
@@ -79,7 +62,7 @@ def nacti(zjednoduseni=35):
         sl = sl.assign(okrsek="")
     D["okrsky"] = sl[sl["okrsek"] != ""].dissolve("okrsek", aggfunc="first", as_index=False)[["okrsek", "region", "geometry"]]
     D["sporne"] = sl[sl["sporne"] != ""]
-    z = np.load(ROOT / "gis/relief_TM.npz")
+    z = np.load(mapa.RELIEF)
     D["dem"], D["dem_extent"], D["dem_krok"] = z["dem"], z["extent"], float(z["krok"])
     D["cz"] = D["staty"][D["staty"]["kod"] == "CZ"].geometry.union_all()
     return D
@@ -385,12 +368,6 @@ class Popisovac:
         return out
 
 
-# okrsky, jejichž popisek má přednost a píše se i v konceptech bez popisků okrsků
-POPISY_NUTNE = ("moravští Charváti",)
-# regiony, které jsou celé přechodnou oblastí (do legend)
-PRECHODNE_REGIONY = {"Luhačovské Zálesí": ("přechodná oblast", "přechodná oblast mezi Slováckem, Valašskem a Hanou")}
-
-
 def dva_radky(nazev):
     """Rozdělení víceslovného názvu na dva řádky; předložka zůstává u slova za ní (Veselí / nad Moravou)."""
     sl = nazev.split(" ")
@@ -408,7 +385,7 @@ def podoby_nazvu(nazev, uprava=str):
 def polozky_sidel(D, s, styl, cena_presahu=0.6, **spolecne):
     """Popisky sídel pro `Popisovac.rozmisti`. `styl(r)` vrací pro řádek tabulky sídel slovník s průměrem značky `ms`,
     případně s `uprava` názvu, a s parametry písma (`fontsize`, `color` …), nebo None, když se sídlo nepopisuje;
-    `spolecne` jsou parametry písma společné všem. Sídla Slovácka mají přednost, jejich značku nic nezakryje a jejich
+    `spolecne` jsou parametry písma společné všem. Sídla v regionech mapy mají přednost, jejich značku nic nezakryje a jejich
     popisek má zůstat ve svém podregionu (`cena_presahu`)."""
     plochy = D["regiony"].set_index("region").geometry.simplify(60)
     out = []
@@ -425,27 +402,27 @@ def polozky_sidel(D, s, styl, cena_presahu=0.6, **spolecne):
     return out
 
 
-def polozky_okrsku(D, barva, vynech=("Strání a Březová",), **kw):
+def polozky_okrsku(D, barva, **kw):
     """Kurzivní popisky krojových okrsků pro `Popisovac.rozmisti`: co nejblíž středu plochy okrsku, kde je volno."""
     out = []
     for r in D["okrsky"].itertuples():
-        if r.okrsek in vynech:
+        if r.okrsek in D["mapa"].OKRSKY_BEZ_POPISKU:
             continue
         cx, cy, polomer = stred_regionu(r.geometry)
         x0, y0, x1, y1 = r.geometry.bounds
         X, Y = (a.ravel() for a in np.meshgrid(np.arange(x0, x1, 700), np.arange(y0, y1, 700)))
         v = shapely.contains_xy(r.geometry.buffer(-min(1200, polomer * 0.6)), X, Y)
         stredy = [(cx, cy, 0.0)] + [(x, y, 0.15 + math.hypot(x - cx, y - cy) / 12000) for x, y in zip(X[v], Y[v])]
-        out.append(dict(stredy=stredy, texty=[(r.okrsek, 0.0)], vaha=30 if r.okrsek in POPISY_NUTNE else 5,
+        out.append(dict(stredy=stredy, texty=[(r.okrsek, 0.0)], vaha=30 if r.okrsek in D["mapa"].POPISY_NUTNE else 5,
                         kw=dict(style="italic", color=barva(r.region), **kw)))
     return out
 
 
 def popisy_nutnych_okrsku(P, D, font, barva, fs, posun=(0, 0), **kw):
-    """Kurzivní popisky okrsků z POPISY_NUTNE, na dva řádky a odsunuté o `posun` (m) od středu plochy; pro mapy,
+    """Kurzivní popisky okrsků z POPISY_NUTNE (mapa.py), na dva řádky a odsunuté o `posun` (m) od středu plochy; pro mapy,
     které ostatní okrsky nepopisují."""
     for r in D["okrsky"].itertuples():
-        if r.okrsek in POPISY_NUTNE:
+        if r.okrsek in D["mapa"].POPISY_NUTNE:
             cx, cy, _ = stred_regionu(r.geometry)
             P.volny(cx + posun[0], cy + posun[1], r.okrsek.replace(" ", "\n", 1), fontsize=fs, family=font, style="italic",
                     color=barva(r.region), linespacing=0.95, **kw)
@@ -458,8 +435,142 @@ def sirka_mm(axv, t):
     return x1 - x0
 
 
+# ----------------------------------------------------------------- barvy
+
+def ztmav(barva, k=0.6):
+    r, g, b = to_rgb(barva)
+    return (r * k, g * k, b * k)
+
+
+def zesvetli(barva, k=0.5):
+    r, g, b = to_rgb(barva)
+    return (r + (1 - r) * k, g + (1 - g) * k, b + (1 - b) * k)
+
+
+def ctverec(ax, x, y, s, barva, okraj, z=8):
+    """Barevný čtvereček legendy se středem (x, y) a stranou s (mm)."""
+    ax.add_patch(FancyBboxPatch((x - s / 2, y - s / 2), s, s, boxstyle="round,pad=0,rounding_size=0.6", fc=barva,
+                                ec=okraj, lw=0.5, zorder=z))
+
+
+def jas(barva):
+    r, g, b = to_rgb(barva)
+    return 0.299 * r + 0.587 * g + 0.114 * b
+
+
+# ----------------------------------------------------------------- sídla, řeky, vrcholy a okolí
+
+def sidla_vyber(D, ax, jen_cz=False):
+    """Sídla ve výřezu os od nejdůležitějšího; `rad` 3 = velká města, 2 = města, 1 = ostatní."""
+    s = D["sidla"]
+    s = s[s.within(okno(ax))].copy()
+    if jen_cz:
+        s = s[s["stat"] == "CZ"]
+    rad = {"city": 3, "town": 2, "village": 1}
+    s["rad"] = s["place"].map(rad).fillna(1)
+    s.loc[s["nazev"].isin(D["mapa"].VELKA_MESTA), "rad"] = 3
+    s["vaha"] = s["rad"] * 1e6 + s["obyv"] + (s["region"] != "") * 3e5
+    return s.sort_values("vaha", ascending=False)
+
+
+def popis_reky(P, ax, D, nazev, frac, odsun=650, **kw):
+    """Jméno řeky podél toku v podílu délky `frac`; když tam není volno, posouvá se po toku až o 0,16 délky."""
+    r = D["reky"][D["reky"]["nazev"] == nazev]
+    if not len(r):
+        return
+    casti = [g.intersection(okno(ax)) for g in r.geometry.explode(index_parts=False)]
+    casti = [c for g in casti for c in (g.geoms if g.geom_type.startswith("Multi") else [g]) if c.length > 0]
+    if not casti:
+        return
+    g = max(casti, key=lambda c: c.length)
+    for posun in (0, 0.02, -0.02, 0.04, -0.04, 0.06, -0.06, 0.08, -0.08, 0.1, -0.1, 0.12, -0.12, 0.14, -0.14, 0.16, -0.16):
+        d = g.length * min(max(frac + posun, 0.0), 1.0)
+        p, p1, p2 = g.interpolate(d), g.interpolate(max(0, d - 1500)), g.interpolate(min(g.length, d + 1500))
+        a = math.degrees(math.atan2(p2.y - p1.y, p2.x - p1.x))
+        if a > 90: a -= 180
+        if a < -90: a += 180
+        ar = math.radians(a + 90)
+        for strana in (1, -1):
+            if P.volny(p.x + strana * odsun * math.cos(ar), p.y + strana * odsun * math.sin(ar), nazev, rotation=a,
+                       rotation_mode="anchor", jen_kdyz_volno=True, **kw) is not None:
+                return
+
+
+def vyber_vrcholy(D, oblast, n=12, rozestup=8500):
+    v = D["vrcholy"]
+    v = v[v.within(oblast)].sort_values("vyska", ascending=False)
+    out = []
+    for _, r in v.iterrows():
+        if all(r.geometry.distance(o.geometry) > rozestup for o in out):
+            out.append(r)
+        if len(out) >= n:
+            break
+    return out
+
+
+def polozky_vrcholu(vrcholy, vyska=True, **kw):
+    """Popisky vrcholů pro `Popisovac.rozmisti`; trojúhelník se kreslí, jen když se popisek vejde."""
+    return [dict(bod=(v.geometry.x, v.geometry.y), znacka=2.2, odstup=2.0, vaha=3, kw=dict(style="italic", **kw),
+                 texty=[(f"{v['nazev']} {v['vyska']:.0f}" if vyska else v["nazev"], 0.0)]) for v in vrcholy]
+
+
+def hlas_nepopsana(polozky, texty):
+    """Vypíše sídla v regionech mapy, na jejichž popisek nezbylo místo."""
+    bez = [q["r"]["nazev"] for q, t in zip(polozky, texty) if t is None and q.get("stala")]
+    print(f"   sídla v regionech mapy: {sum(bool(q.get('stala')) for q in polozky)}, bez popisku {len(bez)}", ", ".join(bez))
+
+
+def okoli_popisky(P, ax, D, font, barva="#777", fs=8, staty=True, hledat=0, hledat_jen=None, jen=None, mimo=None, cr=None, **kw):
+    """Popisky okolních oblastí. S `hledat` (m) se popisek, který na svém místě překáží nebo leží mimo výřez, posouvá
+    po kružnicích kolem výchozího bodu, dokud nenajde volné místo uvnitř mapy, mimo plochu `mimo` (obrys mapovaného území),
+    u českých oblastí celé uvnitř `cr` a se středem v OKOLI_OBLAST. `hledat_jen` omezí hledání na vyjmenované
+    popisky (ostatní se kreslí jen na svém místě), `jen` omezí, které popisky se kreslí vůbec. Texty a polohy jsou
+    v mapa.py (OKOLI, OKOLI_OBLAST, STATY_POPIS)."""
+    mapa, lon_lat = D["mapa"], D["mapa"].lon_lat
+    for lon, lat, t, st in mapa.OKOLI:
+        if jen is not None and t not in jen:
+            continue
+        x, y = lon_lat(lon, lat)
+        text = "\u2009".join(t) if "\n" not in t else t
+        if not hledat or (hledat_jen is not None and t not in hledat_jen):
+            if okno(ax).contains(Point(x, y)):
+                P.volny(x, y, text, fontsize=fs, family=font, color=barva, linespacing=1.1, **kw)
+            continue
+        kw2 = dict(kw, jen_kdyz_volno=True)
+        oblast = None
+        if t in mapa.OKOLI_OBLAST:
+            a0, b0, a1, b1 = mapa.OKOLI_OBLAST[t]
+            (ox0, oy0), (ox1, oy1) = lon_lat(a0, b0), lon_lat(a1, b1)
+            oblast = box(ox0, oy0, ox1, oy1)
+        kandidati = [(x, y)] + [(x + r * np.cos(a), y + r * np.sin(a)) for r in np.arange(1000, hledat + 1, 1000)
+                                for a in np.radians(np.arange(0, 360, 15))]
+        for cx, cy in kandidati:
+            if oblast is not None and not oblast.contains(Point(cx, cy)):
+                continue
+            if not okno(ax).contains(Point(cx, cy)):
+                continue
+            tt = P.volny(cx, cy, text, fontsize=fs, family=font, color=barva, linespacing=1.1, zabrat=False, **kw2)
+            if tt is None:
+                continue
+            b = P._bb(tt)
+            (x0, y0), (x1, y1) = ax.transData.inverted().transform([(b[0], b[1]), (b[2], b[3])])
+            bb = box(x0, y0, x1, y1)
+            if (mimo is not None and mimo.intersects(bb)) or (cr is not None and st == "CZ" and not cr.contains(bb)):
+                tt.remove()
+                continue
+            P.zaber(b)
+            break
+        else:
+            print("   popisek okolí se nevešel:", t.replace("\n", " "))
+    if staty:
+        for lon, lat, t in mapa.STATY_POPIS:
+            x, y = lon_lat(lon, lat)
+            if okno(ax).contains(Point(x, y)):
+                P.volny(x, y, t, fontsize=fs * 1.25, family=font, color=barva, **kw)
+
+
 # ------------------------------------------------------------------ tiráž: zdroje dat a licence
-# Povinná uvedení zdrojů podle licencí:
+# Povinná uvedení zdrojů podle licencí, pro mapy z českých dat (mapa z jiných dat potřebuje vlastní text):
 # ČÚZK „ČÚZK, rok“ + CC BY 4.0 + popis úprav; Copernicus čl. 6(b) doslova + věta o vyloučení odpovědnosti (6c);
 # OSM „OpenStreetMap“ + ODbL + vypsaná adresa openstreetmap.org/copyright. Vodstvo je od 12. 12. 2026 ze ZABAGED
 # (ČÚZK) místo DIBAVOD a okolní státy z RÚIAN + OSM místo Eurostat GISCO.
@@ -644,16 +755,17 @@ def papir(shape=(400, 560), seed=3, svetla="#f4ead0", tmava="#e2cfa2", vineta=0.
     return np.array(to_rgb(svetla)) * (1 - t) + np.array(to_rgb(tmava)) * t
 
 
-def uloz(fig, jmeno, dpi=220):
-    OUTDIR.mkdir(exist_ok=True)
+def uloz(fig, cesta, dpi=220):
+    """Uloží mapu jako PNG, PDF a SVG; `cesta` je bez přípony."""
+    cesta.parent.mkdir(exist_ok=True)
     for a in fig.axes:
         a.set_xlabel(""); a.set_ylabel("")
     male = sorted({(round(t.get_fontsize(), 2), t.get_text()[:30]) for t in fig.findobj(Text)
                    if t.get_text().strip() and t.get_fontsize() < MIN_PISMO - 0.01})
     if male:
         print(f"   písmo menší než {MIN_PISMO} b.:", ", ".join(f"{t!r} {f}" for f, t in male[:8]))
-    fig.savefig(OUTDIR / f"{jmeno}.png", dpi=dpi)
-    fig.savefig(OUTDIR / f"{jmeno}.pdf", dpi=300)
-    fig.savefig(OUTDIR / f"{jmeno}.svg", dpi=300)
+    fig.savefig(f"{cesta}.png", dpi=dpi)
+    fig.savefig(f"{cesta}.pdf", dpi=300)
+    fig.savefig(f"{cesta}.svg", dpi=300)
     plt.close(fig)
-    print("uloženo", jmeno)
+    print("uloženo", cesta.name)

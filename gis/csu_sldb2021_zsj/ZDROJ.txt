@@ -10,7 +10,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Podmínky ČS
   – při šíření uvést podmínky licence, nejlépe odkazem na tuto stránku;
   – upravené nebo odvozené údaje označit jako upravené nebo odvozené, nevydávat je za nezměněné oficiální statistiky ČSÚ.
 Použití v projektu: skripty/priprav_podklad.py sečte počty obyvatel ZSJ po katastrálních územích (ZSJ → katastr podle
-RÚIAN, vrstva ZSJ_P, atribut KATUZE_KOD) a zapíše je do vrstvy ku jako sloupec obyv. Koncept K podle nich volí
-velikost jmen. Na mapě uvádět: „počty obyvatel: ČSÚ, Sčítání 2021, CC BY 4.0, sečteno po katastrech (odvozený údaj)“
+RÚIAN, vrstva ZSJ_P, atribut KATUZE_KOD) a zapíše je do vrstvy ku jako sloupec obyv. Na mapě Slovácka podle nich
+koncept K volí velikost jmen. Na mapě uvádět: „počty obyvatel: ČSÚ, Sčítání 2021, CC BY 4.0, sečteno po katastrech (odvozený údaj)“
 a odkaz na podmínky ČSÚ.
 Dvě ZSJ ze sčítání nemají v RÚIAN katastr (Nové Petrovice, Trotinka II; 288 obyvatel, obě mimo Slovácko).
