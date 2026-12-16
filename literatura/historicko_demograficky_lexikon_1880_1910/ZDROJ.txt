@@ -1,0 +1,7 @@
+J. Majo: Historicko-demografický lexikón obcí Slovenska 1880–1910. Štatistický úrad SR, Bratislava 2012, 2 000 s.,
+ISBN 978-80-8121-222-2. © Juraj Majo.
+URL: https://slovak.statistics.sk/wps/wcm/connect/dfc58c55-73de-4f75-b408-6d5cae8fba71/Historicko-demograficky_lexikon_obci_sr_1880_1910.pdf?MOD=AJPERES
+Obsah pro mapu: obce podle žup a okresů při sčítáních 1880, 1890, 1900 a 1910 (rok 1910: s. 757–875) a převod na obce
+a jejich části podle stavu 31. 12. 2011 (rok 1910: s. 876–1000).
+Staženo: 2026-12-16. Použití: ověření příslušnosti obcí k bývalým župám, mapy/slovensko/seznamy_obci/pravidla_zarazeni.csv
+(sloupec opora). Přebírá se jen údaj o župě s uvedením zdroje; tabulky lexikonu se nezveřejňují.

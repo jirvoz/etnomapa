@@ -39,7 +39,7 @@ def tradicni():
     prehledna(nacti(MAPA, 70, regiony=TRADICNI), "koncept_A_tradicne_regiony", barvy=BARVY_TRADICNI, legenda=TRADICNI, titul="SLOVENSKO",
               podtitul="tradičné etnografické regióny prvej polovice 20. storočia",
               poznamka="Vydanie december 2026 · regióny podľa R. Stoličnej-Mikolajovej a K. Novákovej (Ústav etnológie SAV 2012); hranice "
-                       "vedené po obciach, na okrajoch približné, časť okrajov podľa súpisu Kultúrne regióny Slovenska (2025)",
+                       "vedené po obciach, na okrajoch približné, prevažne podľa žúp v roku 1910 (J. Majo, Štatistický úrad SR 2012)",
               nazvy={"Žilinsko a Kysuce": "Žilinsko\na Kysuce", "Dolný Zemplín": "Dolný\nZemplín", "Horný Zemplín": "Horný\nZemplín",
                      "Malokarpatsko": "Malo-\nkarpatsko"}, sloupcu=5, **SPOLECNE)
 

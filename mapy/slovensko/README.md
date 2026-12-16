@@ -31,6 +31,9 @@ CC BY 4.0; mezi katastry obce rozdělení podle plochy), vodstvo z OpenStreetMap
   vymezených slovně podle bývalých žup, pohoří a řek, bez soupisu obcí.
 - M. Benža: *Regionalizácia Slovenska* (Kontexty 2/2011, s. 13–19, https://kmkt.sk/kontexty/regionalizacia-slovenska/): přehled
   dřívějších členění (Podolák 1957: 27 oblastí; *Etnografický atlas* 1990: šest oblastí); většina vychází z bývalých žup.
+- J. Majo: *Historicko-demografický lexikón obcí Slovenska 1880–1910* (Štatistický úrad SR, 2012;
+  `literatura/historicko_demograficky_lexikon_1880_1910/`): obce podle žup a okresů při sčítáních, s převodem na dnešní obce.
+- Á. Ravasz a kol.: *Atlas rozmanitosti Zamaguria* (2022; `literatura/atlas_rozmanitosti_zamaguria_2022/`): obce užšího Zamaguří, s. 12–13.
 - Zatím nezpracované: Z. Beňušková a kol.: *Tradičná kultúra regiónov Slovenska* (2005), V. Nosáľová: *Slovenský ľudový odev* (1983).
 
 Kde se obě členění liší (regiony 2012 → regiony 2025):
@@ -57,11 +60,31 @@ Rozhodnuto:
 
 Před zveřejněním mapy A:
 
-1. **Okraje tradičních regionů.** Kniha z roku 2012 vymezuje regiony slovně. Po okresech a obcích je rozepsaná takto:
-   Nitriansko a Trnavsko dělí Váh, Bánovce patří k Trenčiansku podle bývalé župy, obce v knize jmenované mají region podle ní.
-   U 180 obcí na okrajích se zařazení opírá o soupis z roku 2025 (poznámka ve sloupci `opora`); ověřit je podle bývalých žup.
-   Nejméně jistý je Žitný ostrov: kniha říká jen, že na něj Trnavský region zasahuje.
+1. **Okraje tradičních regionů** jsou ověřené (tabulky níže). Nejméně jistý zůstává Žitný ostrov: kniha říká jen, že na něj
+   Trnavský region zasahuje.
 2. **Stránka.** Do `web_obsah.py` přidat mapu A, tabulku jejích regionů a v čem se obě členění liší (tabulka v oddílu 2).
+
+Jak jsou vedené hranice v mapě A (doklad ke každé obci je ve sloupci `opora`):
+
+- Kniha z roku 2012 vymezuje regiony slovně, většinou bývalou župou. Obce na okrajích se proto řadí podle župy při sčítání 1910;
+  obce v knize jmenované mají region podle ní. Nitriansko a Trnavsko dělí Váh. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
+- Od župy se mapa záměrně liší tam, kde to říká kniha: Horehronie (gemerské obce od Polomky na východ, s. 89), Turniansko u Gemera (s. 11),
+  Nové Mesto nad Váhom, Čachtice a 16 obcí v okolí u Trenčianska (Považí a Čachtický hrad, s. 316). Obce bývalé Ostrihomské župy
+  vlastní region nemají a patří k Nitriansku a Tekovu.
+- Večelkov, Studená a Slovenské Ďarmoty jsou oddělené části Novohradu: s jeho zbytkem souvisely přes území dnešního Maďarska.
+- Obec patří celá do jednoho regionu, i když její části byly v různých župách (rozhoduje větší část). Výjimkou je Vladiča:
+  Horný Zemplín, jen k. ú. Suchá Šariš.
+- 122 obcí a městských částí nemá za rok 1910 samostatné údaje (mladší obce, části Bratislavy a Košic); řadí se podle okresu.
+
+Obce, u kterých prameny nerozhodují nebo se rozcházejí:
+
+| obce | v mapě A | co říkají prameny |
+|---|---|---|
+| Bzince pod Javorinou, Hrachovište, Lubina, Vaďovce | Myjavsko | župa Nitrianska jako u Myjavy i Nového Mesta nad Váhom; kniha jmenuje jen Starou Turú (s. 175) |
+| Ruský Hrabovec | Horný Zemplín | župa Zemplínska, horní a dolní část nerozlišuje; kniha jmenuje sousední Ruskou Bystrou (s. 105) |
+| Kysak | Šariš (podle župy) | kniha ho jmenuje v kapitole o Abovu (s. 12) |
+| Horné a Stredné Plachtince, Veľká Čalomija | Hont (podle župy) | kniha odtud čerpá pro Novohrad (s. 235) |
+| Matiašovce | Zamagurie (podle *Atlasu*) | kniha odtud čerpá pro Spiš (s. 273) |
 
 ## 4. Co je jinak než u map v ČR
 

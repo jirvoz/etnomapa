@@ -6,5 +6,5 @@ Soubory: publikace (PDF), Metodika/ (DOCX), Tabuľky/Zoznam_obci_KRS.xlsx (obec,
 Staženo: 2026-12-16.
 Podmínky (tiráž): rozmnožování obsahu nebo jeho částí, i upravených, pro komerční účely jen s písemným souhlasem
 Štatistického úradu SR; údaje z publikace je možné použít s uvedením zdroje. Kontakt: info@statistics.sk.
-Použití: mapy/slovensko/skripty/navrh_regionu.py. Soupis obcí ani úplná tabulka z něj odvozená nejsou v gitu; o soupis se opírá 180 okrajových
-obcí v mapy/slovensko/seznamy_obci/pravidla_zarazeni.csv (sloupec opora).
+Použití: mapy/slovensko/skripty/navrh_regionu.py. Soupis obcí ani úplná tabulka z něj odvozená nejsou v gitu; tradiční regiony
+(seznamy_obci/pravidla_zarazeni.csv) se o soupis opírají jen u pěti okrajových obcí (sloupec opora).
