@@ -11,7 +11,7 @@ Hotové je zařazení všech obcí v obou členěních a první podoba obou map.
 
 | co | kde |
 |---|---|
-| nastavení mapy | `mapa.py` (`NA_WEB = False`); regiony a barvy A: `REGIONY`, `BARVY`, B: `REGIONY_2025`, `BARVY_2025` |
+| nastavení mapy | `mapa.py` (`NA_WEB = False`), hotové texty stránky `web_obsah.py`; regiony a barvy A: `REGIONY`, `BARVY`, B: `REGIONY_2025`, `BARVY_2025` |
 | území: 3 559 katastrů, 49 021 km² | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
 | zařazení A (sloupec `region`) | **`seznamy_obci/pravidla_zarazeni.csv`** po okresech a obcích, výjimky po katastrech `zarazeni_KU.csv` |
 | zařazení B (sloupec `region_2025`) podle soupisu obcí z roku 2025; bez regionu je jen vojenský obvod Valaškovce (3 katastry) | výsledek obou členění `seznamy_obci/navrh_prirazeni_KU.csv` (mimo git) |
@@ -61,8 +61,11 @@ Před zveřejněním:
    Nitriansko a Trnavsko dělí Váh, Bánovce patří k Trenčiansku podle bývalé župy, obce v knize jmenované mají region podle ní.
    U 180 obcí na okrajích se zařazení opírá o soupis z roku 2025 (poznámka ve sloupci `opora`); ověřit je podle bývalých žup.
    Nejméně jistý je Žitný ostrov: kniha říká jen, že na něj Trnavský region zasahuje.
+3. **Jazyk.** Slovenské texty na mapách přečte rodilý mluvčí.
+
+Potom stačí v `mapa.py` nastavit `NA_WEB = True` a spustit `skripty/web.py`.
 
 ## 4. Co je jinak než u map v ČR
 
-Před zveřejněním je potřeba upravit tiráž (`ZDROJE` ve `skripty/koncepty_spolecne.py`), licence na webu (`LIC_…`) a
-`data_osm()` ve `skripty/web_spolecne.py`: místo ČÚZK a ČSÚ se uvádí GKÚ Bratislava a Štatistický úrad SR.
+Místo ČÚZK se uvádí GKÚ Bratislava: v tiráži (`ZDROJE` ve `skripty/koncepty.py` této mapy) i na webu (`LIC_GKU`). K datům z OpenStreetMap
+na webu patří i vodstvo a vlastní `priprav_podklad.py`.

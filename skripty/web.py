@@ -23,7 +23,10 @@ STARE_ADRESY = {"img": "slovacko/img", "pdf": "slovacko/pdf", "data": "slovacko/
 
 
 def vyjmenuj(slova):
-    return slova[0] if len(slova) == 1 else ", ".join(slova[:-1]) + " a " + slova[-1]
+    if len(slova) == 1:
+        return slova[0]
+    spojka = " i " if " a " in slova[-2] else " a "      # „Morava a Slezsko i Česko“
+    return ", ".join(slova[:-1]) + spojka + slova[-1]
 
 
 def stranka_mapy(mapa, obsah, mapy):
@@ -76,6 +79,9 @@ a data odvozená z OpenStreetMap na své stránce: """ + vyjmenuj([f'<a href="{m
     kontakt = f"""<p>Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na
 <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
 {W.tisk()}"""
+    # než byla na webu druhá mapa, vedla úvodní adresa na tu první; odkazy na její oddíly (/#sporne) mají platit dál
+    uvod += (f'\n<script>addEventListener("DOMContentLoaded",()=>{{if(location.hash&&!document.getElementById(location.hash.slice(1)))'
+             f'location.replace("{mapy[0].KOD}/"+location.hash)}})</script>')
     return W.stranka(W.hlavicka("Etnografické mapy – národopisné regiony", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg"),
                      "Etnografické mapy", uvod,
                      [("mapy", "Mapy", "Mapy", karty), ("licence", "Licence", "Licence a podkladová data", licence),

@@ -1,12 +1,12 @@
 """Mapa Česka: všechno, čím se liší od ostatních map projektu a co potřebuje víc skriptů najednou.
 
-Rozpracovaná mapa: podklady, prameny a co zbývá rozhodnout, popisuje README.md v této složce. Význam hodnot je popsaný
+Prameny a vedení hranic popisuje README.md v této složce, texty na web jsou ve web_obsah.py. Význam hodnot je popsaný
 v mapy/slovacko/mapa.py.
 """
 NAZEV = "Česko"
 NAZEV_2P = "Česka"
 PORADI = 3
-NA_WEB = False                 # rozpracovaná mapa
+NA_WEB = True
 
 VERZE = "prosinec 2026"
 DATUM = "16. 12. 2026"
@@ -15,6 +15,7 @@ DATUM = "16. 12. 2026"
 STRED_TM = (15.50, 49.80)
 OKRAJ = 30000
 ZJEDNODUSENI = 40              # o kolik metrů se zjednoduší hranice katastrů (0 = plné rozlišení)
+ZEMSKE_HRANICE = True          # rozsah zemí podle historických hranic z OSM (gis/osm_historicke_zeme/)
 
 # --- regiony (zařazení: seznamy_obci/pravidla_zarazeni.csv; Morava a Slezsko z mapy Moravy)
 REGIONY = ["Západní Čechy", "Podkrušnohoří", "Pošumaví", "Povltaví", "Kraj pražský", "Posázaví", "Polabí", "Pojizeří",

@@ -1,13 +1,13 @@
-# Morava a Slezsko – podklady
+# Morava a Slezsko
 
-Rozpracovaná mapa národopisných regionů Moravy a Českého Slezska (kód `morava`). Hotové je zařazení katastrů do 21 regionů
-a první podoba mapy; okraje regionů čekají na kontrolu autora. Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
+Mapa 21 národopisných regionů Moravy a Českého Slezska (kód `morava`, https://etnomapa.kosarky.cz/morava/). Okraje regionů jsou
+zčásti přibližné (oddíl 3). Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 ## 1. Co je připravené
 
 | co | kde |
 |---|---|
-| nastavení mapy | `mapa.py` (`NA_WEB = False`) |
+| nastavení mapy | `mapa.py`, texty stránky `web_obsah.py` |
 | území: 3 556 katastrů, 26 784 km²; Morava 22 325 km² a České Slezsko 4 459 km² podle hranic do roku 1928 | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
 | zařazení: 21 regionů; Slovácko se přebírá z mapy Slovácka, ostatní určují pravidla po správních obvodech a obcích | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv`, výsledek `navrh_prirazeni_KU.csv` |
 | podklad pro kresbu | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
@@ -15,7 +15,7 @@ a první podoba mapy; okraje regionů čekají na kontrolu autora. Postup od pod
 | čtení dvou přehledných map po katastrech, jen k porovnání a jen místně | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
 
 Po změně pravidel: `mapy/morava/skripty/navrh_regionu.py`, `skripty/priprav_podklad.py morava`, `mapy/morava/skripty/koncepty.py`
-a potom totéž pro mapu `cesko`, která Moravu přebírá.
+a potom totéž pro mapu `cesko`, která Moravu přebírá; nakonec `skripty/web.py`.
 
 ## 2. Jak prameny Moravu dělí
 
@@ -64,7 +64,7 @@ Rozhodnuto:
 - **Podhorácko:** včetně Třebíčska, Moravskobudějovicka, Hrotovicka a Náměšťska; hranice s Horáckem přibližně přes Velké
   Meziříčí a západně od Třebíče a Moravských Budějovic.
 
-Zbývá projít okraje regionů. Řádky pravidel, které se opírají jen o přehledné mapy v měřítku 1 : 900 000 a menším, mají ve
+Okraje regionů se dají dál zpřesňovat. Řádky pravidel, které se opírají jen o přehledné mapy v měřítku 1 : 900 000 a menším, mají ve
 sloupci `opora` poznámku „okraj orientačně“; jde hlavně o Podyjí, Jesenicko, Šumpersko, Kravařsko, hranici Horácka
 s Podhoráckem a okraje Drahanska.
 

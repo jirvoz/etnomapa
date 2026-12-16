@@ -5,8 +5,8 @@ nebo AI agent. Přehled projektu a jeho složek je v `README.md`; co se zjistilo
 `README.md` ve složce mapy (`mapy/slovacko/README.md`).
 Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet.
 
-Projekt: vektorové plakátové mapy národopisných regionů. Každá mapa má svoji složku `mapy/<mapa>/`; hotová je mapa
-Slovácka (`mapy/slovacko/`). Jejím podnětem byla *Folklorní mapa Moravy* (J. Plocek, Gnosis Brno 2002), kresba
+Projekt: vektorové plakátové mapy národopisných regionů. Každá mapa má svoji složku `mapy/<mapa>/`; na webu jsou mapy
+Slovácka (`slovacko`), Moravy a Slezska (`morava`) a Česka (`cesko`). Podnětem k mapě Slovácka byla *Folklorní mapa Moravy* (J. Plocek, Gnosis Brno 2002), kresba
 i rozvržení jsou ale vlastní.
 Mapy kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou u Slovácka koncepty vzhledu A–L
 (PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statický web https://etnomapa.kosarky.cz,
@@ -148,7 +148,8 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    přehledná podoba `skripty/koncept_prehledny.py` (regiony, reliéf, města, řeky); skript mapy jí jen předá nastavení. Když se novější mapě hodí funkce
    z `koncepty.py` jiné mapy, přesuňte ji do `koncepty_spolecne.py`, nekopírujte ji.
 6. **Web.** `mapy/<mapa>/web_obsah.py` podle Slovácka: konstanty vypsané v jeho záhlaví a funkce `oddily()`. Oddíly si mapa
-   volí sama (sporná území mít nemusí); `mapy`, `licence` a `kontakt` mít musí. Licence podkladových dat skládá z `LIC_…`
+   volí sama (sporná území mít nemusí); `mapy`, `licence` a `kontakt` mít musí. Tabulku regionů
+   s počty obcí a rozlohou udělá `tabulka_regionu()`, licence podkladových dat se skládají z `LIC_…`
    a `lic_…()` ve `skripty/web_spolecne.py`.
 7. **Zveřejnění.** `NA_WEB = True` a `skripty/web.py`. Od druhé mapy je úvodní stránka rozcestník; adresy dosavadních map
    se nezmění. Novou mapu doplňte do tabulky v `README.md`. Rozpracovaná mapa na web nepatří ani jako zmínka.
@@ -157,12 +158,13 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
 
 **Slovensko** tato data nemá, a tak má vlastní skript `mapy/slovensko/skripty/priprav_podklad.py`: hranice a obyvatele bere
 ze ZBGIS® (`gis/ugkk_*/`), vodstvo z OpenStreetMap a zapisuje stejné vrstvy a sloupce jako `skripty/priprav_podklad.py`, takže na něj
-kresba i web naváží stejně jako u českých map. Podle něj se dá udělat i jiná mapa mimo ČR. Upravit je u ní potřeba ještě
-tiráž (`ZDROJE` v `skripty/koncepty_spolecne.py`), licence na webu (`LIC_…` ve `skripty/web_spolecne.py`) a `data_osm()` tamtéž,
-která k datům přikládá společný `priprav_podklad.py`. Licenci dat ověřte předem (oddíl 5, bod 1).
+kresba i web naváží stejně jako u českých map. Tiráž má ve svém `koncepty.py`, licenci dat na webu `LIC_GKU` ve `skripty/web_spolecne.py`.
+Podle Slovenska se dá udělat i jiná mapa mimo ČR; `data_osm()` a tiráž je pro ni potřeba doplnit o její zdroj hranic. Licenci dat ověřte
+předem (oddíl 5, bod 1).
 
-**Rozpracované mapy:** `morava`, `cesko` a `slovensko` mají zařazené katastry, první podobu mapy a `NA_WEB = False`. Co je hotové, co
-říkají prameny a co je potřeba ověřit, je v `README.md` jejich složek. Přehledné cizí mapy celé Moravy a Čech se k porovnání
+**Morava a Česko** jsou na webu s jednou přehlednou podobou. **Slovensko** je rozpracované: má obě mapy i `web_obsah.py`, ale `NA_WEB = False`;
+co je potřeba před zveřejněním, je v `mapy/slovensko/README.md`, oddíl 3. Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`
+každé mapy. Přehledné cizí mapy celé Moravy a Čech se k porovnání
 georeferencují podle zemské hranice (`skripty/georeference_obrysem.py`) a čtou po katastrech (`mapy/<mapa>/skripty/cti_mapy.py`);
 skeny ani plné čtení do gitu nepatří.
 

@@ -1,12 +1,12 @@
 """Mapa Moravy a Slezska: všechno, čím se liší od ostatních map projektu a co potřebuje víc skriptů najednou.
 
-Rozpracovaná mapa: podklady, prameny a co zbývá rozhodnout, popisuje README.md v této složce. Význam hodnot je popsaný
+Prameny a vedení hranic popisuje README.md v této složce, texty na web jsou ve web_obsah.py. Význam hodnot je popsaný
 v mapy/slovacko/mapa.py.
 """
 NAZEV = "Morava a Slezsko"
 NAZEV_2P = "Moravy a Slezska"
 PORADI = 2
-NA_WEB = False                 # rozpracovaná mapa
+NA_WEB = True
 
 VERZE = "prosinec 2026"
 DATUM = "16. 12. 2026"
@@ -15,6 +15,7 @@ DATUM = "16. 12. 2026"
 STRED_TM = (17.00, 49.55)
 OKRAJ = 30000
 ZJEDNODUSENI = 15              # o kolik metrů se zjednoduší hranice katastrů (0 = plné rozlišení)
+ZEMSKE_HRANICE = True          # rozsah zemí podle historických hranic z OSM (gis/osm_historicke_zeme/)
 
 # --- regiony (zařazení: seznamy_obci/pravidla_zarazeni.csv)
 REGIONY = ["Slovácko", "Haná", "Horní Haná", "Malá Haná", "Záhoří", "Valašsko", "Lašsko", "Těšínské Slezsko",

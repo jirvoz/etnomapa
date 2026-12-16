@@ -7,8 +7,12 @@ kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 | mapa | složka | stránka | obsah |
 |---|---|---|---|
 | **Slovácko** | [`mapy/slovacko/`](mapy/slovacko/README.md) | https://etnomapa.kosarky.cz/slovacko/ | devět podregionů po katastrech, dvanáct podob mapy (A–L), dvanáct sporných území s názory pramenů |
+| **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapa.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3 |
+| **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapa.kosarky.cz/cesko/ | deset širších oblastí Čech a v nich oblasti J. Vařeky, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3 |
 
-Jak s projektem pracovat, jak si mapu upravit a jak přidat další (třeba Moravu, celou Českou republiku nebo Slovensko),
+Rozpracovaná je mapa Slovenska ve dvou členěních ([`mapy/slovensko/`](mapy/slovensko/README.md)); na webu zatím není.
+
+Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.
 
 ---
@@ -68,9 +72,8 @@ je zastanou.
 ## 4. Web
 
 `skripty/web.py` vytvoří pro každou mapu s `NA_WEB = True` složku `web/<mapa>/` (stránka, zmenšené obrázky, PDF, data)
-a úvodní stránku `web/index.html`. Dokud je na webu jediná mapa, úvodní stránka na ni přesměruje; jakmile jsou dvě,
-stane se z ní rozcestník s kartou každé mapy a na stránkách map přibudou odkazy na ostatní. Adresy stránek map se tím
-nemění.
+a úvodní stránku `web/index.html`: rozcestník s kartou každé mapy; stránky map na sebe navzájem odkazují. Odkazy na oddíly
+někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby byla na webu jediná mapa, úvodní stránka na ni přesměruje.
 
 - Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, kostra stránky, styl a texty licencí podkladových dat
   ve `skripty/web_spolecne.py`.

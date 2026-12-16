@@ -1,13 +1,13 @@
-# Česko – podklady
+# Česko
 
-Rozpracovaná mapa národopisných regionů celé České republiky (kód `cesko`). Hotové je zařazení katastrů a první podoba mapy.
+Mapa národopisných oblastí celé České republiky (kód `cesko`, https://etnomapa.kosarky.cz/cesko/).
 Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 ## 1. Co je připravené
 
 | co | kde |
 |---|---|
-| nastavení mapy | `mapa.py` (`NA_WEB = False`) |
+| nastavení mapy | `mapa.py`, texty stránky `web_obsah.py` |
 | území: 13 073 katastrů, 78 867 km²; u každého země (Čechy, Morava, České Slezsko) | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
 | zařazení Čech: deset širších oblastí a v nich oblasti podle J. Vařeky, vedené po správních obvodech | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv` |
 | zařazení Moravy a Slezska | přebírá se z mapy `morava` |
@@ -16,7 +16,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 | čtení Vařekovy mapy Čech po katastrech spojené se čtením map Moravy, jen k porovnání a jen místně | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
 
 Hranice katastrů jsou zjednodušené o 40 m (`ZJEDNODUSENI`), vodstvo o 25 m. Nejdřív se spouští `navrh_regionu.py` mapy
-`morava`, potom této mapy, `skripty/priprav_podklad.py cesko` a `mapy/cesko/skripty/koncepty.py`.
+`morava`, potom této mapy, `skripty/priprav_podklad.py cesko`, `mapy/cesko/skripty/koncepty.py` a `skripty/web.py`.
 
 ## 2. Jak prameny Čechy dělí
 

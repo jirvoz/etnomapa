@@ -43,6 +43,8 @@ nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;height:250px;object-fit:cover;object-position:center;border-bottom:1px solid var(--line);background:#eee}
 .card .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.55em;flex:1}
+.siroke{grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))}
+.siroke .card img{height:auto}
 .card p{margin:0;font-size:.95rem}
 .kod{display:inline-block;background:var(--acc);color:#fff;border-radius:5px;padding:0 .45em;margin-right:.4em;font-weight:700}
 .plus::before{content:"+ ";font-weight:700;color:#2c7a3f}
@@ -146,7 +148,24 @@ def favicon():
 
 OSM_DOTAZY = {"osm_silnice_zeleznice": "dotaz_overpass_silnice_zeleznice.txt",
               "osm_sidla": "dotaz_overpass_sidla_vrcholy.txt",
-              "osm_hranice_statu": "dotaz_overpass_hranice_statu.txt"}
+              "osm_hranice_statu": "dotaz_overpass_hranice_statu.txt",
+              "osm_vodstvo": "dotaz_overpass_vodstvo.txt",
+              "osm_historicke_zeme": "dotaz_overpass_historicke_zeme.txt"}
+OSM_ZEME = ROOT / "gis/osm_historicke_zeme"      # společné mapám, které mají v mapa.py ZEMSKE_HRANICE = True
+
+
+def ma_vodstvo_osm(mapa):
+    return (mapa.GIS / "osm_vodstvo").is_dir()
+
+
+def ma_zeme(mapa):
+    return getattr(mapa, "ZEMSKE_HRANICE", False)
+
+
+def vlastni_priprava(mapa):
+    """Vlastní skript mapy na přípravu podkladu (mapy mimo ČR), jinak None."""
+    f = mapa.SKRIPTY / "priprav_podklad.py"
+    return f if f.exists() else None
 
 
 def data_osm(mapa, koncepty):
@@ -158,31 +177,51 @@ def data_osm(mapa, koncepty):
     gpkg = f"{mapa.KOD}_osm_odvozena_data.gpkg"
     for vrstva in ("sidla", "silnice", "zeleznice", "vrcholy", "staty"):
         gpd.read_file(mapa.PODKLAD, layer=vrstva).to_crs(4326).to_file(d / gpkg, layer=vrstva, driver="GPKG")
-    dotazy = [(mapa.GIS / s / "dotaz_overpass.txt", jmeno) for s, jmeno in OSM_DOTAZY.items()]
+    navic = ""
+    if ma_vodstvo_osm(mapa):
+        for vrstva in ("reky", "nadrze"):
+            gpd.read_file(mapa.PODKLAD, layer=vrstva).to_crs(4326).to_file(d / gpkg, layer=vrstva, driver="GPKG")
+        navic += "  reky, nadrze – řeky (OSM waterway=*) sloučené podle jména a větší vodní plochy (OSM natural=water)\n"
+    if ma_zeme(mapa):
+        ku = gpd.read_file(mapa.PODKLAD, layer="ku")[["zeme", "region", "geometry"]]
+        ku[ku["region"].fillna("") != ""].dissolve("zeme", as_index=False)[["zeme", "geometry"]].to_crs(4326).to_file(
+            d / gpkg, layer="zeme", driver="GPKG")
+        navic += ("  zeme      – Čechy, Morava a České Slezsko v rozsahu mapy: katastry z RÚIAN (ČÚZK, 2026, CC BY 4.0) přiřazené\n"
+                  "              k zemi podle historických hranic z OSM (boundary=historic)\n")
+    vlastni = vlastni_priprava(mapa)
+    hranice = "ZBGIS®, GKÚ Bratislava, CC BY 4.0" if vlastni else "RÚIAN, ČÚZK, 2026, CC BY 4.0"
+    dotazy = [(OSM_ZEME if s == "osm_historicke_zeme" and ma_zeme(mapa) else mapa.GIS / s, jmeno) for s, jmeno in OSM_DOTAZY.items()]
+    dotazy = [(slozka / "dotaz_overpass.txt", jmeno) for slozka, jmeno in dotazy]
     dotazy = [(src, jmeno) for src, jmeno in dotazy if src.exists()]
     for src, jmeno in dotazy:
         shutil.copyfile(src, d / jmeno)
     shutil.copyfile(ROOT / "skripty/priprav_podklad.py", d / "priprav_podklad.py")
+    skripty = "skriptu priprav_podklad.py"
+    if vlastni:
+        shutil.copyfile(vlastni, d / f"priprav_podklad_{mapa.KOD}.py")
+        skripty = f"skriptech priprav_podklad_{mapa.KOD}.py a priprav_podklad.py"
     shutil.copyfile(mapa.SLOZKA / "mapa.py", d / "mapa.py")
+    podoby = "mapa" if len(koncepty) == 1 else f"mapy {koncepty[0][0]}–{koncepty[-1][0]}"
+    domaci = "Slovensko" if vlastni else "Česko"
     sousede = ", ".join(nazev for nazev, _ in mapa.SOUSEDI.values())
     (d / "README.txt").write_text(f"""Etnomapa {mapa.NAZEV_2P} – data odvozená z OpenStreetMap (stav {mapa.DATUM})
 
 {gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do map:
   sidla     – sídla (OSM place=*) s názvem a počtem obyvatel; přidané atributy: stat (kód státu podle vrstvy staty),
-              region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), status (status obce podle RÚIAN,
-              ČÚZK, 2026, CC BY 4.0)
+              region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), status (status obce podle {"ZBGIS®," if vlastni else "RÚIAN,"}
+              {"GKÚ Bratislava, CC BY 4.0" if vlastni else "ČÚZK, 2026, CC BY 4.0"})
   silnice   – hlavní silnice (OSM highway=*), sloučené podle třídy a zjednodušené
   zeleznice – železnice (OSM railway=rail), sloučené a zjednodušené
   vrcholy   – pojmenované vrcholy (OSM natural=peak) s výškou
-  staty     – Česko a sousední státy ({sousede}) ve výřezu mapy: hranice ČR z RÚIAN (ČÚZK, 2026, CC BY 4.0),
+  staty     – {domaci} a sousední státy ({sousede}) ve výřezu mapy: hranice {"Slovenska ze ZBGIS® (GKÚ Bratislava, CC BY 4.0)" if vlastni else "ČR z RÚIAN (ČÚZK, 2026, CC BY 4.0)"},
               zbytek výřezu rozdělený hranicemi mezi sousedními státy z OSM
-Licence: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+{navic}Licence: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
 Obsahuje data © přispěvatelé OpenStreetMap, https://www.openstreetmap.org/copyright
 
 Postup vzniku: dotazy Overpass API (instance overpass-api.de) v souborech {", ".join(j for _, j in dotazy)}
-(staženo: {mapa.OSM_STAZENO}), zpracování ve skriptu priprav_podklad.py s nastavením mapa.py
+(staženo: {mapa.OSM_STAZENO}), zpracování ve {skripty} s nastavením mapa.py
 (výřez kolem mapovaného území, převod do místního příčného Mercatoru, sloučení a zjednodušení linií, připojení atributů).
-Data vstupují do map na {URL}/{mapa.KOD}/ (mapy A–{koncepty[-1][0]}, JPG a PDF).
+Data vstupují do map na {URL}/{mapa.KOD}/ ({podoby}, JPG a PDF).
 Kontakt: {KONTAKT}
 """, encoding="utf-8")
 
@@ -190,10 +229,12 @@ Kontakt: {KONTAKT}
 # ----------------------------------------------------------------- části stránky
 
 def karty(mapa, koncepty):
-    """Karty podob mapy: (písmeno, soubor, název, popis, co je na ní dobré, co je její nevýhoda)."""
-    return '<div class="grid">\n' + "".join(f"""<article class="card" id="mapa-{kod}">
+    """Karty podob mapy: (písmeno, soubor, název, popis, co je na ní dobré, co je její nevýhoda). Jedna nebo dvě podoby
+    mají velké karty s celou mapou; jediná podoba je bez písmene."""
+    pismeno = (lambda kod: f'<span class="kod">{kod}</span>') if len(koncepty) > 1 else (lambda kod: "")
+    return f'<div class="grid{" siroke" if len(koncepty) < 3 else ""}">\n' + "".join(f"""<article class="card" id="mapa-{kod}">
 <a href="img/{jm}.jpg"><img src="img/{jm}_nahled.jpg" alt="Mapa {kod} – {e(nazev)}: náhled mapy {mapa.NAZEV_2P}" loading="lazy"></a>
-<div class="in"><h3><span class="kod">{kod}</span>{e(nazev)}</h3>
+<div class="in"><h3>{pismeno(kod)}{e(nazev)}</h3>
 <p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p>
 <div class="odkazy"><a href="img/{jm}.jpg">Velký náhled</a><a href="pdf/{jm}.pdf">PDF pro tisk (vektor)</a></div></div>
 </article>""" for kod, jm, nazev, popis, plus, minus in koncepty) + "\n</div>"
@@ -201,6 +242,38 @@ def karty(mapa, koncepty):
 
 def chip(barva):
     return f'<span class="chip" style="background:{barva}"></span>'
+
+
+def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None):
+    """Tabulka regionů: města, počet obcí a katastrů, rozloha a stručný popis (HTML). `sloupec` vrstvy ku určuje členění;
+    `uzsi` = nadpis sloupce s užšími oblastmi (sloupec podoblast), None = bez něj; bez `popisy` ({}) chybí poslední sloupec. Vrací (html, statistika po regionech)."""
+    ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
+    ku = ku[ku[sloupec] != ""]
+    sid = gpd.read_file(mapa.PODKLAD, layer="sidla")
+    sid = sid[sid["place"].isin(["town", "city"])].drop(columns="region")
+    sid = gpd.sjoin(sid, ku[[sloupec, "geometry"]], predicate="within").sort_values("obyv", ascending=False)
+    ku["plocha"] = ku.area / 1e6
+    # obec patří k regionu, ve kterém leží největší část jejích katastrů
+    dily = ku.groupby(["OBEC", "OKRES", sloupec], as_index=False)["plocha"].sum().sort_values("plocha", ascending=False)
+    obce = dily.drop_duplicates(["OBEC", "OKRES"])[sloupec].value_counts()
+    radky, stat = [], {}
+    for r in regiony:
+        k = ku[ku[sloupec] == r]
+        stat[r] = {"obce": int(obce.get(r, 0)), "ku": len(k), "plocha": k["plocha"].sum()}
+        mesta = list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]
+        uz = ", ".join(sorted({p for p in k["podoblast"] if p})) or "–"
+        radky.append(f"""<tr><td>{chip(barvy[r])}<strong>{e(r)}</strong></td><td>{e(', '.join(mesta) or '–')}</td>
+<td class="c">{cislo(stat[r]['obce'])}</td><td class="c">{cislo(len(k))}</td><td class="c">{cislo(stat[r]['plocha'])}</td>"""
+                     + (f"<td>{e(uz)}</td>" if uzsi else "") + (f"<td>{popisy.get(r, '')}</td>" if popisy else "") + "</tr>")
+    hlava = [nadpis, "Města", "Obcí", "Katastrů", "km²"] + ([uzsi] if uzsi else []) + (["Stručně"] if popisy else [])
+    return ('<div class="tab"><table><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hlava) + "</tr></thead><tbody>"
+            + "\n".join(radky) + "</tbody></table></div>"), stat
+
+
+def tabulka(hlava, radky):
+    """Tabulka z textů v HTML."""
+    return ('<div class="tab"><table><thead><tr>' + "".join(f"<th>{h}</th>" for h in hlava) + "</tr></thead><tbody>"
+            + "".join("<tr>" + "".join(f"<td>{b}</td>" for b in r) + "</tr>" for r in radky) + "</tbody></table></div>")
 
 
 def prameny(polozky):
@@ -217,6 +290,9 @@ spojení katastrů do regionů.</li>"""
 LIC_RELIEF = """<li><strong>Reliéf:</strong> produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space
 GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Organizace odpovědné za
 program Copernicus nenesou odpovědnost za jakékoli užití Copernicus WorldDEM-30.</li>"""
+LIC_GKU = """<li><strong>GKÚ Bratislava, ZBGIS®</strong> – hranice katastrů, obcí a Slovenska, počty obyvatel obcí, licence
+<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>. Upraveno: výběr území, generalizace, převod do
+lokálního příčného Mercatoru, spojení katastrů do regionů.</li>"""
 LIC_IKONA = """<li><strong>Ikona stránky:</strong> vyšitý tulipán z mužské vesty z Vápenice (Moravské Kopanice), vektorový obtah podle
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
@@ -226,17 +302,28 @@ fotografie Národního ústavu lidové kultury, inv. č. 1518,
 def lic_osm(mapa, hranice="hranice sousedních států", hranice_dotaz="hranice států"):
     """Data z OpenStreetMap; `hranice` a `hranice_dotaz` říkají, které státní hranice z OSM mapa používá (jen když má
     ve výřezu víc sousedních států)."""
-    co, odkaz_hranice = "Silnice, železnice, sídla a vrcholy", ""
+    veci = ["silnice", "železnice", "sídla", "vrcholy"]
+    odkaz_hranice = ""
+    if ma_vodstvo_osm(mapa):
+        veci.insert(0, "vodstvo")
+        odkaz_hranice += f',\n<a href="data/{OSM_DOTAZY["osm_vodstvo"]}">vodstvo</a>'
     if len(mapa.SOUSEDI) > 1:
-        co = f"Silnice, železnice, sídla, vrcholy a {hranice}"
-        odkaz_hranice = f',\n<a href="data/{OSM_DOTAZY["osm_hranice_statu"]}">{hranice_dotaz}</a>'
+        veci.append(hranice)
+        odkaz_hranice += f',\n<a href="data/{OSM_DOTAZY["osm_hranice_statu"]}">{hranice_dotaz}</a>'
+    if ma_zeme(mapa):
+        veci.append("hranice historických zemí")
+        odkaz_hranice += f',\n<a href="data/{OSM_DOTAZY["osm_historicke_zeme"]}">hranice zemí</a>'
+    veci[0] = veci[0].capitalize()
+    co = ", ".join(veci[:-1]) + " a " + veci[-1]
+    skript = (f'<a href="data/priprav_podklad_{mapa.KOD}.py">skripty</a> <a href="data/priprav_podklad.py">zpracování</a>'
+              if vlastni_priprava(mapa) else '<a href="data/priprav_podklad.py">skript zpracování</a>')
     return f"""<li><strong>{co}:</strong> mapová data z
 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, licence
 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Data odvozená z OSM, jak vstupují do map,
 a postup jejich vzniku jsou ke stažení pod ODbL: <a href="data/{mapa.KOD}_osm_odvozena_data.gpkg">GeoPackage</a>,
 <a href="data/README.txt">popis</a>, dotazy Overpass (<a href="data/{OSM_DOTAZY['osm_silnice_zeleznice']}">silnice
 a železnice</a>, <a href="data/{OSM_DOTAZY['osm_sidla']}">sídla a vrcholy</a>{odkaz_hranice}) a
-<a href="data/priprav_podklad.py">skript zpracování</a> s <a href="data/mapa.py">nastavením mapy</a>.</li>"""
+{skript} s <a href="data/mapa.py">nastavením mapy</a>.</li>"""
 
 
 def lic_csu(ktere):

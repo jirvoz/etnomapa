@@ -1,0 +1,116 @@
+"""Obsah webové stránky mapy Česka (https://etnomapa.kosarky.cz/cesko/).
+
+Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
+popisuje záhlaví mapy/slovacko/web_obsah.py.
+"""
+from pathlib import Path
+import katalog
+import web_spolecne as W
+from uzemi import NEZARAZENO
+from web_spolecne import e
+
+MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
+CECHY = MAPA.LEGENDA[:MAPA.LEGENDA.index("Slovácko")]      # dál následují regiony Moravy a Slezska
+
+KONCEPTY = [
+    ("A", "koncept_A_prehledna", "Přehledná",
+     "Národopisné oblasti Čech, Moravy a Slezska na stínovaném reliéfu, s městy a řekami; čárkovaně užší oblasti (Chodsko, "
+     "Plzeňsko, Blata a další) a podregiony Slovácka. List je A3 na šířku, v měřítku 1 : 1 240 000.",
+     "Celá republika na jednom listu. Je vidět, které části Čech prameny k žádné oblasti neřadí.",
+     "V Čechách jsou hranice přibližné a vedou po správních obvodech, takže se mapa nehodí k určení, kam patří konkrétní obec. "
+     "Popsaná jsou jen města."),
+]
+
+TITUL = "Etnografická mapa – národopisné oblasti České republiky"
+NADPIS = "Etnografická mapa Česka"
+POPIS = ("Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku jako plakát: deset širších oblastí Čech s Chodskem, "
+         "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska. Přehled oblastí, prameny a postup.")
+POPIS_KRATCE = "Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku."
+ROZCESTNIK = (f"Celá republika na jednom listu: {len(CECHY)} širších oblastí Čech, v nich Chodsko, Plzeňsko, Blata a další, a 21 regionů "
+              "Moravy a Slezska.")
+NAHLED = "koncept_A_prehledna"
+UVOD = f"""<p class="lead">Mapa národopisných oblastí celé České republiky – od Chodska a Plzeňska přes Podkrkonoší a Horácko po Hanou, Valašsko
+a Slovácko – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.</p>
+<p class="uvod">Čechy nemají tak ustálené národopisné dělení jako Morava: prameny jmenují řadu oblastí, plochou jich ale vymezují jen
+několik. Mapa proto ukazuje širší oblasti s přibližnou hranicí a místa, která k žádné z nich použité prameny neřadí, nechává bez barvy.
+Kdo ji chce rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor
+<a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
+<p class="pozn">Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
+licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
+
+DELENI = [
+    ("J. Vařeka (Národopisná encyklopedie, 2007)",
+     "Osm oblastí s plochou: Chebsko, Chodsko, Plzeňsko, Podkrkonoší, Blata, Kozácko, Doudlebsko a České Horácko. Další jen jménem: "
+     "Podkrušnohoří, Podještědí, Pojizeří, Podřipsko, Polabí, Podorlicko, Podbrdsko, Podblanicko, Prácheňsko, Pošumaví."),
+    ("R. Jeřábek, J. Vařeka, J. Woitsch (Atlas krajiny ČR, 2009)",
+     "Stejné pojetí pro celou republiku na jedné mapě 1 : 1 500 000."),
+    ("Česko – národopisné oblasti (Kartografie Praha)",
+     "Schematická mapa širších oblastí: Západní Čechy s Podkrušnohořím, Pošumaví, Povltaví, Kraj pražský, Posázaví, Horácko, Polabí, "
+     "Pojizeří a Podkrkonoší s Podorlickem. Zbytek Čech je bez barvy."),
+    ("Lidové tance z Čech, Moravy a Slezska (NÚLK, 1994–1997)",
+     "Podle krajů z let 1749–1849 a v nich podle vžitých oblastí, například Chodsko, Plzeňsko, Klatovsko, Doudlebsko, Blata, "
+     "Táborsko, Prácheňsko, Podkrkonoší, Podorlicko nebo Hlinecko."),
+]
+
+PRAMENY = [
+    ("J. Vařeka: mapa Národopisné oblasti Čech (NÚLK)",
+     "https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_cechy_2.jpg"),
+    ("Česko – národopisné oblasti (Kartografie Praha; na webu NÚLK)",
+     "https://www.lidovakultura.cz/wp-content/uploads/2016/11/Cesko_EtnoOblasti.cz_.jpg"),
+    ("R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky "
+     "(MŽP a VÚKOZ 2009), mapa 122", ""),
+    ("NÚLK: Lidové tance z Čech, Moravy a Slezska – svazky Západní, Jižní, Východní a Střední Čechy (1994–1997)",
+     "https://www.lidovakultura.cz/lidove-tance/"),
+    ("Morava a Slezsko podle pramenů uvedených na stránce mapy Moravy a Slezska", "../morava/#prameny"),
+]
+
+
+def oddily():
+    tab, stat = W.tabulka_regionu(MAPA, CECHY + [NEZARAZENO], MAPA.BARVY, {}, nadpis="Oblast", uzsi="Užší oblasti (J. Vařeka)")
+    tab = tab.replace(f"<strong>{NEZARAZENO}</strong>", "bez zařazení")
+    bez = stat[NEZARAZENO]["plocha"]
+    cechy = sum(s["plocha"] for s in stat.values())
+    morava = MAPA.LEGENDA[len(CECHY):]
+    return [
+        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
+terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p>
+{W.karty(MAPA, KONCEPTY)}"""),
+
+        ("regiony", "Oblasti", "Oblasti na mapě", f"""<div class="tiles">
+<div class="tile"><b>{len(CECHY)}</b><span>širších oblastí v Čechách</span></div>
+<div class="tile"><b>{len(morava)}</b><span>regionů na Moravě a ve Slezsku</span></div>
+<div class="tile"><b>{round(100 * bez / cechy)} %</b><span>rozlohy Čech použité prameny k žádné oblasti neřadí</span></div>
+</div>
+<h3>Čechy</h3>
+{tab}
+<p class="pozn">Počty platí pro hranice na mapě; obec se počítá k oblasti, ve které leží největší část jejích katastrů. České Horácko je
+samo jednou z Vařekových oblastí. Šrafou jsou Podkrušnohoří a Chebsko, kde žilo převážně německé obyvatelstvo a po roce 1945 se
+nově osídlily.</p>
+<h3>Morava a Slezsko</h3>
+<p>{", ".join(f'<span style="white-space:nowrap">{W.chip(MAPA.BARVY[r])}{e(r)}</span>' for r in morava)}. Vymezení, rozlohy i prameny jsou na stránce
+<a href="../morava/#regiony">mapy Moravy a Slezska</a>. České a Moravské Horácko mají na mapě příbuzné barvy, protože na sebe přes
+zemskou hranici navazují.</p>"""),
+
+        ("deleni", "Různá dělení", "Jak Čechy dělí prameny", f"""<p>Prameny se liší v tom, které oblasti uvádějí i kam sahají. Pořadí nevyjadřuje jejich váhu.</p>
+{W.tabulka(["Pramen", "Dělení"], [(f"<strong>{e(p)}</strong>", e(t)) for p, t in DELENI])}
+<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
+Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
+
+        ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
+<li>Širší oblasti Čech vycházejí z přehledné mapy Kartografie Praha, užší oblasti uvnitř nich z mapy J. Vařeky.</li>
+<li>Obě mapy jsou v malém měřítku a přehledná je schematická. Hranice proto vedou <strong>po správních obvodech</strong> obcí s pověřeným
+úřadem, jen u užších oblastí místy po obcích, a proti předlohám se můžou lišit o několik kilometrů.</li>
+<li>Pár obvodů na okrajích Kraje pražského, Polabí a Podorlicka je doplněných, aby oblast souvisela; v
+<a href="{W.REPO}/blob/main/mapy/cesko/seznamy_obci/pravidla_zarazeni.csv">tabulce zařazení</a> to mají napsané.</li>
+<li>Blata, Kozácko a Doudlebsko jsou celé v Povltaví, i když u J. Vařeky přes jeho okraj přesahují.</li>
+<li>Morava a Slezsko jsou převzaté z <a href="../morava/">vlastní mapy</a>.</li>
+</ul>"""),
+
+        ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
+
+        ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA])),
+
+        ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
+Zvlášť mě zajímají soupisy obcí jednotlivých oblastí Čech a doklady k místům bez zařazení.</p>
+{W.tisk()}"""),
+    ]
