@@ -133,7 +133,7 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    nejpodrobnější řádek), výjimky po katastrech `seznamy_obci/zarazeni_KU.csv` a zápis všech tří vrstev; o kolik metrů se zjednoduší hranice, říká
    `ZJEDNODUSENI` v `mapa.py`. Katastry, které region zatím nemají, dostanou region „nezařazeno“.
    Používají ho mapy `morava`, `cesko` a `slovensko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
-   a `region_2025`); které se kreslí, říká parametr `cleneni` funkce `nacti`.
+   a `region_2025`); které se kreslí, říkají parametry `sloupec` a `regiony` funkce `nacti`.
 
    Pravidla a tabulky Slovácka (`sparuj_obce.py`, `navrh_regionu.py`, `seznamy_obci/`) jsou psané pro jeho prameny a dají
    se převzít jako postup, ne beze změny. Kde mapa zahrnuje Slovácko, vezměte jeho obrys nebo podregiony
@@ -162,8 +162,8 @@ kresba i web naváží stejně jako u českých map. Tiráž má ve svém `konce
 Podle Slovenska se dá udělat i jiná mapa mimo ČR; `data_osm()` a tiráž je pro ni potřeba doplnit o její zdroj hranic. Licenci dat ověřte
 předem (oddíl 5, bod 1).
 
-**Morava a Česko** jsou na webu s jednou přehlednou podobou. **Slovensko** je rozpracované: má obě mapy i `web_obsah.py`, ale `NA_WEB = False`;
-co je potřeba před zveřejněním, je v `mapy/slovensko/README.md`, oddíl 3. Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`
+**Morava, Česko a Slovensko** jsou na webu s jednou přehlednou podobou; Slovensko s dnešními regiony. Jeho mapa tradičních regionů je rozpracovaná:
+na web nepatří a co jí chybí, je v `mapy/slovensko/README.md`, oddíl 3. Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`
 každé mapy. Přehledné cizí mapy celé Moravy a Čech se k porovnání
 georeferencují podle zemské hranice (`skripty/georeference_obrysem.py`) a čtou po katastrech (`mapy/<mapa>/skripty/cti_mapy.py`);
 skeny ani plné čtení do gitu nepatří.

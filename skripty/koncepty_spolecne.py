@@ -28,10 +28,10 @@ def mm(v):
     return v / 25.4
 
 
-def nacti(mapa, zjednoduseni=35, cleneni=None):
+def nacti(mapa, zjednoduseni=35, sloupec="region", regiony=None):
     """Načte podklad mapy (nastavení `mapa` z katalog.py je pak v `D["mapa"]`); KÚ a obce zjednoduší jako souvislé
-    pokrytí (sdílené hranice zůstanou shodné). Mapa s více členěními téhož území dostane v `cleneni` příponu toho, které se
-    má kreslit: „2025“ = sloupec region_2025 a seznam REGIONY_2025 z mapa.py."""
+    pokrytí (sdílené hranice zůstanou shodné). Mapa s více členěními téhož území řekne, které se má kreslit: `sloupec`
+    vrstvy ku a k němu seznam `regiony` (jinak REGIONY z mapa.py)."""
     D = {v: gpd.read_file(mapa.PODKLAD, layer=v) for v in
          ["ku", "obce", "okresy", "staty", "reky", "nadrze", "silnice", "zeleznice", "sidla", "vrcholy"]}
     D["mapa"] = mapa
@@ -39,10 +39,9 @@ def nacti(mapa, zjednoduseni=35, cleneni=None):
         for c in D[v].columns:
             if D[v][c].dtype == object:
                 D[v][c] = D[v][c].fillna("")
-    regiony = mapa.REGIONY
-    if cleneni:
-        regiony = getattr(mapa, f"REGIONY_{cleneni}")
-        D["ku"]["region"] = D["ku"][f"region_{cleneni}"]
+    regiony = regiony or mapa.REGIONY
+    if sloupec != "region":
+        D["ku"]["region"] = D["ku"][sloupec]
         D["ku"]["podoblast"] = D["ku"]["okrsek"] = D["ku"]["prechod"] = ""
         j = gpd.sjoin(D["sidla"][["geometry"]], D["ku"][["region", "geometry"]], how="left", predicate="within")
         D["sidla"]["region"] = j["region"][~j.index.duplicated()].fillna("")

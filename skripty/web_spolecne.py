@@ -176,7 +176,10 @@ def data_osm(mapa, koncepty):
     d.mkdir(parents=True)
     gpkg = f"{mapa.KOD}_osm_odvozena_data.gpkg"
     for vrstva in ("sidla", "silnice", "zeleznice", "vrcholy", "staty"):
-        gpd.read_file(mapa.PODKLAD, layer=vrstva).to_crs(4326).to_file(d / gpkg, layer=vrstva, driver="GPKG")
+        v = gpd.read_file(mapa.PODKLAD, layer=vrstva).to_crs(4326)
+        if vrstva == "sidla" and vlastni_priprava(mapa):
+            v = v.drop(columns="region")      # regiony nejsou z OSM a mapa jich může mít víc členění
+        v.to_file(d / gpkg, layer=vrstva, driver="GPKG")
     navic = ""
     if ma_vodstvo_osm(mapa):
         for vrstva in ("reky", "nadrze"):
@@ -208,7 +211,7 @@ def data_osm(mapa, koncepty):
 
 {gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do map:
   sidla     – sídla (OSM place=*) s názvem a počtem obyvatel; přidané atributy: stat (kód státu podle vrstvy staty),
-              region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), status (status obce podle {"ZBGIS®," if vlastni else "RÚIAN,"}
+              {"" if vlastni else f"region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), "}status (status obce podle {"ZBGIS®," if vlastni else "RÚIAN,"}
               {"GKÚ Bratislava, CC BY 4.0" if vlastni else "ČÚZK, 2026, CC BY 4.0"})
   silnice   – hlavní silnice (OSM highway=*), sloučené podle třídy a zjednodušené
   zeleznice – železnice (OSM railway=rail), sloučené a zjednodušené

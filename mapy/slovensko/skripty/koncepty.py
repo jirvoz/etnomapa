@@ -24,9 +24,19 @@ SPOLECNE = dict(stred=(-1400, -2500), meritko=1080000, zdroje=ZDROJE, pata=51, m
                       ("Laborec", 0.5), ("Ondava", 0.5), ("Topľa", 0.5), ("Torysa", 0.5), ("Orava", 0.5), ("Poprad", 0.5),
                       ("Malý Dunaj", 0.5), ("Morava", 0.6), ("Slaná", 0.4)])
 
+# tradiční etnografické regiony první poloviny 20. století (zařazení: seznamy_obci/pravidla_zarazeni.csv)
+TRADICNI = ["Abov", "Dolný Zemplín", "Gemer", "Hont", "Horehronie", "Horný Zemplín", "Liptov", "Malokarpatsko", "Myjavsko",
+            "Nitriansko", "Novohrad", "Orava", "Spiš", "Tekov", "Trenčiansko", "Trnavsko", "Turiec", "Zamagurie",
+            "Zvolensko", "Záhorie", "Šariš", "Žilinsko a Kysuce"]
+BARVY_TRADICNI = {"Abov": "#e6b04a", "Dolný Zemplín": "#d995ad", "Gemer": "#6b9dc2", "Hont": "#b5758f", "Horehronie": "#a8b85f",
+                  "Horný Zemplín": "#c98f6b", "Liptov": "#e0cf6a", "Malokarpatsko": "#6b9dc2", "Myjavsko": "#e0cf6a",
+                  "Nitriansko": "#d9705f", "Novohrad": "#93c0a0", "Orava": "#d995ad", "Spiš": "#9a82b8", "Tekov": "#5fa8a0",
+                  "Trenčiansko": "#a8b85f", "Trnavsko": "#e6b04a", "Turiec": "#9a82b8", "Zamagurie": "#b5758f",
+                  "Zvolensko": "#c98f6b", "Záhorie": "#8fa8d6", "Šariš": "#6aa573", "Žilinsko a Kysuce": "#6aa573"}
+
 
 def tradicni():
-    prehledna(nacti(MAPA, 70), "koncept_A_tradicne_regiony", barvy=MAPA.BARVY, legenda=MAPA.LEGENDA, titul="SLOVENSKO",
+    prehledna(nacti(MAPA, 70, regiony=TRADICNI), "koncept_A_tradicne_regiony", barvy=BARVY_TRADICNI, legenda=TRADICNI, titul="SLOVENSKO",
               podtitul="tradičné etnografické regióny prvej polovice 20. storočia",
               poznamka="Vydanie december 2026 · regióny podľa R. Stoličnej-Mikolajovej a K. Novákovej (Ústav etnológie SAV 2012); hranice "
                        "vedené po obciach, na okrajoch približné, časť okrajov podľa súpisu Kultúrne regióny Slovenska (2025)",
@@ -35,7 +45,7 @@ def tradicni():
 
 
 def dnesni():
-    prehledna(nacti(MAPA, 70, cleneni="2025"), "koncept_B_kulturne_regiony_2025", barvy=MAPA.BARVY_2025, legenda=MAPA.REGIONY_2025,
+    prehledna(nacti(MAPA, 70, sloupec="region_2025"), "koncept_B_kulturne_regiony_2025", barvy=MAPA.BARVY, legenda=MAPA.LEGENDA,
               titul="SLOVENSKO", podtitul="dnešné kultúrne regióny",
               poznamka="Vydanie december 2026 · regióny podľa publikácie Kultúrne regióny Slovenska (Štatistický úrad SR a Ústav etnológie "
                        "a sociálnej antropológie SAV, 2025), zaradenie po obciach",

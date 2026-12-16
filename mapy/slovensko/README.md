@@ -1,9 +1,9 @@
 # Slovensko – podklady
 
-Rozpracovaná mapa regionů Slovenska (kód `slovensko`) ve dvou členěních téhož území, ze kterých si čtenář může vybrat:
+Mapa regionů Slovenska (kód `slovensko`) ve dvou členěních téhož území:
 
-- **A – tradiční etnografické regiony** první poloviny 20. století (22 regionů);
-- **B – dnešní kultúrne regióny** z roku 2025 (31 regionů).
+- **B – dnešní kultúrne regióny** z roku 2025 (31 regionů): na webu https://etnomapa.kosarky.cz/slovensko/;
+- **A – tradiční etnografické regiony** první poloviny 20. století (22 regionů): rozpracovaná, na web zatím nepatří ani jako zmínka.
 
 Hotové je zařazení všech obcí v obou členěních a první podoba obou map. Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
@@ -11,7 +11,7 @@ Hotové je zařazení všech obcí v obou členěních a první podoba obou map.
 
 | co | kde |
 |---|---|
-| nastavení mapy | `mapa.py` (`NA_WEB = False`), hotové texty stránky `web_obsah.py`; regiony a barvy A: `REGIONY`, `BARVY`, B: `REGIONY_2025`, `BARVY_2025` |
+| nastavení mapy | `mapa.py` (regiony a barvy B), texty stránky `web_obsah.py`; regiony a barvy A: `TRADICNI`, `BARVY_TRADICNI` ve `skripty/koncepty.py` |
 | území: 3 559 katastrů, 49 021 km² | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
 | zařazení A (sloupec `region`) | **`seznamy_obci/pravidla_zarazeni.csv`** po okresech a obcích, výjimky po katastrech `zarazeni_KU.csv` |
 | zařazení B (sloupec `region_2025`) podle soupisu obcí z roku 2025; bez regionu je jen vojenský obvod Valaškovce (3 katastry) | výsledek obou členění `seznamy_obci/navrh_prirazeni_KU.csv` (mimo git) |
@@ -50,20 +50,18 @@ V prvních čtyřech řádcích se mění hranice, zhruba na třetině Slovenska
 Rozhodnuto:
 
 - **Obě členění** se zpracují jako dvě mapy téhož území.
-- **Jazyk:** mapy celé slovensky (názvy, legenda, tiráž); texty před zveřejněním přečte rodilý mluvčí.
+- **Mapa B** je na webu s uvedením zdroje: na mapě, v pramenech i v licencích. Z publikace přebírá jen údaje (do kterého regionu obec patří);
+  ty tiráž dovoluje použít s uvedením zdroje, celé podmínky jsou v jejím `ZDROJ.txt`. Úplný soupis obcí v gitu ani v datech ke stažení není,
+  skript ho čte z místní kopie publikace.
+- **Jazyk:** mapy celé slovensky (názvy, legenda, tiráž); texty ještě přečte rodilý mluvčí.
 
-Před zveřejněním:
+Před zveřejněním mapy A:
 
-1. **Souhlas vydavatele (mapa B).** Údaje z publikace se smějí použít s uvedením zdroje, rozmnožování jejího obsahu pro komerční
-   účely ale chce písemný souhlas Štatistického úradu SR (info@statistics.sk). Ostatní mapy projektu komerční užití dovolují,
-   proto souhlas vyžádat dřív, než se mapa zveřejní.
-2. **Okraje tradičních regionů (mapa A).** Kniha z roku 2012 vymezuje regiony slovně. Po okresech a obcích je rozepsaná takto:
+1. **Okraje tradičních regionů.** Kniha z roku 2012 vymezuje regiony slovně. Po okresech a obcích je rozepsaná takto:
    Nitriansko a Trnavsko dělí Váh, Bánovce patří k Trenčiansku podle bývalé župy, obce v knize jmenované mají region podle ní.
    U 180 obcí na okrajích se zařazení opírá o soupis z roku 2025 (poznámka ve sloupci `opora`); ověřit je podle bývalých žup.
    Nejméně jistý je Žitný ostrov: kniha říká jen, že na něj Trnavský region zasahuje.
-3. **Jazyk.** Slovenské texty na mapách přečte rodilý mluvčí.
-
-Potom stačí v `mapa.py` nastavit `NA_WEB = True` a spustit `skripty/web.py`.
+2. **Stránka.** Do `web_obsah.py` přidat mapu A, tabulku jejích regionů a v čem se obě členění liší (tabulka v oddílu 2).
 
 ## 4. Co je jinak než u map v ČR
 
