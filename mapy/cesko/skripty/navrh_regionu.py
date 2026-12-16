@@ -2,13 +2,14 @@
 """Katastry celé České republiky a jejich zařazení do regionů.
 
 Vstup : RÚIAN, historické zemské hranice z OSM (gis/osm_historicke_zeme/), zařazení z mapy Moravy
-        (mapy/morava/gis/regiony_navrh.gpkg), pravidla zařazení Čech po správních obvodech a obcích
+        (mapy/morava/gis/regiony_navrh.gpkg), pravidla zařazení Čech po správních obvodech, obcích a katastrech
         seznamy_obci/pravidla_zarazeni.csv a výjimky pro jednotlivé katastry seznamy_obci/zarazeni_KU.csv (nepovinné;
         KOD;region;podoblast;okrsek;prechod;poznamka)
 Výstup: gis/regiony_navrh.gpkg, seznamy_obci/navrh_prirazeni_KU.csv
 
 Morava a Slezsko se přebírají z mapy Moravy, ať se hranice na mapách neliší; Horácko se tu jmenuje Moravské Horácko, aby
-se odlišilo od Českého. Místa, která žádná z použitých map Čech k oblasti neřadí, zůstávají „nezařazeno“.
+se odlišilo od Českého. Hřebečsko má na obou stranách zemské hranice stejný název. Katastry bez pravidla
+zůstávají „nezařazeno“.
 
 Spuštění z kořene projektu:  .venv/bin/python -I mapy/cesko/skripty/navrh_regionu.py
 """

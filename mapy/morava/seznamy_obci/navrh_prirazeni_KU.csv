@@ -851,8 +851,6 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 688878,Lukavice na Moravě,Lukavice,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
 688886,Slavoňov u Lukavice,Lukavice,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
 688894,Vlachov,Lukavice,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
-685119,Líšnice u Mohelnice,Líšnice,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
-685127,Vyšehorky,Líšnice,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 631302,Doubravice nad Moravou,Moravičany,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 698610,Moravičany,Moravičany,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 703133,Filipov u Zábřeha,Nemile,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
@@ -862,10 +860,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 718459,Lechovice u Pavlova,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 718467,Pavlov u Loštic,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 738131,Radnice,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
-718475,Svinov u Pavlova,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
-780651,Vacetín,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 780669,Veselí u Mohelnice,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
-718483,Zavadilka,Pavlov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 725307,Police,Police,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 656852,Janoslavice,Rohle,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
 702366,Nedvězí u Zábřeha,Rohle,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Zábřeh,1.0
@@ -1502,6 +1497,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 650412,Hynčina,Hynčina,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
 676471,Křižanov u Zábřeha,Hynčina,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
 674494,Krchleby na Moravě,Krchleby,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
+685119,Líšnice u Mohelnice,Líšnice,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
+685127,Vyšehorky,Líšnice,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
 690881,Javoří u Maletína,Maletín,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
 690899,Nový Maletín,Maletín,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
 690902,Starý Maletín,Maletín,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
@@ -1518,6 +1515,9 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 695521,Mírov,Mírov,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
 695530,Míroveček,Mírov,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
 695548,Mírovský Grunt,Mírov,Šumperk,Morava,Hřebečsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Mohelnice,1.0
+718475,Svinov u Pavlova,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
+780651,Vacetín,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
+718483,Zavadilka,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
 602825,Bernartice u Javorníka,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
 602833,Buková u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
 602841,Horní Heřmanice u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
@@ -1676,19 +1676,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 793159,Ondřejovice v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
 793167,Rejvíz,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
 793191,Zlaté Hory v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-638544,Heřmanice u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-638552,Véska u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-656500,Heřmánky nad Odrou,Heřmánky,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-656518,Jakubčovice nad Odrou,Jakubčovice nad Odrou,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
 688118,Luboměř,Luboměř,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-626872,Dobešov,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-662682,Kamenka,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
 656526,Klokočůvek,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-656534,Loučky nad Odrou,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-709085,Odry,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-724815,Pohoř,Odry,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-767786,Tošovice,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-709158,Veselí u Oder,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
 752754,Spálov,Spálov,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
 600661,Babice u Šternberka,Babice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
 626449,Dolní Dlouhá Loučka,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
@@ -1854,7 +1843,11 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 676977,Pohořílky u Kujav,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
 784141,Slezské Vlkovice,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
 753246,Stachovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
+638544,Heřmanice u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+638552,Véska u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+656500,Heřmánky nad Odrou,Heřmánky,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Verein heimattreuer Kuhländler, Klein-Hermsdorf, západní mez podle soudního okresu Odry",Odry,1.0
 638790,Hladké Životice,Hladké Životice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
+656518,Jakubčovice nad Odrou,Jakubčovice nad Odrou,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
 604968,Blahutovice,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 658944,Hrabětice nad Odrou,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 649562,Hůrka,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
@@ -1874,6 +1867,13 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 707414,Nový Jičín-město,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 756130,Straník,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 707511,Žilina u Nového Jičína,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
+626872,Dobešov,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+662682,Kamenka,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+656534,Loučky nad Odrou,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+709085,Odry,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"R. Jeřábek 2002, s. 8–11 a Mňukovo širší vymezení, u Meinerta sporné",Odry,1.0
+724815,Pohoř,Odry,Nový Jičín,Morava,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+767786,Tošovice,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+709158,Veselí u Oder,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
 736902,Pustějov,Pustějov,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Studénka,0.99
 743828,Rybí,Rybí,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 747009,Sedlnice,Sedlnice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
@@ -1981,7 +1981,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 674508,Krmelín,Krmelín,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
 673391,Krásná pod Lysou Horou,Krásná,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frýdlant nad Ostravicí,1.0
-681407,Lhotka u Frýdku-Místku,Lhotka,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
+681407,Lhotka u Frýdku-Místku,Lhotka,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,"Lidové tance IX, valašsko-lašské pomezí A.8 a A.21–23",Frýdek-Místek,1.0
 690783,Malenovice,Malenovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 693545,Metylovice,Metylovice,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 698679,Morávka,Morávka,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
@@ -1995,7 +1995,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 718211,Paskov,Paskov,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
 733059,Pražmo,Pražmo,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 734055,Pržno,Pržno,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,0.93
-736465,Pstruží,Pstruží,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
+736465,Pstruží,Pstruží,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,"Lidové tance IX, valašsko-lašské pomezí A.15",Frýdlant nad Ostravicí,1.0
 739502,Raškovice,Raškovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 746983,Sedliště ve Slezsku,Sedliště,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 754277,Ostravice 2,Staré Hamry,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
@@ -2021,11 +2021,11 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 636771,Hájov,Příbor,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
 735370,Klokočov u Příbora,Příbor,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
 733067,Prchalov,Příbor,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
-735329,Příbor,Příbor,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
+735329,Příbor,Příbor,Nový Jičín,Morava,Lašsko,,,Kravařsko,,"Lidové tance IX, s. 3–4 a překryv s Kravařskem podle Mňuka a Jeřábka",Příbor,1.0
 766992,Tichá na Moravě,Tichá,Nový Jičín,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
 768308,Trnávka u Nového Jičína,Trnávka,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
 791261,Závišice,Závišice,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Kopřivnice,1.0
-764116,Štramberk,Štramberk,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Kopřivnice,1.0
+764116,Štramberk,Štramberk,Nový Jičín,Morava,Lašsko,,,Kravařsko,,"Lidové tance IX, s. 3–4 a Ullrichova horská část Kravařska podle Kučerové 2016, s. 26–27",Kopřivnice,1.0
 798894,Dubina u Ostravy,Ostrava,Ostrava-město,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Ostrava,1.0
 714534,Hrabová,Ostrava,Ostrava-město,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Ostrava,0.95
 714585,Hrabůvka,Ostrava,Ostrava-město,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Ostrava,0.97

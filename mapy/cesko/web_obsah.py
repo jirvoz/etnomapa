@@ -16,15 +16,15 @@ KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
      "Národopisné oblasti Čech, Moravy a Slezska na stínovaném reliéfu, s městy a řekami; čárkovaně užší oblasti (Chodsko, "
      "Plzeňsko, Blata a další) a podregiony Slovácka. List je A3 na šířku, v měřítku 1 : 1 240 000.",
-     "Celá republika na jednom listu. Je vidět, které části Čech prameny k žádné oblasti neřadí.",
-     "V Čechách jsou hranice přibližné a vedou po správních obvodech, takže se mapa nehodí k určení, kam patří konkrétní obec. "
+     "Celá republika na jednom listu. Je vidět i přesah Hřebečska přes zemskou hranici.",
+     "V Čechách vedou hranice většinou po správních obvodech, takže se mapa nehodí k určení, kam patří konkrétní obec. "
      "Popsaná jsou jen města."),
 ]
 
 TITUL = "Etnografická mapa – národopisné oblasti České republiky"
 NADPIS = "Etnografická mapa Česka"
 POPIS = ("Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku jako plakát: deset širších oblastí Čech s Chodskem, "
-         "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska. Přehled oblastí, prameny a postup.")
+         "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska včetně přesahu Hřebečska do Čech.")
 POPIS_KRATCE = "Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku."
 ROZCESTNIK = (f"Celá republika na jednom listu: {len(CECHY)} širších oblastí Čech, v nich Chodsko, Plzeňsko, Blata a další, a 21 regionů "
               "Moravy a Slezska.")
@@ -32,7 +32,7 @@ NAHLED = "koncept_A_prehledna"
 UVOD = f"""<p class="lead">Mapa národopisných oblastí celé České republiky – od Chodska a Plzeňska přes Podkrkonoší a Horácko po Hanou, Valašsko
 a Slovácko – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.</p>
 <p class="uvod">Čechy nemají tak ustálené národopisné dělení jako Morava: prameny jmenují řadu oblastí, plochou jich ale vymezují jen
-několik. Mapa proto ukazuje širší oblasti s přibližnou hranicí a místa, která k žádné z nich použité prameny neřadí, nechává bez barvy.
+několik. Mapa proto ukazuje širší oblasti s přibližnou hranicí. Bez barvy zůstávají místa, jejichž zařazení je dosud otevřené.
 Kdo ji chce rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
@@ -61,12 +61,24 @@ PRAMENY = [
      "(MŽP a VÚKOZ 2009), mapa 122", ""),
     ("NÚLK: Lidové tance z Čech, Moravy a Slezska – svazky Západní, Jižní, Východní a Střední Čechy (1994–1997)",
      "https://www.lidovakultura.cz/lidove-tance/"),
+    ("R. Jeřábek, Hřebečsko, Národopisná encyklopedie, s. 288–289",
+     "https://www.eu.avcr.cz/export/sites/eu/.content/files/Narodopisna_encyklopedie/H.pdf#page=59"),
+    ("Místopis Hřebečska", "https://www.hrebecsko.eu/p/mistopis.html"),
+    ("Abecední místopis Hřebečska, heslo Zářečí", "https://www.hrebecsko.eu/p/odkazy.html?m=1"),
+    ("Der Schönhengstgau, soupis sídel", "https://schoenhengstgau.eu/orte/"),
+    ("J. Najbert, Češi a Němci na Poličsku ve 20. století, s. 19–22 a 54", "https://dspace.cuni.cz/handle/20.500.11956/31957"),
+    ("Národopisná encyklopedie, hesla jihočeská Blata, Kozácko a Doudlebsko",
+     "https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/"),
+    ("F. Lego, V. Petrů a E. Fryšová o krojích na Táborsku, Český lid IX, s. 45, 211 a 292", ""),
+    ("F. Krejča a P. Luniaczek, Lidová architektura Zbudovských blat, kap. 2–3",
+     "https://www.masrozkvet.cz/e_download.php?file=data%2Feditor%2F111cs_6.pdf&original=lidova-architektura-zbudovskych-blat.pdf#page=9"),
     ("Morava a Slezsko podle pramenů uvedených na stránce mapy Moravy a Slezska", "../morava/#prameny"),
 ]
 
 
 def oddily():
-    tab, stat = W.tabulka_regionu(MAPA, CECHY + [NEZARAZENO], MAPA.BARVY, {}, nadpis="Oblast", uzsi="Užší oblasti (J. Vařeka)")
+    tab, stat = W.tabulka_regionu(MAPA, CECHY + ["Hřebečsko", NEZARAZENO], MAPA.BARVY, {},
+                                  nadpis="Oblast", uzsi="Užší oblasti", zeme="Čechy")
     tab = tab.replace(f"<strong>{NEZARAZENO}</strong>", "bez zařazení")
     bez = stat[NEZARAZENO]["plocha"]
     cechy = sum(s["plocha"] for s in stat.values())
@@ -77,15 +89,15 @@ terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p
 {W.karty(MAPA, KONCEPTY)}"""),
 
         ("regiony", "Oblasti", "Oblasti na mapě", f"""<div class="tiles">
-<div class="tile"><b>{len(CECHY)}</b><span>širších oblastí v Čechách</span></div>
+<div class="tile"><b>{len(CECHY)}</b><span>širších oblastí Čech a navíc česká část Hřebečska</span></div>
 <div class="tile"><b>{len(morava)}</b><span>regionů na Moravě a ve Slezsku</span></div>
-<div class="tile"><b>{round(100 * bez / cechy)} %</b><span>rozlohy Čech použité prameny k žádné oblasti neřadí</span></div>
+<div class="tile"><b>{round(100 * bez / cechy)} %</b><span>rozlohy Čech dosud bez zařazení</span></div>
 </div>
 <h3>Čechy</h3>
 {tab}
-<p class="pozn">Počty platí pro hranice na mapě; obec se počítá k oblasti, ve které leží největší část jejích katastrů. České Horácko je
-samo jednou z Vařekových oblastí. Šrafou jsou Podkrušnohoří a Chebsko, kde žilo převážně německé obyvatelstvo a po roce 1945 se
-nově osídlily.</p>
+<p class="pozn">Tabulka zahrnuje pouze českou část Hřebečska. Obec se počítá k oblasti, ve které leží největší část jejího území
+v Čechách. České Horácko je samo jednou z Vařekových oblastí. Šikmá tmavá šrafa odlišuje Podkrušnohoří, Chebsko a Hřebečsko,
+kde před rokem 1945 převažovalo německé obyvatelstvo.</p>
 <h3>Morava a Slezsko</h3>
 <p>{", ".join(f'<span style="white-space:nowrap">{W.chip(MAPA.BARVY[r])}{e(r)}</span>' for r in morava)}. Vymezení, rozlohy i prameny jsou na stránce
 <a href="../morava/#regiony">mapy Moravy a Slezska</a>. České a Moravské Horácko mají na mapě příbuzné barvy, protože na sebe přes
@@ -99,10 +111,15 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Širší oblasti Čech vycházejí z přehledné mapy Kartografie Praha, užší oblasti uvnitř nich z mapy J. Vařeky.</li>
 <li>Obě mapy jsou v malém měřítku a přehledná je schematická. Hranice proto vedou <strong>po správních obvodech</strong> obcí s pověřeným
-úřadem, jen u užších oblastí místy po obcích, a proti předlohám se můžou lišit o několik kilometrů.</li>
+úřadem, místy po obcích nebo katastrech, a proti předlohám se můžou lišit o několik kilometrů.</li>
 <li>Pár obvodů na okrajích Kraje pražského, Polabí a Podorlicka je doplněných, aby oblast souvisela; v
 <a href="{W.REPO}/blob/main/mapy/cesko/seznamy_obci/pravidla_zarazeni.csv">tabulce zařazení</a> to mají napsané.</li>
-<li>Blata, Kozácko a Doudlebsko jsou celé v Povltaví, i když u J. Vařeky přes jeho okraj přesahují.</li>
+<li>Hřebečsko zasahuje podle Jeřábka také na Lanškrounsko a východně od Poličky. Jednotlivé vsi uvádějí
+český a německý místopis historického jazykového ostrova.</li>
+<li>Blata, Kozácko a Doudlebsko leží v mapě uvnitř Povltaví. U Skalice popsala E. Fryšová blatský kroj ve vsi
+a kozácký na samotách. Bílá šrafa označuje přechod mezi oběma oblastmi.</li>
+<li>H. Laudová řadí Kopidlno a Nechanice k hradeckému Polabí. Katastr Nechanic tvoří na mapě samostatnou plošku,
+protože pro okolní vsi zatím chybí vymezení.</li>
 <li>Morava a Slezsko jsou převzaté z <a href="../morava/">vlastní mapy</a>.</li>
 </ul>"""),
 

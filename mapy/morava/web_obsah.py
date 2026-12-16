@@ -59,7 +59,7 @@ POPIS_REGIONU = {
     "Podyjí": "Podél rakouské hranice od Slavonic přes Znojmo k Mikulovu.",
     "Šumpersko": "Kolem Šumperku, Hanušovic a Starého Města.",
     "Hřebečsko": "Kolem Moravské Třebové a Svitav; na mapě je jen jeho moravská část.",
-    "Kravařsko": "Kolem Nového Jičína, Fulneku a Studénky.",
+    "Kravařsko": "Kolem Nového Jičína, Fulneku a Studénky. V širším vymezení zasahuje na západě až k Odrám a Heřmánkům.",
     "Krnovsko – Osoblažsko": "Krnov, Město Albrechtice a Osoblažský výběžek.",
     "Javornicko": "Javorník, Vidnava a Žulová na severním okraji Slezska.",
 }
@@ -86,6 +86,16 @@ PRAMENY = [
     ("NÚLK: Lidové tance z Čech, Moravy a Slezska – svazky Horácko a Podhorácko, Malá Haná a Záhoří, Haná, Brno a Brněnsko, "
      "Valašsko, Lašsko a Slezsko (1994–1997)", "https://www.lidovakultura.cz/lidove-tance/"),
     ("F. Bartoš: Dialektologie moravská I (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
+    ("Místopis Hřebečska, Mohelnicko", "https://www.hrebecsko.eu/p/mohelnicko.html"),
+    ("Der Schönhengstgau, okres Hohenstadt", "https://schoenhengstgau.eu/orte/hoh/"),
+    ("R. Jeřábek o Kravařsku, Národopisná revue 1/2002, s. 8–11",
+     "https://revue.nulk.cz/wp-content/uploads/2021/04/r1-2002.pdf#page=10"),
+    ("Národopisný profil Novojičínska, vymezení podle J. Mňuka",
+     "https://www.osoblazsko.cz/encyklopedie/objekty1.phtml?id=135331"),
+    ("Verein heimattreuer Kuhländler, místopis Oderska",
+     "https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau/die-orte.php"),
+    ("L. Kučerová, Odersko po 2. světové válce v životních příbězích jeho obyvatel, s. 26–27",
+     "https://dspace.cuni.cz/bitstream/handle/20.500.11956/81031/120236698.pdf?isAllowed=y&sequence=1#page=27"),
     ("Slovácko podle pramenů uvedených na stránce mapy Slovácka", "../slovacko/#prameny"),
 ]
 
@@ -117,11 +127,14 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Regiony se skládají z <strong>katastrálních území</strong>. Zařazené jsou po správních obvodech obcí s pověřeným úřadem a tam, kde hranice
-vede jinudy, po jednotlivých obcích; tabulka s pramenem u každého řádku je
+vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je
 <a href="{W.REPO}/blob/main/mapy/morava/seznamy_obci/pravidla_zarazeni.csv">v repozitáři</a>.</li>
 <li>Přednost má slovní vymezení a jmenované obce v Lidových tancích (NÚLK). Kde chybí, vede hranice podle přehledných map v měřítku
 1 : 900 000 a menším, a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
-<li><strong>Přechodná pásma</strong> jsou šrafovaná na pomezí Valašska a Lašska a Záhoří a Hané.</li>
+<li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku.</li>
+<li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem
+a na obou okrajích Kravařska. J. Mňuk k němu řadil i okolí Oder a Příbora. Z. Jelínková zahrnuje Příbor
+a Štramberk do Lašska. Na Odersku se bílá šrafa kříží s tmavou šrafou nového osídlení.</li>
 <li>Slovácko je převzaté z <a href="../slovacko/">podrobné mapy</a>, kde jsou prameny zpracované po jednotlivých obcích.</li>
 <li>Rozsah Moravy a Českého Slezska odpovídá zemským hranicím do roku 1928.</li>
 </ul>"""),

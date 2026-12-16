@@ -9,7 +9,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 |---|---|
 | nastavení mapy | `mapa.py`, texty stránky `web_obsah.py` |
 | území: 13 073 katastrů, 78 867 km²; u každého země (Čechy, Morava, České Slezsko) | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
-| zařazení Čech: deset širších oblastí a v nich oblasti podle J. Vařeky, vedené po správních obvodech | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv` |
+| zařazení Čech: deset širších oblastí s oblastmi podle J. Vařeky a česká část Hřebečska | **`seznamy_obci/pravidla_zarazeni.csv`** (včetně pravidel pro jednotlivé katastry), výjimky `zarazeni_KU.csv` |
 | zařazení Moravy a Slezska | přebírá se z mapy `morava` |
 | podklad pro kresbu | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | podoba A „přehledná“ (A3, 1 : 1 240 000) | `skripty/koncepty.py` → `koncepty/` |
@@ -36,19 +36,37 @@ Rozhodnuto:
 
 - **Horácko:** dva regiony, České a Moravské Horácko, v příbuzných barvách.
 - **Chebsko a další oblasti s původním německým obyvatelstvem:** stejně jako na mapě Moravy.
-- **Pokrytí Čech (prozatím):** širší oblasti podle přehledné mapy Kartografie Praha a uvnitř nich oblasti podle J. Vařeky;
-  asi 17 000 km², které prameny k žádné oblasti neřadí, zůstává bez barvy („nezařazeno“).
+- **Pokrytí Čech:** širší oblasti podle Kartografie Praha, uvnitř nich oblasti podle J. Vařeky
+  a na obou stranách zemské hranice Hřebečsko. Bez barvy zůstává 2 962 katastrů
+  (asi 16 480 km² v S-JTSK, na webu 16 488 km² v zobrazení mapy).
+  U některých známe místní tradici, ale chybí vymezení oblasti.
 
 Co je potřeba vědět o přesnosti:
 
 - Přehledná mapa je schematická a bez uvedeného autora, usazení do souřadnic má odchylku několik kilometrů. Hranice proto vedou
-  po správních obvodech obcí s pověřeným úřadem a jsou přibližné.
+  většinou po správních obvodech obcí s pověřeným úřadem a jsou přibližné.
 - Několik obvodů je doplněných, aby oblast souvisela (Český Brod, Úvaly, Odolena Voda, Městec Králové, Čelákovice, Opočno); ve sloupci
   `opora` to mají napsané.
 - Blata, Kozácko a Doudlebsko přesahují u Vařeky okraj Povltaví; tady jsou celé v něm.
-- Česká část Hřebečska (Lanškrounsko, Svitavsko) zatím zařazená není, použité mapy ji k žádné oblasti Čech neřadí.
+- [Jižní Čechy](jizni_cechy.md) mají 22 úprav podle krojů a soupisů vsí. Kozácko zahrnuje
+  Třebiště a Budislav, Blata sousední Skalici a Záluží u Budislavě. Bílá šrafa vyznačuje
+  přechod ve Vyhnanicích, Skalici, Roudné a Klenovicích. Vyhnanice patří v mapě k Blatům
+  mezi Bechyňskou Smolčí a Svinkami, Lego tudy vede okraj kozáckého kroje. K Blatům přibyly
+  také Březina u Deštné, Hodětín a tři katastry Zbudovských blat, k Doudlebsku Brloh pod Kletí.
+- [Hřebečsko](hrebecsko.md) má v Čechách 55 katastrů. K 49 dříve nezařazeným z tabulek
+  přibyla Květná u Lukové z hesla Luková a pět katastrů Poličska dříve v Českém Horácku.
+  Rozsah vychází z místopisů historického jazykového ostrova. Na webu se česká a moravská
+  část počítají odděleně podle země každého katastru.
+- [Chodsko](chodsko.md) zahrnuje všech jedenáct původních vsí. Na Tachovsku a Přimdsku jsou
+  doloženi také Chodové, ale samotná strážní služba neurčuje rozsah národopisného Chodska.
+- Ve [východních Čechách](vychodni_cechy.md) jsou podle Laudové v Polabí i Kopidlno a Nechanice.
+  Samostatná ploška Nechanic je záměrná. Pramen nejmenuje okolní vsi. Na Chrudimsku a Nasavrcku
+  dokládají zápisy původ tanců, hranice z nich zatím nevyvozujeme.
 
 ## 4. Co zbývá z pramenů
 
-Soupisy obcí pro osm českých oblastí. Začít hesly v *Národopisné encyklopedii* (2007) a literaturou, kterou
-uvádějí.
+Doplnit soupisy obcí z [Národopisné encyklopedie](https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/)
+(2007) a literatury u hesel zejména pro Chebsko, Plzeňsko, Podkrkonoší a České Horácko.
+U Chodska zbývá širší okruh vsí na Kdyňsku, Staňkovsku a Horšovskotýnsku.
+U Kozácka zbývá ověřit Radimovice a jméno Mirovice v dobových pramenech, u Blat a Doudlebska
+průběh přechodu na Českobudějovicku.

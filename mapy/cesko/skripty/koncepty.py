@@ -11,8 +11,8 @@ from koncept_prehledny import prehledna
 from koncepty_spolecne import ZDROJE, nacti
 
 MAPA = katalog.mapa_skriptu(__file__)
-POZN = (f"Verze {MAPA.VERZE} · Čechy: širší oblasti podle přehledné mapy Kartografie Praha, uvnitř oblasti podle J. Vařeky 2007, vedené "
-        "po správních obvodech; Morava a Slezsko podle mapy Moravy; hranice jsou přibližné")
+POZN = (f"Verze {MAPA.VERZE} · Čechy podle Kartografie Praha a J. Vařeky 2007, místy upřesněno podle místopisů a krojů. "
+        "Morava a Slezsko podle mapy Moravy. Hranice jsou přibližné.")
 
 
 def main():
@@ -20,7 +20,7 @@ def main():
               "národopisné oblasti Čech, Moravy a Slezska", POZN, ZDROJE, MAPA.LEGENDA, sloupcu=6, mesto_od=12000,
               vysvetlivky=[("srafa", "původně převážně německé\nobyvatelstvo, po roce 1945 nově osídleno"),
                            ("prechod", "přechodné pásmo"), ("podoblast", "oblasti J. Vařeky, podregiony Slovácka"),
-                           ("prazdne", "prameny k žádné oblasti neřadí")],
+                           ("prazdne", "dosud nezařazené území")],
               nazvy={"Krnovsko – Osoblažsko": "Krnovsko –\nOsoblažsko", "Těšínské Slezsko": "Těšínské\nSlezsko",
                      "Opavské Slezsko": "Opavské\nSlezsko", "Horní Haná": "Horní\nHaná", "Malá Haná": "Malá\nHaná",
                      "Moravské Horácko": "Moravské\nHorácko", "České Horácko": "České Horácko", "Kraj pražský": "Kraj\npražský",

@@ -247,10 +247,12 @@ def chip(barva):
     return f'<span class="chip" style="background:{barva}"></span>'
 
 
-def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None):
+def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None, zeme=None):
     """Tabulka regionů: města, počet obcí a katastrů, rozloha a stručný popis (HTML). `sloupec` vrstvy ku určuje členění;
     `uzsi` = nadpis sloupce s užšími oblastmi (sloupec podoblast), None = bez něj; bez `popisy` ({}) chybí poslední sloupec. Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
+    if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
+        ku = ku[ku["zeme"] == zeme]
     ku = ku[ku[sloupec] != ""]
     sid = gpd.read_file(mapa.PODKLAD, layer="sidla")
     sid = sid[sid["place"].isin(["town", "city"])].drop(columns="region")

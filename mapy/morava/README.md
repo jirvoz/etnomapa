@@ -9,7 +9,7 @@ zčásti přibližné (oddíl 3). Postup od podkladů k mapě je v `AGENTS.md`, 
 |---|---|
 | nastavení mapy | `mapa.py`, texty stránky `web_obsah.py` |
 | území: 3 556 katastrů, 26 784 km²; Morava 22 325 km² a České Slezsko 4 459 km² podle hranic do roku 1928 | `skripty/navrh_regionu.py` → `gis/regiony_navrh.gpkg` |
-| zařazení: 21 regionů; Slovácko se přebírá z mapy Slovácka, ostatní určují pravidla po správních obvodech a obcích | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv`, výsledek `navrh_prirazeni_KU.csv` |
+| zařazení: 21 regionů; Slovácko se přebírá z mapy Slovácka, ostatní určují pravidla po správních obvodech, obcích a katastrech | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv`, výsledek `navrh_prirazeni_KU.csv` |
 | podklad pro kresbu | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | podoba A „přehledná“ (A3) | `skripty/koncepty.py` → `koncepty/` |
 | čtení dvou přehledných map po katastrech, jen k porovnání a jen místně | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
@@ -68,11 +68,25 @@ Okraje regionů se dají dál zpřesňovat. Řádky pravidel, které se opíraj�
 sloupci `opora` poznámku „okraj orientačně“; jde hlavně o Podyjí, Jesenicko, Šumpersko, Kravařsko, hranici Horácka
 s Podhoráckem a okraje Drahanska.
 
+Na hranici Horní Hané a Hřebečska se oba místopisné soupisy shodují na pěti sídlech v obcích Líšnice a Pavlov.
+Mapa k Hřebečsku řadí právě těchto [pět katastrů](../cesko/hrebecsko.md#mohelnicko), vlastní Pavlov zůstává v Horní Hané.
+Na Drahansku prameny samostatně popisují šest vsí [brodeckého jazykového ostrova](../cesko/hrebecsko.md#konicko).
+Počet se mění podle období, zejména kvůli jazykovému vývoji v Labuticích.
+
+[Kravařsko, Lašsko a Valašsko](kravarsko_a_lassko.md) se překrývají v popisech Příborska,
+Štramberska a Frenštátska. Na západě mapa vychází z širšího Mňukova vymezení kolem Oder.
+Jedenáct katastrů až po Heřmánky přechází z Jesenicka do Kravařska s přechodnou šrafou.
+Výběr podle místopisu Oderska je přibližný, správní příslušnost sama národopisnou hranici neurčuje.
+Lipná a Vítkov zůstávají na Jesenicku. Na východě se šrafa v Příboře a Štramberku vztahuje
+ke Kravařsku, ve Lhotce a Pstruží k Valašsku podle tanečních dokladů z pomezí u Jelínkové.
+
 ## 4. Co zbývá z pramenů
 
 Soupisy obcí po celých regionech zatím jsou jen pro Slovácko. Pro ostatní hledat nejdřív tyto tituly:
 
 - J. Štika: *Etnografický region Moravské Valašsko* (Ostrava 1973);
+- pro Kravařsko jmenné soupisy k Beckovu vymezení z roku 1854 a k rozšíření u J. Mňuka
+  v publikaci *Moravské Kravařsko* (1898);
 - O. Pisch: studie o hanáckém kroji a jeho druzích (1909) s mapou okrsků, uložená v Moravském zemském muzeu;
 - *Lidová kultura. Národopisná encyklopedie Čech, Moravy a Slezska* (2007), hesla jednotlivých oblastí;
 - R. Jeřábek v *Lidové kultuře na Moravě* (2000), s. 9–29 (`literatura/nulk_digitalni_knihovna/`).
