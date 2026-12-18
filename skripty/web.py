@@ -60,7 +60,7 @@ def rozcestnik(mapy, obsahy):
     popis = f"Mapy národopisných regionů volně ke stažení a k tisku jako plakát: {nazvy}."
     uvod = f"""<p class="lead">Mapy národopisných regionů volně ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je
 použít v dalších materiálech: {e(nazvy)}. U každé mapy najdete PDF pro tisk, prameny a postup, jak vznikla.</p>
-<p class="uvod">Kdo potřebuje mapu s regiony rozdělenými jinak nebo v jiném vzhledu, najde v <a href="{REPO}">repozitáři projektu</a>
+<p class="uvod">Kdo chce změnit členění regionů nebo vzhled mapy, najde v <a href="{REPO}">repozitáři projektu</a>
 data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
 <a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>"""
     karty = '<div class="grid">\n' + "\n".join(f"""<article class="card" id="{m.KOD}">

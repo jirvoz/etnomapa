@@ -11,8 +11,8 @@ from koncept_prehledny import prehledna
 from koncepty_spolecne import ZDROJE, nacti
 
 MAPA = katalog.mapa_skriptu(__file__)
-POZN = (f"Verze {MAPA.VERZE} · hranice podle Lidových tanců z Čech, Moravy a Slezska (NÚLK 1994–1997), R. Jeřábka 2007, R. Malacha "
-        "a M. Války 2015 a dalších pramenů, vedené po katastrech, na okrajích přibližné")
+POZN = (f"Verze {MAPA.VERZE} · hranice podle Lidových tanců z Čech, Moravy a Slezska (NÚLK 1994–1997), R. Jeřábka (2007), R. Malacha "
+        "a M. Války (2015) a dalších pramenů, vedené po hranicích katastrů, na okrajích přibližné")
 
 
 def main():

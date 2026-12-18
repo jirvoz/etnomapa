@@ -11,8 +11,8 @@ from koncept_prehledny import prehledna
 from koncepty_spolecne import ZDROJE, nacti
 
 MAPA = katalog.mapa_skriptu(__file__)
-POZN = (f"Verze {MAPA.VERZE} · Čechy podle Kartografie Praha a J. Vařeky 2007, místy upřesněno podle místopisů a krojů. "
-        "Morava a Slezsko podle mapy Moravy. Hranice jsou přibližné.")
+POZN = (f"Verze {MAPA.VERZE} · Čechy podle Kartografie Praha a J. Vařeky (2007), s upřesněním podle místopisů a krojů. "
+        "Morava a Slezsko podle vlastní mapy Moravy a Slezska. Hranice jsou přibližné.")
 
 
 def main():

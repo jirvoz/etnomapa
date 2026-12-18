@@ -12,7 +12,7 @@ MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
 
 KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
-     "21 regionů na stínovaném reliéfu, s městy a řekami; tenkou čarou podregiony Slovácka. List je A3 na šířku, "
+     "21 regionů na stínovaném reliéfu, s městy a řekami; tenkou čarou podregiony Slovácka. Mapa je ve formátu A3 na šířku "
      "v měřítku 1 : 880 000.",
      "Celá Morava i České Slezsko na jednom listu, bez prázdných míst. Oblasti, které se po roce 1945 nově osídlily, mají "
      "tlumenou barvu a šrafu, takže se od ostatních na první pohled liší.",
@@ -31,8 +31,8 @@ NAHLED = "koncept_A_prehledna"
 UVOD = f"""<p class="lead">Mapa národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900 – Hané, Valašska, Slovácka,
 Lašska, Horácka, Brněnska, Těšínska a dalších – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít
 v dalších materiálech.</p>
-<p class="uvod">Prameny dělí Moravu různě a málokterý kreslí hranice po obcích. Tahle mapa je proto skládá z několika pramenů
-a na okrajích regionů je přibližná. Kdo ji chce rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty
+<p class="uvod">Prameny dělí Moravu různě a jen málokterý uvádí jednotlivé obce. Hranice na mapě proto vycházejí
+z několika pramenů a na pomezí regionů jsou přibližné. Kdo chce oblasti vymezit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty
 i návod (soubor <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
 licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
@@ -105,8 +105,8 @@ def oddily():
     plocha, obce, ku = (sum(s[k] for s in stat.values()) for k in ("plocha", "obce", "ku"))
     po_1945 = sum(stat[r]["plocha"] for r in MAPA.PO_1945)
     return [
-        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
-terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p>
+        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
         ("regiony", "Regiony", "Regiony na mapě", f"""<div class="tiles">
@@ -116,8 +116,8 @@ terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p
 <div class="tile"><b>{round(100 * po_1945 / plocha)} %</b><span>území se po roce 1945 nově osídlilo (na mapě šrafou)</span></div>
 </div>
 {regiony}
-<p class="pozn">Šrafou jsou {W.e(", ".join(MAPA.PO_1945))}: žilo tu převážně německé obyvatelstvo, po roce 1945 odsunuté, a místní tradice
-se tím přerušila. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
+<p class="pozn">Šrafa označuje tyto regiony: {W.e(", ".join(MAPA.PO_1945))}. Žilo zde převážně německé obyvatelstvo.
+Jeho odsun po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
         ("deleni", "Různá dělení", "Jak Moravu dělí prameny", f"""<p>Národopisné oblasti nemají ostré hranice a prameny se liší v tom, kolik jich je
 i kam sahají. Pořadí nevyjadřuje jejich váhu.</p>
@@ -129,8 +129,8 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 <li>Regiony se skládají z <strong>katastrálních území</strong>. Zařazené jsou po správních obvodech obcí s pověřeným úřadem a tam, kde hranice
 vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je
 <a href="{W.REPO}/blob/main/mapy/morava/seznamy_obci/pravidla_zarazeni.csv">v repozitáři</a>.</li>
-<li>Přednost má slovní vymezení a jmenované obce v Lidových tancích (NÚLK). Kde chybí, vede hranice podle přehledných map v měřítku
-1 : 900 000 a menším, a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
+<li>Přednost mají slovní vymezení regionů a výčty obcí v Lidových tancích (NÚLK). Kde chybí, vede hranice podle přehledných map v měřítku
+1 : 900 000 a menším a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
 <li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku.</li>
 <li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem
 a na obou okrajích Kravařska. J. Mňuk k němu řadil i okolí Oder a Příbora. Z. Jelínková zahrnuje Příbor

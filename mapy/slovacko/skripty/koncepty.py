@@ -2076,7 +2076,7 @@ def koncept_L(D):
                  zorder=8)
     yv = yt - rh * 9 - 6.6
     kw = dict(family=font, color="#b4b9c2", zorder=8)
-    yv -= blok(axv, lx, yv, "čára: nejnižší až nejvyšší místo podregionu · kroužek: medián (polovina území leží níž) · "
+    yv -= blok(axv, lx, yv, "čára: rozsah nadmořských výšek podregionu · kroužek: medián (polovina území leží níž) · "
                "výšky povrchu včetně lesa", Lw - 2, 5.4, va="top", lh=1.2, **kw) + 2.4
     for barva, styl, sila, text in (
             (BARVY_L["Uherskobrodsko"], (0, (2.6, 1.7)), 0.62,
@@ -2085,12 +2085,12 @@ def koncept_L(D):
         axv.plot([lx, lx + 9], [yv, yv], color=barva, lw=sila, ls=styl, zorder=8)
         axv.text(lx + 11, yv, text, va="center", fontsize=5.4, **kw)
         yv -= 4.3
-    blok(axv, lx, yv + 1.6, f"Řezy jdou po {p['krok_radku'] * D['dem_krok']:.0f} m, výšky jsou {p['prevyseni']:.0f}× "
-         f"převýšené. Pohled je šikmý od jihu: vzdálenosti od severu k jihu jsou zkrácené na "
-         f"{p['zkraceni'] * 100:.0f} %, měřítko platí od západu k východu.", Lw - 2, 5.4, va="top", lh=1.2, **kw)
+    blok(axv, lx, yv + 1.6, f"Rozestup řezů je {p['krok_radku'] * D['dem_krok']:.0f} m. Výšky jsou {p['prevyseni']:.0f}× "
+         f"zvětšené. Při pohledu od jihu se vzdálenosti od severu k jihu zkracují na "
+         f"{p['zkraceni'] * 100:.0f} %. Měřítko platí od západu k východu.", Lw - 2, 5.4, va="top", lh=1.2, **kw)
     meritko_graficke(axv, okr + 4, okr + pata + 4.5, M, km=(0, 5, 10, 20), font=font, fs=5.8, barva=svetla, svetla=TMA_L,
                      popis_meritka=False, vyska=1.3)
-    axv.text(okr + 4, okr + pata + 2.6, f"1 : {M:,}".replace(",", " ") + " od západu k východu (při tisku A3)", ha="left",
+    axv.text(okr + 4, okr + pata + 2.6, f"1 : {M:,}".replace(",", " ") + " od západu k východu (při tisku na A3)", ha="left",
              va="center", fontsize=5.4, family=font, color="#b4b9c2", zorder=8)
 
     # --- tiráž pod mapou

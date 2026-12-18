@@ -64,9 +64,9 @@ KONCEPTY = [
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
     ("G", "koncept_G_jednoducha", "Jednoduchá",
      "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř, takže nepotřebuje legendu, patnáct měst "
-     "a obcí a řeky Morava, Dyje a Olšava. List je A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
+     "a obcí a řeky Morava, Dyje a Olšava. Mapa má formát A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
      "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, "
-     "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF se dá vytisknout i velká.",
+     "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF ji lze vytisknout i ve velkém formátu.",
      "Jen nejdůležitější města a obce, žádné další dědiny, krojové okrsky ani přechodná pásma. Hranice jsou zaoblené, takže se nehodí "
      "k hledání konkrétní obce."),
     ("H", "koncept_H_nastenna", "Nástěnná",
@@ -79,7 +79,7 @@ KONCEPTY = [
      "Formát na výšku, ploché syté barvy, zaoblené tvary, velká typografie a devět karet podregionů "
      "s jejich středisky a tím, čím jsou známé.",
      "Nejvíc „plakátový“, čitelný na první pohled, dobře se tiskne i v menším formátu.",
-     "Jen hlavní města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
+     "Jen vybraná města, žádné dědiny; tvary jsou zjednodušené, takže se nehodí k hledání konkrétní obce."),
     ("J", "koncept_J_stara_mapa", "Stará mapa",
      "Pergamen, kopečková kresba hor, akvarelově lemované hranice, kartuš s titulem, růžice a zeměpisná síť.",
      "Dekorativní, hodí se do interiéru; připomíná staré mapy Moravy (Komenský, Müller).",
@@ -94,9 +94,9 @@ KONCEPTY = [
      "Krojové okrsky neukazuje."),
     ("L", "koncept_L_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
-     "Barva čáry je podregion; kde čára změní barvu, začíná jiný. Legenda je zároveň graf nadmořských výšek "
+     "Barva čáry označuje podregion. Změna barvy vyznačuje jeho hranici. Legenda je zároveň graf nadmořských výšek "
      "podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m).",
-     "Výrazný dekorativní plakát, ukazuje, jak se Slovácko zvedá od nivy Moravy a Dyje k Bílým Karpatům. Čárovou "
+     "Výrazný dekorativní plakát ukazuje, jak se Slovácko zvedá od niv Moravy a Dyje k Bílým Karpatům. Čárovou "
      "kresbu zvládne i kreslicí plotr.",
      "Tmavý podklad znamená při tisku hodně barvy. Za hřebeny je kresba zakrytá, takže z mapy nejde přesně vyčíst, "
      "kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."),
@@ -108,23 +108,23 @@ POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třiná
 TITUL = "Etnografická mapa – národopisné regiony Slovácka"       # titulek v prohlížeči a při sdílení
 NADPIS = "Etnografická mapa"
 POPIS = (f"Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} podob mapy od podrobné po uměleckou, "
-         "zajímavosti a sporná území s různými názory pramenů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.")
+         "zajímavosti a sporná území s přehledem různých názorů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.")
 POPIS_KRATCE = (f"Mapa národopisných regionů Slovácka volně ke stažení: {POCET} podob mapy k tisku, zajímavosti a sporná území "
-                "s různými názory pramenů.")
+                "s přehledem různých názorů.")
 # karta na rozcestníku, když je na webu víc map
 ROZCESTNIK = (f"Devět podregionů od Podluží po Luhačovské Zálesí v podrobnosti jednotlivých obcí a katastrů. {POCET.capitalize()} podob "
-              "mapy od podrobné po uměleckou, zajímavosti a sporná území s názory pramenů.")
+              "mapy od podrobné po uměleckou, zajímavosti a sporná území s přehledem různých názorů.")
 NAHLED = "koncept_B_atlasova_s_reliefem"      # podoba mapy pro kartu na rozcestníku a pro sdílení
 UVOD = f"""<p class="lead">Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem
 a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení
 pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu {POCET} podob
 mapy s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů.</p>
-<p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo potřebuje mapu
-s regiony rozdělenými jinak nebo jen v jiném vzhledu, najde v <a href="{W.REPO}">repozitáři projektu</a> data,
+<p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo chce změnit
+členění regionů nebo vzhled mapy, najde v <a href="{W.REPO}">repozitáři projektu</a> data,
 skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
-<p class="uvod">Kdo chce hotový tištěný plakát bez vlastní práce, tomu tisk za úplatu zprostředkuji.
-Podněty ke zlepšení map nebo projektu, dotazy i zájem o tisk posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
+<p class="uvod">Tisk plakátu vám za úplatu zprostředkuji.
+Pokud máte zájem o tisk, dotaz nebo návrh na zlepšení, napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Mapy a texty smíte šířit a upravovat, i komerčně, pod licencí
 CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
 
@@ -359,11 +359,11 @@ def oddily():
         f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
     z_html = "".join(f"<li>{z}</li>" for z in ZAJIMAVOSTI)
     return [
-        ("mapy", "Mapy", f"{POCET.capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy kreslí stejná data a stejné hranice, liší se jen pojetím. Seřazené jsou od nejpraktičtější
-po nejvíc uměleckou.
-Náhledy jsou ve formátu A3, jednoduchá mapa G ve formátu A5; plakát se z vektorového PDF zvětší na A1 až B0.
+        ("mapy", "Mapy", f"{POCET.capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
+Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty.
+Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0.
 Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím se otevře velký obrázek.
-Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzivou jsou popsané krojové okrsky.</p>
+Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
         ("zajimavosti", "Zajímavosti", "Slovácko v číslech a zajímavosti", f"""<div class="tiles">
@@ -404,9 +404,10 @@ vesnice, které jsou dnes sloučené, a velká města zasahují do více oblast�
 Niederleho krojové typy (1923) a další práce; kde se prameny rozcházejí, je katastr označený jako sporný.
 Tabulka má dvanáct pramenů včetně Klvaňových krojových okrsků z roku 1899 a seznamu obcí z nominace verbuňku.</li>
 <li>Mapa je v lokálním příčném Mercatorově zobrazení se středem na Slovácku, takže sever míří přesně nahoru.
-Na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
-<li>Zařazení je porovnané se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
-kraje 2017 a Jeřábkova mapa): každá je umístěná do souřadnic a po katastrech je z ní přečtené, kam kterou obec kreslí.</li>
+Při tisku na formát A0 vychází měřítko zhruba 1 : 105 000.</li>
+<li>Zařazení obcí jsem porovnal se čtyřmi mapami (Folklorní mapa Moravy J. Plocka, Malach–Válka 2015, atlas Jihomoravského
+kraje 2017 a Jeřábkova mapa). Každou mapu jsem zasadil do souřadnicového systému a u jednotlivých katastrů zjistil,
+do kterého regionu je mapa řadí.</li>
 </ul>"""),
 
         ("prameny", "Prameny", "Prameny a podklady", W.prameny(PRAMENY) + """

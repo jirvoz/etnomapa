@@ -19,29 +19,29 @@ PRAVIDLA = f"{W.REPO}/blob/main/mapy/slovensko/seznamy_obci/pravidla_zarazeni.cs
 KONCEPTY = [
     ("A", "koncept_A_tradicne_regiony", "Tradiční regiony",
      f"{len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století na stínovaném reliéfu, s městy a řekami. "
-     "List je A3 na šířku, v měřítku 1 : 1 080 000, texty jsou slovensky.",
+     "Mapa je ve formátu A3 na šířku v měřítku 1 : 1 080 000. Texty jsou slovensky.",
      "Odpovídá členění, se kterým pracuje národopisná literatura. Hodí se ke krojům, zvykům a lidové kultuře vůbec.",
      "Literatura vymezuje regiony slovně, na okrajích jsou proto hranice přibližné a vedou převážně podle bývalých žup. "
      "Popsaná jsou jen města."),
     ("B", "koncept_B_kulturne_regiony_2025", "Dnešní regiony",
-     f"{len(MAPA.REGIONY)} kulturních regionů Slovenska na stínovaném reliéfu, s městy a řekami. List je A3 na šířku, v měřítku "
-     "1 : 1 080 000, texty jsou slovensky.",
-     "Každá obec je zařazená podle soupisu z roku 2025. Hodí se k dnešnímu folklornímu dění, výuce a cestování.",
+     f"{len(MAPA.REGIONY)} kulturních regionů Slovenska na stínovaném reliéfu, s městy a řekami. Mapa je ve formátu A3 na šířku v měřítku "
+     "1 : 1 080 000. Texty jsou slovensky.",
+     "Každá obec je zařazená podle soupisu z roku 2025. Mapa se hodí k výuce, k cestování i pro přehled o současném folklorním dění.",
      "Historické stolice a župy nebere v úvahu, takže se od starších národopisných prací liší. Popsaná jsou jen města."),
 ]
 
 TITUL = "Etnografická mapa – tradiční a dnešní regiony Slovenska"
 NADPIS = "Etnografická mapa Slovenska"
 POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
-         "a k tisku jako plakát: od Záhorie po Šariš a Zemplín. Přehled regionů, prameny a postup.")
+         "a k tisku jako plakát: od Záhoria po Šariš a Zemplín. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = "Mapy tradičních a dnešních regionů Slovenska volně ke stažení a k tisku."
 ROZCESTNIK = (f"Dvě členění: {len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století a {len(MAPA.REGIONY)} dnešních "
               "kulturních regionů podle soupisu obcí z roku 2025. Texty na mapách jsou slovensky.")
 NAHLED = "koncept_A_tradicne_regiony"
-UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhorie přes Liptov a Horehronie po Šariš a Zemplín – volně
+UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhoria přes Liptov a Horehronie po Šariš a Zemplín – volně
 ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech. Texty na mapách jsou slovensky.</p>
 <p class="uvod">Mapa A ukazuje tradiční etnografické regiony první poloviny 20. století, jak je popisuje národopisná literatura.
-Mapa B ukazuje kulturní regiony, ke kterým se obce hlásí dnes. V čem se liší, je v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
+Mapa B ukazuje kulturní regiony, ke kterým se obce hlásí dnes. Rozdíly mezi mapami popisuji v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
 Slovensko rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> skripty i návod (soubor
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ZBGIS®, OpenStreetMap a Copernicus. Smíte je šířit a upravovat, i komerčně, pod
@@ -107,12 +107,12 @@ def oddily():
     tradicni, _ = W.tabulka_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI)
     dnesni, _ = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
     return [
-        ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
-terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p>
+        ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
-        ("srovnani", "Srovnání", "V čem se obě členění liší", f"""<p>Tradiční regiony vycházejí většinou z bývalých žup. Dnešní regiony
-se řídí tím, k jakému regionu se lidé hlásí, a terénem, povodím a cestami; župy neberou v úvahu. Hranice se liší hlavně na západě
+        ("srovnani", "Srovnání", "V čem se obě členění liší", f"""<p>Tradiční regiony vycházejí většinou z bývalých žup. Dnešní členění
+zohledňuje terén, povodí, cesty i to, ke kterému regionu se lidé hlásí. Z hranic žup nevychází. Hranice se liší hlavně na západě
 a ve středu Slovenska, jinde se obě členění v hlavních rysech kryjí.</p>
 {W.tabulka(["Mapa A – tradiční regiony", "Mapa B – dnešní regiony"], [(f"<strong>{e(a)}</strong>", e(b)) for a, b in SROVNANI])}"""),
 

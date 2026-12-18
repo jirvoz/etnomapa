@@ -15,7 +15,7 @@ CECHY = MAPA.LEGENDA[:MAPA.LEGENDA.index("Slovácko")]      # dál následují r
 KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
      "Národopisné oblasti Čech, Moravy a Slezska na stínovaném reliéfu, s městy a řekami; čárkovaně užší oblasti (Chodsko, "
-     "Plzeňsko, Blata a další) a podregiony Slovácka. List je A3 na šířku, v měřítku 1 : 1 240 000.",
+     "Plzeňsko, Blata a další) a podregiony Slovácka. Mapa je ve formátu A3 na šířku v měřítku 1 : 1 240 000.",
      "Celá republika na jednom listu. Je vidět i přesah Hřebečska přes zemskou hranici.",
      "V Čechách vedou hranice většinou po správních obvodech, takže se mapa nehodí k určení, kam patří konkrétní obec. "
      "Popsaná jsou jen města."),
@@ -31,9 +31,9 @@ ROZCESTNIK = (f"Celá republika na jednom listu: {len(CECHY)} širších oblast�
 NAHLED = "koncept_A_prehledna"
 UVOD = f"""<p class="lead">Mapa národopisných oblastí celé České republiky – od Chodska a Plzeňska přes Podkrkonoší a Horácko po Hanou, Valašsko
 a Slovácko – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.</p>
-<p class="uvod">Čechy nemají tak ustálené národopisné dělení jako Morava: prameny jmenují řadu oblastí, plochou jich ale vymezují jen
-několik. Mapa proto ukazuje širší oblasti s přibližnou hranicí. Bez barvy zůstávají místa, jejichž zařazení je dosud otevřené.
-Kdo ji chce rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor
+<p class="uvod">Čechy nemají tak ustálené národopisné dělení jako Morava: prameny jmenují řadu oblastí, hranice však vyznačují
+jen u několika z nich. Mapa proto ukazuje širší oblasti s přibližnou hranicí. Bez barvy zůstávají místa, jejichž zařazení je dosud otevřené.
+Kdo chce oblasti vymezit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> data, skripty i návod (soubor
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapa je kreslená z otevřených dat ČÚZK, OpenStreetMap a Copernicus. Smíte ji šířit a upravovat, i komerčně, pod
 licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licence a podkladová data</a>.</p>"""
@@ -84,8 +84,8 @@ def oddily():
     cechy = sum(s["plocha"] for s in stat.values())
     morava = MAPA.LEGENDA[len(CECHY):]
     return [
-        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Z vektorového PDF se dá vytisknout na A3 i zvětšit na A1 až B0; jen stínování
-terénu je vložený obrázek. Kliknutím na mapu se otevře velký obrázek.</p>
+        ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
         ("regiony", "Oblasti", "Oblasti na mapě", f"""<div class="tiles">
@@ -112,8 +112,9 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 <li>Širší oblasti Čech vycházejí z přehledné mapy Kartografie Praha, užší oblasti uvnitř nich z mapy J. Vařeky.</li>
 <li>Obě mapy jsou v malém měřítku a přehledná je schematická. Hranice proto vedou <strong>po správních obvodech</strong> obcí s pověřeným
 úřadem, místy po obcích nebo katastrech, a proti předlohám se můžou lišit o několik kilometrů.</li>
-<li>Pár obvodů na okrajích Kraje pražského, Polabí a Podorlicka je doplněných, aby oblast souvisela; v
-<a href="{W.REPO}/blob/main/mapy/cesko/seznamy_obci/pravidla_zarazeni.csv">tabulce zařazení</a> to mají napsané.</li>
+<li>Aby každá oblast tvořila souvislé území, doplnil jsem na okrajích Kraje pražského, Polabí a Podorlicka několik obvodů.
+Tyto úpravy uvádím v
+<a href="{W.REPO}/blob/main/mapy/cesko/seznamy_obci/pravidla_zarazeni.csv">tabulce zařazení</a>.</li>
 <li>Hřebečsko zasahuje podle Jeřábka také na Lanškrounsko a východně od Poličky. Jednotlivé vsi uvádějí
 český a německý místopis historického jazykového ostrova.</li>
 <li>Blata, Kozácko a Doudlebsko leží v mapě uvnitř Povltaví. U Skalice popsala E. Fryšová blatský kroj ve vsi
