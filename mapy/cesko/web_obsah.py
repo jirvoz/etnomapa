@@ -40,7 +40,7 @@ licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licen
 
 DELENI = [
     ("J. Vařeka (Národopisná encyklopedie, 2007)",
-     "Osm oblastí s plochou: Chebsko, Chodsko, Plzeňsko, Podkrkonoší, Blata, Kozácko, Doudlebsko a České Horácko. Další jen jménem: "
+     "Plochou osm oblastí: Chebsko, Chodsko, Plzeňsko, Podkrkonoší, Blata, Kozácko, Doudlebsko a České Horácko. Další jen jménem: "
      "Podkrušnohoří, Podještědí, Pojizeří, Podřipsko, Polabí, Podorlicko, Podbrdsko, Podblanicko, Prácheňsko, Pošumaví."),
     ("R. Jeřábek, J. Vařeka, J. Woitsch (Atlas krajiny ČR, 2009)",
      "Stejné pojetí pro celou republiku na jedné mapě 1 : 1 500 000."),

@@ -18,7 +18,7 @@ POZN = (f"Verze {MAPA.VERZE} · Čechy podle Kartografie Praha a J. Vařeky (200
 def main():
     prehledna(nacti(MAPA, 90), "koncept_A_prehledna", (0, 1200), 1240000, MAPA.BARVY, "ČESKO",
               "národopisné oblasti Čech, Moravy a Slezska", POZN, ZDROJE, MAPA.LEGENDA, sloupcu=6, mesto_od=12000,
-              vysvetlivky=[("srafa", "původně převážně německé\nobyvatelstvo, po roce 1945 nově osídleno"),
+              vysvetlivky=[("srafa", "původně převážně německé\nobyvatelstvo, po roce 1945 nové osídlení"),
                            ("prechod", "přechodné pásmo"), ("podoblast", "oblasti J. Vařeky, podregiony Slovácka"),
                            ("prazdne", "dosud nezařazené území")],
               nazvy={"Krnovsko – Osoblažsko": "Krnovsko –\nOsoblažsko", "Těšínské Slezsko": "Těšínské\nSlezsko",

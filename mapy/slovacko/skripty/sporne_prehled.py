@@ -513,10 +513,10 @@ BODY = [
               "rozlišuje jih, sever a Vracov.",
               "NÚLK (2000–2002) jmenuje jako subregiony i Veselsko a Uherskoostrožsko a dělí Kyjovsko na severní a jižní."]),
             ("Krojové okrsky",
-             ["J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je seskupil do osmi skupin. Je to jediné "
+             ["J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je sdružil do osmi skupin. Je to jediné "
               "členění se seznamem obcí pro celé Slovácko.",
               "Slovácké muzeum s okrsky pracuje dodnes (M. Kondrová 2004). Část z nich je historická, například žeravský "
-              "a bohuslavský kroj už zanikl."]),
+              "a bohuslavský kroj už zanikly."]),
         ])],
         mapy=["**Plocek 2002:** čtyři oblasti (Uherskohradišťsko, Uherskobrodsko, Strážnicko, Kyjovsko).",
               "**Malach–Válka 2015, Jeřábek, atlas JMK 2017:** Dolňácko uvnitř nedělí."]),

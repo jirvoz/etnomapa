@@ -136,7 +136,7 @@ def koncept_A(D):
     axv = osy_volne(fig)
     px = W - 8 - pw
     axv.text(px, H - 15, "SLOVÁCKO", fontsize=22, family="Open Sans", weight="extra bold", color="#1b1b1b", va="center")
-    axv.text(px, H - 24, "všechny dědiny · regiony a krojové okrsky", fontsize=7, family="Open Sans", color="#222", va="center")
+    axv.text(px, H - 24, "všechny dědiny · podregiony a krojové okrsky", fontsize=7, family="Open Sans", color="#222", va="center")
     y = H - 33
     for r in LEGENDA:
         ctverec(axv, px + 2.6, y, 4.4, BARVY_A[r], ztmav(BARVY_A[r], 0.45))
@@ -263,7 +263,7 @@ def koncept_B(D):
 
     axv = osy_volne(fig)
     axv.text(9, 25.8, "SLOVÁCKO", fontsize=27, family="Open Sans", weight="extra bold", color="#2b211c", va="center")
-    axv.text(9, 16.2, "národopisné podoblasti moravského Slovácka", fontsize=8.5, family="Noto Serif", style="italic",
+    axv.text(9, 16.2, "národopisné podregiony moravského Slovácka", fontsize=8.5, family="Noto Serif", style="italic",
              color="#2b211c", va="center")
     x0, wbox = 100, 33
     for i, r in enumerate(LEGENDA):
@@ -275,7 +275,7 @@ def koncept_B(D):
             axv.text(xx + 8, yy - 1.7, pr[0], fontsize=5.2, family="Open Sans", style="italic", va="center", color="#333")
     xx, yy = x0 + 4 * (wbox + 2), 18
     axv.add_patch(Rectangle((xx, yy - 2.6), 6.5, 5.2, fc="#ddd", ec="#777", hatch="////", lw=0.4))
-    axv.text(xx + 8, yy, "přechodné pásmo,\nnově po r. 1945", fontsize=5.4, family="Open Sans", va="center", color="#111",
+    axv.text(xx + 8, yy, "přechodné pásmo nebo\ntradice přenesená po r. 1945", fontsize=5.4, family="Open Sans", va="center", color="#111",
              linespacing=1.0)
     meritko_graficke(axv, 289, 23.2, M, km=(0, 5, 10, 20, 30), font="Open Sans", fs=5.8)
     # tiráž přes celou šířku mapy
@@ -1837,7 +1837,7 @@ def koncept_K(D):
                      weight="bold", color=vz, zorder=8)
         x += sirka_mm(axv, t) + 3.2
     axv.text(x - 1.2, yv, "obyvatel", ha="left", va="baseline", fontsize=5.4, family=font, color=tmava, zorder=8)
-    rt = zalom(axv, "velikost jména podle počtu obyvatel katastru (sčítání 2021); jméno stojí ve svém katastru, "
+    rt = zalom(axv, "velikost jména podle počtu obyvatel katastru (sčítání 2021); jméno stojí ve svém katastru; "
                "kde se tam nevejde, přesahuje k sousedům", Lw - 4, 5.4, family=font)
     axv.text(lx + 2, yv - 2.2, "\n".join(rt), ha="left", va="top", fontsize=5.4, family=font, color=tmava, zorder=8,
              linespacing=1.12)
@@ -1845,7 +1845,7 @@ def koncept_K(D):
     radky = [("MĚSTO", "normal", ztmav(vz, 0.62), "tmavším odstínem města"),
              ("DĚDINA", "italic", vz, "kurzívou přechodné pásmo nebo tradice přenesená po roce 1945"),
              ("BARVA", "normal", BARVY_K["Strážnicko"],
-              "barva písma je podregion; odstíny se střídají jen proto, aby se sousední jména nespojila")]
+              "barva písma označuje podregion; odstíny se střídají jen proto, aby se sousední jména nespojila")]
     for vzor, styl, c, text in radky:
         axv.text(lx + 2, yv, vzor, ha="left", va="center", fontsize=8.2, family=font, weight="bold", style=styl, color=c,
                  zorder=8)

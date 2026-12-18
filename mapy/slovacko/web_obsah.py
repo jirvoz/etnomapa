@@ -48,7 +48,7 @@ KONCEPTY = [
      "Levný barevný tisk: potištěno je jen asi 40 % listu, většinou světlými tóny, zbytek zůstává bílý; tiskne se "
      "proto jako barevná grafika, ne jako plnobarevný tisk. Černé popisky na téměř bílém podkladu se dobře čtou "
      "a mapa snese i obyčejný papír.",
-     "Výtvarně střízlivá, bez reliéfu a silnic. Podregiony drží pohromadě hlavně lem, světlý tón plochy může na slabší "
+     "Výtvarně střízlivá, bez reliéfu a silnic. Podregiony drží pohromadě hlavně lem; světlý tón plochy může na slabší "
      "tiskárně skoro zmizet."),
     ("E", "koncept_E_usporna_s_reliefem", "Úsporná s reliéfem",
      "Tatáž mapa se šedým stínováním terénu a s vrcholy. Za hranicí Slovácka stíny během několika kilometrů "
@@ -63,7 +63,7 @@ KONCEPTY = [
      "Vytiskne se na každé černobílé tiskárně a snese i kopírku; hodí se do školy, na vývěsku nebo k vybarvení.",
      "Střízlivá, bez výtvarného pojetí; jen města a názvy podregionů, žádné dědiny ani přechodná pásma."),
     ("G", "koncept_G_jednoducha", "Jednoduchá",
-     "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř, takže nepotřebuje legendu, patnáct měst "
+     "Mapa pro malé formáty: devět barevných ploch s názvem přímo uvnitř (legenda proto není potřeba), patnáct měst "
      "a obcí a řeky Morava, Dyje a Olšava. Mapa má formát A5 na šířku, písmo je vzhledem k mapě velké a hranice jsou zjednodušené.",
      "Čitelná i jako pohlednice (A6), v brožuře, v prezentaci nebo jako obrázek v článku; snese i černobílý tisk, "
      "protože podregiony určují názvy, ne jen barvy. Z vektorového PDF ji lze vytisknout i ve velkém formátu.",
@@ -86,17 +86,17 @@ KONCEPTY = [
      "Stylizace je na úkor přesnosti čtení; drobné popisky jsou na texturovaném pozadí hůř čitelné."),
     ("K", "koncept_K_ze_jmen", "Ze jmen",
      "Typografická mapa: každý katastr nese jméno své dědiny nebo města, velikost písma odpovídá počtu obyvatel "
-     "katastru (sčítání 2021), barva písma podregion. Hranice se nekreslí, řeky jsou napsané svým jménem podél "
+     "katastru (sčítání 2021), barva písma podregionu. Hranice se nekreslí, řeky jsou napsané svým jménem podél "
      "toku, kurzívou jsou přechodná pásma a tradice přenesená po roce 1945.",
      "Výrazný dekorativní plakát; každý si v něm najde svou dědinu a mapa sama říká, že Slovácko tvoří jeho dědiny.",
      "Jména měst se do jejich katastrů nevejdou, proto přesahují k sousedům a jméno nemusí stát přesně na místě "
-     "dědiny. Malé dědiny jsou napsané drobně, nejlíp mapa vynikne na A1 až A0. "
+     "dědiny. Malé dědiny jsou napsané drobně; nejlíp mapa vynikne na A1 až A0. "
      "Krojové okrsky neukazuje."),
     ("L", "koncept_L_rezy_krajinou", "Řezy krajinou",
      "Mapa jen z čar: každá čára je výškový řez terénem od západu k východu, viděný šikmo od jihu a převýšený. "
      "Barva čáry označuje podregion. Změna barvy vyznačuje jeho hranici. Legenda je zároveň graf nadmořských výšek "
      "podregionů, od Podluží (150–293 m) po Moravské Kopanice (330–911 m).",
-     "Výrazný dekorativní plakát ukazuje, jak se Slovácko zvedá od niv Moravy a Dyje k Bílým Karpatům. Čárovou "
+     "Výrazný dekorativní plakát; ukazuje, jak se Slovácko zvedá od niv Moravy a Dyje k Bílým Karpatům. Čárovou "
      "kresbu zvládne i kreslicí plotr.",
      "Tmavý podklad znamená při tisku hodně barvy. Za hřebeny je kresba zakrytá, takže z mapy nejde přesně vyčíst, "
      "kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."),
@@ -168,7 +168,7 @@ ZAJIMAVOSTI = [
     "<strong>jízdu králů</strong> (2011; Vlčnov, Hluk, Kunovice, Skoronice) a spolu s dalšími zeměmi "
     "<strong>modrotisk</strong> (2018; dílna ve Strážnici).",
     "Josef Klvaňa popsal už roku 1899 na Slovácku <strong>28 krojových okrsků</strong> a ke každému vyjmenoval obce; "
-    "v monografii Moravské Slovensko (1918) je seskupil do osmi skupin. Z jeho seznamů vycházejí i hranice na mapě.",
+    "v monografii Moravské Slovensko (1918) je sdružil do osmi skupin. Z jeho seznamů vycházejí i hranice na mapě.",
     "Podle Klvani platilo <strong>„jedna farnost, jeden kroj“</strong>: krojové okrsky se kryly s velkými farnostmi "
     "17. a 18. století, protože různé kroje v jednom kostele by budily posměch.",
     "V <strong>Moravském Žižkově</strong> se nosil dvojí kroj. Obec vznikla koncem 18. století, osadili ji zčásti "
@@ -184,7 +184,7 @@ ZAJIMAVOSTI = [
     "Slovo <strong>Zálesí</strong> se stěhovalo: v 19. století jím F. Bartoš označoval Uherskobrodsko "
     "a Luhačovicko dohromady, dnes patří jen okolí Luhačovic. Atlas krajiny ČR (2009) ho vede jako region vymezený "
     "jen vlastivědným výzkumem, ne jako etnografický region.",
-    "<strong>Hodonín</strong> dal podlužáckému kroji jedno z jmen (Klvaňa mu říká „břeclavsko-hodonský“), "
+    "<strong>Hodonín</strong> dal podlužáckému kroji jedno ze jmen (Klvaňa mu říká „břeclavsko-hodonský“), "
     "mezi obcemi, kde se nosil, ho ale Klvaňa nejmenuje.",
     "Slovácko mělo přesah i za dnešní hranice: na slovenské <strong>Záhorie</strong> a do Rakouska. Podlužácký kroj "
     "se podle Klvani nosil ještě kolem roku 1870 v Cáhnově (Hohenau) a Ranšpurku (Rabensburg).",
@@ -362,7 +362,7 @@ def oddily():
         ("mapy", "Mapy", f"{POCET.capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
 Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty.
 Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0.
-Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím se otevře velký obrázek.
+Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím na náhled mapu zvětšíte.
 Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky.</p>
 {W.karty(MAPA, KONCEPTY)}"""),
 
@@ -383,11 +383,11 @@ Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam 
 <tbody>{''.join(r_html)}</tbody></table></div>
 <p class="pozn">Počty platí pro hranice na mapě. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
-        ("sporne", "Sporná území", "Sporná území: různé názory na rozdělení", f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodová pásma, a badatelé je vedou různě podle toho, zda vycházejí
+        ("sporne", "Sporná území", "Sporná území: různé názory na rozdělení", f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí
 z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe. Tady je {len(SP.BODY)} území, na jejichž zařazení se
 prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z {cislo(n_duk)}
 dokladů ze {n_pram} pramenů pro {n_obci} obcí a ze čtyř map jiných autorů.</p>
-<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, ukazuje u každého
+<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu podregionu; kam ho řadí, ukazuje u každého
 území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>
 {sporne}
 <details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>

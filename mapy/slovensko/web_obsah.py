@@ -53,7 +53,7 @@ VYMEZENI = {
     "Dolný Zemplín": "jih bývalé Zemplínské župy, Východoslovenská nížina",
     "Gemer": "bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou",
     "Hont": "bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron",
-    "Horehronie": "horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; bývalá Zvolenská a Gemerská župa",
+    "Horehronie": "horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; části bývalé Zvolenské a Gemersko-malohontské župy",
     "Horný Zemplín": "sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy",
     "Liptov": "bývalá Liptovská župa v Liptovské kotlině",
     "Malokarpatsko": "vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou",

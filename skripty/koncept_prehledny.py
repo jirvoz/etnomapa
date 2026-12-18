@@ -16,7 +16,7 @@ FONT, KURZIVA = "Open Sans", "Noto Serif"
 
 
 def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroje, legenda, vysvetlivky=(), nazvy=None,
-              mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
+              mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku na A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
               okolni_mesto_od=60000):
     """Nakreslí mapu do koncepty/<soubor>. `stred` je v metrech místního TM, `legenda` seznam regionů, `vysvetlivky` dvojice
     (značka, text) se značkou „srafa“, „prechod“, „podoblast“ nebo „prazdne“, `nazvy` jiné podoby názvů do mapy (zalomení),

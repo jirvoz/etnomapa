@@ -661,7 +661,7 @@ def meritko_graficke(axv, x, y, meritko, km=(0, 10, 20, 30), vyska=1.6, barva="k
     axv.text(x + km[-1] * 1e6 / meritko + 2.4, y + vyska + 0.9, "km", ha="left", va="bottom", fontsize=fs,
              family=font, color=barva, zorder=zorder)
     if popis_meritka:
-        axv.text(x, y - 1.2, f"1 : {int(round(meritko, -3)):,}".replace(",", " ") + " (při tisku A3; na A0 2,83× větší)",
+        axv.text(x, y - 1.2, f"1 : {int(round(meritko, -3)):,}".replace(",", " ") + " (při tisku na A3; na A0 2,83× větší)",
                  ha="left", va="top", fontsize=max(MIN_PISMO, fs * 0.9), family=font, color=barva, zorder=zorder)
 
 

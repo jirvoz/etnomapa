@@ -773,8 +773,8 @@ Dolňácko je největší část Slovácka a prameny ho dělí různě podrobně
 
 **Krojové okrsky**
 
-- J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je seskupil do osmi skupin. Je to jediné členění se seznamem obcí pro celé Slovácko.
-- Slovácké muzeum s okrsky pracuje dodnes (M. Kondrová 2004). Část z nich je historická, například žeravský a bohuslavský kroj už zanikl.
+- J. Klvaňa (1899) popsal na Slovácku 28 krojových okrsků a v roce 1918 je sdružil do osmi skupin. Je to jediné členění se seznamem obcí pro celé Slovácko.
+- Slovácké muzeum s okrsky pracuje dodnes (M. Kondrová 2004). Část z nich je historická, například žeravský a bohuslavský kroj už zanikly.
 
 ### Co ukazují mapy
 
