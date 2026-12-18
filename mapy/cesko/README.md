@@ -63,10 +63,18 @@ Co je potřeba vědět o přesnosti:
   Samostatná ploška Nechanic je záměrná. Pramen nejmenuje okolní vsi. Na Chrudimsku a Nasavrcku
   dokládají zápisy původ tanců, hranice z nich zatím nevyvozujeme.
 
-## 4. Co zbývá z pramenů
+## 4. Podklady k nejistým územím
 
-Doplnit soupisy obcí z [Národopisné encyklopedie](https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/)
-(2007) a literatury u hesel zejména pro Chebsko, Plzeňsko, Podkrkonoší a České Horácko.
-U Chodska zbývá širší okruh vsí na Kdyňsku, Staňkovsku a Horšovskotýnsku.
-U Kozácka zbývá ověřit Radimovice a jméno Mirovice v dobových pramenech, u Blat a Doudlebska
-průběh přechodu na Českobudějovicku.
+Rešerše vychází ze zařazení k 17. 12. 2026. Hranice se při ní neměnily.
+
+- [Bílá místa v Čechách](bila_mista.md) pokrývají všech 99 obvodů s nezařazenými katastry.
+  Tabulky odlišují záznamy z jednotlivých míst od širšího územního srovnání.
+  Na konci je rozpis 15 názvů z historického Vitorazska podle dnešních katastrů.
+- [Orientační hranice a přechody](okraje.md) porovnávají prameny pro 698 KÚ na orientačních
+  okrajích, 126 doplněných kvůli souvislosti a 57 s přechodovou šrafou v celé ČR.
+  Zahrnují také kontrolu jader podle Národopisné encyklopedie a obou břehů Bečvy na Záhoří.
+
+Přímo pojmenovaná místa zahrnují Pořešín u Doudlebska a Paseky nad Jizerou u Podkrkonoší.
+Užší a širší vymezení se rozcházejí například u Chebska. Otevřený zůstává rozsah Chodska
+na Staňkovsku a Horšovskotýnsku, totožnost Radimovic a Mirovic v Legově popisu Kozácka
+i průběh přechodu mezi Blaty a Doudlebskem na Českobudějovicku.

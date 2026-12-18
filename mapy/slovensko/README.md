@@ -73,7 +73,8 @@ Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem 
 - Večelkov, Studená a Slovenské Ďarmoty jsou oddělené části Novohradu: s jeho zbytkem souvisely přes území dnešního Maďarska.
 - Obec patří celá do jednoho regionu, i když její části byly v různých župách (rozhoduje větší část). Výjimkou je Vladiča:
   Horný Zemplín, jen k. ú. Suchá Šariš.
-- 122 obcí a městských částí nemá za rok 1910 samostatné údaje (mladší obce, části Bratislavy a Košic); řadí se podle okresu.
+- U mladších obcí a městských částí se při rekonstrukci používal také dnešní okres. V přepočtu sčítání na novější obce
+  je [99 řádků označených x](obce_1910.md), z nich 30 leží na hranici regionů A.
 - Nejméně jistý je Žitný ostrov: kniha říká jen, že na něj Trnavský region zasahuje.
 
 Obce, u kterých prameny nerozhodují nebo se rozcházejí:
@@ -85,6 +86,21 @@ Obce, u kterých prameny nerozhodují nebo se rozcházejí:
 | Kysak | Šariš (podle župy) | kniha ho jmenuje v kapitole o Abovu (s. 12) |
 | Horné a Stredné Plachtince, Veľká Čalomija | Hont (podle župy) | kniha odtud čerpá pro Novohrad (s. 235) |
 | Matiašovce | Zamagurie (podle *Atlasu*) | kniha odtud čerpá pro Spiš (s. 273) |
+
+K Vaďovcům (KÚ 866687) uvádí [historie obce](https://www.vadovce.sk/old/historia.html), že starší místní kroj
+byl příbuzný myjavskému. Počátkem 20. století začaly dívky a mladé ženy nosit lubinský kroj. Obec tak dokládá
+vazby k oběma místům v různých obdobích. Změna ženského oděvu sama hranici Myjavska neurčuje.
+
+### Rešerše hranic k 17. 12. 2026
+
+- [Srovnání obou map](srovnani.md) zahrnuje všech 3 559 KÚ. Pro každou z 57 kombinací regionů
+  uvádí kapitolu knihy z roku 2012 a příklad sídla ve sčítání z roku 1910.
+- [Pomezí regionů](pomezi.md) rozebírá všechny případy z tabulky výše, Žitný ostrov a další
+  rozdíly včetně všech 64 KÚ z kombinací o méně než deseti katastrech. Hnilec i Kostoľany pod
+  Tribečom měly historickou hranici uvnitř dnešního katastru. V Šuňavě zůstaly dva katastry.
+- [Obce bez samostatného údaje](obce_1910.md) obsahují místní prameny pro všech 30 obcí
+  s označením x na rozhraní regionů. Chvojnica a Vrbová nad Váhom vznikly z částí obcí,
+  které dnes mapa A řadí do různých regionů.
 
 ## 4. Co je jinak než u map v ČR
 
