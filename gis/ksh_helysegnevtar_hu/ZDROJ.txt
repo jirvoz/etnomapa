@@ -1,0 +1,9 @@
+Zdroj: Központi Statisztikai Hivatal (KSH), Magyarország helységnévtára – „A helységek részletes adatai 2026. január 1.
+állapot szerint“. Stránka ke stažení: https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&p_sablon=LETOLTES
+Soubor: https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2026.xlsx
+Staženo: 2026-12-18.
+Obsah: všechny obce Maďarska (3 155): název, kód KSH, právní postavení (főváros, megyei jogú város, város, község), župa,
+okres (járás), rozloha, počet obyvatel (lakónépesség) k 1. 1. 2026, počet bytů a národnostní samosprávy v obci.
+Licence: KSH, podmínky užití https://www.ksh.hu/copyright: obsah webu je pod licencí Creative Commons Attribution 4.0
+International (CC BY 4.0). Povinné uvedení zdroje: „Forrás: KSH“ nebo www.ksh.hu, na webu jako aktivní odkaz.
+Použití v mapě: název, župa a okres obce k pravidlům zařazení, počet obyvatel k popisům sídel a do tabulky regionů.

@@ -132,7 +132,7 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    pravidla zařazení po okresech, správních obvodech, obcích a katastrech (`seznamy_obci/pravidla_zarazeni.csv`; platí
    nejpodrobnější řádek), výjimky po katastrech `seznamy_obci/zarazeni_KU.csv` a zápis všech tří vrstev; o kolik metrů se zjednoduší hranice, říká
    `ZJEDNODUSENI` v `mapa.py`. Katastry, které region zatím nemají, dostanou region „nezařazeno“.
-   Používají ho mapy `morava`, `cesko` a `slovensko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
+   Používají ho mapy `morava`, `cesko`, `slovensko` a `madarsko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
    a `region_2025`); které se kreslí, říkají parametry `sloupec` a `regiony` funkce `nacti`.
 
    Pravidla a tabulky Slovácka (`sparuj_obce.py`, `navrh_regionu.py`, `seznamy_obci/`) jsou psané pro jeho prameny a dají
@@ -161,6 +161,11 @@ ze ZBGIS® (`gis/ugkk_*/`), vodstvo z OpenStreetMap a zapisuje stejné vrstvy a 
 kresba i web naváží stejně jako u českých map. Tiráž má ve svém `koncepty.py`, licenci dat na webu `LIC_GKU` ve `skripty/web_spolecne.py`.
 Podle Slovenska se dá udělat i jiná mapa mimo ČR; `data_osm()` a tiráž je pro ni potřeba doplnit o její zdroj hranic. Licenci dat ověřte
 předem (oddíl 5, bod 1).
+
+**Maďarsko** nemá otevřené hranice obcí od zeměměřického úřadu: bere je z OpenStreetMap (`mapy/madarsko/skripty/stahni_hranice.py`
+vybere hranice obcí z výřezu Geofabrik) a páruje je s helységnévtárem KSH (`gis/ksh_helysegnevtar_hu/`). Obec tu zastupuje katastr,
+župa okres a okres (járás) obvod. Podklad dělá vlastní `priprav_podklad.py`; vodstvo z OSM sdílí se Slovenskem
+(`vodstvo_osm()` ve `skripty/priprav_podklad.py`) a balík odvozených dat z OSM na webu obsahuje i hranice obcí.
 
 **Morava, Česko a Slovensko** jsou na webu s přehlednou podobou; Slovensko se dvěma, pro tradiční a pro dnešní regiony.
 Co říkají prameny a jak přesné jsou hranice, popisuje `README.md`

@@ -10,6 +10,7 @@ kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 | **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapa.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3 |
 | **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapa.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3 |
 | **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapa.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky |
+| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapa.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky |
 
 Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.

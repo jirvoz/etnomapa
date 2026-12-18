@@ -19,9 +19,11 @@ Repozitář má dvě licence podle druhu obsahu.
 Licence projektu se nevztahuje na:
    - podkladová data třetích stran a části z nich odvozené: ČÚZK – RÚIAN a ZABAGED® (CC BY 4.0),
      OpenStreetMap (ODbL 1.0), Copernicus DEM GLO-30 (licence programu Copernicus), počty obyvatel ze sčítání 2021
-     (ČSÚ, CC BY 4.0), ZBGIS® (GKÚ Bratislava, CC BY 4.0); povinná uvedení zdrojů jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;
+     (ČSÚ, CC BY 4.0), ZBGIS® (GKÚ Bratislava, CC BY 4.0), helységnévtár Maďarska (KSH, CC BY 4.0); povinná uvedení zdrojů jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;
    - sloupce se strojovým čtením cizích map (Plocek 2002, Malach–Válka 2015, Jeřábek) v mapy/slovacko/seznamy_obci/
      cteni_map_KU.csv, v tabulkách „Po katastrech“ v mapy/slovacko/sporne_body/PREHLED.md a na webu;
+   - výčty obcí maďarských skupin a krajů převzaté z maďarské Wikipedie (CC BY-SA 4.0) v mapy/madarsko/seznamy_obci/;
+     u každého řádku v soupisy_skupin.csv je odkaz na heslo;
    - citace z literatury a pramenů (patří jejich autorům, u každé je pramen).
 
 -------------------------------------------------------------------------------------------------------

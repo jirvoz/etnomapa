@@ -1,0 +1,7 @@
+Zdroj: OpenStreetMap, výřez Maďarska od Geofabriku https://download.geofabrik.de/europe/hungary-latest.osm.pbf
+(stav 2026-12-18 00:18 UTC, staženo 2026-12-18; kontrolní součet MD5 ověřen).
+Obsah: osm_hranice_obci.gpkg – správní hranice obcí Maďarska (boundary=administrative, admin_level=8; 3 155 obcí
+po spárování s helységnévtárem KSH) a hranice státu (relace 21335), WGS84. Výřez vybírá skript
+mapy/madarsko/skripty/stahni_hranice.py (GDAL, vrstva multipolygons); samotný výřez se po zpracování maže.
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

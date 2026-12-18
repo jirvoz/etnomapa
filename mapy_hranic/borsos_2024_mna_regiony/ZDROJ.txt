@@ -1,0 +1,5 @@
+borsos_2024_regiony_300dpi.png: mapa „A magyar népi kultúra régiói (Borsos Balázs szerint)“, Magyarország Nemzeti Atlasza –
+Állam és nemzet (HUN-REN CSFK Földrajztudományi Intézet, Budapest 2024), s. 100, vykreslená z PDF
+https://nemzetiatlasz.hu/MNA/MNA_1_8.pdf (literatura/madarsko_borsos_regiony/) při 300 dpi a otočená severem nahoru
+(pdftoppm -r 300 -f 4 -l 4 -W 4150 -H 5000; magick -rotate 90). Vytvořeno 2026-12-18.
+Chráněné dílo: jen k porovnání hranic a strojovému čtení po obcích (mapy/madarsko/skripty/cti_mapy.py), do gitu ani na web nepatří.

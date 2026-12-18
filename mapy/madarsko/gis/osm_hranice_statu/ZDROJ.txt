@@ -1,0 +1,7 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-18.
+Obsah: hranice mezi sousedy Maďarska (Slovensko–Rakousko, Rakousko–Slovinsko, Slovinsko–Chorvatsko, Chorvatsko–Srbsko,
+Srbsko–Rumunsko, Rumunsko–Ukrajina, Ukrajina–Slovensko, Česko–Slovensko, Česko–Rakousko, Chorvatsko a Srbsko–Bosna a Hercegovina) a hranice Chorvatska na Dunaji (u ostrovů se hranice Chorvatska a Srbska v OSM nepřekrývají);
+výřez 45,0–49,6° s. š., 15,0–24,0° v. d. (o 1° větší než mapa, aby čáry přesáhly její rám)
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).
