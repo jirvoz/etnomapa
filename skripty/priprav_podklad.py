@@ -140,6 +140,49 @@ def silnice_zeleznice(mapa, okno, uloz):
     uloz(zel[["typ", "geometry"]], "zeleznice")
 
 
+def vodstvo_osm(mapa, okno, uloz, jmena_rek=None, jazyk="sk"):
+    """Vrstvy reky a nadrze z OSM (osm_vodstvo/) pro mapy mimo ČR, kde není ZABAGED®. Jméno se bere v jazyce `jazyk`
+    (name:<jazyk>, jinak name); `jmena_rek` je převádí na jména do mapy (jiné nebo dvojjazyčné jméno za hranicí)."""
+    jmena_rek = jmena_rek or {}
+    js = json.loads((mapa.GIS / "osm_vodstvo/osm_vodstvo.json").read_text(encoding="utf-8"))
+    toky, plochy = [], []
+    for e in js["elements"]:
+        t = e.get("tags", {})
+        nazev = t.get(f"name:{jazyk}") or t.get("name", "")
+        nazev = jmena_rek.get(nazev, nazev)
+        if "waterway" in t:
+            toky.append({"nazev": nazev, "geometry": LineString([(p["lon"], p["lat"]) for p in e["geometry"]])})
+            continue
+        cary = {"outer": [], "inner": []}
+        for c in ([e] if e["type"] == "way" else e["members"]):
+            if len(c.get("geometry") or []) > 1:
+                cary["inner" if c.get("role") == "inner" else "outer"].append(LineString([(p["lon"], p["lat"]) for p in c["geometry"]]))
+        g = unary_union(list(polygonize(unary_union(cary["outer"])))) if cary["outer"] else None
+        if g is None or g.is_empty:
+            continue
+        if cary["inner"]:
+            g = g.difference(unary_union(list(polygonize(unary_union(cary["inner"])))))
+        plochy.append({"nazev": nazev, "typ_vp_p": t.get("water", ""), "geometry": g})
+    r = gpd.GeoDataFrame(toky, crs=4326).to_crs(mapa.TM)
+    r["geometry"] = r.geometry.intersection(okno)
+    r = r[~r.geometry.is_empty].dissolve("nazev", as_index=False)
+    # dvě různé řeky stejného jména se rozdělí podle souvislých částí (mezera v toku do 3 km nevadí)
+    casti = []
+    for n, g in zip(r["nazev"], r.geometry):
+        usek = list(getattr(spoj(g), "geoms", [spoj(g)]))
+        for skupina in getattr(unary_union([u.buffer(1500) for u in usek]), "geoms", [unary_union([u.buffer(1500) for u in usek])]):
+            casti.append({"nazev": n, "geometry": spoj(unary_union([u for u in usek if u.intersects(skupina)]))})
+    r = gpd.GeoDataFrame(casti, crs=mapa.TM)
+    r["delka_km"] = r.length / 1000
+    r = r[r["delka_km"] >= mapa.REKY_MIN_KM].reset_index(drop=True)
+    r["idvt"] = [f"osm{i}" for i in r.index]
+    r["nazev_cely"] = r["nazev"]
+    r["trida"] = [mapa.REKY_TRIDY.get(n, 2 if d > 2 * mapa.REKY_MIN_KM else 1) for n, d in zip(r["nazev"], r["delka_km"])]
+    uloz(r[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]], "reky")
+    n = gpd.GeoDataFrame(plochy, crs=4326).to_crs(mapa.TM)
+    uloz(n[(n.area > mapa.NADRZE_MIN_M2) & n.intersects(okno)], "nadrze")
+
+
 def sidla_vrcholy(mapa, okno, ku, obce, st, uloz):
     """Vrstvy sidla a vrcholy z OSM; když data chybí, sídla nahradí body obcí."""
     TM = mapa.TM

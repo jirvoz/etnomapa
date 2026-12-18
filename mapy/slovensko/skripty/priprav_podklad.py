@@ -14,15 +14,12 @@ Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovensko/skripty/prip
 from pathlib import Path
 import csv
 import io
-import json
 import sys
 import warnings
 import zipfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "skripty"))
 import geopandas as gpd
 import shapely
-from shapely.geometry import LineString
-from shapely.ops import polygonize, unary_union
 import katalog
 import priprav_podklad as P
 
@@ -42,46 +39,6 @@ KRAJSKA = {"Bratislava", "Trnava", "Trenčín", "Nitra", "Žilina", "Banská Bys
 def tabulka(jmeno):
     with zipfile.ZipFile(GEONAZVY) as z:
         return list(csv.DictReader(io.StringIO(z.read(jmeno).decode("cp1250")), delimiter=";"))
-
-
-def vodstvo(okno, uloz):
-    js = json.loads((MAPA.GIS / "osm_vodstvo/osm_vodstvo.json").read_text(encoding="utf-8"))
-    toky, plochy = [], []
-    for e in js["elements"]:
-        t = e.get("tags", {})
-        nazev = t.get("name:sk") or t.get("name", "")
-        nazev = JMENA_REK.get(nazev, nazev)
-        if "waterway" in t:
-            toky.append({"nazev": nazev, "geometry": LineString([(p["lon"], p["lat"]) for p in e["geometry"]])})
-            continue
-        cary = {"outer": [], "inner": []}
-        for c in ([e] if e["type"] == "way" else e["members"]):
-            if len(c.get("geometry") or []) > 1:
-                cary["inner" if c.get("role") == "inner" else "outer"].append(LineString([(p["lon"], p["lat"]) for p in c["geometry"]]))
-        g = unary_union(list(polygonize(unary_union(cary["outer"])))) if cary["outer"] else None
-        if g is None or g.is_empty:
-            continue
-        if cary["inner"]:
-            g = g.difference(unary_union(list(polygonize(unary_union(cary["inner"])))))
-        plochy.append({"nazev": nazev, "typ_vp_p": t.get("water", ""), "geometry": g})
-    r = gpd.GeoDataFrame(toky, crs=4326).to_crs(TM)
-    r["geometry"] = r.geometry.intersection(okno)
-    r = r[~r.geometry.is_empty].dissolve("nazev", as_index=False)
-    # dvě různé řeky stejného jména se rozdělí podle souvislých částí (mezera v toku do 3 km nevadí)
-    casti = []
-    for n, g in zip(r["nazev"], r.geometry):
-        usek = list(getattr(P.spoj(g), "geoms", [P.spoj(g)]))
-        for skupina in getattr(unary_union([u.buffer(1500) for u in usek]), "geoms", [unary_union([u.buffer(1500) for u in usek])]):
-            casti.append({"nazev": n, "geometry": P.spoj(unary_union([u for u in usek if u.intersects(skupina)]))})
-    r = gpd.GeoDataFrame(casti, crs=TM)
-    r["delka_km"] = r.length / 1000
-    r = r[r["delka_km"] >= MAPA.REKY_MIN_KM].reset_index(drop=True)
-    r["idvt"] = [f"osm{i}" for i in r.index]
-    r["nazev_cely"] = r["nazev"]
-    r["trida"] = [MAPA.REKY_TRIDY.get(n, 2 if d > 2 * MAPA.REKY_MIN_KM else 1) for n, d in zip(r["nazev"], r["delka_km"])]
-    uloz(r[["idvt", "nazev", "nazev_cely", "delka_km", "trida", "geometry"]], "reky")
-    n = gpd.GeoDataFrame(plochy, crs=4326).to_crs(TM)
-    uloz(n[(n.area > MAPA.NADRZE_MIN_M2) & n.intersects(okno)], "nadrze")
 
 
 def main():
@@ -118,7 +75,7 @@ def main():
     uloz(okresy, "okresy")
     st = P.staty(MAPA, okno.buffer(20000), obrys.geometry.union_all(), "SK", "Slovensko")
     uloz(st, "staty")
-    vodstvo(okno, uloz)
+    P.vodstvo_osm(MAPA, okno, uloz, JMENA_REK)
     P.silnice_zeleznice(MAPA, okno, uloz)
     P.sidla_vrcholy(MAPA, okno, ku, obce, st, uloz)
     P.relief(MAPA, okno)

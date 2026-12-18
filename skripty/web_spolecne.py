@@ -162,6 +162,11 @@ def ma_zeme(mapa):
     return getattr(mapa, "ZEMSKE_HRANICE", False)
 
 
+def hranice_osm(mapa):
+    """Mapa, jejíž hranice obcí jsou z OpenStreetMap (gis/osm_hranice_obci/)."""
+    return (mapa.GIS / "osm_hranice_obci").is_dir()
+
+
 def vlastni_priprava(mapa):
     """Vlastní skript mapy na přípravu podkladu (mapy mimo ČR), jinak None."""
     f = mapa.SKRIPTY / "priprav_podklad.py"
@@ -191,8 +196,18 @@ def data_osm(mapa, koncepty):
             d / gpkg, layer="zeme", driver="GPKG")
         navic += ("  zeme      – Čechy, Morava a České Slezsko v rozsahu mapy: katastry z RÚIAN (ČÚZK, 2026, CC BY 4.0) přiřazené\n"
                   "              k zemi podle historických hranic z OSM (boundary=historic)\n")
+    if hranice_osm(mapa):      # hranice obcí z OSM jsou odvozená data: zveřejňují se i se zařazením do regionů
+        ku = gpd.read_file(mapa.PODKLAD, layer="ku")
+        ku[["NAZEV", "OKRES", "OBVOD", "region", "podoblast", "geometry"]].rename(
+            columns={"NAZEV": "obec", "OKRES": "zupa", "OBVOD": "okres"}).to_crs(4326).to_file(d / gpkg, layer="obce", driver="GPKG")
+        navic += ("  obce      – hranice obcí (OSM boundary=administrative, admin_level=8) zjednodušené jako souvislé pokrytí, se župou\n"
+                  f"              a okresem a s regionem a skupinou, do kterých obec řadí Etnomapa {mapa.NAZEV_2P}; odkud jsou,\n"
+                  "              popisuje zdroj_hranice_obci.txt, vybírá je skript stahni_hranice.py\n")
+        shutil.copyfile(mapa.GIS / "osm_hranice_obci/ZDROJ.txt", d / "zdroj_hranice_obci.txt")
+        shutil.copyfile(mapa.SKRIPTY / "stahni_hranice.py", d / "stahni_hranice.py")
     vlastni = vlastni_priprava(mapa)
     hranice = "ZBGIS®, GKÚ Bratislava, CC BY 4.0" if vlastni else "RÚIAN, ČÚZK, 2026, CC BY 4.0"
+    status = getattr(mapa, "STATUS_ZDROJ", ("ZBGIS®,", "GKÚ Bratislava, CC BY 4.0") if vlastni else ("RÚIAN,", "ČÚZK, 2026, CC BY 4.0"))
     dotazy = [(OSM_ZEME if s == "osm_historicke_zeme" and ma_zeme(mapa) else mapa.GIS / s, jmeno) for s, jmeno in OSM_DOTAZY.items()]
     dotazy = [(slozka / "dotaz_overpass.txt", jmeno) for slozka, jmeno in dotazy]
     dotazy = [(src, jmeno) for src, jmeno in dotazy if src.exists()]
@@ -205,18 +220,19 @@ def data_osm(mapa, koncepty):
         skripty = f"skriptech priprav_podklad_{mapa.KOD}.py a priprav_podklad.py"
     shutil.copyfile(mapa.SLOZKA / "mapa.py", d / "mapa.py")
     podoby = "mapa" if len(koncepty) == 1 else f"mapy {koncepty[0][0]}–{koncepty[-1][0]}"
-    domaci = "Slovensko" if vlastni else "Česko"
+    domaci = getattr(mapa, "NAZEV_DOMACI", "Slovensko" if vlastni else "Česko")
+    hranice_domaci = getattr(mapa, "HRANICE_DOMACI", "Slovenska ze ZBGIS® (GKÚ Bratislava, CC BY 4.0)" if vlastni else "ČR z RÚIAN (ČÚZK, 2026, CC BY 4.0)")
     sousede = ", ".join(nazev for nazev, _ in mapa.SOUSEDI.values())
     (d / "README.txt").write_text(f"""Etnomapa {mapa.NAZEV_2P} – data odvozená z OpenStreetMap (stav {mapa.DATUM})
 
 {gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do map:
   sidla     – sídla (OSM place=*) s názvem a počtem obyvatel; přidané atributy: stat (kód státu podle vrstvy staty),
-              {"" if vlastni else f"region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), "}status (status obce podle {"ZBGIS®," if vlastni else "RÚIAN,"}
-              {"GKÚ Bratislava, CC BY 4.0" if vlastni else "ČÚZK, 2026, CC BY 4.0"})
+              {"" if vlastni else f"region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), "}status (status obce podle {status[0]}
+              {status[1]})
   silnice   – hlavní silnice (OSM highway=*), sloučené podle třídy a zjednodušené
   zeleznice – železnice (OSM railway=rail), sloučené a zjednodušené
   vrcholy   – pojmenované vrcholy (OSM natural=peak) s výškou
-  staty     – {domaci} a sousední státy ({sousede}) ve výřezu mapy: hranice {"Slovenska ze ZBGIS® (GKÚ Bratislava, CC BY 4.0)" if vlastni else "ČR z RÚIAN (ČÚZK, 2026, CC BY 4.0)"},
+  staty     – {domaci} a sousední státy ({sousede}) ve výřezu mapy: hranice {hranice_domaci},
               zbytek výřezu rozdělený hranicemi mezi sousedními státy z OSM
 {navic}Licence: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
 Obsahuje data © přispěvatelé OpenStreetMap, https://www.openstreetmap.org/copyright
@@ -247,9 +263,10 @@ def chip(barva):
     return f'<span class="chip" style="background:{barva}"></span>'
 
 
-def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None, zeme=None):
+def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None, zeme=None, katastry=True):
     """Tabulka regionů: města, počet obcí a katastrů, rozloha a stručný popis (HTML). `sloupec` vrstvy ku určuje členění;
-    `uzsi` = nadpis sloupce s užšími oblastmi (sloupec podoblast), None = bez něj; bez `popisy` ({}) chybí poslední sloupec. Vrací (html, statistika po regionech)."""
+    `uzsi` = nadpis sloupce s užšími oblastmi (sloupec podoblast), None = bez něj; bez `popisy` ({}) chybí poslední sloupec; `katastry=False`
+    vynechá sloupec katastrů (mapy, kde je nejmenší jednotkou obec). Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
     if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
         ku = ku[ku["zeme"] == zeme]
@@ -268,9 +285,9 @@ def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Regi
         mesta = list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]
         uz = ", ".join(sorted({p for p in k["podoblast"] if p})) or "–"
         radky.append(f"""<tr><td>{chip(barvy[r])}<strong>{e(r)}</strong></td><td>{e(', '.join(mesta) or '–')}</td>
-<td class="c">{cislo(stat[r]['obce'])}</td><td class="c">{cislo(len(k))}</td><td class="c">{cislo(stat[r]['plocha'])}</td>"""
+<td class="c">{cislo(stat[r]['obce'])}</td>""" + (f'<td class="c">{cislo(len(k))}</td>' if katastry else "") + f"""<td class="c">{cislo(stat[r]['plocha'])}</td>"""
                      + (f"<td>{e(uz)}</td>" if uzsi else "") + (f"<td>{popisy.get(r, '')}</td>" if popisy else "") + "</tr>")
-    hlava = [nadpis, "Města", "Obcí", "Katastrů", "km²"] + ([uzsi] if uzsi else []) + (["Stručně"] if popisy else [])
+    hlava = [nadpis, "Města", "Obcí"] + (["Katastrů"] if katastry else []) + ["km²"] + ([uzsi] if uzsi else []) + (["Stručně"] if popisy else [])
     return ('<div class="tab"><table><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hlava) + "</tr></thead><tbody>"
             + "\n".join(radky) + "</tbody></table></div>"), stat
 
@@ -298,6 +315,10 @@ program Copernicus nenesou odpovědnost za jakékoli užití Copernicus WorldDEM
 LIC_GKU = """<li><strong>GKÚ Bratislava, ZBGIS®</strong> – hranice katastrů, obcí a Slovenska, počty obyvatel obcí, licence
 <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>. Upraveno: výběr území, generalizace, převod do
 lokálního příčného Mercatoru, spojení katastrů do regionů.</li>"""
+LIC_KSH = """<li><strong>Názvy obcí, župy, okresy a počty obyvatel Maďarska:</strong> Forrás: <a href="https://www.ksh.hu/">KSH</a>
+(Központi Statisztikai Hivatal), <a href="https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&amp;p_sablon=LETOLTES">Magyarország
+helységnévtára</a>, stav k 1. 1. 2026, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
+<a href="https://www.ksh.hu/copyright">ksh.hu/copyright</a>. Upraveno: spárováno s hranicemi obcí z OpenStreetMap.</li>"""
 LIC_IKONA = """<li><strong>Ikona stránky:</strong> vyšitý tulipán z mužské vesty z Vápenice (Moravské Kopanice), vektorový obtah podle
 fotografie Národního ústavu lidové kultury, inv. č. 1518,
 <a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence

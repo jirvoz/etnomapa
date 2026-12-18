@@ -17,11 +17,12 @@ FONT, KURZIVA = "Open Sans", "Noto Serif"
 
 def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroje, legenda, vysvetlivky=(), nazvy=None,
               mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku na A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
-              okolni_mesto_od=60000):
+              okolni_mesto_od=60000, velke=None):
     """Nakreslí mapu do koncepty/<soubor>. `stred` je v metrech místního TM, `legenda` seznam regionů, `vysvetlivky` dvojice
     (značka, text) se značkou „srafa“, „prechod“, „podoblast“ nebo „prazdne“, `nazvy` jiné podoby názvů do mapy (zalomení),
     `reky` dvojice (jméno, podíl délky toku), `mesto_od` a `okolni_mesto_od` nejmenší počet obyvatel popsaného sídla na mapě
-    a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm, nebo v pravém panelu širokém `panel` mm."""
+    a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm, nebo v pravém panelu širokém `panel` mm. `velke` = {velký region:
+    [regiony]}: hranice velkých regionů se kreslí výrazněji."""
     mapa, nazvy = D["mapa"], nazvy or {}
     W, H = A3
     fig = plt.figure(figsize=(mm(W), mm(H)))
@@ -59,6 +60,8 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
         if r != NEZARAZENO:
             kresli(g.boundary, ax, color=ztmav(barvy[r], 0.42), lw=0.7, zorder=6)
     kresli(D["staty"].boundary.intersection(ok.buffer(-10)), ax, color="#5b2a68", lw=0.6, ls=(0, (7, 2, 1.2, 2)), zorder=6.1)
+    for regiony in (velke or {}).values():
+        kresli(reg[[r for r in regiony if r in reg.index]].union_all().boundary, ax, color="#3a2a22", lw=1.3, alpha=0.75, zorder=6.05)
     kresli(D["obrys"].boundary, ax, color="white", lw=2.4, zorder=6.2, alpha=0.9)
     kresli(D["obrys"].boundary, ax, color="#3a2a22", lw=1.0, zorder=6.3)
 
