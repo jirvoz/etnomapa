@@ -36,7 +36,7 @@ def stranka_mapy(mapa, obsah, mapy):
         dalsi = '<p class="dalsi"><a href="../">Všechny mapy</a>' + "".join(
             f"<strong>{e(m.NAZEV)}</strong>" if m is mapa else f'<a href="../{m.KOD}/">{e(m.NAZEV)}</a>' for m in mapy) + "</p>\n"
     hlava = W.hlavicka(obsah.TITUL, obsah.POPIS, obsah.POPIS_KRATCE, f"{mapa.KOD}/", f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
-    return W.stranka(hlava, obsah.NADPIS, obsah.UVOD, obsah.oddily(), f"Etnomapa {mapa.NAZEV_2P} · verze z {mapa.DATUM}", dalsi)
+    return W.stranka(hlava, obsah.NADPIS, obsah.UVOD, obsah.oddily(), f"Etnomapa {mapa.NAZEV_2P} · verze z {mapa.DATUM}", dalsi, koren="../")
 
 
 def presmerovani(mapa, obsah):
@@ -107,7 +107,7 @@ def main():
                 o.pripravit()
             W.data_osm(m, o.KONCEPTY)
         (WEB / m.KOD / "index.html").write_text(stranka_mapy(m, o, mapy), encoding="utf-8")
-    W.favicon()
+    W.logo_a_ikony()
     for stara, nova in STARE_ADRESY.items():
         if (WEB / nova).is_dir() and not (WEB / stara).is_symlink():
             (WEB / stara).symlink_to(nova)

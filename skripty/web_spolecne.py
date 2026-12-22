@@ -4,7 +4,7 @@ Používá je web.py (sestaví celý web) a web_obsah.py jednotlivých map (mapy
 """
 from pathlib import Path
 import html
-import re
+import xml.etree.ElementTree as ET
 import shutil
 import subprocess
 
@@ -18,9 +18,7 @@ KONTAKT = "etnomapa@kosarky.cz"
 REPO = "https://github.com/jirvoz/etnomapa"
 CC_BY = '<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>'
 
-# ikona webu: vyšitý tulipán z Vápenice (vektorový obtah, původ v souboru a v oddílu Licence)
-IKONA = (ROOT / "skripty/web_ikona.svg").read_text(encoding="utf-8")
-FAVICON_SVG = IKONA.replace('viewBox="0 0 64 64">', 'viewBox="0 0 64 64"><title>Etnografická mapa</title>', 1)
+LOGO = ROOT / "logo"
 
 CSS = """
 :root{--bg:#faf6ee;--ink:#23201c;--mut:#6a635a;--line:#e3dccd;--acc:#b5121b;--card:#fff}
@@ -30,16 +28,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-app
 a{color:#8f0e15}
 header{background:#fff;border-bottom:6px solid var(--acc)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-header .wrap{padding-top:38px;padding-bottom:28px}
+header .wrap{padding-top:22px;padding-bottom:28px}
+.zahlavi{display:flex;align-items:center;flex-wrap:wrap;gap:14px 32px;margin-bottom:22px}
+.znacka img{display:block;width:208px;max-width:100%;height:auto}
 h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:0 0 .35em;letter-spacing:-.02em}
 h2{font-size:1.75rem;margin:2.6em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
 h3{font-size:1.15rem;margin:0 0 .3em}
 .lead{font-size:1.15rem;max-width:60em;margin:.2em 0 .8em}
 .uvod{max-width:60em;margin:.2em 0 .8em}
-.dalsi{margin:0 0 1em;color:var(--mut)}
-.dalsi a,.dalsi strong{margin-right:.9em}
+.dalsi{display:flex;flex-wrap:wrap;gap:.3em 1em;margin:0;color:var(--mut)}
 nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;height:250px;object-fit:cover;object-position:center;border-bottom:1px solid var(--line);background:#eee}
 .card .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.55em;flex:1}
@@ -127,23 +126,19 @@ def obrazky(mapa, koncepty):
         shutil.copyfile(mapa.KONCEPTY / f"{jm}.pdf", pdf / f"{jm}.pdf")
 
 
-def favicon():
-    (WEB / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
-    png = []
-    for v in (16, 32, 48):
-        f = WEB / f"_fav{v}.png"
-        subprocess.run(["magick", "-background", "none", "-density", "1200", str(WEB / "favicon.svg"), "-resize", f"{v}x{v}",
-                        str(f)], check=True)
-        png.append(str(f))
-    subprocess.run(["magick", *png, str(WEB / "favicon.ico")], check=True)
-    pozadi = re.search(r'<rect width="64" height="64" rx="13" fill="(#[0-9a-f]{6})"', IKONA).group(1)
-    # iOS si rohy zaoblí samo: průhledné rohy se vyplní barvou pozadí ikony
-    subprocess.run(["magick", "-background", pozadi, "-density", "1200", str(WEB / "favicon.svg"), "-resize", "180x180",
-                    "-flatten", str(WEB / "apple-touch-icon.png")], check=True)
-    subprocess.run(["magick", "-background", "none", "-density", "1200", str(WEB / "favicon.svg"), "-resize", "512x512",
-                    str(WEB / "icon-512.png")], check=True)
-    for f in png:
-        Path(f).unlink()
+def logo_a_ikony():
+    shutil.copyfile(LOGO / "etnomapa.svg", WEB / "logo.svg")
+    # Ctvercove platno zachova pomer stran spendliku i v malych ikonach.
+    ET.register_namespace("", "http://www.w3.org/2000/svg")
+    znak = ET.parse(LOGO / "znak.svg")
+    svg = znak.getroot()
+    svg.set("width", svg.attrib["height"])
+    znak.write(WEB / "favicon.svg", encoding="utf-8")
+    ikona = WEB / "icon-512.png"
+    subprocess.run(["magick", "-background", "none", WEB / "favicon.svg", "-resize", "512x512", ikona], check=True)
+    subprocess.run(["magick", ikona, "-define", "icon:auto-resize=48,32,16", WEB / "favicon.ico"], check=True)
+    subprocess.run(["magick", ikona, "-resize", "160x160", "-background", "white", "-gravity", "center",
+                    "-extent", "180x180", "-alpha", "remove", "-alpha", "off", WEB / "apple-touch-icon.png"], check=True)
 
 
 OSM_DOTAZY = {"osm_silnice_zeleznice": "dotaz_overpass_silnice_zeleznice.txt",
@@ -319,10 +314,8 @@ LIC_KSH = """<li><strong>Názvy obcí, župy, okresy a počty obyvatel Maďarska
 (Központi Statisztikai Hivatal), <a href="https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&amp;p_sablon=LETOLTES">Magyarország
 helységnévtára</a>, stav k 1. 1. 2026, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
 <a href="https://www.ksh.hu/copyright">ksh.hu/copyright</a>. Upraveno: spárováno s hranicemi obcí z OpenStreetMap.</li>"""
-LIC_IKONA = """<li><strong>Ikona stránky:</strong> vyšitý tulipán z mužské vesty z Vápenice (Moravské Kopanice), vektorový obtah podle
-fotografie Národního ústavu lidové kultury, inv. č. 1518,
-<a href="https://www.esbirky.cz/predmet/muzska-vesta-3699711">eSbírky</a>, licence
-<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno: vektorový obtah, zjednodušení, výřez.</li>"""
+LIC_IKONA = """<li><strong>Logo a ikona webu:</strong> kohout z loga projektu
+<a href="https://kosarky.cz/">Kosárky.cz</a> v cihlovém mapovém špendlíku.</li>"""
 
 
 def lic_osm(mapa, hranice="hranice sousedních států", hranice_dotaz="hranice států"):
@@ -379,15 +372,16 @@ Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">r
 
 def hlavicka(titul, popis, popis_kratce, adresa, obrazek):
     """Obsah <head>: `adresa` a `obrazek` jsou cesty od kořene webu."""
+    koren = "../" if adresa else "./"
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titul)}</title>
 <meta name="description" content="{e(popis)}">
 <link rel="canonical" href="{URL}/{adresa}">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#b5121b">
+<link rel="icon" href="{koren}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{koren}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{koren}apple-touch-icon.png">
+<meta name="theme-color" content="#ba402d">
 <meta property="og:title" content="{e(titul)}">
 <meta property="og:description" content="{e(popis_kratce)}">
 <meta property="og:type" content="website">
@@ -395,7 +389,7 @@ def hlavicka(titul, popis, popis_kratce, adresa, obrazek):
 <meta property="og:image" content="{URL}/{obrazek}">"""
 
 
-def stranka(hlava, nadpis, uvod, oddily, pata, nad_nadpisem=""):
+def stranka(hlava, nadpis, uvod, oddily, pata, nad_nadpisem="", koren="./"):
     """Celá stránka. `oddily` = [(id, položka v menu, nadpis, html)]; `pata` = začátek patičky (co je to za stránku)."""
     menu = "".join(f'<a href="#{i}">{e(m)}</a>' for i, m, *_ in oddily)
     telo = "\n\n".join(f'<h2 id="{i}">{e(n)}</h2>\n{h}' for i, _, n, h in oddily)
@@ -407,7 +401,10 @@ def stranka(hlava, nadpis, uvod, oddily, pata, nad_nadpisem=""):
 </head>
 <body>
 <header><div class="wrap">
-{nad_nadpisem}<h1>{e(nadpis)}</h1>
+<div class="zahlavi">
+<a class="znacka" href="{koren}"><img src="{koren}logo.svg" width="1047" height="252" alt="Etnomapa – všechny mapy"></a>
+{nad_nadpisem}</div>
+<h1>{e(nadpis)}</h1>
 {uvod}
 <nav>{menu}<a href="{REPO}">Repozitář na GitHubu</a></nav>
 </div></header>

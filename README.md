@@ -85,8 +85,8 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
   `priprav_podklad.py` a nastavení `mapa.py`.
 - `web/img`, `web/pdf` a `web/data` jsou odkazy do `web/slovacko/`, aby platily adresy z doby, kdy web nabízel jen
   Slovácko.
-- Ikona stránky (vyšitý tulipán z mužské vesty z Vápenice, vektorový obtah podle fotografie NÚLK v eSbírkách, CC BY 4.0)
-  je v `skripty/web_ikona.svg`; `web.py` z ní udělá favicon a ikony.
+- Logo v záhlaví je v `logo/etnomapa.svg`. Ze symbolu `logo/znak.svg` vytváří `skripty/web.py` favicon
+  ve formátech SVG a ICO i ikony PNG pro mobilní zařízení.
 
 Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/` nahrát na webový server, např.
 `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`). Stránka je veřejná
