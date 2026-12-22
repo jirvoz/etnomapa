@@ -445,28 +445,25 @@ Mapy se zde jen odkazují.
 Důsledek pro mapu po obcích: maďarské kraje jsou definované jádry (sběrná místa, výčty obcí, řeky, historické
 župy), ne úplným pokrytím území. Obce s menšinovým obyvatelstvem (např. německé obce v Tolně a Baranyi, slovenské
 v Békési, chorvatské u Drávy) leží uvnitř nebo mezi maďarskými kraji, ale maďarské prameny je do těchto krajů
-výslovně nezařazují. Při zařazování obcí je to potřeba výslovně rozhodnout a popsat (např. zařadit podle polohy a
-menšinu vyznačit zvlášť, nebo ponechat bez kraje).
+výslovně nezařazují. Na mapě patří tyto obce k regionu, ve kterém leží, a národnosti mapa nevyznačuje.
 
 ---
 
-## 7. Navržená hierarchie pro mapu
+## 7. Členění použité na mapě
 
-1. **Velké kraje (3)**: Dunántúl, Felföld, Alföld. Hranice Dunántúl / Alföld: Dunaj (Mezőföld patří do Dunántúlu;
-   u Sárközu rozhodnout podle Kósy). Hranice Felföld / Alföld je neostrá; vést ji podle Kósových středních krajů
-   (3.1, 3.2 proti 1.09).
-2. **Podregiony (střední kraje, asi 11–12)** podle Kósy a Borsose:
-   - Dunántúl: Kisalföld és Nyugat-Dunántúl (2.1), Dél-Dunántúl (2.2), Közép- és Kelet-Dunántúl a Bakony (2.3);
-   - Felföld: Nyugat- és Közép-Felföld (3.1), Kelet-Felföld (3.2);
-   - Alföld: Duna mente (1.10), Kiskunság a Három város (1.03), Jászság és Tiszamellék (1.02), Nagykunság és
-     Hajdúság (1.04), Dél-Tiszántúl (1.05) se Szegedem, severní okraj Alföldu (1.09), Nyírség és környezete /
-     Felső-Tisza-vidék (1.07), okrajově Bácska (1.06).
-   - Varianta: Felső-Tisza-vidék jako samostatný čtvrtý velký kraj podle Borsose (MNA-NA).
-3. **Malé kraje (asi 50)** podle tabulek v oddíle 3; jména v uvozovkách (zeměpisná jména bez lidové tradice)
-   označit jinak než lidové kraje.
-4. **Skupiny a mikroregiony** (palócok, barkók, matyók, Hetés, Medvesalja, Galga mente) jen jako popisky nebo
-   šrafy, ne jako plošné jednotky pokrývající celé území.
+1. **Velké oblasti (4)** podle Borsose (MNA-NA): Dunántúl, Felföld, Alföld a přechodný severovýchod Alföldu
+   (Északkelet-Alföld). Pátý Borsosův velký region, Sedmihradsko s Moldávií, leží mimo dnešní Maďarsko.
+2. **Střední regiony (12)** podle Borsosovy mapy, jména složená z Kósových středních krajů a Borsosových malých regionů:
+   - Dunántúl: Kisalföld és Nyugat-Dunántúl, Közép- és Kelet-Dunántúl, Dél-Dunántúl;
+   - Felföld: Észak-alföldi peremvidék, Nyugat- és Közép-Felföld, Kelet-Felföld;
+   - Alföld: Jászság és Közép-Tisza mente, Kiskunság és Duna mente, Nagykunság, Hajdúság és Körösök vidéke,
+     Dél-Tiszántúl;
+   - Északkelet-Alföld: Nyírség és környéke, Szatmár és Bereg.
+3. **Skupiny a malé kraje** uvnitř regionů jen tam, kde prameny vyjmenovávají obce (například Őrség, Ormánság, Jászság,
+   Matyóföld). Ostatní známé skupiny, například palócok a barkók, soupis obcí nemají a na mapě vyznačené nejsou.
 
-Malé kraje u Kósy a Borsose nemají hranice po obcích (kódovala se jen sběrná místa MNA). Hranice po obcích je
-proto potřeba odvodit z výčtů obcí v MNL a v monografiích, z řek a bývalých žup a okresů (Paládi-Kovács doporučuje
-okres jako srovnávací jednotku pro *kistáj*) a území bez jasného zařazení ponechat jako přechodná.
+Od Kósova členění se mapa liší hlavně tím, že okolí Pešti a předhůří Mátry a Bükku řadí podle Borsose k Felföldu, ne
+k Alföldu.
+
+Malé kraje u Kósy a Borsose nemají hranice po obcích (kódovala se jen sběrná místa MNA). Jak jsou vedené hranice regionů
+a skupin na mapě, popisuje [README.md](README.md), oddíl 3.

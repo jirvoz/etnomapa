@@ -1,6 +1,6 @@
 # Maďarsko – sever (Felföld) a Velká uherská nížina (Alföld): národopisné skupiny a obce
 
-Podklad k souboru `seznamy_obci/soupisy_skupin.csv`. Názvy obcí a žup jsou sjednocené podle helységnévtáru KSH (stav k 1. 1. 2025).
+Podklad k souboru `seznamy_obci/soupisy_skupin.csv`. Názvy obcí a žup jsou sjednocené podle helységnévtáru KSH (stav k 1. 1. 2026).
 Obce, které dnes nejsou samostatné, jsou přiřazené k obci, jejíž jsou částí (Kiskundorozsma, Tápé a Újszeged → Szeged,
 Józsa → Debrecen, Szentsimon → Ózd), nebo jsou vynechané a uvedené u skupiny. Obce mimo dnešní Maďarsko jsou vynechané.
 
@@ -183,8 +183,8 @@ z Wikipédie (`n`); obce přímo při Tise (Hevesi-ártér) chybějí.
   https://hu.wikipedia.org/wiki/<heslo>
 - Országos Széchényi Könyvtár: Táncold körbe Magyarországot online! – Galgamente, 2020. https://oszk.hu/printpdf/4793
 - programturizmus.hu: Galgamente. https://www.programturizmus.hu/taj-galgamente.html
-- KSH: Magyarország helységnévtára, stav k 1. 1. 2025 (názvy obcí a žup).
-  https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2025.xlsx
+- KSH: Magyarország helységnévtára, stav k 1. 1. 2026 (názvy obcí a žup).
+  https://www.ksh.hu/docs/helysegnevtar/hnt_letoltes_2026.xlsx
 - Úplné výčty obcí obsahují: Paládi-Kovács A.: A Barkóság és népe (Miskolc 1982; 2006); Bálint S.: A szögedi nemzet
   (MFMÉ 1976/77–1980); Bárth J.: A pota néprajzi csoport (Ethnographia 1973); Kósa L. – Filep A.: A magyar nép
   táji-történeti tagolódása (Budapest 1975).
