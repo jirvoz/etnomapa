@@ -140,7 +140,8 @@ více národům.</li>
 <li>Region Érmellék a Szilágyság, kterým přechodná oblast pokračuje k Sedmihradsku, leží téměř celý v Rumunsku; několik obcí
 u hranice patří na mapě k sousednímu regionu.</li>
 <li><strong>Skupiny a malé kraje</strong> (tenká čárkovaná čára) jsou vyznačené jen tam, kde prameny vyjmenovávají obce. Kde je obec ve dvou
-soupisech, patří na mapě k jednomu z nich. Jiné známé skupiny, například Palóci nebo Barkó, soupis obcí nemají, a proto na mapě nejsou.</li>
+soupisech, patří na mapě k jednomu z nich. Jiné známé skupiny, například Palóci nebo Barkó,
+na mapě nejsou, protože úplný soupis jejich obcí v použitých pramenech chybí.</li>
 </ul>"""),
 
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),

@@ -35,7 +35,7 @@ skripty/                 společné skripty
   priprav_podklad.py     z podkladů připraví vrstvy pro kreslení
   koncepty_spolecne.py   kreslicí nástroje: popisky, reliéf, měřítko, tiráž
   web.py                 sestaví celý web (web_spolecne.py = společné části stránek, licence)
-  web_sablony/           styl, skript stránky, písma a oddíl „Jak mapy číst“
+  web_sablony/           styl, skript stránky, písma a oddíly úvodní stránky „Jak mapy číst“ a „Upravte si mapu podle sebe“
 gis/                     stažená data společná všem mapám (RÚIAN, výškový model, sčítání)
 literatura/              prameny; mapy_hranic/ = cizí mapy k porovnání hranic (většinou pokrývají celou Moravu)
 web/                     vygenerovaný web (mimo git)
@@ -73,7 +73,7 @@ je zastanou.
 ## 4. Web
 
 `skripty/web.py` vytvoří pro každou mapu s `NA_WEB = True` složku `web/<mapa>/` (stránka, zmenšené obrázky, PDF, data)
-a úvodní stránku `web/index.html`: náhled každé mapy, oddíl „Jak mapy číst“, licence a kontakt; stránky map na sebe navzájem odkazují. Odkazy na oddíly
+a úvodní stránku `web/index.html`: náhled každé mapy, oddíly „Jak mapy číst“ a „Upravte si mapu podle sebe“, licence a kontakt; stránky map na sebe navzájem odkazují. Odkazy na oddíly
 někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby byla na webu jediná mapa, úvodní stránka na ni přesměruje.
 
 - Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, stavba stránek ve `skripty/web.py`, společné části (listy map, legenda
