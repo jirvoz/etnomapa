@@ -81,20 +81,20 @@ DELENI = [
 ]
 
 PRAMENY = [
-    ("B. Borsos: A hagyományos magyar népi kultúra történeti-térbeli tagolódása. In: Magyarország Nemzeti Atlasza – Állam és nemzet "
+    ("B. Borsos: [A hagyományos magyar népi kultúra történeti-térbeli tagolódása]. In: Magyarország Nemzeti Atlasza – Állam és nemzet "
      "(HUN-REN CSFK Földrajztudományi Intézet, Budapest 2024), s. 94–101 – vymezení středních regionů", ATLAS),
-    ("Totéž anglicky: The historical-spatial division of traditional Hungarian folk culture. National Atlas of Hungary – State and Nation",
+    ("Totéž anglicky: [The historical-spatial division of traditional Hungarian folk culture]. National Atlas of Hungary – State and Nation",
      ATLAS_EN),
-    ("B. Borsos: A Magyar Néprajzi Atlasz virtuális 11. kötete (ročenka Néprajzi Kutatóintézet 2009) – členění L. Kósy na velké, "
+    ("B. Borsos: [A Magyar Néprajzi Atlasz virtuális 11. kötete] (ročenka Néprajzi Kutatóintézet 2009) – členění L. Kósy na velké, "
      "střední a malé kraje", BORSOS_2009),
-    ("Gy. Ortutay (főszerk.): Magyar Néprajzi Lexikon I–V (Akadémiai Kiadó, Budapest 1977–1982) – vymezení krajů a skupin", MNL),
-    ("I. Balassa, Gy. Ortutay: Magyar néprajz (Corvina, Budapest 1979) – kapitola o národopisných skupinách a krajích",
+    ("Gy. Ortutay (főszerk.): [Magyar Néprajzi Lexikon I–V] (Akadémiai Kiadó, Budapest 1977–1982) – vymezení krajů a skupin", MNL),
+    ("I. Balassa, Gy. Ortutay: [Magyar néprajz] (Corvina, Budapest 1979) – kapitola o národopisných skupinách a krajích",
      "https://mek.oszk.hu/02700/02789/html/6.html"),
-    ("A. Paládi-Kovács: Kistáj, járás, kistérség – egy etnográfus szemével (Tér és Társadalom 25, 2011, č. 3)",
+    ("A. Paládi-Kovács: [Kistáj, járás, kistérség – egy etnográfus szemével] (Tér és Társadalom 25, 2011, č. 3)",
      "https://tet.rkk.hu/index.php/TeT/article/download/1865/3796"),
-    ("G. Kiss: Ormányság (1937) – soupis obcí Ormánságu, citovaný podle T. Kovács: A sellyei (–siklósi) KSH-térség rövid leírása "
+    ("G. Kiss: Ormányság (1937) – soupis obcí Ormánságu, citovaný podle T. Kovács: [A sellyei (–siklósi) KSH-térség rövid leírása] "
      "(MTA Kisebbségkutató Intézet 2005)", "https://kisebbsegkutato.tk.hu/uploads/files/archive/394.pdf"),
-    ("Magyar Wikipédia – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
+    ("[Magyar Wikipédia] – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
      "Bodrogköz, Hegyköz a dalších (stav prosinec 2026)", "https://hu.wikipedia.org/"),
 ]
 LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí:</strong> střední regiony podle mapy B. Borsose
@@ -147,7 +147,12 @@ soupisech, patří na mapě k jednomu z nich. Jiné známé skupiny, například
 
         ("licence", "Licence", "Licence a podkladová data",
          W.licence([LIC_REGIONY, W.LIC_KSH, W.LIC_RELIEF,
-                    W.lic_osm(MAPA, "hranice obcí, Maďarska a sousedních států", "hranice sousedních států"), W.LIC_IKONA])),
+                    W.lic_osm(MAPA, "hranice obcí, Maďarska a sousedních států", "hranice sousedních států"), W.LIC_IKONA],
+                   W.citace(MAPA, [("", "regiony podle B. Borsose (Magyarország Nemzeti Atlasza, 2024); podkladová data OpenStreetMap, KSH, "
+                                        "Copernicus")])) + f"""
+<p class="pozn">Licence CC BY 4.0 se nevztahuje na zařazení obcí do středních regionů podle mapy B. Borsose ani na výčty obcí převzaté
+z maďarské Wikipedie. Výčty jsou pod licencí <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.cs">CC BY-SA 4.0</a>
+a odkaz na heslo má každý řádek <a href="{W.REPO}/blob/main/mapy/madarsko/seznamy_obci/soupisy_skupin.csv">soupisu skupin</a>.</p>"""),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
 Zvlášť mě zajímají soupisy obcí národopisných skupin a doklady k okrajům regionů.</p>

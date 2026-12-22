@@ -80,24 +80,24 @@ DELENI = [
 ]
 
 PRAMENY = [
-    ("R. Malach, M. Válka: Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska (MU Brno 2015)",
+    ("R. Malach, M. Válka: [Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska] (MU Brno 2015)",
      "https://gistralik.muni.cz/data/02_diferenciace_a_rajonizace.pdf"),
-    ("R. Jeřábek: mapa Národopisné oblasti Moravy a Slezska (NÚLK)",
+    ("R. Jeřábek: mapa [Národopisné oblasti Moravy a Slezska] (NÚLK)",
      "https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_morava.jpg"),
-    ("NÚLK: Lidové tance z Čech, Moravy a Slezska – svazky Horácko a Podhorácko, Malá Haná a Záhoří, Haná, Brno a Brněnsko, "
+    ("NÚLK: [Lidové tance z Čech, Moravy a Slezska] – svazky Horácko a Podhorácko, Malá Haná a Záhoří, Haná, Brno a Brněnsko, "
      "Valašsko, Lašsko a Slezsko (1994–1997)", "https://www.lidovakultura.cz/lidove-tance/"),
-    ("F. Bartoš: Dialektologie moravská I (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
-    ("Místopis Hřebečska, Mohelnicko", "https://www.hrebecsko.eu/p/mohelnicko.html"),
-    ("Der Schönhengstgau, okres Hohenstadt", "https://schoenhengstgau.eu/orte/hoh/"),
-    ("R. Jeřábek o Kravařsku, Národopisná revue 1/2002, s. 8–11",
+    ("F. Bartoš: [Dialektologie moravská I] (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
+    ("[Místopis Hřebečska, Mohelnicko]", "https://www.hrebecsko.eu/p/mohelnicko.html"),
+    ("[Der Schönhengstgau, okres Hohenstadt]", "https://schoenhengstgau.eu/orte/hoh/"),
+    ("R. Jeřábek o Kravařsku, [Národopisná revue 1/2002], s. 8–11",
      "https://revue.nulk.cz/wp-content/uploads/2021/04/r1-2002.pdf#page=10"),
-    ("Národopisný profil Novojičínska, vymezení podle J. Mňuka",
+    ("[Národopisný profil Novojičínska], vymezení podle J. Mňuka",
      "https://www.osoblazsko.cz/encyklopedie/objekty1.phtml?id=135331"),
-    ("Verein heimattreuer Kuhländler, místopis Oderska",
+    ("Verein heimattreuer Kuhländler, [místopis Oderska]",
      "https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau/die-orte.php"),
-    ("L. Kučerová, Odersko po 2. světové válce v životních příbězích jeho obyvatel, s. 26–27",
+    ("L. Kučerová, [Odersko po 2. světové válce v životních příbězích jeho obyvatel], s. 26–27",
      "https://dspace.cuni.cz/bitstream/handle/20.500.11956/81031/120236698.pdf?isAllowed=y&sequence=1#page=27"),
-    ("Slovácko podle pramenů uvedených na stránce mapy Slovácka", "../slovacko/#prameny"),
+    ("Slovácko podle pramenů uvedených na stránce [mapy Slovácka]", "../slovacko/#prameny"),
 ]
 
 
@@ -139,7 +139,8 @@ a Štramberk do Lašska. Na Odersku se bílá šrafa kříží s tmavou šrafou 
 
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 
-        ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA])),
+        ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA],
+                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")]))),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
 Zvlášť mě zajímají soupisy obcí jednotlivých regionů a doklady k jejich okrajům.</p>

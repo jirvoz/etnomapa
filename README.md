@@ -78,8 +78,8 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
 
 - Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, stavba stránek ve `skripty/web.py`, společné části (listy map, legenda
   regionů, záhlaví, patička) a texty licencí podkladových dat ve `skripty/web_spolecne.py`.
-- Styl `styl.css`, skript `web.js` (zvětšení mapy, hledání obce, lišta sporných území), oddíl úvodní stránky „Jak mapy číst“
-  `cteni.html` a písma jsou ve `skripty/web_sablony/`. Bez JavaScriptu je na stránkách všechno kromě hledání obce.
+- Styl `styl.css`, skript `web.js` (zvětšení mapy, hledání obce, lišta sporných území), oddíly úvodní stránky „Jak mapy číst“
+  (`cteni.html`) a „Upravte si mapu podle sebe“ (`upravy.html`) a písma jsou ve `skripty/web_sablony/`. Bez JavaScriptu je na stránkách všechno kromě hledání obce.
 - Písma Libre Franklin a Yrsa (SIL Open Font License 1.1) se načítají z webu samotného, ne z cizích serverů.
 - Stránka Slovácka má v záhlaví hledání obce: seznam katastrů `web/slovacko/obce.js` se zapisuje z vrstvy `ku` podkladu mapy,
   u sporných katastrů s číslem území, na které výsledek odkazuje.

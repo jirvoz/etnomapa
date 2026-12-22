@@ -55,16 +55,15 @@ a.ram:hover{box-shadow:0 0 0 1.5px var(--ink)}
 .hlavni p{font-size:1rem;max-width:44em;margin-top:.45em}
 .podoby-odkazy a{white-space:nowrap}
 .mimoram{display:grid;grid-template-columns:minmax(0,2.12fr) minmax(0,1fr) minmax(0,1fr);gap:30px 28px;margin-top:52px;padding-bottom:50px}
-#tiraz{grid-column:span 2}
+#vpravo{grid-column:span 2}
 .mimoram section+section{margin-top:36px}
 .mimoram>div>section>p{margin:0 0 .7em;max-width:44em}
 .tiraz{font-size:.93rem}
 .mimoram section,main>section,.tiraz-oddily{border-top:2.5px solid var(--ink);padding-top:11px}
 h2{margin:0 0 .75em;font-size:1.3rem;line-height:1.2;font-weight:800}
-.ctyri{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 34px}
-.ctyri svg{display:block;width:180px;height:auto;border:1px solid rgba(0,0,0,.5)}
-.ctyri h3{margin:.75em 0 .25em;font-size:1.08rem;line-height:1.25;font-weight:800}
-.ctyri p{margin:0 0 .5em;font-size:.95rem;line-height:1.5}
+.trojice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px}
+.trojice h3{margin:0 0 .25em;font-size:1.08rem;line-height:1.25;font-weight:800}
+.trojice p{margin:0 0 .5em;font-size:.95rem;line-height:1.5}
 .tiraz{display:grid;grid-template-columns:9.2em minmax(0,1fr);margin:0}
 .tiraz dt{font-weight:600;padding:.5em 1em .5em 0;border-top:1px solid var(--lin)}
 .tiraz dd{margin:0;padding:.5em 0;border-top:1px solid var(--lin)}
@@ -76,6 +75,7 @@ main>.mapy{margin-top:0;padding-top:0;border-top:0}
 .mapy>h2{margin-bottom:.35em;font-size:1.5rem}
 main>.mapy>.pozn{margin:0}
 .mapy>h3{margin:0 0 .75em;padding-top:.45em;border-top:1px solid var(--ink);font-size:1rem;font-weight:600}
+.prehled-podob{display:none}
 .rada{display:flex;gap:28px;align-items:flex-start;margin-bottom:34px}
 .rada article{flex:var(--pomer) 1 0;min-width:0}
 .rada article{scroll-margin-top:14px}
@@ -96,6 +96,10 @@ main>section>p{max-width:46em;margin:0 0 1.2em}
 .dva-sloupce,.tiraz-oddily{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 60px}
 .tiraz-oddily section+section{margin-top:36px}
 .tiraz-oddily{font-size:.93rem}
+.tiraz-oddily h3{margin:1.3em 0 .4em;font-size:1rem;line-height:1.3;font-weight:800}
+.tiraz-oddily section>p{margin:0 0 .7em}
+.citace span{user-select:all;-webkit-user-select:all;display:block;padding:.6em .8em;border:1px solid var(--ink);overflow-wrap:anywhere}
+.citace b{display:block;margin-bottom:.2em}
 ul.fakta{margin:0;padding-left:1.1em}
 ul.fakta li{margin:0 0 .5em}
 .dva-sloupce ul.fakta{font-size:.93rem}
@@ -140,6 +144,10 @@ table.cisla th{font-weight:600;white-space:nowrap;padding-right:1.5em}
 .siroka .udaje{margin-top:.35em}
 .dvojita,.trojita{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px}
 .trojita{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+/* regiony podle abecedy: sloupce se plní shora dolů */
+.dvojita.abecedne{display:block;columns:2;column-gap:60px}
+.trojita.abecedne{display:block;columns:3;column-gap:40px}
+.abecedne li{break-inside:avoid}
 .legenda+h3{margin-top:2.2em}
 #regiony>h3{margin-bottom:.6em;font-size:1.1rem;font-weight:800}
 #regiony>.cisla{width:min(100%,36em);margin:0 0 2em}
@@ -226,7 +234,7 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   .titul p{font-size:1.15rem}
   .rada{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 20px}
   .rada .ram{max-width:calc(100%*var(--pomer)/1.41)}
-  #tiraz{grid-column:auto}
+  #vpravo{grid-column:auto}
   .list .okraj{display:block}
   .list .okraj span{display:block}
   .siroka li{grid-template-columns:44px minmax(0,1fr);gap:0 14px}
@@ -234,7 +242,8 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   .siroka li>div+div{grid-column:2;margin-top:.4em}
   .trojita{grid-template-columns:repeat(2,minmax(0,1fr))}
   .dvojita{grid-template-columns:minmax(0,1fr)}
-  .ctyri{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dvojita.abecedne{columns:1}
+  .trojita.abecedne{columns:2}
   .nalezy li{grid-template-columns:44px minmax(0,1fr);gap:0 14px}
   .nalezy .vzorek{width:44px}
   .cisla-uzemi>span:first-child,.ktere{display:none}
@@ -253,8 +262,9 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
 }
 @media (max-width:480px){
   body{font-size:16px}
-  .rada,.pod-mapou,.trojita,.ctyri{grid-template-columns:minmax(0,1fr)}
+  .rada,.pod-mapou,.trojita{grid-template-columns:minmax(0,1fr)}
   .cisla-a-fakta .fakta{columns:1}
+  .trojita.abecedne{columns:1}
   .list:not(.hlavni) p{font-size:.84rem}
   .tiraz{grid-template-columns:minmax(0,1fr)}
   .tiraz dt{padding-bottom:0}
@@ -289,6 +299,16 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   .stahnout a:not(.pdf){padding:.68em 0}
   .hlava .hledani{flex:1 1 100%}
   .hledani input{flex:1 1 9em;width:auto;padding:.5em .6em;font-size:16px}
+  /* přehled podob: mřížka malých náhledů s písmeny, která skočí na mapu */
+  .trojice{grid-template-columns:minmax(0,1fr);gap:18px}
+  .prehled-podob{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px;margin:1.1em 0 1.6em}
+  .prehled-podob a{display:block;text-align:center;font-weight:800;line-height:1.7;text-decoration:none}
+  .prehled-podob img{display:block;width:100%;height:auto;aspect-ratio:1.41;object-fit:contain}
+  /* větší text popisů, legendy a seznamů */
+  .rada p,.velky-list article p,.dvojice p,.vedle p,.legenda p,ul.fakta,.dva-sloupce ul.fakta,.cisla-a-fakta .fakta,.tiraz-oddily,.tiraz,
+  .trojice p,.nazor ul,.dva ul,.srovnani,.prehled-uzemi{font-size:.98rem;line-height:1.5}
+  .legenda .mesta{font:var(--kurziva);font-size:1.14rem}
+  .pozn,.vedle .pozn,.rada .udaje,.legenda .udaje,.rada .stahnout,.velky-list article .stahnout,.dvojice .stahnout{font-size:.94rem}
 }
 @media (max-width:700px),(max-height:500px){
   dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;overflow:auto;overscroll-behavior:contain}
@@ -302,12 +322,12 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   body{font-size:1rem}
   .hlava,main,.pata{max-width:none;padding-left:0;padding-right:0}
   .hlava{padding-top:0}
-  .preskocit,.hlava nav,.dal-na-strance,.hledani,.nalezy,.k-hledani,.cisla-uzemi,.prechod,.zpet,.stahnout,.dal,dialog{display:none!important}
+  .preskocit,.hlava nav,.dal-na-strance,.prehled-podob,.hledani,.nalezy,.k-hledani,.cisla-uzemi,.prechod,.zpet,.stahnout,.dal,dialog{display:none!important}
   h2,h3,h4,.cast{break-after:avoid}
-  .list,.rada article,.velky-list article,.dvojice article,.ctyri>div,.nazor,.legenda li,li,tr,.mapka,.u-nazory>p{break-inside:avoid}
+  .list,.rada article,.velky-list article,.dvojice article,.trojice>div,.nazor,.legenda li,li,tr,.mapka,.u-nazory>p{break-inside:avoid}
   .rada{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px}
   .rada .ram{max-width:none;box-shadow:none;border:1.5px solid var(--ink)}
-  .vzorek,.chip,.ctyri svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .vzorek,.chip{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   main>section,.tiraz-oddily,.uzemi{margin-top:26px}
   a{text-decoration:none}
   #prameny a[href^="http"]::after{content:" <" attr(href) ">";font-size:.8em;word-break:break-all}

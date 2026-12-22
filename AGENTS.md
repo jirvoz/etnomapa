@@ -96,7 +96,7 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
 | výřez podkladu, které řeky a nádrže se kreslí, rozlišení reliéfu | `OKRAJ`, `REKY_MIN_KM`, `REKY_TRIDY`, `NADRZE_MIN_M2`, `RELIEF_KROK` v `mapa.py`; pak krok 3 |
 | verze a datum v tiráži a na webu | `VERZE` a `DATUM` v `mapa.py` |
 | texty na webu | `web_obsah.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `sporne_prehled.py` (`BODY`); stavba stránek, úvodní stránka a licence podkladových dat ve `skripty/web.py` a `skripty/web_spolecne.py` |
-| vzhled webu, oddíl „Jak mapy číst“ | `styl.css`, `web.js` a `cteni.html` ve `skripty/web_sablony/` |
+| vzhled webu, oddíly „Jak mapy číst“ a „Upravte si mapu podle sebe“ | `styl.css`, `web.js`, `cteni.html` a `upravy.html` ve `skripty/web_sablony/` |
 | nový koncept | funkce `koncept_X(D)` v `koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `web_obsah.py` a řádek v `README.md` mapy; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice, tiráž) jsou v `skripty/koncepty_spolecne.py` a používají je všechny mapy |
 
 **Technické konvence:**

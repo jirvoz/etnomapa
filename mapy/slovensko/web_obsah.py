@@ -50,28 +50,28 @@ licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licen
 
 # stručné vymezení tradičních regionů podle knihy z roku 2012
 VYMEZENI = {
-    "Abov": "severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku",
-    "Dolný Zemplín": "jih bývalé Zemplínské župy, Východoslovenská nížina",
-    "Gemer": "bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou",
-    "Hont": "bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron",
-    "Horehronie": "horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; části bývalé Zvolenské a Gemersko-malohontské župy",
-    "Horný Zemplín": "sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy",
-    "Liptov": "bývalá Liptovská župa v Liptovské kotlině",
-    "Malokarpatsko": "vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou",
-    "Myjavsko": "Myjavská pahorkatina a podhůří Bílých Karpat, kraj kopanic",
-    "Nitriansko": "obě strany řeky Nitry; na severu a východě po hranici bývalé Nitrianské župy, na západě po Váh",
-    "Novohrad": "severní část bývalé Novohradské župy; jižní část je v Maďarsku",
-    "Orava": "bývalá Oravská župa v povodí řeky Oravy",
-    "Spiš": "bývalá Spišská župa mezi Vysokými Tatrami, Levočskými vrchy a Braniskem",
-    "Tekov": "bývalá Tekovská župa od Kremnických vrchů po dolní Hron",
-    "Trenčiansko": "střední Váh mezi Bílými Karpaty a Javorníky na jedné straně a Považským Inovcem a Strážovskými vrchy na druhé",
-    "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov",
-    "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa",
-    "Zamagurie": "obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy",
-    "Zvolensko": "bývalá Zvolenská župa bez horehronských obcí",
-    "Záhorie": "mezi Malými Karpaty a řekou Moravou",
-    "Šariš": "bývalá Šarišská župa mezi Spišem a Horným Zemplínem",
-    "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy",
+    "Abov": "Severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku.",
+    "Dolný Zemplín": "Jih bývalé Zemplínské župy, Východoslovenská nížina.",
+    "Gemer": "Bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou.",
+    "Hont": "Bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron.",
+    "Horehronie": "Horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; části bývalé Zvolenské a Gemersko-malohontské župy.",
+    "Horný Zemplín": "Sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy.",
+    "Liptov": "Bývalá Liptovská župa v Liptovské kotlině.",
+    "Malokarpatsko": "Vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou.",
+    "Myjavsko": "Myjavská pahorkatina a podhůří Bílých Karpat, kraj kopanic.",
+    "Nitriansko": "Obě strany řeky Nitry; na severu a východě po hranici bývalé Nitrianské župy, na západě po Váh.",
+    "Novohrad": "Severní část bývalé Novohradské župy; jižní část je v Maďarsku.",
+    "Orava": "Bývalá Oravská župa v povodí řeky Oravy.",
+    "Spiš": "Bývalá Spišská župa mezi Vysokými Tatrami, Levočskými vrchy a Braniskem.",
+    "Tekov": "Bývalá Tekovská župa od Kremnických vrchů po dolní Hron.",
+    "Trenčiansko": "Střední Váh mezi Bílými Karpaty a Javorníky na jedné straně a Považským Inovcem a Strážovskými vrchy na druhé.",
+    "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov.",
+    "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa.",
+    "Zamagurie": "Obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy.",
+    "Zvolensko": "Bývalá Zvolenská župa bez horehronských obcí.",
+    "Záhorie": "Mezi Malými Karpaty a řekou Moravou.",
+    "Šariš": "Bývalá Šarišská župa mezi Spišem a Horným Zemplínem.",
+    "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy.",
 }
 
 # kde se obě členění liší nejvíc: (tradiční region, dnešní regiony)
@@ -87,14 +87,14 @@ SROVNANI = [
 ]
 
 PRAMENY = [
-    ("R. Stoličná-Mikolajová, K. Nováková: Kulinárna kultúra regiónov Slovenska (Ústav etnológie SAV, VEDA, Bratislava 2012) – "
+    ("R. Stoličná-Mikolajová, K. Nováková: [Kulinárna kultúra regiónov Slovenska] (Ústav etnológie SAV, VEDA, Bratislava 2012) – "
      "vymezení tradičních regionů", KNIHA),
-    ("J. Majo: Historicko-demografický lexikón obcí Slovenska 1880–1910 (Štatistický úrad SR, Bratislava 2012) – obce podle bývalých žup",
+    ("J. Majo: [Historicko-demografický lexikón obcí Slovenska 1880–1910] (Štatistický úrad SR, Bratislava 2012) – obce podle bývalých žup",
      LEXIKON),
-    ("Á. Ravasz, Ľ. Kovács, A. Zamišková: Atlas rozmanitosti Zamaguria (2022) – obce regionu Zamagurie", ATLAS),
-    ("Z. Podmanická (ed.): Kultúrne regióny Slovenska (Štatistický úrad SR, Bratislava 2025) – vymezení dnešních regionů a soupis obcí",
+    ("Á. Ravasz, Ľ. Kovács, A. Zamišková: [Atlas rozmanitosti Zamaguria] (2022) – obce regionu Zamagurie", ATLAS),
+    ("Z. Podmanická (ed.): [Kultúrne regióny Slovenska] (Štatistický úrad SR, Bratislava 2025) – vymezení dnešních regionů a soupis obcí",
      PUBLIKACE),
-    ("M. Benža: Regionalizácia Slovenska (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
+    ("M. Benža: [Regionalizácia Slovenska] (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
 ]
 LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí, mapa A:</strong>
 <a href="{e(KNIHA)}" rel="noopener">Kulinárna kultúra regiónov Slovenska</a> (2012) a
@@ -105,8 +105,9 @@ Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</
 
 
 def oddily():
-    tradicni, _ = W.legenda_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI, uroven=4, jazyk="sk")
-    dnesni, _ = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025", uroven=4, jazyk="sk")
+    tradicni, _ = W.legenda_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI, uroven=4, jazyk="sk", abecedne=True)
+    dnesni, _ = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025", uroven=4, jazyk="sk",
+                                  abecedne=True)
     return [
         ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
 Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),
@@ -142,7 +143,10 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 
         ("licence", "Licence", "Licence a podkladová data",
-         W.licence([LIC_REGIONY, W.LIC_GKU, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA])),
+         W.licence([LIC_REGIONY, W.LIC_GKU, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA],
+                   W.citace(MAPA, [("Mapa A", "podkladová data ZBGIS® (GKÚ Bratislava), OpenStreetMap, Copernicus"),
+                                   ("Mapa B", "regiony podle Kultúrne regióny Slovenska (Štatistický úrad SR, 2025); "
+                                              "podkladová data ZBGIS® (GKÚ Bratislava), OpenStreetMap, Copernicus")]))),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
 {W.tisk()}"""),

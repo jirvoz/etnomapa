@@ -207,54 +207,54 @@ ZAJIMAVOSTI = [
 ]
 
 PRAMENY = [
-    ("NÚLK: Lidové tance z Čech, Moravy a Slezska – Mužské taneční projevy I–VI (slovácký verbuňk, 2000–2003), "
+    ("NÚLK: [Lidové tance z Čech, Moravy a Slezska – Mužské taneční projevy I–VI] (slovácký verbuňk, 2000–2003), "
      "kapitoly Územní vymezení se seznamy obcí",
      "https://www.lidovakultura.cz/lidova-kultura/lidova-kultura-v-cr/etnograficke-regiony/"),
-    ("J. Klvaňa: Kroj lidu slovenského na Moravě (1899) – 28 krojových okrsků se seznamy obcí, volné dílo "
+    ("J. Klvaňa: [Kroj lidu slovenského na Moravě] (1899) – 28 krojových okrsků se seznamy obcí, volné dílo "
      "v digitální knihovně MZK",
      "https://www.digitalniknihovna.cz/mzk/uuid/uuid:b262d54f-6b92-451a-84ce-91a2cb29d8fe"),
-    ("L. Niederle (ed.): Moravské Slovensko I–II (1918, 1922–23) – krojové typy a seznamy obcí, převzato přes "
+    ("L. Niederle (ed.): [Moravské Slovensko I–II] (1918, 1922–23) – krojové typy a seznamy obcí, převzato přes "
      "diplomovou práci L. Sečkové (UP Olomouc 2007)",
      "http://web.archive.org/web/20160304123631/http://geography.upol.cz/soubory/studium/dp/2007/2007_Seckova.pdf"),
-    ("A. Boháč: hranice Moravského Slovenska, in Moravské Slovensko II (1922), volné dílo v digitální knihovně KFBZ",
+    ("A. Boháč: [hranice Moravského Slovenska], in Moravské Slovensko II (1922), volné dílo v digitální knihovně KFBZ",
      "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:ceaef91b-ebe0-4a77-bddb-1a97ce9398e7"),
-    ("F. Bartoš: Dialektologie moravská I (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
-    ("F. V. Peřinka: Vlastivěda moravská – Val.-Klobucký okres (1905), volné dílo v digitální knihovně KFBZ",
+    ("F. Bartoš: [Dialektologie moravská I] (1886)", "https://archive.org/details/dialektologiemor01bartuoft"),
+    ("F. V. Peřinka: [Vlastivěda moravská – Val.-Klobucký okres] (1905), volné dílo v digitální knihovně KFBZ",
      "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:37ad7ed9-d1c8-4e24-8af9-ee70451a087e"),
-    ("J. Chloupek, A. Studnička: K postavení kopaničářských dialektů mezi nářečími východomoravskými "
+    ("J. Chloupek, A. Studnička: [K postavení kopaničářských dialektů mezi nářečími východomoravskými] "
      "(Sborník prací FF brněnské univerzity, 1955)", "https://hdl.handle.net/11222.digilib/100233"),
-    ("R. Jeřábek: Etnické a etnografické skupiny a oblasti, in Lidová kultura na Moravě (Vlastivěda moravská 10, 2000), "
+    ("R. Jeřábek: [Etnické a etnografické skupiny a oblasti], in Lidová kultura na Moravě (Vlastivěda moravská 10, 2000), "
      "volně v digitální knihovně NÚLK", "https://www.digitalniknihovna.cz/nulk/uuid/uuid:a74c1a3d-3c67-463a-97fa-28061e2b19d8"),
-    ("J. Pajer: Zvláštnosti lidové kultury strážnického Dolňácka (Národopisné aktuality 10, 1973), volně v digitální "
+    ("J. Pajer: [Zvláštnosti lidové kultury strážnického Dolňácka] (Národopisné aktuality 10, 1973), volně v digitální "
      "knihovně NÚLK", "https://www.digitalniknihovna.cz/nulk/uuid/uuid:b435a3ad-ae18-4449-bf6b-c69bc7918aa8"),
-    ("R. Jeřábek: mapa Národopisné oblasti Moravy a Slezska (NÚLK)",
+    ("R. Jeřábek: mapa [Národopisné oblasti Moravy a Slezska] (NÚLK)",
      "https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_morava.jpg"),
     ("R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky "
      "(MŽP a VÚKOZ 2009), mapa 122", ""),
-    ("R. Malach, M. Válka: Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska (MU Brno 2015)",
+    ("R. Malach, M. Válka: [Etnografická a kulturně-geografická diferenciace a rajonizace Moravy a Slezska] (MU Brno 2015)",
      "https://gistralik.muni.cz/data/02_diferenciace_a_rajonizace.pdf"),
-    ("Tematický atlas Jihomoravského kraje (2017), mapa Národopisné oblasti",
+    ("[Tematický atlas Jihomoravského kraje] (2017), mapa Národopisné oblasti",
      "https://mapy.jmk.cz/geoportal/JMKStranky/files/documents/tematicky_atlas_jmk_3_vydani.pdf"),
-    ("NÚLK: Slovácký verbuňk – nominace a seznam obcí (2004)", "https://www.nulk.cz/en/2019/08/28/slovacky-verbunk/"),
-    ("D. Drápala, M. Pavlicová: Etnografická rajonizace (Národopisná revue 3/2014)", "https://revue.nulk.cz/?p=1802"),
-    ("M. Šimša: Regionální typy lidového oděvu – přednášky (FF MU, 2025)",
+    ("NÚLK: [Slovácký verbuňk – nominace a seznam obcí] (2004)", "https://www.nulk.cz/en/2019/08/28/slovacky-verbunk/"),
+    ("D. Drápala, M. Pavlicová: [Etnografická rajonizace] (Národopisná revue 3/2014)", "https://revue.nulk.cz/?p=1802"),
+    ("M. Šimša: [Regionální typy lidového oděvu] – přednášky (FF MU, 2025)",
      "https://is.muni.cz/el/phil/jaro2025/ETBB109/um/"),
-    ("L. Jaborník: Geograficko-etnografická charakteristika regionu Podluží (JČU 2013)",
+    ("L. Jaborník: [Geograficko-etnografická charakteristika regionu Podluží] (JČU 2013)",
      "https://dspace.jcu.cz/handle/20.500.14390/30509"),
-    ("K. Zigáčková: Lidový oděv a kroj v životě obyvatel Podluží na příkladu obce Dolní Bojanovice (diplomová práce MU)",
+    ("K. Zigáčková: [Lidový oděv a kroj v životě obyvatel Podluží na příkladu obce Dolní Bojanovice] (diplomová práce MU)",
      "https://is.muni.cz/th/t0t9n/"),
-    ("E. Rusňáková: Hodové slavnosti ve vybraných obcích hanáckého Slovácka (bakalářská práce MU)",
+    ("E. Rusňáková: [Hodové slavnosti ve vybraných obcích hanáckého Slovácka] (bakalářská práce MU)",
      "https://is.muni.cz/th/yb2fx/"),
-    ("T. Gabrhelová: Vymezení regionálních typů lidového oděvu v oblasti moravsko-slovenského pomezí "
+    ("T. Gabrhelová: [Vymezení regionálních typů lidového oděvu v oblasti moravsko-slovenského pomezí] "
      "(diplomová práce MU)", "https://is.muni.cz/th/s5e1b/"),
-    ("Z. Tesaříková: Soutěž verbířů na MFF ve Strážnici a verbuňk na Kyjovsku a Podluží (bakalářská práce MU)",
+    ("Z. Tesaříková: [Soutěž verbířů na MFF ve Strážnici a verbuňk na Kyjovsku a Podluží] (bakalářská práce MU)",
      "https://is.muni.cz/th/fkato/"),
-    ("O. Maňák: Kulturní tradice regionu Ostrožsko (diplomová práce)", "https://theses.cz/id/5be0rw/"),
-    ("M. Němeček: Imaginativní geografie vybraného regionu – mentální mapy Slovácka (UP Olomouc 2018)",
+    ("O. Maňák: [Kulturní tradice regionu Ostrožsko] (diplomová práce)", "https://theses.cz/id/5be0rw/"),
+    ("M. Němeček: [Imaginativní geografie vybraného regionu – mentální mapy Slovácka] (UP Olomouc 2018)",
      "https://theses.cz/id/vhathk/"),
-    ("Sborník Slovácko (Slovácké muzeum): M. Kondrová 2004 o krojových okrscích, L. Tarcalová aj.",
+    ("[Sborník Slovácko] (Slovácké muzeum): M. Kondrová 2004 o krojových okrscích, L. Tarcalová aj.",
      "https://eknihy.slovackemuzeum.cz/slovacko/slovacko-2004-01.pdf"),
-    ("Wikipedie: Slovácko, Dolňácko, Horňácko, Podluží, Moravské Kopanice, Hanácké Slovácko, Luhačovské Zálesí",
+    ("[Wikipedie]: Slovácko, Dolňácko, Horňácko, Podluží, Moravské Kopanice, Hanácké Slovácko, Luhačovské Zálesí",
      "https://cs.wikipedia.org/wiki/Slov%C3%A1cko"),
 ]
 
@@ -483,7 +483,8 @@ a Březové k Uherskobrodsku (sporné území 2).</p>"""),
 
         ("licence", "Licence", "Licence a podkladová data", W.licence([
             W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA, "hranice Slovenska s Rakouskem", "hranice Slovensko–Rakousko"),
-            W.lic_csu("mapa K"), W.LIC_IKONA]) + """
+            W.lic_csu("mapa K"), W.LIC_IKONA],
+            W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")], "U mapy K přidejte k podkladovým datům ČSÚ.")) + """
 <p class="pozn">Detailní mapy u sporných území jsou vlastní kresba ze stejných podkladových dat. Mapy jiných autorů,
 se kterými je zařazení porovnané, se tu nezveřejňují. Na sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ v tabulkách
 po katastrech (orientační strojové čtení těchto map) se licence CC BY 4.0 nevztahuje.</p>"""),

@@ -54,26 +54,26 @@ DELENI = [
 ]
 
 PRAMENY = [
-    ("J. Vařeka: mapa Národopisné oblasti Čech (NÚLK)",
+    ("J. Vařeka: mapa [Národopisné oblasti Čech] (NÚLK)",
      "https://www.lidovakultura.cz/wp-content/uploads/2016/11/mapa_regiony_cechy_2.jpg"),
-    ("Česko – národopisné oblasti (Kartografie Praha; na webu NÚLK)",
+    ("[Česko – národopisné oblasti] (Kartografie Praha; na webu NÚLK)",
      "https://www.lidovakultura.cz/wp-content/uploads/2016/11/Cesko_EtnoOblasti.cz_.jpg"),
     ("R. Jeřábek, J. Vařeka, J. Woitsch: Národopisné regiony 1 : 1 500 000, in Atlas krajiny České republiky "
      "(MŽP a VÚKOZ 2009), mapa 122", ""),
-    ("NÚLK: Lidové tance z Čech, Moravy a Slezska – svazky Západní, Jižní, Východní a Střední Čechy (1994–1997)",
+    ("NÚLK: [Lidové tance z Čech, Moravy a Slezska] – svazky Západní, Jižní, Východní a Střední Čechy (1994–1997)",
      "https://www.lidovakultura.cz/lidove-tance/"),
-    ("R. Jeřábek, Hřebečsko, Národopisná encyklopedie, s. 288–289",
+    ("R. Jeřábek, [Hřebečsko, Národopisná encyklopedie], s. 288–289",
      "https://www.eu.avcr.cz/export/sites/eu/.content/files/Narodopisna_encyklopedie/H.pdf#page=59"),
-    ("Místopis Hřebečska", "https://www.hrebecsko.eu/p/mistopis.html"),
-    ("Abecední místopis Hřebečska, heslo Zářečí", "https://www.hrebecsko.eu/p/odkazy.html?m=1"),
-    ("Der Schönhengstgau, soupis sídel", "https://schoenhengstgau.eu/orte/"),
-    ("J. Najbert, Češi a Němci na Poličsku ve 20. století, s. 19–22 a 54", "https://dspace.cuni.cz/handle/20.500.11956/31957"),
-    ("Národopisná encyklopedie, hesla jihočeská Blata, Kozácko a Doudlebsko",
+    ("[Místopis Hřebečska]", "https://www.hrebecsko.eu/p/mistopis.html"),
+    ("[Abecední místopis Hřebečska], heslo Zářečí", "https://www.hrebecsko.eu/p/odkazy.html?m=1"),
+    ("[Der Schönhengstgau], soupis sídel", "https://schoenhengstgau.eu/orte/"),
+    ("J. Najbert, [Češi a Němci na Poličsku ve 20. století], s. 19–22 a 54", "https://dspace.cuni.cz/handle/20.500.11956/31957"),
+    ("[Národopisná encyklopedie], hesla jihočeská Blata, Kozácko a Doudlebsko",
      "https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/"),
     ("F. Lego, V. Petrů a E. Fryšová o krojích na Táborsku, Český lid IX, s. 45, 211 a 292", ""),
-    ("F. Krejča a P. Luniaczek, Lidová architektura Zbudovských blat, kap. 2–3",
+    ("F. Krejča a P. Luniaczek, [Lidová architektura Zbudovských blat], kap. 2–3",
      "https://www.masrozkvet.cz/e_download.php?file=data%2Feditor%2F111cs_6.pdf&original=lidova-architektura-zbudovskych-blat.pdf#page=9"),
-    ("Morava a Slezsko podle pramenů uvedených na stránce mapy Moravy a Slezska", "../morava/#prameny"),
+    ("Morava a Slezsko podle pramenů uvedených na stránce [mapy Moravy a Slezska]", "../morava/#prameny"),
 ]
 
 
@@ -123,7 +123,8 @@ protože pro okolní vsi zatím chybí vymezení.</li>
 
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 
-        ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA])),
+        ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA],
+                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")]))),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
 Zvlášť mě zajímají soupisy obcí jednotlivých oblastí Čech a doklady k místům bez zařazení.</p>

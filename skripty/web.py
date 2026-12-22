@@ -140,10 +140,7 @@ def rozcestnik(mapy, obsahy):
 <div class="okraj"><h2><a href="{m.KOD}/">{e(m.NAZEV)}</a></h2><span>{e(o.OKRAJ)}</span></div>
 <p>{e(o.ROZCESTNIK)}</p>{podoby}
 </article>""")
-    uprava = f"""<p>Kdo chce změnit členění regionů nebo vzhled mapy, najde v <a href="{REPO}">repozitáři projektu</a>
-data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (návod pro lidi i agenty je v souboru
-<a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>"""
-    cteni = (W.SABLONY / "cteni.html").read_text(encoding="utf-8").replace("{{uprava}}", uprava)
+    cteni, upravy = ((W.SABLONY / f).read_text(encoding="utf-8").replace("{{repo}}", REPO) for f in ("cteni.html", "upravy.html"))
     licence = vyjmenuj([f'<a href="{m.KOD}/#licence">{e(m.NAZEV)}</a>' for m in mapy])
     hlava = W.hlavicka("Etnomapa – etnografické mapy národopisných regionů ke stažení", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg")
     # než byla na webu druhá mapa, vedla úvodní adresa na tu první; odkazy na její oddíly (/#sporne) mají platit dál
@@ -151,7 +148,7 @@ data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (
               f'location.replace("{mapy[0].KOD}/"+location.hash)}})</script>')
     return W.stranka(hlava, f"""<header class="hlava">
 <div class="titul"><h1>{W.logo("./", "Etnomapa")}</h1><p>etnografické mapy volně ke stažení a k tisku</p></div>
-<nav aria-label="Na stránce"><a href="#mapy">Mapy</a><a href="#cteni">Jak mapy číst</a><a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na&nbsp;GitHubu</a></nav>
+<nav aria-label="Na stránce"><a href="#mapy">Mapy</a><a href="#cteni">Jak mapy číst</a><a href="#upravy">Vlastní úpravy</a><a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na&nbsp;GitHubu</a></nav>
 </header>
 
 {MAIN}
@@ -171,10 +168,12 @@ použít v dalších materiálech: {e(nazvy)}. U každé mapy najdete PDF pro ti
 <h2>Tisk a kontakt</h2>
 <p>Podněty ke zlepšení map nebo celého projektu, opravy a dotazy posílejte na
 <a href="mailto:{KONTAKT}">{KONTAKT}</a>.</p>
-{W.tisk()}
+{W.tisk(upravy=False)}
 </section>
 </div>
 
+<div id="vpravo">
+{upravy}
 <section id="tiraz">
 <h2>Licence a podkladová data</h2>
 <dl class="tiraz">
@@ -187,6 +186,7 @@ a data odvozená z OpenStreetMap na své stránce: {licence}.</dd>
 <dd>{W.LOGO_PUVOD[0].upper() + W.LOGO_PUVOD[1:]}</dd>
 </dl>
 </section>
+</div>
 </div>
 </main>
 

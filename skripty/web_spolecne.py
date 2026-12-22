@@ -63,12 +63,13 @@ def zmensi(src, cil, velikost, kvalita):
 def uklid(slozka, maska, platne):
     """Smaže soubory, které už nepatří k žádnému platnému jménu (přejmenovaná nebo zrušená mapa)."""
     for f in slozka.glob(maska):
-        if f.name.split(".")[0].removesuffix("_nahled").removesuffix("_maly") not in platne:
+        if f.name.split(".")[0].removesuffix("_nahled").removesuffix("_maly").removesuffix("_mini") not in platne:
             f.unlink()
 
 
 def obrazky(mapa, koncepty, uvodni):
-    """Velký obrázek, náhled a PDF každé podoby mapy; podoba `uvodni` má i malý náhled pro úvodní stránku."""
+    """Velký obrázek, náhled a PDF každé podoby mapy; podoba `uvodni` má i malý náhled pro úvodní stránku.
+    Když je podob víc než dvě, má každá i náhled do přehledu na telefonu (prehled_podob)."""
     img, pdf = WEB / mapa.KOD / "img", WEB / mapa.KOD / "pdf"
     pdf.mkdir(parents=True, exist_ok=True)
     platne = {jm for _, jm, *_ in koncepty}
@@ -77,6 +78,8 @@ def obrazky(mapa, koncepty, uvodni):
     for _, jm, *_ in koncepty:
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}.jpg", 3000, 86)
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}_nahled.jpg", 1100, 82)
+        if len(koncepty) > 2:
+            zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}_mini.jpg", 240, 80)
         shutil.copyfile(mapa.KONCEPTY / f"{jm}.pdf", pdf / f"{jm}.pdf")
     zmensi(mapa.KONCEPTY / f"{uvodni}.png", img / f"{uvodni}_maly.jpg", 560, 82)
 
@@ -220,6 +223,13 @@ def velikost_souboru(cesta):
     return f"{cislo(mb, 0 if mb >= 10 else 1)}\u00a0MB"
 
 
+def prehled_podob(mapa, koncepty):
+    """Přehled podob na telefonu: malé náhledy s písmeny, které skočí na mapu; na širší obrazovce ho styl.css schová."""
+    return ('<nav class="prehled-podob" aria-label="Přehled podob mapy">' + "".join(
+        f'<a href="#mapa-{p}" aria-label="{p} {e(nazev)}">{obrazek(f"{mapa.KOD}/img/{jm}_mini.jpg", "", "../", lazy=True)}<span>{p}</span></a>'
+        for p, jm, nazev, *_ in koncepty) + "</nav>")
+
+
 def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
     """Podoby mapy jako listy v rámech, všechny najednou: (písmeno, soubor, název, popis, co je na ní dobré, co je její nevýhoda).
     Jediný list je velký a má vedle sebe text `vedle`, dva jsou vedle sebe. Víc listů se řadí podle `skupiny` = [(nadpis,
@@ -254,7 +264,7 @@ def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
             f'<p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></article>' for p, _, nazev, popis, plus, minus in koncepty) + "</div>"
     if (pismena := "".join("".join(rady) for _, rady in skupiny)) != "".join(podoby):
         raise SystemExit(f"{mapa.KOD}: skupiny podob {pismena} neodpovídají KONCEPTY {''.join(podoby)}")
-    h = []
+    h = [prehled_podob(mapa, koncepty)]
     for nadpis, rady in skupiny:
         h.append(f"<h3>{e(nadpis)}</h3>")
         for rada in rady:
@@ -263,7 +273,7 @@ def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
                 _, jm, nazev, popis, plus, minus = podoby[p]
                 with Image.open(WEB / mapa.KOD / "img" / f"{jm}_nahled.jpg") as im:
                     pomer = im.size[0] / im.size[1]
-                h.append(f"""<article id="mapa-{p}" style="--pomer:{pomer:.3f}">{ram(p, p != rada[0] or len(h) > 2)}<h4>{p} {e(nazev)}</h4>
+                h.append(f"""<article id="mapa-{p}" style="--pomer:{pomer:.3f}">{ram(p, p != rada[0] or len(h) > 3)}<h4>{p} {e(nazev)}</h4>
 <p class="udaje">{e(udaje[p])}</p>
 <p class="stahnout">{pdf(p, True)}</p>
 <p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></article>""")
@@ -295,10 +305,12 @@ def legenda(polozky, trida, uroven=3, jazyk=None):
     return f'<ul class="legenda {trida}">' + "\n".join(h) + "</ul>"
 
 
-def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None, uroven=3, jazyk=None):
+def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None, uroven=3, jazyk=None,
+                    abecedne=False):
     """Legenda regionů: města, stručný popis, počet obcí a katastrů a rozloha. `sloupec` vrstvy ku určuje členění;
     `uzsi` = název užších oblastí (sloupec podoblast), None = bez nich; `popisy` (HTML) můžou být prázdné ({}); `katastry=False` vynechá
-    počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu; `uroven` a `jazyk` viz legenda(). Vrací (html, statistika po regionech)."""
+    počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu; `uroven` a `jazyk` viz legenda();
+    `abecedne` = regiony jsou podle abecedy, proto se sloupce čtou shora dolů. Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
     if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
         ku = ku[ku["zeme"] == zeme]
@@ -318,7 +330,7 @@ def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, z
         polozky.append({"barva": barvy[r], "nazev": (jmena or {}).get(r, r), "mesta": ", ".join(list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]),
                         "strucne": popisy.get(r, ""), "navic": f"{uzsi}: {uz}" if uz else "",
                         **stat[r], "ku": len(k) if katastry else None})
-    return legenda(polozky, "dvojita" if popisy or uzsi else "trojita", uroven, jazyk), stat
+    return legenda(polozky, ("dvojita" if popisy or uzsi else "trojita") + (" abecedne" if abecedne else ""), uroven, jazyk), stat
 
 
 def tabulka(hlava, radky):
@@ -328,8 +340,12 @@ def tabulka(hlava, radky):
 
 
 def prameny(polozky):
-    return '<ul class="fakta">' + "".join(
-        f'<li><a href="{e(u)}" rel="noopener">{e(t)}</a></li>' if u else f"<li>{e(t)}</li>" for t, u in polozky) + "</ul>"
+    """Seznam pramenů [(text, adresa)]; odkazem je část textu v hranatých závorkách (název díla), bez adresy zůstane jen text."""
+    def polozka(t, u):
+        if bool(u) != (len(re.findall(r"\[[^][]+\]", t)) == 1):
+            raise SystemExit(f"pramen s adresou musí mít v hranatých závorkách právě jeden název: {t}")
+        return re.sub(r"\[(.+)\]", lambda m: f'<a href="{e(u)}" rel="noopener">{m[1]}</a>', e(t))
+    return '<ul class="fakta">' + "".join(f"<li>{polozka(t, u)}</li>" for t, u in polozky) + "</ul>"
 
 
 # podkladová data pro oddíl „Licence“ (povinná uvedení zdrojů, viz ZDROJE v koncepty_spolecne.py)
@@ -389,19 +405,33 @@ a další zveřejňování statistických údajů ČSÚ</a>. Upraveno: sečteno 
 údaj, ne o oficiální statistiku ČSÚ.</li>"""
 
 
-def licence(polozky):
-    """Text oddílu „Licence a podkladová data“ se seznamem podkladových dat (LIC_CUZK, lic_osm …)."""
+def citace(mapa, radky, poznamka=""):
+    """Hotové řádky, jak mapu citovat: [(které mapy, zdroje)], „které mapy“ je prázdné, když řádek platí pro všechny.
+    Klepnutí označí celý řádek (styl.css)."""
+    h = "".join(f'<p class="citace">{f"<b>{e(ktera)}:</b> " if ktera else ""}<span>Mapa: Etnomapa Kosárky.cz, '
+                f'{URL.removeprefix("https://")}/{mapa.KOD}/, CC BY 4.0; {e(zdroje)}</span></p>' for ktera, zdroje in radky)
+    return f"""<h3>Jak mapu citovat</h3>
+{h}
+<p class="pozn">{f"{e(poznamka)} " if poznamka else ""}Pokud jste mapu upravili, připište to. Úplné údaje o zdrojích jsou v tiráži mapy; u výřezu
+bez tiráže uveďte i povinná znění ze seznamu podkladových dat.</p>
+"""
+
+
+def licence(polozky, citovat):
+    """Text oddílu „Licence a podkladová data“: jak mapu citovat (citace()) a seznam podkladových dat (LIC_CUZK, lic_osm …)."""
     return f"""<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026 Etnomapa Kosárky.cz, licence
-{CC_BY} (uveďte zdroj; užít je smíte i komerčně).
-Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
+{CC_BY} (uveďte zdroj; užít je smíte i komerčně).</p>
+{citovat}<h3>Podkladová data</h3>
+<p>Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
 <ul class="fakta">
 """ + "\n".join(polozky) + "\n</ul>"
 
 
-def tisk():
-    """Odstavec ke kontaktu: tištěný plakát a vlastní úpravy."""
-    return f"""<p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkuji.
-Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>"""
+def tisk(upravy=True):
+    """Odstavec ke kontaktu: tištěný plakát a vlastní úpravy (`upravy=False` je vynechá, úvodní stránka má o nich celý oddíl)."""
+    sam = f"""
+Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>."""
+    return f"""<p>Na stejnou adresu pište, pokud chcete hotový tištěný plakát: tisk za úplatu zprostředkuji.{sam if upravy else ""}</p>"""
 
 
 def cesta_ke_koreni(adresa):
