@@ -30,7 +30,7 @@ KONCEPTY = [
      "Historické stolice a župy nebere v úvahu, takže se od starších národopisných prací liší. Popsaná jsou jen města."),
 ]
 
-TITUL = "Etnografická mapa – tradiční a dnešní regiony Slovenska"
+TITUL = "Slovensko – etnografická mapa tradičních a dnešních regionů | Etnomapa"
 PODTITUL = "etnografická mapa Slovenska"
 POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
          "a k tisku jako plakát: od Záhoria po Šariš a Zemplín. Přehled regionů, prameny a postup.")
@@ -105,8 +105,8 @@ Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</
 
 
 def oddily():
-    tradicni, _ = W.legenda_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI)
-    dnesni, _ = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
+    tradicni, _ = W.legenda_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI, uroven=4, jazyk="sk")
+    dnesni, _ = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025", uroven=4, jazyk="sk")
     return [
         ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
 Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),

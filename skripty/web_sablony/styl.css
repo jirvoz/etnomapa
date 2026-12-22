@@ -1,12 +1,12 @@
 /* Styl webu: stránka jako list mapy – titul, mapa v rámu, údaje na okraji, legenda a tiráž (Libre Franklin a Yrsa, OFL) */
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:400;src:url('pisma/libre-franklin-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:400;src:url('pisma/libre-franklin-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:600;src:url('pisma/libre-franklin-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:600;src:url('pisma/libre-franklin-latin-ext-600-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:800;src:url('pisma/libre-franklin-latin-800-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:800;src:url('pisma/libre-franklin-latin-ext-800-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Yrsa';font-style:italic;font-weight:400;src:url('pisma/yrsa-latin-400-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Yrsa';font-style:italic;font-weight:400;src:url('pisma/yrsa-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:400;src:url('pisma/libre-franklin-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:400;src:url('pisma/libre-franklin-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:600;src:url('pisma/libre-franklin-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:600;src:url('pisma/libre-franklin-latin-ext-600-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:800;src:url('pisma/libre-franklin-latin-800-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-display:swap;font-family:'Libre Franklin';font-style:normal;font-weight:800;src:url('pisma/libre-franklin-latin-ext-800-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-display:swap;font-family:'Yrsa';font-style:italic;font-weight:400;src:url('pisma/yrsa-latin-400-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-display:swap;font-family:'Yrsa';font-style:italic;font-weight:400;src:url('pisma/yrsa-latin-ext-400-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{--ink:#2b211c;--mut:#5a514a;--lin:#d6d0c9;--okraj:clamp(14px,3.6vw,44px);--kurziva:italic 400 1.14em/1.25 "Yrsa",Georgia,serif}
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:var(--ink);font:400 16.5px/1.55 "Libre Franklin",sans-serif}
@@ -14,6 +14,9 @@ p,li,dd{text-wrap:pretty}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.17em}
 a:hover{text-decoration-thickness:2.5px}
 :focus-visible{outline:2.5px solid #1a5fb4;outline-offset:2px}
+main:focus{outline:0}
+.preskocit{position:absolute;left:-9999px;z-index:9;padding:.6em 1em;background:#fff;border:1px solid var(--ink);font-weight:600}
+.preskocit:focus{left:10px;top:10px}
 b,strong{font-weight:600}
 .hlava,main,.pata{max-width:1240px;margin:0 auto;padding-left:var(--okraj);padding-right:var(--okraj)}
 .pozn{color:var(--mut);font-size:.9rem}
@@ -28,6 +31,7 @@ b,strong{font-weight:600}
 .hlava nav a[aria-current]{font-weight:800}
 .domu img{display:block;width:158px;height:auto}
 .hlava>.titul{flex:0 0 100%;margin-top:14px}
+.titul:has(.hledani){display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.7em 2.5em}
 .uvodni .hlava>.titul{flex:0 1 auto;margin-top:0}
 .uvodni h1 img{display:block;width:min(300px,78vw);height:auto}
 .uvodni .titul p{margin-top:.35em}
@@ -69,8 +73,8 @@ h2{margin:0 0 .75em;font-size:1.3rem;line-height:1.2;font-weight:800}
 /* stránka mapy: všechny podoby v rámech; listy v řadě mají stejnou výšku, šířku určuje poměr stran */
 main>.mapy{margin-top:0;padding-top:0;border-top:0}
 .dal-na-strance{margin:0 0 1.5em;font-size:.93rem}
-main>section>.k-mapam{max-width:none;margin:0;columns:2;column-gap:60px}
 .mapy>h2{margin-bottom:.35em;font-size:1.5rem}
+main>.mapy>.pozn{margin:0}
 .mapy>h3{margin:0 0 .75em;padding-top:.45em;border-top:1px solid var(--ink);font-size:1rem;font-weight:600}
 .rada{display:flex;gap:28px;align-items:flex-start;margin-bottom:34px}
 .rada article{flex:var(--pomer) 1 0;min-width:0}
@@ -80,6 +84,10 @@ main>section>.k-mapam{max-width:none;margin:0;columns:2;column-gap:60px}
 .rada h4{margin:.7em 0 0;font-size:1.08rem;line-height:1.25;font-weight:800}
 .rada p{margin:.35em 0 0;font-size:.88rem;line-height:1.45}
 .rada .udaje{margin-top:.1em;font-variant-numeric:tabular-nums}
+.rada .stahnout,.velky-list article .stahnout,.dvojice .stahnout{display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1.1em;margin:.55em 0 .65em;font-size:.9rem}
+.pdf{display:inline-block;padding:.42em .8em;border:1px solid var(--ink);font-weight:600;line-height:1.3;text-decoration:none;white-space:nowrap}
+.pdf span{margin-left:.35em;font-weight:400;font-variant-numeric:tabular-nums}
+.pdf:hover{background:var(--ink);color:#fff}
 .plus,.minus{position:relative;padding-left:1.15em}
 .plus::before{content:"+";position:absolute;left:0;font-weight:800}
 .minus::before{content:"−";position:absolute;left:0;font-weight:800}
@@ -103,14 +111,17 @@ table.cisla th{font-weight:600;white-space:nowrap;padding-right:1.5em}
 .chip{display:inline-block;width:.85em;height:.85em;margin-right:.45em;border:1px solid rgba(0,0,0,.4)}
 
 .reg-hlava{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2em 2em;margin-bottom:.4em}
-.hledani{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em .8em;scroll-margin-top:12px}
-.hledani input{font:inherit;width:15em;max-width:100%;padding:.3em .55em;border:1px solid var(--ink);border-radius:0;background:#fff;color:var(--ink)}
+.k-hledani{font-size:.93rem}
+.hledani{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em .8em;padding-bottom:.15em;font-size:.95rem;scroll-margin-top:12px}
+.hledani input{font:inherit;width:15em;scroll-margin-top:50px;max-width:100%;padding:.3em .55em;border:1px solid var(--ink);border-radius:0;background:#fff;color:var(--ink)}
 .vzorek{display:block;border:1px solid rgba(0,0,0,.45)}
 .nalezy{list-style:none;margin:0;padding:0}
-.nalezy:not(:empty){margin-bottom:1.6em;border-bottom:2.5px solid var(--ink)}
+.nalezy:not(:empty){margin-bottom:1.6em;border-top:1px solid var(--ink);border-bottom:2.5px solid var(--ink)}
+.nalezy li:first-child{border-top:0}
 .nalezy li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 22px;padding:.5em 0;border-top:1px solid var(--lin)}
 .nalezy .vzorek{width:60px;height:21px;grid-row:span 2;margin-top:.2em}
 .nalezy li>span:last-child{grid-column:2;font:var(--kurziva)}
+.nalezy a{font:600 .82em "Libre Franklin",sans-serif}
 .nalezy li.pozn,.nalezy li:only-child:not(:has(b)){display:block}
 
 /* regiony jako legenda s vysvětlivkami; široká má popis vedle názvu, dvojitá a trojitá jsou ve sloupcích */
@@ -118,7 +129,7 @@ table.cisla th{font-weight:600;white-space:nowrap;padding-right:1.5em}
 .legenda li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;align-content:start;padding:12px 0 13px;border-bottom:1px solid var(--lin)}
 .legenda li>div{grid-column:2}
 .legenda .vzorek{width:44px;height:27px;margin-top:.15em}
-.legenda h4{margin:0;font-size:1.05rem;line-height:1.3;font-weight:800}
+.legenda :is(h3,h4){margin:0;font-size:1.05rem;line-height:1.3;font-weight:800}
 .legenda p{margin:.3em 0 0;font-size:.92rem;line-height:1.45}
 .legenda .mesta{font:var(--kurziva);margin-top:.1em}
 .legenda .udaje{font-size:.86rem;color:var(--mut);font-variant-numeric:tabular-nums}
@@ -145,7 +156,6 @@ main>section>.tab+.pozn{margin-top:1.2em}
 .velky-list h3,.dvojice h3{margin:0;font-size:1.15rem;line-height:1.25;font-weight:800}
 .dvojice h3{margin-top:.7em}
 .velky-list article p,.dvojice p{margin:.4em 0 0;font-size:.93rem;line-height:1.5}
-.velky-list .udaje a:first-child,.dvojice .udaje a:first-child{font-weight:600}
 .dvojice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 34px}
 .vedle p{margin:0 0 .85em;font-size:.95rem;line-height:1.5}
 .lead{font-size:1.08rem;line-height:1.5}
@@ -177,7 +187,7 @@ main>section>.prehled{margin-top:1.6em}
 .ktere{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:var(--kurziva)}
 .uzemi{margin-top:58px;scroll-margin-top:62px}
 .uzemi+.uzemi{border-top:2.5px solid var(--ink);padding-top:14px}
-.uzemi>h3{margin:0 0 .45em;font-size:1.75rem;line-height:1.15;font-weight:800}
+.uzemi>h2{margin:0 0 .45em;font-size:1.75rem;line-height:1.15;font-weight:800}
 .uzemi .kod{margin-right:.45em}
 .uzemi>p{max-width:46em;margin:0 0 1em;font-size:1.02rem}
 .u-mrizka{display:grid;grid-template-columns:minmax(0,43em) minmax(0,460px);gap:20px 44px;align-items:start;justify-content:space-between;margin-top:1em}
@@ -185,11 +195,11 @@ main>section>.prehled{margin-top:1.6em}
 .u-nazory>p+.nazory,.u-nazory>p+.cast{margin-top:1.6em}
 .cast{margin:1.7em 0 .55em;font-size:1.05rem;line-height:1.35;font-weight:800}
 .nazor{border-top:1px solid var(--ink);padding:.55em 0 .75em}
-.nazor h5{margin:0 0 .3em;font-size:1rem;line-height:1.35;font-weight:600}
+.nazor :is(h3,h4){margin:0 0 .3em;font-size:1rem;line-height:1.35;font-weight:600}
 .nazor ul,.dva ul{margin:0;padding-left:1.1em;font-size:.93rem}
 .nazor li,.dva li{margin:0 0 .32em}
 .dva{display:flex;flex-direction:column;gap:14px}
-.dva h4{margin:0 0 .4em;font-size:1rem;font-weight:800}
+.dva h3{margin:0 0 .4em;font-size:1rem;font-weight:800}
 .mapka{order:-1;display:block;text-decoration:none;cursor:zoom-in}
 .mapka img{display:block;width:100%;height:auto;border:2.5px solid var(--ink)}
 .mapka span{display:block;margin-top:.3em;font:var(--kurziva);color:var(--mut)}
@@ -231,14 +241,20 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   .cisla-uzemi ol{flex:1}
   .cisla-uzemi ol li{flex:1}
   .cisla-uzemi ol a{min-width:0}
-  .uzemi>h3{font-size:1.45rem}
-  .dva .mapka{max-width:440px}
+  .uzemi>h2{font-size:1.45rem}
+  /* mapka hned za úvodem, pak názory a co ukazují mapy */
+  .u-mrizka{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .u-nazory,.dva{display:contents}
+  .u-nazory>p{order:1}
+  .dva .mapka{order:2;max-width:440px;margin-bottom:1.5em}
+  .u-nazory>.cast,.u-nazory>.nazory{order:3}
+  .dva>div{order:4;margin-top:1.2em}
   .domu img{width:140px}
 }
 @media (max-width:480px){
   body{font-size:16px}
   .rada,.pod-mapou,.trojita,.ctyri{grid-template-columns:minmax(0,1fr)}
-  main>section>.k-mapam,.cisla-a-fakta .fakta{columns:1}
+  .cisla-a-fakta .fakta{columns:1}
   .list:not(.hlavni) p{font-size:.84rem}
   .tiraz{grid-template-columns:minmax(0,1fr)}
   .tiraz dt{padding-bottom:0}
@@ -258,4 +274,41 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
   .prehled-uzemi td.c{padding-right:.5em}
   .prehled-uzemi td:nth-child(3){padding-top:.3em}
   #vsechny-katastry table{min-width:640px}
+}
+
+/* telefon: odkazy a tlačítka na dotyk, zvětšená mapa přes celý displej (posouvá se prstem) */
+@media (max-width:700px){
+  .hlava nav a{padding:.5em 0}
+  .hlava nav{gap:0 1.5em;padding-bottom:0}
+  .dal-na-strance{line-height:2.3}
+  .podoby-odkazy{line-height:2.2!important}
+  .dal-na-strance a,.podoby-odkazy a{padding:.45em 0}
+  .pata{line-height:2.1}
+  .pata a{padding:.4em 0}
+  .pdf{padding:.68em .9em}
+  .stahnout a:not(.pdf){padding:.68em 0}
+  .hlava .hledani{flex:1 1 100%}
+  .hledani input{flex:1 1 9em;width:auto;padding:.5em .6em;font-size:16px}
+}
+@media (max-width:700px),(max-height:500px){
+  dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;overflow:auto;overscroll-behavior:contain}
+  #okno-img{width:auto;height:max(100vh,760px);height:max(100dvh,760px);max-width:none;max-height:none}
+  .zavrit{position:fixed;padding:.6em 1em}
+}
+
+@media print{
+  @page{margin:14mm 13mm}
+  html{font-size:12px}
+  body{font-size:1rem}
+  .hlava,main,.pata{max-width:none;padding-left:0;padding-right:0}
+  .hlava{padding-top:0}
+  .preskocit,.hlava nav,.dal-na-strance,.hledani,.nalezy,.k-hledani,.cisla-uzemi,.prechod,.zpet,.stahnout,.dal,dialog{display:none!important}
+  h2,h3,h4,.cast{break-after:avoid}
+  .list,.rada article,.velky-list article,.dvojice article,.ctyri>div,.nazor,.legenda li,li,tr,.mapka,.u-nazory>p{break-inside:avoid}
+  .rada{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px}
+  .rada .ram{max-width:none;box-shadow:none;border:1.5px solid var(--ink)}
+  .vzorek,.chip,.ctyri svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  main>section,.tiraz-oddily,.uzemi{margin-top:26px}
+  a{text-decoration:none}
+  #prameny a[href^="http"]::after{content:" <" attr(href) ">";font-size:.8em;word-break:break-all}
 }

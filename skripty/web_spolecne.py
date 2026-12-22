@@ -63,12 +63,12 @@ def zmensi(src, cil, velikost, kvalita):
 def uklid(slozka, maska, platne):
     """Smaže soubory, které už nepatří k žádnému platnému jménu (přejmenovaná nebo zrušená mapa)."""
     for f in slozka.glob(maska):
-        if f.name.split(".")[0].removesuffix("_nahled") not in platne:
+        if f.name.split(".")[0].removesuffix("_nahled").removesuffix("_maly") not in platne:
             f.unlink()
 
 
-def obrazky(mapa, koncepty):
-    """Velký obrázek, náhled a PDF každé podoby mapy."""
+def obrazky(mapa, koncepty, uvodni):
+    """Velký obrázek, náhled a PDF každé podoby mapy; podoba `uvodni` má i malý náhled pro úvodní stránku."""
     img, pdf = WEB / mapa.KOD / "img", WEB / mapa.KOD / "pdf"
     pdf.mkdir(parents=True, exist_ok=True)
     platne = {jm for _, jm, *_ in koncepty}
@@ -78,6 +78,7 @@ def obrazky(mapa, koncepty):
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}.jpg", 3000, 86)
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}_nahled.jpg", 1100, 82)
         shutil.copyfile(mapa.KONCEPTY / f"{jm}.pdf", pdf / f"{jm}.pdf")
+    zmensi(mapa.KONCEPTY / f"{uvodni}.png", img / f"{uvodni}_maly.jpg", 560, 82)
 
 
 def styl_a_pisma():
@@ -203,11 +204,20 @@ Kontakt: {KONTAKT}
 
 # ----------------------------------------------------------------- části stránky
 
-def obrazek(soubor, alt, koren="", lazy=False):
-    """<img> s rozměry, aby se stránka při načítání neposouvala; `soubor` je cesta od kořene webu, `koren` cesta ke kořeni."""
-    with Image.open(WEB / soubor) as im:
-        w, h = im.size
-    return f'<img src="{koren}{soubor}" width="{w}" height="{h}" alt="{e(alt)}"{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""}>'
+def obrazek(soubor, alt, koren="", lazy=False, maly="", sizes=""):
+    """<img> s rozměry, aby se stránka při načítání neposouvala; `soubor` je cesta od kořene webu, `koren` cesta ke kořeni.
+    `maly` = menší verze obrázku, ze které si prohlížeč vybere podle šířky na stránce (`sizes`)."""
+    def sirka(s):
+        with Image.open(WEB / s) as im:
+            return im.size
+    w, h = sirka(soubor)
+    vyber = f' srcset="{koren}{maly} {sirka(maly)[0]}w, {koren}{soubor} {w}w" sizes="{sizes}"' if maly else ""
+    return f'<img src="{koren}{soubor}"{vyber} width="{w}" height="{h}" alt="{e(alt)}"{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""}>'
+
+
+def velikost_souboru(cesta):
+    mb = cesta.stat().st_size / 1e6
+    return f"{cislo(mb, 0 if mb >= 10 else 1)}\u00a0MB"
 
 
 def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
@@ -221,9 +231,14 @@ def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
         alt = f"Mapa {p} – {nazev}: náhled mapy {mapa.NAZEV_2P}"
         return f'<a class="nahled ram" href="img/{jm}.jpg">{obrazek(f"{mapa.KOD}/img/{jm}_nahled.jpg", alt, "../", lazy)}</a>'
 
-    def soubory(p):
+    def pdf(p, pismeno=False):
         jm = podoby[p][1]
-        return f'<p class="udaje"><a href="pdf/{jm}.pdf">PDF pro tisk (vektor)</a>, <a href="img/{jm}.jpg">velký náhled</a></p>'
+        mb = velikost_souboru(WEB / mapa.KOD / "pdf" / f"{jm}.pdf")
+        popis = f' aria-label="PDF pro tisk {mb}, podoba {p}"' if pismeno else ""
+        return f'<a class="pdf" href="pdf/{jm}.pdf"{popis}>PDF pro tisk <span>{mb}</span></a>'
+
+    def soubory(p):
+        return f'<p class="stahnout">{pdf(p)} <a href="img/{podoby[p][1]}.jpg">velký náhled</a></p>'
 
     if len(koncepty) == 1:
         p, _, nazev, popis, plus, minus = koncepty[0]
@@ -249,7 +264,8 @@ def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
                 with Image.open(WEB / mapa.KOD / "img" / f"{jm}_nahled.jpg") as im:
                     pomer = im.size[0] / im.size[1]
                 h.append(f"""<article id="mapa-{p}" style="--pomer:{pomer:.3f}">{ram(p, p != rada[0] or len(h) > 2)}<h4>{p} {e(nazev)}</h4>
-<p class="udaje">{e(udaje[p])}, <a href="pdf/{jm}.pdf" aria-label="PDF pro tisk (vektor), podoba {p}">PDF</a></p>
+<p class="udaje">{e(udaje[p])}</p>
+<p class="stahnout">{pdf(p, True)}</p>
 <p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></article>""")
             h.append("</div>")
     return "\n".join(h)
@@ -264,24 +280,25 @@ def cisla(radky):
     return ('<table class="cisla"><tbody>' + "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in radky) + "</tbody></table>")
 
 
-def legenda(polozky, trida):
+def legenda(polozky, trida, uroven=3, jazyk=None):
     """Regiony jako legenda mapy. `polozky` = [{barva, nazev, mesta, strucne, obce, ku, plocha, navic}]; `ku` None = bez počtu
-    katastrů, `strucne` je HTML, `navic` = další údaj („Užší oblasti: …“). `trida`: siroka (popis vedle názvu), dvojita nebo trojita (sloupce)."""
-    h = []
+    katastrů, `strucne` je HTML, `navic` = další údaj („Užší oblasti: …“). `trida`: siroka (popis vedle názvu), dvojita nebo trojita (sloupce).
+    `uroven` = úroveň nadpisu s názvem regionu, `jazyk` = jazyk názvů a měst, když nejsou česky."""
+    h, lang = [], f' lang="{jazyk}"' if jazyk else ""
     for p in polozky:
         pocty = [pocet(p["obce"], "obec", "obce", "obcí")]
         if p["ku"] is not None:
             pocty.append(pocet(p["ku"], "katastr", "katastry", "katastrů"))
         udaje = ", ".join(pocty + [f"{cislo(p['plocha'])} km²"]).replace(" ", "\u00a0").replace(",\u00a0", ", ") + "."
-        h.append(f"""<li><span class="vzorek" style="background:{p['barva']}"></span><div><h4>{e(p['nazev'])}</h4><p class="mesta">{e(p['mesta'] or '–')}</p></div>
+        h.append(f"""<li><span class="vzorek" style="background:{p['barva']}"></span><div><h{uroven}{lang}>{e(p['nazev'])}</h{uroven}><p class="mesta"{lang}>{e(p['mesta'] or '–')}</p></div>
 <div>{f"<p>{p['strucne']}</p>" if p['strucne'] else ""}<p class="udaje">{udaje}{f" {e(p['navic'])}." if p['navic'] else ""}</p></div></li>""")
     return f'<ul class="legenda {trida}">' + "\n".join(h) + "</ul>"
 
 
-def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None):
+def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None, uroven=3, jazyk=None):
     """Legenda regionů: města, stručný popis, počet obcí a katastrů a rozloha. `sloupec` vrstvy ku určuje členění;
     `uzsi` = název užších oblastí (sloupec podoblast), None = bez nich; `popisy` (HTML) můžou být prázdné ({}); `katastry=False` vynechá
-    počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu. Vrací (html, statistika po regionech)."""
+    počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu; `uroven` a `jazyk` viz legenda(). Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
     if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
         ku = ku[ku["zeme"] == zeme]
@@ -301,7 +318,7 @@ def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, z
         polozky.append({"barva": barvy[r], "nazev": (jmena or {}).get(r, r), "mesta": ", ".join(list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]),
                         "strucne": popisy.get(r, ""), "navic": f"{uzsi}: {uz}" if uz else "",
                         **stat[r], "ku": len(k) if katastry else None})
-    return legenda(polozky, "dvojita" if popisy or uzsi else "trojita"), stat
+    return legenda(polozky, "dvojita" if popisy or uzsi else "trojita", uroven, jazyk), stat
 
 
 def tabulka(hlava, radky):
@@ -421,15 +438,15 @@ def logo(koren, alt):
     return f'<img src="{koren}logo.svg" width="1047" height="252" alt="{alt}">'
 
 
-def zahlavi(mapy, zde, titul, podtitul, koren):
-    """Záhlaví stránky mapy: logo vede na úvodní stránku, odkazy na všechny mapy, titul a podtitul."""
-    nav = ""
+def zahlavi(mapy, zde, titul, podtitul, koren, vedle=""):
+    """Záhlaví stránky mapy: logo vede na úvodní stránku, odkazy na všechny mapy, titul a podtitul; `vedle` = hledání obce."""
+    nav, nadpis = "", f"<h1>{e(titul)}</h1><p>{e(podtitul)}</p>"
     if len(mapy) > 1:
         nav = '<nav aria-label="Mapy">' + "".join(
             f'<a href="{koren}{m.KOD}/"{" aria-current=" + chr(34) + "page" + chr(34) if m is zde else ""}>{e(m.NAZEV)}</a>' for m in mapy) + "</nav>\n"
     return f"""<header class="hlava">
 <a class="domu" href="{koren}">{logo(koren, "Etnomapa – všechny mapy")}</a>
-{nav}<div class="titul"><h1>{e(titul)}</h1><p>{e(podtitul)}</p></div>
+{nav}<div class="titul">{f"<div>{nadpis}</div>{chr(10)}{vedle}" if vedle else nadpis}</div>
 </header>"""
 
 
@@ -451,16 +468,19 @@ def stranka(hlava, telo, koren, skripty=(), trida=""):
 {skripty}
 </head>
 <body{f' class="{trida}"' if trida else ""}>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
 {typografie(telo)}
 </body>
 </html>
 """
 
 
-def data_hledani(mapa):
-    """Obce a katastry mapy pro hledání na stránce: [katastr, obec, region, krojový okrsek, přechodné pásmo, sporné]."""
+def data_hledani(mapa, uzemi, cislo_uzemi):
+    """Obce a katastry mapy pro hledání na stránce: [katastr, obec, region, krojový okrsek, přechodné pásmo, sporné].
+    `uzemi` = názvy sporných území podle čísla, `cislo_uzemi`(kód katastru, v čem se prameny liší) = číslo území, nebo "";
+    „sporné“ je číslo území, 0 = zařazení není sporné, -1 = sporné zařazení mimo popsaná území."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku", ignore_geometry=True).fillna("")
     ku = ku[ku["region"] != ""].sort_values(["region", "OBEC", "NAZEV"])
-    obce = [[r.NAZEV, r.OBEC, r.region, r.okrsek, int(bool(r.prechod)), int(bool(r.sporne))] for r in ku.itertuples()]
-    data = {"nenalezeno": f"Na mapě {mapa.NAZEV_2P} taková obec není.", "barvy": mapa.BARVY, "obce": obce}
+    obce = [[r.NAZEV, r.OBEC, r.region, r.okrsek, int(bool(r.prechod)), int(cislo_uzemi(r.KOD, r.sporne) or -1) if r.sporne else 0] for r in ku.itertuples()]
+    data = {"nenalezeno": f"Na mapě {mapa.NAZEV_2P} taková obec není.", "barvy": mapa.BARVY, "uzemi": uzemi, "obce": obce}
     (WEB / mapa.KOD / "obce.js").write_text(f"const HLEDANI={json.dumps(data, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf-8")

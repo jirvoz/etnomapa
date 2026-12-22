@@ -25,7 +25,7 @@ KONCEPTY = [
      "Popsaná jsou jen města. Hranice regionů jsou na pomezí přibližné a skupiny jsou vyznačené jen tam, kde existuje soupis obcí."),
 ]
 
-TITUL = "Etnografická mapa – národopisné regiony Maďarska"
+TITUL = "Maďarsko – etnografická mapa národopisných regionů | Etnomapa"
 PODTITUL = "etnografická mapa Maďarska"
 POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska kolem roku 1900 a jeho známých skupin – Őrség, Göcsej, Matyóföld, "
          "Jászság, Hajdúság a další – volně ke stažení a k tisku jako plakát. Přehled regionů, prameny a postup.")
@@ -104,9 +104,10 @@ vlastní zařazení obcí.</li>"""
 
 
 def oddily():
-    regiony, stat = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU, uzsi="Skupiny a malé kraje", katastry=False)
+    regiony, stat = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU, uzsi="Skupiny a malé kraje", katastry=False,
+                                      jazyk="hu")
     plocha, obce = (sum(s[k] for s in stat.values()) for k in ("plocha", "obce"))
-    velke = "".join(f"<li><strong>{e(v)}</strong> ({e(CESKY[v])}): {e(', '.join(r))}</li>" for v, r in MAPA.VELKE.items())
+    velke = "".join(f'<li><strong lang="hu">{e(v)}</strong> ({e(CESKY[v])}): <span lang="hu">{e(", ".join(r))}</span></li>' for v, r in MAPA.VELKE.items())
     return [
         ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
 Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),

@@ -7,7 +7,7 @@ Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skr
 Nepovinné:
   SKUPINY, UDAJE – pořadí a údaje listů, když má mapa víc než dvě podoby;
   SLOUPCE        – které závěrečné oddíly stojí v levém a v pravém sloupci;
-  HLEDANI_BEZ_JS – zapne hledání obce v oddílu „regiony“; text se ukáže, když prohlížeč nemá JavaScript;
+  HLEDANI_BEZ_JS – zapne hledání obce v záhlaví stránky; text se ukáže, když prohlížeč nemá JavaScript;
   pripravit()    – další obrázky do složky stránky;
   podstranky()   – podstránky [{adresa, titul, nadpis, podtitul, popis, telo, trida}].
 """
@@ -120,7 +120,7 @@ HLEDANI_BEZ_JS = "Hledání obce potřebuje JavaScript. Abecední rejstřík vš
 POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třináct", 14: "čtrnáct",
          15: "patnáct", 16: "šestnáct"}
 
-TITUL = "Etnografická mapa – národopisné regiony Slovácka"       # titulek v prohlížeči a při sdílení
+TITUL = "Slovácko – etnografická mapa národopisných regionů | Etnomapa"       # titulek v prohlížeči a při sdílení
 PODTITUL = "etnografická mapa moravského Slovácka"             # pod názvem mapy v záhlaví stránky
 POPIS = (f"Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET[len(KONCEPTY)]} podob mapy od podrobné po uměleckou, "
          "zajímavosti a sporná území s přehledem různých názorů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.")
@@ -293,6 +293,11 @@ def uzemi_ku(kod, sporne):
     return f'<a href="#uzemi-{c}">{c}</a>' if c else "–"
 
 
+def uzemi_hledani():
+    """Sporná území pro hledání obce: názvy podle čísla a funkce, která katastru najde číslo území."""
+    return {b["cislo"]: b["nazev"] for b in SP.BODY}, SP.bod_ku
+
+
 def prehled_uzemi(cil, kotvy=False):
     """Přehledová tabulka sporných území; `cil` = začátek odkazu na území. S `kotvy` má řádek kotvu #uzemi-N, na kterou vedou
     starší odkazy, a skript stránky z ní přejde na podstránku."""
@@ -308,20 +313,21 @@ def prehled_uzemi(cil, kotvy=False):
 
 def clanek_uzemi(b, dku):
     """Jedno sporné území na podstránce: názory s doklady, co ukazují mapy, detail mapy a tabulka po katastrech."""
-    h = [f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h3><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h3>'
+    h = [f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h2><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h2>'
          f"""<div class="u-mrizka"><div class="u-nazory"><p>{web_text(b['uvod'])}</p>"""]
     for cast, nazory in b["nazory"]:
         if cast:
-            h.append(f'<h4 class="cast">{e(cast)}</h4>')
+            h.append(f'<h3 class="cast">{e(cast)}</h3>')
+        nh = "h4" if cast else "h3"
         h.append('<div class="nazory">' + "".join(
-            f"<div class=\"nazor\"><h5>{e(nazor)}</h5><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
+            f"<div class=\"nazor\"><{nh}>{e(nazor)}</{nh}><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
             for nazor, doklady in nazory) + "</div>")
     mapka = ""
     if b["kod"] and (MAPA.SPORNE / "mapy" / f"{b['kod']}_0_navrh.png").exists():
         nahled = W.obrazek(f"{MAPA.KOD}/img/sporne_{b['kod']}_nahled.jpg", f"Zařazení v mapě po katastrech: {b['nazev']}", "../../", lazy=True)
         mapka = (f'<a class="mapka" href="../img/sporne_{b["kod"]}.jpg">{nahled}'
                  "<span>Zařazení v mapě po katastrech (kliknutím zvětšit)</span></a>")
-    mapy = "<h4>Co ukazují mapy</h4><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
+    mapy = "<h3>Co ukazují mapy</h3><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
     h.append(f'</div><div class="dva"><div>{mapy}</div>{mapka}</div></div>')
     if b["kod"]:
         _, obce, okraj = SP.SM.BODY[b["kod"]]
@@ -386,7 +392,7 @@ def podstranky():
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
 </section>"""
-    return [{"adresa": "sporna", "titul": f"{SPORNE_NADPIS} – {TITUL}", "nadpis": SPORNE_NADPIS,
+    return [{"adresa": "sporna", "titul": f"{SPORNE_NADPIS} Slovácka – {SPORNE_PODTITUL} | Etnomapa", "nadpis": SPORNE_NADPIS,
              "podtitul": f"{SPORNE_PODTITUL} Slovácka na regiony", "trida": "sporna", "telo": telo,
              "popis": f"{len(SP.BODY)} území Slovácka, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."}]
 
@@ -429,10 +435,10 @@ def oddily():
                           "navic": "Krojové typy (Niederle 1923): " + ", ".join(r["typy"]) if r["typy"] else ""} for r in reg], "siroka")
     z_html = "".join(f"<li>{z}</li>" for z in ZAJIMAVOSTI)
     return [
-        ("mapy", "Mapy", f"{POCET[len(KONCEPTY)].capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
-Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty.
-Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0.
-Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím na náhled mapu zvětšíte.
+        ("mapy", "Mapy", f"{POCET[len(KONCEPTY)].capitalize()} podob mapy", f"""<p>Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
+Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty. Kliknutím na náhled mapu zvětšíte.</p>
+<p class="pozn">Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0.
+Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G.
 Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky.</p>"""),
 
         ("zajimavosti", "Zajímavosti", "Slovácko v číslech a zajímavosti", f"""<div class="cisla-a-fakta">

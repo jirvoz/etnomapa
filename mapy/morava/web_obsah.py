@@ -20,7 +20,7 @@ KONCEPTY = [
      "obec na pomezí."),
 ]
 
-TITUL = "Etnografická mapa – národopisné regiony Moravy a Slezska"
+TITUL = "Morava a Slezsko – etnografická mapa národopisných regionů | Etnomapa"
 PODTITUL = "etnografická mapa Moravy a Slezska"
 POPIS = ("Mapa 21 národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900, volně ke stažení a k tisku jako plakát: "
          "Haná, Valašsko, Slovácko, Lašsko, Horácko a další. Přehled regionů, prameny a postup.")

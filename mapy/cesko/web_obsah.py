@@ -21,7 +21,7 @@ KONCEPTY = [
      "Popsaná jsou jen města."),
 ]
 
-TITUL = "Etnografická mapa – národopisné oblasti České republiky"
+TITUL = "Česko – etnografická mapa národopisných oblastí České republiky | Etnomapa"
 PODTITUL = "etnografická mapa Česka"
 POPIS = ("Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku jako plakát: deset širších oblastí Čech s Chodskem, "
          "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska včetně přesahu Hřebečska do Čech.")
@@ -79,7 +79,7 @@ PRAMENY = [
 
 def oddily():
     tab, stat = W.legenda_regionu(MAPA, CECHY + ["Hřebečsko", NEZARAZENO], MAPA.BARVY, {},
-                                  uzsi="Užší oblasti", zeme="Čechy", jmena={NEZARAZENO: "bez zařazení"})
+                                  uzsi="Užší oblasti", zeme="Čechy", jmena={NEZARAZENO: "bez zařazení"}, uroven=4)
     bez = stat[NEZARAZENO]["plocha"]
     cechy = sum(s["plocha"] for s in stat.values())
     morava = MAPA.LEGENDA[len(CECHY):]

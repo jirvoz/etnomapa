@@ -81,7 +81,10 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
 - Styl `styl.css`, skript `web.js` (zvětšení mapy, hledání obce, lišta sporných území), oddíl úvodní stránky „Jak mapy číst“
   `cteni.html` a písma jsou ve `skripty/web_sablony/`. Bez JavaScriptu je na stránkách všechno kromě hledání obce.
 - Písma Libre Franklin a Yrsa (SIL Open Font License 1.1) se načítají z webu samotného, ne z cizích serverů.
-- Stránka Slovácka má hledání obce: seznam katastrů `web/slovacko/obce.js` se zapisuje z vrstvy `ku` podkladu mapy.
+- Stránka Slovácka má v záhlaví hledání obce: seznam katastrů `web/slovacko/obce.js` se zapisuje z vrstvy `ku` podkladu mapy,
+  u sporných katastrů s číslem území, na které výsledek odkazuje.
+- Odkaz na PDF ukazuje velikost souboru. Úvodní stránka má pro menší mapy náhled `*_maly.jpg` (560 px), prohlížeč si vybere podle šířky.
+- Stránky se dají vytisknout: `@media print` ve `styl.css` vynechá navigaci, hledání a tlačítka.
 - Stránka Slovácka ukazuje přehled sporných území, podrobně jsou na podstránce `web/slovacko/sporna/`. Starší odkazy
   `/slovacko/#uzemi-5` na ni vedou dál. Podstránka se skládá z textů v `mapy/slovacko/skripty/sporne_prehled.py` (názory pramenů
   a doklady) a z vlastních detailních map `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují.

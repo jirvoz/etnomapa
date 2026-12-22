@@ -34,6 +34,9 @@ def vyjmenuj(slova):
 SLOUPCE = (("postup", "prameny"), ("licence", "kontakt"))
 
 
+MAIN = '<main id="obsah" tabindex="-1">'      # cíl odkazu „Přeskočit na obsah“
+
+
 def menu(polozky):
     odkazy = ", ".join(f'<a href="#{i}">{e(m[0].lower() + m[1:])}</a>' for i, m in polozky)
     return f'<nav class="dal-na-strance" aria-label="Na stránce">Na stránce: {odkazy}, <a href="{REPO}">repozitář na&nbsp;GitHubu</a>.</nav>'
@@ -47,7 +50,7 @@ def oddil(i, nadpis, telo, vedle_nadpisu=""):
 
 
 def hledani(bez_js):
-    """Pole pro hledání obce vedle nadpisu regionů a místo pro výsledky pod ním; data jsou v obce.js."""
+    """Pole pro hledání obce v záhlaví stránky a místo pro výsledky na začátku obsahu; data jsou v obce.js."""
     return ("""<form class="hledani" id="obec" role="search">
 <label for="q">Kam patří obec nebo katastr:</label>
 <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -60,12 +63,14 @@ def stranka_mapy(mapa, obsah, mapy):
     """Stránka jedné mapy: listy map, úvodní text, oddíly z web_obsah.py a na konci dva sloupce s postupem, prameny a licencemi."""
     adresa = f"{mapa.KOD}/"
     oddily = {i: (m, nadpis, telo) for i, m, nadpis, telo in obsah.oddily()}
-    polozky = [(i, m) for i, (m, *_) in oddily.items()]
+    sloupce = getattr(obsah, "SLOUPCE", SLOUPCE)
+    zaver = [i for s in sloupce for i in s]
+    polozky = [(i, oddily[i][0]) for i in [i for i in oddily if i not in zaver] + zaver]      # v pořadí, v jakém jsou na stránce
     _, n_mapy, pozn = oddily.pop("mapy")
     jedna = len(obsah.KONCEPTY) == 1
     listy = W.listy(mapa, obsah.KONCEPTY, obsah.UVOD + "\n" + pozn, getattr(obsah, "SKUPINY", None), getattr(obsah, "UDAJE", None))
-    if len(obsah.KONCEPTY) > 2:
-        listy += "\n" + pozn.replace('class="pozn"', 'class="pozn k-mapam"')
+    if len(obsah.KONCEPTY) > 2:      # co čtenář potřebuje k výběru, je před mapami, podrobnosti (class="pozn") pod nimi
+        listy = pozn.replace('<p class="pozn">', listy + '\n<p class="pozn">')
         pozn = ""
     if not jedna:
         o_mape = "O mapách" if len(obsah.KONCEPTY) == 2 else "O mapě"
@@ -74,22 +79,19 @@ def stranka_mapy(mapa, obsah, mapy):
     casti = [f'<section class="mapy" id="mapy">\n{menu(polozky)}\n<h2>{e(n_mapy)}</h2>\n{listy}\n</section>']
     if not jedna:
         casti.append(f'<section id="o-mape" class="dva-sloupce">\n<div><h2>{o_mape}</h2>\n{lead}</p></div>\n<div>{zbytek}\n{pozn}</div>\n</section>')
-    sloupce = getattr(obsah, "SLOUPCE", SLOUPCE)
-    skripty = ["web.js"]
+    skripty, pole, vysledky = ["web.js"], "", ""
+    if hasattr(obsah, "HLEDANI_BEZ_JS"):
+        pole, vysledky = hledani(obsah.HLEDANI_BEZ_JS)
+        W.data_hledani(mapa, *obsah.uzemi_hledani())
+        skripty.insert(0, f"{mapa.KOD}/obce.js")
     for i, (_, nadpis, telo) in oddily.items():
-        if any(i in s for s in sloupce):
+        if i in zaver:
             continue
-        vedle = ""
-        if i == "regiony" and hasattr(obsah, "HLEDANI_BEZ_JS"):
-            vedle, vysledky = hledani(obsah.HLEDANI_BEZ_JS)
-            telo = vysledky + telo
-            W.data_hledani(mapa)
-            skripty.insert(0, f"{mapa.KOD}/obce.js")
-        casti.append(oddil(i, nadpis, telo, vedle))
+        casti.append(oddil(i, nadpis, telo, '<a class="k-hledani" href="#q">Hledat obec nebo katastr</a>' if pole and i == "regiony" else ""))
     casti.append('<div class="tiraz-oddily">\n' + "\n".join(
         "<div>\n" + "\n".join(oddil(i, *oddily[i][1:]) for i in s) + "\n</div>" for s in sloupce) + "\n</div>")
     koren = W.cesta_ke_koreni(adresa)
-    telo = (W.zahlavi(mapy, mapa, mapa.NAZEV, obsah.PODTITUL, koren) + "\n\n<main>\n" + "\n\n".join(casti) + "\n</main>\n\n"
+    telo = (W.zahlavi(mapy, mapa, mapa.NAZEV, obsah.PODTITUL, koren, pole) + f"\n\n{MAIN}\n{vysledky}" + "\n\n".join(casti) + "\n</main>\n\n"
             + W.pata(f"Etnomapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}."))
     hlava = W.hlavicka(obsah.TITUL, obsah.POPIS, obsah.POPIS_KRATCE, adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, skripty)
@@ -99,7 +101,7 @@ def podstranka(mapa, obsah, mapy, p):
     """Podstránka mapy: slovník {adresa, titul, nadpis, podtitul, popis, telo, trida} z obsah.podstranky()."""
     adresa = f"{mapa.KOD}/{p['adresa']}/"
     koren = W.cesta_ke_koreni(adresa)
-    telo = (W.zahlavi(mapy, mapa, p["nadpis"], p["podtitul"], koren) + f"\n\n<main>\n{p['telo']}\n</main>\n\n"
+    telo = (W.zahlavi(mapy, mapa, p["nadpis"], p["podtitul"], koren) + f"\n\n{MAIN}\n{p['telo']}\n</main>\n\n"
             + W.pata(f"Etnomapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}.", "../#licence"))
     hlava = W.hlavicka(p["titul"], p["popis"], p["popis"], adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, ["web.js"], p["trida"])
@@ -130,8 +132,11 @@ def rozcestnik(mapy, obsahy):
         if len(o.KONCEPTY) > 2:
             podoby = '\n<p class="podoby-odkazy">Podoby mapy: ' + ", ".join(
                 f'<a href="{m.KOD}/#mapa-{p}">{p}&nbsp;{e(nazev[0].lower() + nazev[1:])}</a>' for p, _, nazev, *_ in o.KONCEPTY) + ".</p>"
+        # první mapa je velká, ostatní mají na telefonu půlku a na počítači necelou čtvrtinu šířky
+        nahled = W.obrazek(f"{m.KOD}/img/{o.NAHLED}_nahled.jpg", f"Náhled mapy {m.NAZEV_2P}",
+                           **({"lazy": True, "maly": f"{m.KOD}/img/{o.NAHLED}_maly.jpg", "sizes": "(max-width:900px) 47vw, 270px"} if poradi else {}))
         listy.append(f"""<article class="list{'' if poradi else ' hlavni'}" id="{m.KOD}">
-<a class="ram" href="{m.KOD}/">{W.obrazek(f"{m.KOD}/img/{o.NAHLED}_nahled.jpg", f"Náhled mapy {m.NAZEV_2P}")}</a>
+<a class="ram" href="{m.KOD}/">{nahled}</a>
 <div class="okraj"><h2><a href="{m.KOD}/">{e(m.NAZEV)}</a></h2><span>{e(o.OKRAJ)}</span></div>
 <p>{e(o.ROZCESTNIK)}</p>{podoby}
 </article>""")
@@ -140,7 +145,7 @@ data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (
 <a href="{REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>"""
     cteni = (W.SABLONY / "cteni.html").read_text(encoding="utf-8").replace("{{uprava}}", uprava)
     licence = vyjmenuj([f'<a href="{m.KOD}/#licence">{e(m.NAZEV)}</a>' for m in mapy])
-    hlava = W.hlavicka("Etnografické mapy – národopisné regiony", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg")
+    hlava = W.hlavicka("Etnomapa – etnografické mapy národopisných regionů ke stažení", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg")
     # než byla na webu druhá mapa, vedla úvodní adresa na tu první; odkazy na její oddíly (/#sporne) mají platit dál
     presun = ('<script>addEventListener("DOMContentLoaded",()=>{if(location.hash&&!document.getElementById(location.hash.slice(1)))'
               f'location.replace("{mapy[0].KOD}/"+location.hash)}})</script>')
@@ -149,7 +154,7 @@ data, skripty i návod a může si ji upravit sám, třeba s pomocí AI agenta (
 <nav aria-label="Na stránce"><a href="#mapy">Mapy</a><a href="#cteni">Jak mapy číst</a><a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na&nbsp;GitHubu</a></nav>
 </header>
 
-<main>
+{MAIN}
 <div class="listy" id="mapy">
 {chr(10).join(listy)}
 </div>
@@ -204,7 +209,7 @@ def main():
     for m, o in zip(mapy, obsahy):
         if not sys.argv[1:] or m.KOD in sys.argv[1:]:
             print(f"{m.KOD}: obrázky, PDF a data")
-            W.obrazky(m, o.KONCEPTY)
+            W.obrazky(m, o.KONCEPTY, o.NAHLED)
             if hasattr(o, "pripravit"):
                 o.pripravit()
             W.data_osm(m, o.KONCEPTY)
