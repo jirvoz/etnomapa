@@ -114,11 +114,14 @@ a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 Licence repozitáře je v `LICENSE`: programový kód MIT, mapy, texty a tabulky CC BY 4.0.
 Odvozená mapa musí uvést zdroje v podobě, kterou předepisují licence: „ČÚZK, 2026“ (RÚIAN a ZABAGED®,
 CC BY 4.0, s popisem úprav), Copernicus (doslovná věta a vyloučení odpovědnosti) a OpenStreetMap (ODbL s vypsanou
-adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
+adresou openstreetmap.org/copyright), u mapy K i ČSÚ (CC BY 4.0), u Slovenska ZBGIS® (GKÚ Bratislava, CC BY 4.0) a u Maďarska
+KSH („Forrás: KSH“, CC BY 4.0). Všechna podkladová data od 12. 12. 2026 dovolují i komerční užití (GISCO
 a DIBAVOD byly nahrazeny). Jednotný
 text pro mapy z těchto dat je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (sporné území 2 na mapě Slovácka).
 Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015) v `mapy/slovacko/seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `mapy/slovacko/sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
+Nevztahuje se ani na zařazení maďarských obcí do středních regionů podle mapy B. Borsose a na výčty obcí převzaté z maďarské
+Wikipedie (CC BY-SA 4.0) v `mapy/madarsko/seznamy_obci/`; přesně to uvádí `LICENSE`.
 
 ---
 
