@@ -24,6 +24,8 @@ Licence projektu se nevztahuje na:
      (ČSÚ, CC BY 4.0), ZBGIS® (GKÚ Bratislava, CC BY 4.0), helységnévtár Maďarska (KSH, CC BY 4.0); povinná uvedení zdrojů jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;
    - sloupce se strojovým čtením cizích map (Plocek 2002, Malach–Válka 2015, Jeřábek) v mapy/slovacko/seznamy_obci/
      cteni_map_KU.csv, v tabulkách „Po katastrech“ v mapy/slovacko/sporne_body/PREHLED.md a na webu;
+   - zařazení maďarských obcí do středních regionů podle mapy B. Borsose (Magyarország Nemzeti Atlasza – Állam és nemzet,
+     HUN-REN CSFK, Budapest 2024, s. 100) v mapy/madarsko/seznamy_obci/; jsou to řádky s pramenem „B. Borsos 2024“;
    - výčty obcí maďarských skupin a krajů převzaté z maďarské Wikipedie (CC BY-SA 4.0) v mapy/madarsko/seznamy_obci/;
      u každého řádku v soupisy_skupin.csv je odkaz na heslo;
    - citace z literatury a pramenů (patří jejich autorům, u každé je pramen).
