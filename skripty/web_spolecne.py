@@ -1,14 +1,18 @@
-"""Společné části webu: kostra stránky, styl, karty map, licence podkladových dat, obrázky, ikony a data z OpenStreetMap.
+"""Společné části webu: kostra stránky, listy map, legenda regionů, licence podkladových dat, obrázky, ikony a data z OpenStreetMap.
 
-Používá je web.py (sestaví celý web) a web_obsah.py jednotlivých map (mapy/<kód>/web_obsah.py).
+Používá je web.py (sestaví celý web) a web_obsah.py jednotlivých map (mapy/<kód>/web_obsah.py). Styl, skript stránky a písma
+jsou ve web_sablony/.
 """
-from pathlib import Path
+import hashlib
 import html
+import json
+import re
 import xml.etree.ElementTree as ET
 import shutil
 import subprocess
 
 import geopandas as gpd
+from PIL import Image
 
 from katalog import ROOT
 
@@ -19,75 +23,8 @@ REPO = "https://github.com/jirvoz/etnomapa"
 CC_BY = '<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>'
 
 LOGO = ROOT / "logo"
-
-CSS = """
-:root{--bg:#faf6ee;--ink:#23201c;--mut:#6a635a;--line:#e3dccd;--acc:#b5121b;--card:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
-a{color:#8f0e15}
-header{background:#fff;border-bottom:6px solid var(--acc)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-header .wrap{padding-top:22px;padding-bottom:28px}
-.zahlavi{display:flex;align-items:center;flex-wrap:wrap;gap:14px 32px;margin-bottom:22px}
-.znacka img{display:block;width:208px;max-width:100%;height:auto}
-h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:0 0 .35em;letter-spacing:-.02em}
-h2{font-size:1.75rem;margin:2.6em 0 .6em;padding-top:.4em;border-top:1px solid var(--line)}
-h3{font-size:1.15rem;margin:0 0 .3em}
-.lead{font-size:1.15rem;max-width:60em;margin:.2em 0 .8em}
-.uvod{max-width:60em;margin:.2em 0 .8em}
-.dalsi{display:flex;flex-wrap:wrap;gap:.3em 1em;margin:0;color:var(--mut)}
-nav{margin-top:1.1em;display:flex;flex-wrap:wrap;gap:.5em 1.2em;font-size:.97rem}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.card img{display:block;width:100%;height:250px;object-fit:cover;object-position:center;border-bottom:1px solid var(--line);background:#eee}
-.card .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.55em;flex:1}
-.siroke{grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr))}
-.siroke .card img{height:auto}
-.card p{margin:0;font-size:.95rem}
-.kod{display:inline-block;background:var(--acc);color:#fff;border-radius:5px;padding:0 .45em;margin-right:.4em;font-weight:700}
-.plus::before{content:"+ ";font-weight:700;color:#2c7a3f}
-.minus::before{content:"− ";font-weight:700;color:#a33}
-.odkazy{margin-top:auto;font-size:.93rem;display:flex;gap:1.1em;padding-top:.3em}
-.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));margin:1em 0 1.4em}
-.tile{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.tile b{display:block;font-size:1.7rem;line-height:1.15}
-.tile span{color:var(--mut);font-size:.9rem}
-ul.fakta{padding-left:1.2em;max-width:62em}
-ul.fakta li{margin:.45em 0}
-.tab{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
-table{border-collapse:collapse;width:100%;font-size:.93rem}
-th,td{text-align:left;padding:.55em .8em;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#f4efe3;font-weight:600;white-space:nowrap}
-tr:last-child td{border-bottom:0}
-td.c{white-space:nowrap;text-align:right}
-.chip{display:inline-block;width:.95em;height:.95em;border-radius:3px;margin-right:.45em;vertical-align:-.1em;border:1px solid rgba(0,0,0,.25)}
-.uzemi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
-.uzemi>h3{font-size:1.25rem;margin-bottom:.45em}
-.uzemi>p{max-width:64em}
-.cast{margin:1.2em 0 0;font-size:1rem}
-.nazory{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:.7em 0 1.1em}
-.nazor{border:1px solid var(--line);border-radius:8px;padding:10px 13px;background:#fdfbf6}
-.nazor h5{margin:0 0 .35em;font-size:.98rem;line-height:1.35}
-.nazor ul{margin:.3em 0 0;padding-left:1.3em;font-size:.92rem}
-.nazor li{margin:.28em 0}
-.dva{display:grid;gap:18px;grid-template-columns:minmax(0,1.55fr) minmax(220px,1fr);align-items:start}
-.dva h4{margin:.1em 0 .3em;font-size:1rem}
-.dva ul{margin:0;padding-left:1.2em;font-size:.94rem}
-.dva li{margin:.35em 0}
-.mapka{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--mut);font-size:.86rem;background:#fff}
-.mapka img{display:block;width:100%;height:auto}
-.mapka span{display:block;padding:.35em .7em}
-table.ku{font-size:.8rem}
-table.ku th{white-space:normal}
-@media (max-width:760px){.dva{grid-template-columns:1fr}.uzemi{padding:14px 14px}}
-details{margin:1.2em 0}
-summary{cursor:pointer;font-weight:600}
-.pozn{color:var(--mut);font-size:.92rem;max-width:62em}
-footer{margin-top:3.5em;background:#fff;border-top:1px solid var(--line);font-size:.9rem;color:var(--mut)}
-footer .wrap{padding-top:22px;padding-bottom:30px}
-@media (max-width:560px){body{font-size:16px}.card img{height:200px}}
-"""
+SABLONY = ROOT / "skripty/web_sablony"
+POSUVNA = 'class="tab" tabindex="0" role="region" aria-label="Tabulka, dá se posouvat do stran"'
 
 
 def e(s):
@@ -96,6 +33,23 @@ def e(s):
 
 def cislo(v, des=0):
     return f"{v:,.{des}f}".replace(",", " ").replace(".", ",")
+
+
+def pocet(n, jeden, dva, pet):
+    return f"{cislo(n)} {jeden if n == 1 else dva if 2 <= n <= 4 else pet}"
+
+
+def typografie(t):
+    """Pevné mezery za jednopísmennými předložkami a spojkami, v číslech, datech, měřítku a před pomlčkou; jen v textu,
+    ne uvnitř značek HTML."""
+    def text(c):
+        c = re.sub(r"(?<![\w&;.])([ksvzouaiKSVZOUAI])[ \n]+(?=\S|$)", "\\1\u00a0", c)
+        c = re.sub(r"\b1 : (?=\d)", "1\u00a0:\u00a0", c)
+        c = re.sub(r"(?<=\d) (?=\d{3}\b)", "\u00a0", c)
+        c = re.sub(r"(?<=\d\.) (?=\d)", "\u00a0", c)
+        c = re.sub(r"(?<=\d) (?=(?:m|km|km²|%)(?!\w))", "\u00a0", c)
+        return re.sub(r"\s–(?=\s)", "\u00a0–", c)
+    return "".join(c if c.startswith("<") else text(c) for c in re.split(r"(<[^>]+>)", t))
 
 
 # ----------------------------------------------------------------- obrázky a soubory
@@ -124,6 +78,13 @@ def obrazky(mapa, koncepty):
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}.jpg", 3000, 86)
         zmensi(mapa.KONCEPTY / f"{jm}.png", img / f"{jm}_nahled.jpg", 1100, 82)
         shutil.copyfile(mapa.KONCEPTY / f"{jm}.pdf", pdf / f"{jm}.pdf")
+
+
+def styl_a_pisma():
+    shutil.rmtree(WEB / "pisma", ignore_errors=True)
+    shutil.copytree(SABLONY / "pisma", WEB / "pisma")
+    for f in ("styl.css", "web.js"):
+        shutil.copyfile(SABLONY / f, WEB / f)
 
 
 def logo_a_ikony():
@@ -242,26 +203,85 @@ Kontakt: {KONTAKT}
 
 # ----------------------------------------------------------------- části stránky
 
-def karty(mapa, koncepty):
-    """Karty podob mapy: (písmeno, soubor, název, popis, co je na ní dobré, co je její nevýhoda). Jedna nebo dvě podoby
-    mají velké karty s celou mapou; jediná podoba je bez písmene."""
-    pismeno = (lambda kod: f'<span class="kod">{kod}</span>') if len(koncepty) > 1 else (lambda kod: "")
-    return f'<div class="grid{" siroke" if len(koncepty) < 3 else ""}">\n' + "".join(f"""<article class="card" id="mapa-{kod}">
-<a href="img/{jm}.jpg"><img src="img/{jm}_nahled.jpg" alt="Mapa {kod} – {e(nazev)}: náhled mapy {mapa.NAZEV_2P}" loading="lazy"></a>
-<div class="in"><h3>{pismeno(kod)}{e(nazev)}</h3>
-<p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p>
-<div class="odkazy"><a href="img/{jm}.jpg">Velký náhled</a><a href="pdf/{jm}.pdf">PDF pro tisk (vektor)</a></div></div>
-</article>""" for kod, jm, nazev, popis, plus, minus in koncepty) + "\n</div>"
+def obrazek(soubor, alt, koren="", lazy=False):
+    """<img> s rozměry, aby se stránka při načítání neposouvala; `soubor` je cesta od kořene webu, `koren` cesta ke kořeni."""
+    with Image.open(WEB / soubor) as im:
+        w, h = im.size
+    return f'<img src="{koren}{soubor}" width="{w}" height="{h}" alt="{e(alt)}"{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""}>'
+
+
+def listy(mapa, koncepty, vedle="", skupiny=None, udaje=None):
+    """Podoby mapy jako listy v rámech, všechny najednou: (písmeno, soubor, název, popis, co je na ní dobré, co je její nevýhoda).
+    Jediný list je velký a má vedle sebe text `vedle`, dva jsou vedle sebe. Víc listů se řadí podle `skupiny` = [(nadpis,
+    [písmena jedné řady, …])]; v řadě mají stejnou výšku. `udaje` = formát a měřítko podle písmene."""
+    podoby = {k[0]: k for k in koncepty}
+
+    def ram(p, lazy=False):
+        _, jm, nazev, *_ = podoby[p]
+        alt = f"Mapa {p} – {nazev}: náhled mapy {mapa.NAZEV_2P}"
+        return f'<a class="nahled ram" href="img/{jm}.jpg">{obrazek(f"{mapa.KOD}/img/{jm}_nahled.jpg", alt, "../", lazy)}</a>'
+
+    def soubory(p):
+        jm = podoby[p][1]
+        return f'<p class="udaje"><a href="pdf/{jm}.pdf">PDF pro tisk (vektor)</a>, <a href="img/{jm}.jpg">velký náhled</a></p>'
+
+    if len(koncepty) == 1:
+        p, _, nazev, popis, plus, minus = koncepty[0]
+        return f"""<div class="velky-list">
+<article id="mapa-{p}">{ram(p)}
+<div class="pod-mapou"><div><h3>{e(nazev)}</h3>{soubory(p)}<p>{e(popis)}</p></div>
+<div><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></div></div></article>
+<div class="vedle" id="o-mape">{vedle}</div>
+</div>"""
+    if skupiny is None:
+        return '<div class="dvojice">' + "\n".join(
+            f'<article id="mapa-{p}">{ram(p)}<h3>{p} {e(nazev)}</h3>{soubory(p)}<p>{e(popis)}</p>'
+            f'<p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></article>' for p, _, nazev, popis, plus, minus in koncepty) + "</div>"
+    if (pismena := "".join("".join(rady) for _, rady in skupiny)) != "".join(podoby):
+        raise SystemExit(f"{mapa.KOD}: skupiny podob {pismena} neodpovídají KONCEPTY {''.join(podoby)}")
+    h = []
+    for nadpis, rady in skupiny:
+        h.append(f"<h3>{e(nadpis)}</h3>")
+        for rada in rady:
+            h.append('<div class="rada">')
+            for p in rada:
+                _, jm, nazev, popis, plus, minus = podoby[p]
+                with Image.open(WEB / mapa.KOD / "img" / f"{jm}_nahled.jpg") as im:
+                    pomer = im.size[0] / im.size[1]
+                h.append(f"""<article id="mapa-{p}" style="--pomer:{pomer:.3f}">{ram(p, p != rada[0] or len(h) > 2)}<h4>{p} {e(nazev)}</h4>
+<p class="udaje">{e(udaje[p])}, <a href="pdf/{jm}.pdf" aria-label="PDF pro tisk (vektor), podoba {p}">PDF</a></p>
+<p>{e(popis)}</p><p class="plus">{e(plus)}</p><p class="minus">{e(minus)}</p></article>""")
+            h.append("</div>")
+    return "\n".join(h)
 
 
 def chip(barva):
     return f'<span class="chip" style="background:{barva}"></span>'
 
 
-def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Region", uzsi=None, zeme=None, katastry=True):
-    """Tabulka regionů: města, počet obcí a katastrů, rozloha a stručný popis (HTML). `sloupec` vrstvy ku určuje členění;
-    `uzsi` = nadpis sloupce s užšími oblastmi (sloupec podoblast), None = bez něj; bez `popisy` ({}) chybí poslední sloupec; `katastry=False`
-    vynechá sloupec katastrů (mapy, kde je nejmenší jednotkou obec). Vrací (html, statistika po regionech)."""
+def cisla(radky):
+    """Přehled čísel: [(údaj, popis)]."""
+    return ('<table class="cisla"><tbody>' + "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in radky) + "</tbody></table>")
+
+
+def legenda(polozky, trida):
+    """Regiony jako legenda mapy. `polozky` = [{barva, nazev, mesta, strucne, obce, ku, plocha, navic}]; `ku` None = bez počtu
+    katastrů, `strucne` je HTML, `navic` = další údaj („Užší oblasti: …“). `trida`: siroka (popis vedle názvu), dvojita nebo trojita (sloupce)."""
+    h = []
+    for p in polozky:
+        pocty = [pocet(p["obce"], "obec", "obce", "obcí")]
+        if p["ku"] is not None:
+            pocty.append(pocet(p["ku"], "katastr", "katastry", "katastrů"))
+        udaje = ", ".join(pocty + [f"{cislo(p['plocha'])} km²"]).replace(" ", "\u00a0").replace(",\u00a0", ", ") + "."
+        h.append(f"""<li><span class="vzorek" style="background:{p['barva']}"></span><div><h4>{e(p['nazev'])}</h4><p class="mesta">{e(p['mesta'] or '–')}</p></div>
+<div>{f"<p>{p['strucne']}</p>" if p['strucne'] else ""}<p class="udaje">{udaje}{f" {e(p['navic'])}." if p['navic'] else ""}</p></div></li>""")
+    return f'<ul class="legenda {trida}">' + "\n".join(h) + "</ul>"
+
+
+def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None):
+    """Legenda regionů: města, stručný popis, počet obcí a katastrů a rozloha. `sloupec` vrstvy ku určuje členění;
+    `uzsi` = název užších oblastí (sloupec podoblast), None = bez nich; `popisy` (HTML) můžou být prázdné ({}); `katastry=False` vynechá
+    počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu. Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
     if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
         ku = ku[ku["zeme"] == zeme]
@@ -273,23 +293,20 @@ def tabulka_regionu(mapa, regiony, barvy, popisy, sloupec="region", nadpis="Regi
     # obec patří k regionu, ve kterém leží největší část jejích katastrů
     dily = ku.groupby(["OBEC", "OKRES", sloupec], as_index=False)["plocha"].sum().sort_values("plocha", ascending=False)
     obce = dily.drop_duplicates(["OBEC", "OKRES"])[sloupec].value_counts()
-    radky, stat = [], {}
+    polozky, stat = [], {}
     for r in regiony:
         k = ku[ku[sloupec] == r]
         stat[r] = {"obce": int(obce.get(r, 0)), "ku": len(k), "plocha": k["plocha"].sum()}
-        mesta = list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]
-        uz = ", ".join(sorted({p for p in k["podoblast"] if p})) or "–"
-        radky.append(f"""<tr><td>{chip(barvy[r])}<strong>{e(r)}</strong></td><td>{e(', '.join(mesta) or '–')}</td>
-<td class="c">{cislo(stat[r]['obce'])}</td>""" + (f'<td class="c">{cislo(len(k))}</td>' if katastry else "") + f"""<td class="c">{cislo(stat[r]['plocha'])}</td>"""
-                     + (f"<td>{e(uz)}</td>" if uzsi else "") + (f"<td>{popisy.get(r, '')}</td>" if popisy else "") + "</tr>")
-    hlava = [nadpis, "Města", "Obcí"] + (["Katastrů"] if katastry else []) + ["km²"] + ([uzsi] if uzsi else []) + (["Stručně"] if popisy else [])
-    return ('<div class="tab"><table><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hlava) + "</tr></thead><tbody>"
-            + "\n".join(radky) + "</tbody></table></div>"), stat
+        uz = ", ".join(sorted({p for p in k["podoblast"] if p})) if uzsi else ""
+        polozky.append({"barva": barvy[r], "nazev": (jmena or {}).get(r, r), "mesta": ", ".join(list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]),
+                        "strucne": popisy.get(r, ""), "navic": f"{uzsi}: {uz}" if uz else "",
+                        **stat[r], "ku": len(k) if katastry else None})
+    return legenda(polozky, "dvojita" if popisy or uzsi else "trojita"), stat
 
 
 def tabulka(hlava, radky):
-    """Tabulka z textů v HTML."""
-    return ('<div class="tab"><table><thead><tr>' + "".join(f"<th>{h}</th>" for h in hlava) + "</tr></thead><tbody>"
+    """Srovnávací tabulka z textů v HTML; na telefonu se čte po řádcích pod sebou."""
+    return (f'<div {POSUVNA}><table class="srovnani"><thead><tr>' + "".join(f"<th>{h}</th>" for h in hlava) + "</tr></thead><tbody>"
             + "".join("<tr>" + "".join(f"<td>{b}</td>" for b in r) + "</tr>" for r in radky) + "</tbody></table></div>")
 
 
@@ -314,8 +331,8 @@ LIC_KSH = """<li><strong>Názvy obcí, župy, okresy a počty obyvatel Maďarska
 (Központi Statisztikai Hivatal), <a href="https://www.ksh.hu/apps/hntr.egyeb?p_lang=HU&amp;p_sablon=LETOLTES">Magyarország
 helységnévtára</a>, stav k 1. 1. 2026, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>, podmínky:
 <a href="https://www.ksh.hu/copyright">ksh.hu/copyright</a>. Upraveno: spárováno s hranicemi obcí z OpenStreetMap.</li>"""
-LIC_IKONA = """<li><strong>Logo a ikona webu:</strong> kohout z loga projektu
-<a href="https://kosarky.cz/">Kosárky.cz</a> v cihlovém mapovém špendlíku.</li>"""
+LOGO_PUVOD = 'kohout z loga projektu <a href="https://kosarky.cz/">Kosárky.cz</a> v cihlovém mapovém špendlíku.'
+LIC_IKONA = f"<li><strong>Logo a ikona webu:</strong> {LOGO_PUVOD}</li>"
 
 
 def lic_osm(mapa, hranice="hranice sousedních států", hranice_dotaz="hranice států"):
@@ -370,9 +387,13 @@ def tisk():
 Kdo si chce mapu upravit sám, najde data, skripty a návod v <a href="{REPO}">repozitáři projektu</a>.</p>"""
 
 
+def cesta_ke_koreni(adresa):
+    return "../" * adresa.count("/") or "./"
+
+
 def hlavicka(titul, popis, popis_kratce, adresa, obrazek):
     """Obsah <head>: `adresa` a `obrazek` jsou cesty od kořene webu."""
-    koren = "../" if adresa else "./"
+    koren = cesta_ke_koreni(adresa)
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titul)}</title>
@@ -389,34 +410,57 @@ def hlavicka(titul, popis, popis_kratce, adresa, obrazek):
 <meta property="og:image" content="{URL}/{obrazek}">"""
 
 
-def stranka(hlava, nadpis, uvod, oddily, pata, nad_nadpisem="", koren="./"):
-    """Celá stránka. `oddily` = [(id, položka v menu, nadpis, html)]; `pata` = začátek patičky (co je to za stránku)."""
-    menu = "".join(f'<a href="#{i}">{e(m)}</a>' for i, m, *_ in oddily)
-    telo = "\n\n".join(f'<h2 id="{i}">{e(n)}</h2>\n{h}' for i, _, n, h in oddily)
+def pripojit(soubor, koren):
+    """Odkaz na styl nebo skript s otiskem obsahu, aby prohlížeč po změně nepoužil starý soubor z mezipaměti."""
+    otisk = hashlib.sha256((WEB / soubor).read_bytes()).hexdigest()[:8]
+    adresa = f"{koren}{soubor}?v={otisk}"
+    return f'<link rel="stylesheet" href="{adresa}">' if soubor.endswith(".css") else f'<script src="{adresa}" defer></script>'
+
+
+def logo(koren, alt):
+    return f'<img src="{koren}logo.svg" width="1047" height="252" alt="{alt}">'
+
+
+def zahlavi(mapy, zde, titul, podtitul, koren):
+    """Záhlaví stránky mapy: logo vede na úvodní stránku, odkazy na všechny mapy, titul a podtitul."""
+    nav = ""
+    if len(mapy) > 1:
+        nav = '<nav aria-label="Mapy">' + "".join(
+            f'<a href="{koren}{m.KOD}/"{" aria-current=" + chr(34) + "page" + chr(34) if m is zde else ""}>{e(m.NAZEV)}</a>' for m in mapy) + "</nav>\n"
+    return f"""<header class="hlava">
+<a class="domu" href="{koren}">{logo(koren, "Etnomapa – všechny mapy")}</a>
+{nav}<div class="titul"><h1>{e(titul)}</h1><p>{e(podtitul)}</p></div>
+</header>"""
+
+
+def pata(co, licence="#licence"):
+    """Patička; `co` = co je to za stránku (a její verze)."""
+    return f"""<footer class="pata"><p>{co} © 2026 Etnomapa Kosárky.cz, vlastní mapy a texty pod licencí {CC_BY};
+podkladová data mají vlastní licence (<a href="{licence}">Licence a podkladová data</a>).
+Podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a>, <a href="{REPO}">repozitář</a>.</p></footer>"""
+
+
+def stranka(hlava, telo, koren, skripty=(), trida=""):
+    """Celá stránka: obsah <head>, tělo a skripty (cesty od kořene webu nebo hotové značky <script>)."""
+    skripty = "\n".join(s if s.startswith("<") else pripojit(s, koren) for s in skripty)
     return f"""<!DOCTYPE html>
 <html lang="cs">
 <head>
 {hlava}
-<style>{CSS}</style>
+{pripojit("styl.css", koren)}
+{skripty}
 </head>
-<body>
-<header><div class="wrap">
-<div class="zahlavi">
-<a class="znacka" href="{koren}"><img src="{koren}logo.svg" width="1047" height="252" alt="Etnomapa – všechny mapy"></a>
-{nad_nadpisem}</div>
-<h1>{e(nadpis)}</h1>
-{uvod}
-<nav>{menu}<a href="{REPO}">Repozitář na GitHubu</a></nav>
-</div></header>
-<main class="wrap">
-
-{telo}
-</main>
-<footer><div class="wrap">{pata} · © 2026 Etnomapa Kosárky.cz, vlastní mapy
-a texty pod licencí {CC_BY};
-podkladová data mají vlastní licence (<a href="#licence">Licence a podkladová data</a>) ·
-podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a> ·
-<a href="{REPO}">repozitář</a></div></footer>
+<body{f' class="{trida}"' if trida else ""}>
+{typografie(telo)}
 </body>
 </html>
 """
+
+
+def data_hledani(mapa):
+    """Obce a katastry mapy pro hledání na stránce: [katastr, obec, region, krojový okrsek, přechodné pásmo, sporné]."""
+    ku = gpd.read_file(mapa.PODKLAD, layer="ku", ignore_geometry=True).fillna("")
+    ku = ku[ku["region"] != ""].sort_values(["region", "OBEC", "NAZEV"])
+    obce = [[r.NAZEV, r.OBEC, r.region, r.okrsek, int(bool(r.prechod)), int(bool(r.sporne))] for r in ku.itertuples()]
+    data = {"nenalezeno": f"Na mapě {mapa.NAZEV_2P} taková obec není.", "barvy": mapa.BARVY, "obce": obce}
+    (WEB / mapa.KOD / "obce.js").write_text(f"const HLEDANI={json.dumps(data, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf-8")

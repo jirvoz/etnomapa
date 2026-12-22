@@ -17,6 +17,8 @@ Repozitář má dvě licence podle druhu obsahu.
    Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY 4.0“ a údaj o případných úpravách.
 
 Licence projektu se nevztahuje na:
+   - písma webu Libre Franklin a Yrsa ve skripty/web_sablony/pisma/: SIL Open Font License 1.1, plné znění je u nich
+     v souborech *-LICENSE.txt;
    - podkladová data třetích stran a části z nich odvozené: ČÚZK – RÚIAN a ZABAGED® (CC BY 4.0),
      OpenStreetMap (ODbL 1.0), Copernicus DEM GLO-30 (licence programu Copernicus), počty obyvatel ze sčítání 2021
      (ČSÚ, CC BY 4.0), ZBGIS® (GKÚ Bratislava, CC BY 4.0), helységnévtár Maďarska (KSH, CC BY 4.0); povinná uvedení zdrojů jsou v ZDROJE (skripty/koncepty_spolecne.py) a na webu v oddílu „Licence a podkladová data“;

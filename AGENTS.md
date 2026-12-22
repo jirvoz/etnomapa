@@ -95,7 +95,8 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
 | popisky okolních regionů a států | `OKOLI` a `STATY_POPIS` v `mapa.py` (zeměpisné souřadnice, text) |
 | výřez podkladu, které řeky a nádrže se kreslí, rozlišení reliéfu | `OKRAJ`, `REKY_MIN_KM`, `REKY_TRIDY`, `NADRZE_MIN_M2`, `RELIEF_KROK` v `mapa.py`; pak krok 3 |
 | verze a datum v tiráži a na webu | `VERZE` a `DATUM` v `mapa.py` |
-| texty na webu | `web_obsah.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `sporne_prehled.py` (`BODY`); kostra stránky, styl, úvodní stránka a licence podkladových dat ve `skripty/web.py` a `skripty/web_spolecne.py` |
+| texty na webu | `web_obsah.py` (`KONCEPTY`, `PRAMENY`, fakta); texty ke sporným územím jsou v `sporne_prehled.py` (`BODY`); stavba stránek, úvodní stránka a licence podkladových dat ve `skripty/web.py` a `skripty/web_spolecne.py` |
+| vzhled webu, oddíl „Jak mapy číst“ | `styl.css`, `web.js` a `cteni.html` ve `skripty/web_sablony/` |
 | nový koncept | funkce `koncept_X(D)` v `koncepty.py` a záznam ve slovníku `KONCEPTY`, popis v `KONCEPTY` ve `web_obsah.py` a řádek v `README.md` mapy; písmeno podle místa v pořadí od nejpraktičtějšího po nejvíc umělecký; společné funkce (popisky, reliéf, měřítko, růžice, tiráž) jsou v `skripty/koncepty_spolecne.py` a používají je všechny mapy |
 
 **Technické konvence:**
@@ -148,10 +149,10 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    přehledná podoba `skripty/koncept_prehledny.py` (regiony, reliéf, města, řeky); skript mapy jí jen předá nastavení. Když se novější mapě hodí funkce
    z `koncepty.py` jiné mapy, přesuňte ji do `koncepty_spolecne.py`, nekopírujte ji.
 6. **Web.** `mapy/<mapa>/web_obsah.py` podle Slovácka: konstanty vypsané v jeho záhlaví a funkce `oddily()`. Oddíly si mapa
-   volí sama (sporná území mít nemusí); `mapy`, `licence` a `kontakt` mít musí. Tabulku regionů
-   s počty obcí a rozlohou udělá `tabulka_regionu()`, licence podkladových dat se skládají z `LIC_…`
+   volí sama (sporná území mít nemusí); `mapy`, `postup`, `prameny`, `licence` a `kontakt` mít musí. Legendu regionů
+   s počty obcí a rozlohou udělá `legenda_regionu()`, licence podkladových dat se skládají z `LIC_…`
    a `lic_…()` ve `skripty/web_spolecne.py`.
-7. **Zveřejnění.** `NA_WEB = True` a `skripty/web.py`. Od druhé mapy je úvodní stránka rozcestník; adresy dosavadních map
+7. **Zveřejnění.** `NA_WEB = True` a `skripty/web.py`. Od druhé mapy je na úvodní stránce výběr map; adresy dosavadních map
    se nezmění. Novou mapu doplňte do tabulky v `README.md`. Rozpracovaná mapa na web nepatří ani jako zmínka.
 
 **Morava a celá ČR** vystačí se společnými skripty: RÚIAN, ZABAGED® i sčítání pokrývají celou republiku.

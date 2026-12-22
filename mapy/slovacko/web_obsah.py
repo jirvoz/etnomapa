@@ -1,10 +1,17 @@
 """Obsah webové stránky mapy Slovácka (https://etnomapa.kosarky.cz/slovacko/): texty, zajímavosti, sporná území, prameny.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. web.py čte:
-  TITUL, NADPIS, POPIS, POPIS_KRATCE, ROZCESTNIK, NAHLED, UVOD, KONCEPTY – viz komentáře níže;
-  pripravit() – další obrázky do složky stránky (nepovinné);
-  oddily()    – oddíly stránky [(id, položka v menu, nadpis, html)]; první bývá „mapy“, „licence“ a „kontakt“ mít musí.
+  TITUL, PODTITUL, POPIS, POPIS_KRATCE, ROZCESTNIK, NAHLED, OKRAJ, UVOD, KONCEPTY – viz komentáře níže;
+  oddily()     – oddíly stránky [(id, položka v menu, nadpis, html)]; první je „mapy“ (html = poznámka k mapám, samotné mapy
+                 doplní web.py z KONCEPTY), „postup“, „prameny“, „licence“ a „kontakt“ mít musí.
+Nepovinné:
+  SKUPINY, UDAJE – pořadí a údaje listů, když má mapa víc než dvě podoby;
+  SLOUPCE        – které závěrečné oddíly stojí v levém a v pravém sloupci;
+  HLEDANI_BEZ_JS – zapne hledání obce v oddílu „regiony“; text se ukáže, když prohlížeč nemá JavaScript;
+  pripravit()    – další obrázky do složky stránky;
+  podstranky()   – podstránky [{adresa, titul, nadpis, podtitul, popis, telo, trida}].
 """
+from functools import cache
 from pathlib import Path
 import re
 import geopandas as gpd
@@ -102,22 +109,31 @@ KONCEPTY = [
      "kam patří která obec; popsaná jsou jen města a měřítko platí jen od západu k východu."),
 ]
 
+# listy na stránce: nadpis skupiny a písmena podob v jednotlivých řadách
+SKUPINY = [("K hledání obcí", ["ABC"]), ("Levný tisk a malé formáty", ["DEFG"]), ("Plakát na zeď", ["HIJ", "KL"])]
+# formát a měřítko (jen u podob, které ho mají vytištěné na mapě)
+UDAJE = {"A": "A3 na šířku, 1 : 318 000", "B": "A3 na šířku, 1 : 272 000", "C": "A3 na výšku", "D": "A3 na šířku, 1 : 254 000",
+         "E": "A3 na šířku, 1 : 254 000", "F": "A3 na šířku", "G": "A5 na šířku", "H": "A3 na šířku, 1 : 300 000",
+         "I": "A3 na výšku", "J": "A3 na šířku, 1 : 285 000", "K": "A3 na šířku", "L": "A3 na šířku, 1 : 262 000"}
+SLOUPCE = (("postup", "licence", "kontakt"), ("prameny",))
+HLEDANI_BEZ_JS = "Hledání obce potřebuje JavaScript. Abecední rejstřík všech obcí má mapa C."
 POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třináct", 14: "čtrnáct",
-         15: "patnáct", 16: "šestnáct"}[len(KONCEPTY)]
+         15: "patnáct", 16: "šestnáct"}
 
 TITUL = "Etnografická mapa – národopisné regiony Slovácka"       # titulek v prohlížeči a při sdílení
-NADPIS = "Etnografická mapa"
-POPIS = (f"Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET} podob mapy od podrobné po uměleckou, "
+PODTITUL = "etnografická mapa moravského Slovácka"             # pod názvem mapy v záhlaví stránky
+POPIS = (f"Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET[len(KONCEPTY)]} podob mapy od podrobné po uměleckou, "
          "zajímavosti a sporná území s přehledem různých názorů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.")
-POPIS_KRATCE = (f"Mapa národopisných regionů Slovácka volně ke stažení: {POCET} podob mapy k tisku, zajímavosti a sporná území "
+POPIS_KRATCE = (f"Mapa národopisných regionů Slovácka volně ke stažení: {POCET[len(KONCEPTY)]} podob mapy k tisku, zajímavosti a sporná území "
                 "s přehledem různých názorů.")
-# karta na rozcestníku, když je na webu víc map
-ROZCESTNIK = (f"Devět podregionů od Podluží po Luhačovské Zálesí v podrobnosti jednotlivých obcí a katastrů. {POCET.capitalize()} podob "
+# text k mapě na úvodní stránce, když je na webu víc map
+ROZCESTNIK = (f"Devět podregionů od Podluží po Luhačovské Zálesí v podrobnosti jednotlivých obcí a katastrů. {POCET[len(KONCEPTY)].capitalize()} podob "
               "mapy od podrobné po uměleckou, zajímavosti a sporná území s přehledem různých názorů.")
-NAHLED = "koncept_B_atlasova_s_reliefem"      # podoba mapy pro kartu na rozcestníku a pro sdílení
+NAHLED = "koncept_B_atlasova_s_reliefem"      # podoba mapy pro úvodní stránku a pro sdílení
+OKRAJ = f"{len(MAPA.REGIONY)} podregionů, {len(KONCEPTY)} podob mapy, formát A3 a A5"      # údaj pod mapou na úvodní stránce
 UVOD = f"""<p class="lead">Mapa národopisných regionů Slovácka – Dolňácka s Uherskohradišťskem, Uherskobrodskem, Strážnickem
 a Kyjovskem, Horňácka, Podluží, Hanáckého Slovácka, Moravských Kopanic a Luhačovského Zálesí – volně ke stažení
-pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu {POCET} podob
+pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech. Najdete tu {POCET[len(KONCEPTY)]} podob
 mapy s PDF pro tisk, pár zajímavostí a území, na jejichž zařazení se prameny neshodnou, s přehledem různých názorů.</p>
 <p class="uvod">Názory badatelů na to, jak Slovácko rozdělit na regiony, nejsou jednotné. Kdo chce změnit
 členění regionů nebo vzhled mapy, najde v <a href="{W.REPO}">repozitáři projektu</a> data,
@@ -267,7 +283,7 @@ def web_text(t):
 
 def tab_ku(kody, dku):
     hl, radky = SP.tabulka_ku(kody, dku)
-    return ('<div class="tab"><table class="ku"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hl) + "</tr></thead><tbody>" +
+    return (f'<div {W.POSUVNA}><table class="ku"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hl) + "</tr></thead><tbody>" +
             "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in radky) + "</tbody></table></div>")
 
 
@@ -277,45 +293,105 @@ def uzemi_ku(kod, sporne):
     return f'<a href="#uzemi-{c}">{c}</a>' if c else "–"
 
 
-def sporne_html():
+def prehled_uzemi(cil, kotvy=False):
+    """Přehledová tabulka sporných území; `cil` = začátek odkazu na území. S `kotvy` má řádek kotvu #uzemi-N, na kterou vedou
+    starší odkazy, a skript stránky z ní přejde na podstránku."""
+    radky = []
+    for b in SP.BODY:
+        c = b["cislo"]
+        kr = "<br>".join((f"<strong>{e(cast)}:</strong> " if cast else "") + e(nazor) for cast, nazor in SP.nazory_kratce(b))
+        kotva = f' id="uzemi-{c}" data-presun="{cil}#uzemi-{c}"' if kotvy else ""
+        radky.append(f'<tr{kotva}><td class="c"><a href="{cil}#uzemi-{c}">{c}</a></td><td>{e(b["nazev"])}</td><td>{kr}</td></tr>')
+    return (f'<div {W.POSUVNA.replace("tab", "tab prehled", 1)}><table class="prehled-uzemi"><thead><tr><th>Č.</th><th>Území</th>'
+            f"<th>Názory v pramenech</th></tr></thead><tbody>{''.join(radky)}</tbody></table></div>")
+
+
+def clanek_uzemi(b, dku):
+    """Jedno sporné území na podstránce: názory s doklady, co ukazují mapy, detail mapy a tabulka po katastrech."""
+    h = [f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h3><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h3>'
+         f"""<div class="u-mrizka"><div class="u-nazory"><p>{web_text(b['uvod'])}</p>"""]
+    for cast, nazory in b["nazory"]:
+        if cast:
+            h.append(f'<h4 class="cast">{e(cast)}</h4>')
+        h.append('<div class="nazory">' + "".join(
+            f"<div class=\"nazor\"><h5>{e(nazor)}</h5><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
+            for nazor, doklady in nazory) + "</div>")
+    mapka = ""
+    if b["kod"] and (MAPA.SPORNE / "mapy" / f"{b['kod']}_0_navrh.png").exists():
+        nahled = W.obrazek(f"{MAPA.KOD}/img/sporne_{b['kod']}_nahled.jpg", f"Zařazení v mapě po katastrech: {b['nazev']}", "../../", lazy=True)
+        mapka = (f'<a class="mapka" href="../img/sporne_{b["kod"]}.jpg">{nahled}'
+                 "<span>Zařazení v mapě po katastrech (kliknutím zvětšit)</span></a>")
+    mapy = "<h4>Co ukazují mapy</h4><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
+    h.append(f'</div><div class="dva"><div>{mapy}</div>{mapka}</div></div>')
+    if b["kod"]:
+        _, obce, okraj = SP.SM.BODY[b["kod"]]
+        _, kody = SP.SM.okno(obce, okraj)
+        h.append("<details><summary>Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
+                 '<p class="pozn">Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných '
+                 "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
+                 "barev).</p></details>")
+    i = SP.BODY.index(b)
+    pred, po = SP.BODY[i - 1], SP.BODY[(i + 1) % len(SP.BODY)]
+    h.append(f"""<nav class="prechod" aria-label="Další sporná území">
+<a rel="prev" href="#uzemi-{pred['cislo']}">← {pred['cislo']} {e(pred['nazev'])}</a><a href="#prehled">přehled území</a>
+<a rel="next" href="#uzemi-{po['cislo']}">{po['cislo']} {e(po['nazev'])} →</a></nav></article>""")
+    return "".join(h)
+
+
+SPORNE_NADPIS = "Sporná území"
+SPORNE_PODTITUL = "různé názory na rozdělení"
+
+
+def sporne_uvod(duk):
+    return f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí
+z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe. Tady je {len(SP.BODY)} území, na jejichž zařazení se
+prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z {cislo(len(duk))}
+dokladů ze {duk["pramen"].nunique()} pramenů pro {duk["obec"].nunique()} obcí a ze čtyř map jiných autorů.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu podregionu; kam ho řadí, ukazuje u každého
+území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>"""
+
+
+def podstranky():
+    """Podstránka /slovacko/sporna/: všechna sporná území podrobně a tabulka všech sporných katastrů."""
+    _, _, sp, duk = data()
     nav = pd.read_csv(MAPA.SEZNAMY / "navrh_prirazeni_KU.csv", dtype=str).fillna("")
     mat = pd.read_csv(MAPA.SEZNAMY / "matice_KU_x_zdroje.csv", dtype=str).fillna("")
     cm = SP.cteni_map()
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
-    duk = pd.read_csv(MAPA.SPORNE / "dukazy_vse.csv", sep=";", dtype=str).fillna("")
-    h = ['<div class="tab"><table><thead><tr><th>Č.</th><th>Území</th><th>Názory v pramenech</th></tr></thead><tbody>']
-    for b in SP.BODY:
-        kr = "<br>".join((f"<strong>{e(c)}:</strong> " if c else "") + e(n) for c, n in SP.nazory_kratce(b))
-        h.append(f'<tr><td class="c"><a href="#uzemi-{b["cislo"]}">{b["cislo"]}</a></td><td>{e(b["nazev"])}</td><td>{kr}</td></tr>')
-    h.append("</tbody></table></div>")
-    for b in SP.BODY:
-        h.append(f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h3><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h3>'
-                 f"<p>{web_text(b['uvod'])}</p>")
-        for cast, nazory in b["nazory"]:
-            if cast:
-                h.append(f'<h4 class="cast">{e(cast)}</h4>')
-            h.append('<div class="nazory">' + "".join(
-                f"<div class=\"nazor\"><h5>{e(nazor)}</h5><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
-                for nazor, doklady in nazory) + "</div>")
-        mapka = ""
-        if b["kod"] and (MAPA.SPORNE / "mapy" / f"{b['kod']}_0_navrh.png").exists():
-            mapka = (f'<a class="mapka" href="img/sporne_{b["kod"]}.jpg"><img src="img/sporne_{b["kod"]}_nahled.jpg" '
-                     f'alt="Zařazení v mapě po katastrech: {e(b["nazev"])}" loading="lazy">'
-                     "<span>Zařazení v mapě po katastrech (kliknutím zvětšit)</span></a>")
-        mapy = "<h4>Co ukazují mapy</h4><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
-        h.append(f'<div class="dva"><div>{mapy}</div>{mapka}</div>')
-        if b["kod"]:
-            _, obce, okraj = SP.SM.BODY[b["kod"]]
-            _, kody = SP.SM.okno(obce, okraj)
-            h.append("<details><summary>Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
-                     '<p class="pozn">Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných '
-                     "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
-                     "barev).</p></details>")
-        h.append("</article>")
-    return "".join(h), len(duk), duk["pramen"].nunique(), duk["obec"].nunique()
+    lista = "".join(f'<li><a href="#uzemi-{b["cislo"]}" title="{e(b["nazev"])}">{b["cislo"]}</a></li>' for b in SP.BODY)
+    clanky = "\n".join(clanek_uzemi(b, dku) for b in SP.BODY)
+    sp_html = "".join(
+        f"<tr><td>{e(r.NAZEV)}</td><td>{e(r.OBEC)}</td><td>{W.chip(MAPA.BARVY[r.region])}"
+        f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
+    telo = f"""<section id="prehled">
+<p class="zpet"><a href="../">Zpět na mapu Slovácka</a></p>
+{sporne_uvod(duk)}
+{prehled_uzemi("")}
+</section>
+
+<nav class="cisla-uzemi" id="cisla-uzemi" aria-label="Sporná území">
+<span>Území</span>
+<ol>{lista}</ol>
+<span class="ktere" id="ktere"></span>
+</nav>
+
+{clanky}
+
+<section id="vsechny-katastry">
+<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
+<div {W.POSUVNA}><table>
+<thead><tr><th>Katastrální území</th><th>Obec</th><th>V mapě</th><th>V čem se prameny liší</th><th>Území</th></tr></thead>
+<tbody>{sp_html}</tbody></table></div></details>
+<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
+Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
+</section>"""
+    return [{"adresa": "sporna", "titul": f"{SPORNE_NADPIS} – {TITUL}", "nadpis": SPORNE_NADPIS,
+             "podtitul": f"{SPORNE_PODTITUL} Slovácka na regiony", "trida": "sporna", "telo": telo,
+             "popis": f"{len(SP.BODY)} území Slovácka, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."}]
 
 
+@cache
 def data():
     g = MAPA.PODKLAD
     ku = gpd.read_file(g, layer="ku").fillna("")
@@ -342,60 +418,43 @@ def data():
                     "plocha": k.area.sum() / 1e6, "mesta": list(dict.fromkeys(mesta["nazev"]))[:5], "typy": typy})
     sp = pd.read_csv(MAPA.SEZNAMY / "navrh_prirazeni_KU.csv", dtype=str).fillna("")
     sp = sp[sp["sporne"] != ""].sort_values(["region", "NAZEV"])
-    return stat, reg, sp
+    duk = pd.read_csv(MAPA.SPORNE / "dukazy_vse.csv", sep=";", dtype=str).fillna("")
+    return stat, reg, sp, duk
 
 
 def oddily():
-    stat, reg, sp = data()
-    sporne, n_duk, n_pram, n_obci = sporne_html()
-    r_html = []
-    for r in reg:
-        typy = ", ".join(r["typy"]) if r["typy"] else "–"
-        r_html.append(f"""<tr><td>{W.chip(MAPA.BARVY[r['region']])}<strong>{e(r['region'])}</strong></td>
-<td>{e(', '.join(r['mesta']) or STREDISKA.get(r['region'], '–'))}</td><td class="c">{r['obce']}</td><td class="c">{r['ku']}</td>
-<td class="c">{cislo(r['plocha'])}</td><td>{e(typy)}</td><td>{e(POPIS_REGIONU[r['region']])}</td></tr>""")
-    sp_html = "".join(
-        f"<tr><td>{e(r.NAZEV)}</td><td>{e(r.OBEC)}</td><td>{W.chip(MAPA.BARVY[r.region])}"
-        f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
+    stat, reg, _, duk = data()
+    regiony = W.legenda([{"barva": MAPA.BARVY[r["region"]], "nazev": r["region"], "strucne": e(POPIS_REGIONU[r["region"]]),
+                          "mesta": ", ".join(r["mesta"]) or STREDISKA.get(r["region"], ""), "obce": r["obce"], "ku": r["ku"], "plocha": r["plocha"],
+                          "navic": "Krojové typy (Niederle 1923): " + ", ".join(r["typy"]) if r["typy"] else ""} for r in reg], "siroka")
     z_html = "".join(f"<li>{z}</li>" for z in ZAJIMAVOSTI)
     return [
-        ("mapy", "Mapy", f"{POCET.capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
+        ("mapy", "Mapy", f"{POCET[len(KONCEPTY)].capitalize()} podob mapy", f"""<p class="pozn">Všechny mapy vycházejí ze stejných dat a zachycují stejné hranice. Liší se pojetím.
 Na začátku najdete mapy pro praktické použití, na konci umělecké plakáty.
 Mapy mají formát A3, jednoduchá mapa G má formát A5. Z vektorového PDF můžete vytisknout i plakát formátu A1 až B0.
 Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam se hodí mapa G. Kliknutím na náhled mapu zvětšíte.
-Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky.</p>
-{W.karty(MAPA, KONCEPTY)}"""),
+Šrafa značí přechodné pásmo nebo tradici přenesenou po roce 1945, kurzívou jsou popsané krojové okrsky.</p>"""),
 
-        ("zajimavosti", "Zajímavosti", "Slovácko v číslech a zajímavosti", f"""<div class="tiles">
-<div class="tile"><b>{cislo(stat['plocha'])} km²</b><span>rozloha Slovácka na mapě</span></div>
-<div class="tile"><b>{len(MAPA.REGIONY)}</b><span>podregionů na mapě</span></div>
-<div class="tile"><b>{stat['obce']}</b><span>obcí ({stat['ku']} katastrálních území)</span></div>
-<div class="tile"><b>28</b><span>krojových okrsků popsal J. Klvaňa (1899)</span></div>
-<div class="tile"><b>150–970 m</b><span>nadmořská výška: od soutoku Moravy a Dyje po Velkou Javořinu</span></div>
-<div class="tile"><b>{stat['sporne']}</b><span>katastrů, u kterých se prameny rozcházejí nebo mlčí</span></div>
-<div class="tile"><b>{cislo(n_duk)}</b><span>dokladů ze {n_pram} pramenů ke sporným územím</span></div>
-</div>
+        ("zajimavosti", "Zajímavosti", "Slovácko v číslech a zajímavosti", f"""<div class="cisla-a-fakta">
+{W.cisla([(f"{cislo(stat['plocha'])} km²", "rozloha Slovácka na mapě"),
+          (len(MAPA.REGIONY), "podregionů na mapě"),
+          (stat["obce"], f"obcí ({stat['ku']} katastrálních území)"),
+          (28, "krojových okrsků popsal J. Klvaňa (1899)"),
+          ("150–970 m", "nadmořská výška: od soutoku Moravy a Dyje po Velkou Javořinu"),
+          (stat["sporne"], "katastrů, u kterých se prameny rozcházejí nebo mlčí"),
+          (cislo(len(duk)), f"dokladů ze {duk['pramen'].nunique()} pramenů ke sporným územím")])}
+<div>
 <ul class="fakta">{z_html}</ul>
-<p class="pozn">Rozloha a počty obcí jsou spočítané z hranic na mapě; při jiném vymezení by vyšly jinak.</p>"""),
+<p class="pozn">Rozloha a počty obcí jsou spočítané z hranic na mapě; při jiném vymezení by vyšly jinak.</p>
+</div>
+</div>"""),
 
-        ("regiony", "Podregiony", "Podregiony na mapě", f"""<div class="tab"><table>
-<thead><tr><th>Podregion</th><th>Města</th><th>Obcí</th><th>Katastrů</th><th>km²</th><th>Krojové typy (Niederle 1923)</th><th>Stručně</th></tr></thead>
-<tbody>{''.join(r_html)}</tbody></table></div>
+        ("regiony", "Podregiony", "Podregiony na mapě", f"""{regiony}
 <p class="pozn">Počty platí pro hranice na mapě. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
-        ("sporne", "Sporná území", "Sporná území: různé názory na rozdělení", f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí
-z kroje, nářečí, tance, správních vazeb, nebo z dnešní folklorní praxe. Tady je {len(SP.BODY)} území, na jejichž zařazení se
-prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Přehled vychází z {cislo(n_duk)}
-dokladů ze {n_pram} pramenů pro {n_obci} obcí a ze čtyř map jiných autorů.</p>
-<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu podregionu; kam ho řadí, ukazuje u každého
-území detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>
-{sporne}
-<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
-<div class="tab" style="margin-top:.8em"><table>
-<thead><tr><th>Katastrální území</th><th>Obec</th><th>V mapě</th><th>V čem se prameny liší</th><th>Území</th></tr></thead>
-<tbody>{sp_html}</tbody></table></div></details>
-<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
-Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
+        ("sporne", "Sporná území", f"{SPORNE_NADPIS}: {SPORNE_PODTITUL}", f"""{sporne_uvod(duk)}
+{prehled_uzemi("sporna/", kotvy=True)}
+<p class="dal"><a href="sporna/">Všech {POCET[len(SP.BODY)]} území podrobně: názory, doklady a detailní mapy</a></p>"""),
 
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", """<ul class="fakta">
 <li>Podregiony se skládají z <strong>katastrálních území</strong>, ne z dnešních obcí: staré prameny jmenují

@@ -31,13 +31,14 @@ KONCEPTY = [
 ]
 
 TITUL = "Etnografická mapa – tradiční a dnešní regiony Slovenska"
-NADPIS = "Etnografická mapa Slovenska"
+PODTITUL = "etnografická mapa Slovenska"
 POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
          "a k tisku jako plakát: od Záhoria po Šariš a Zemplín. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = "Mapy tradičních a dnešních regionů Slovenska volně ke stažení a k tisku."
 ROZCESTNIK = (f"Dvě členění: {len(MAPA.TRADICNI)} tradičních etnografických regionů první poloviny 20. století a {len(MAPA.REGIONY)} dnešních "
               "kulturních regionů podle soupisu obcí z roku 2025. Texty na mapách jsou slovensky.")
 NAHLED = "koncept_A_tradicne_regiony"
+OKRAJ = "1 : 1 080 000"
 UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhoria přes Liptov a Horehronie po Šariš a Zemplín – volně
 ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech. Texty na mapách jsou slovensky.</p>
 <p class="uvod">Mapa A ukazuje tradiční etnografické regiony první poloviny 20. století, jak je popisuje národopisná literatura.
@@ -104,12 +105,11 @@ Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</
 
 
 def oddily():
-    tradicni, _ = W.tabulka_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI)
-    dnesni, _ = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
+    tradicni, _ = W.legenda_regionu(MAPA, MAPA.TRADICNI, MAPA.BARVY_TRADICNI, VYMEZENI)
+    dnesni, _ = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, {}, sloupec="region_2025")
     return [
         ("mapy", "Mapy", "Mapy ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
-Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
-{W.karty(MAPA, KONCEPTY)}"""),
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),
 
         ("srovnani", "Srovnání", "V čem se obě členění liší", f"""<p>Tradiční regiony vycházejí většinou z bývalých žup. Dnešní členění
 zohledňuje terén, povodí, cesty i to, ke kterému regionu se lidé hlásí. Z hranic žup nevychází. Hranice se liší hlavně na západě
@@ -118,7 +118,7 @@ a ve středu Slovenska, jinde se obě členění v hlavních rysech kryjí.</p>
 
         ("regiony", "Regiony", "Regiony na mapách", f"""<h3>A – tradiční regiony</h3>
 {tradicni}
-<h3 style="margin-top:1.6em">B – dnešní regiony</h3>
+<h3>B – dnešní regiony</h3>
 {dnesni}
 <p class="pozn">Počty platí pro hranice na mapách; za obce se počítají i městské části Bratislavy a Košic a vojenské obvody. Vojenský
 obvod Valaškovce nemá v soupisu z roku 2025 žádný region, na mapě B je proto bez barvy.</p>"""),

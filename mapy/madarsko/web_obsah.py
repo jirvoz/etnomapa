@@ -26,13 +26,14 @@ KONCEPTY = [
 ]
 
 TITUL = "Etnografická mapa – národopisné regiony Maďarska"
-NADPIS = "Etnografická mapa Maďarska"
+PODTITUL = "etnografická mapa Maďarska"
 POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska kolem roku 1900 a jeho známých skupin – Őrség, Göcsej, Matyóföld, "
          "Jászság, Hajdúság a další – volně ke stažení a k tisku jako plakát. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska volně ke stažení a k tisku."
 ROZCESTNIK = (f"{len(MAPA.REGIONY)} regionů ve čtyřech velkých oblastech, od Kisalföldu po Nyírség, a uvnitř nich pojmenované skupiny "
               "jako Őrség, Matyóföld nebo Jászság. Texty česky, jména maďarsky.")
 NAHLED = "koncept_A_prehledna"
+OKRAJ = "1 : 1 400 000"
 UVOD = f"""<p class="lead">Mapa národopisných regionů Maďarska kolem roku 1900 – od Kisalföldu a Zadunají přes Horní zemi pod
 Mátrou a Bükkem po Alföld a Nyírség – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších
 materiálech. Texty na mapě jsou česky, jména regionů, skupin a sídel maďarsky.</p>
@@ -103,20 +104,17 @@ vlastní zařazení obcí.</li>"""
 
 
 def oddily():
-    regiony, stat = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU, uzsi="Skupiny a malé kraje", katastry=False)
+    regiony, stat = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU, uzsi="Skupiny a malé kraje", katastry=False)
     plocha, obce = (sum(s[k] for s in stat.values()) for k in ("plocha", "obce"))
     velke = "".join(f"<li><strong>{e(v)}</strong> ({e(CESKY[v])}): {e(', '.join(r))}</li>" for v, r in MAPA.VELKE.items())
     return [
         ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
-Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
-{W.karty(MAPA, KONCEPTY)}"""),
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),
 
-        ("regiony", "Regiony", "Regiony na mapě", f"""<div class="tiles">
-<div class="tile"><b>{len(MAPA.VELKE)}</b><span>velké oblasti</span></div>
-<div class="tile"><b>{len(stat)}</b><span>regionů</span></div>
-<div class="tile"><b>{cislo(plocha)} km²</b><span>celé Maďarsko</span></div>
-<div class="tile"><b>{cislo(obce)}</b><span>obcí</span></div>
-</div>
+        ("regiony", "Regiony", "Regiony na mapě", f"""{W.cisla([(len(MAPA.VELKE), "velké oblasti"),
+          (len(stat), "regionů"),
+          (f"{cislo(plocha)} km²", "celé Maďarsko"),
+          (cislo(obce), "obcí")])}
 <ul class="fakta">{velke}</ul>
 {regiony}
 <p class="pozn">Počty platí pro hranice na mapě; Budapešť se počítá jako jedna obec.</p>"""),

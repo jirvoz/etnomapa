@@ -21,13 +21,14 @@ KONCEPTY = [
 ]
 
 TITUL = "Etnografická mapa – národopisné regiony Moravy a Slezska"
-NADPIS = "Etnografická mapa Moravy a Slezska"
+PODTITUL = "etnografická mapa Moravy a Slezska"
 POPIS = ("Mapa 21 národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900, volně ke stažení a k tisku jako plakát: "
          "Haná, Valašsko, Slovácko, Lašsko, Horácko a další. Přehled regionů, prameny a postup.")
 POPIS_KRATCE = "Mapa 21 národopisných regionů Moravy a Českého Slezska volně ke stažení a k tisku."
 ROZCESTNIK = ("21 regionů od Horácka po Těšínské Slezsko, včetně oblastí nově osídlených po roce 1945. Přehledná mapa na A3 "
               "s reliéfem, městy a řekami.")
 NAHLED = "koncept_A_prehledna"
+OKRAJ = "1 : 880 000"
 UVOD = f"""<p class="lead">Mapa národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900 – Hané, Valašska, Slovácka,
 Lašska, Horácka, Brněnska, Těšínska a dalších – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít
 v dalších materiálech.</p>
@@ -101,20 +102,17 @@ PRAMENY = [
 
 
 def oddily():
-    regiony, stat = W.tabulka_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU)
+    regiony, stat = W.legenda_regionu(MAPA, MAPA.LEGENDA, MAPA.BARVY, POPIS_REGIONU)
     plocha, obce, ku = (sum(s[k] for s in stat.values()) for k in ("plocha", "obce", "ku"))
     po_1945 = sum(stat[r]["plocha"] for r in MAPA.PO_1945)
     return [
         ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
-Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
-{W.karty(MAPA, KONCEPTY)}"""),
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),
 
-        ("regiony", "Regiony", "Regiony na mapě", f"""<div class="tiles">
-<div class="tile"><b>{len(stat)}</b><span>regionů</span></div>
-<div class="tile"><b>{cislo(plocha)} km²</b><span>Morava a České Slezsko v hranicích do roku 1928</span></div>
-<div class="tile"><b>{cislo(obce)}</b><span>obcí ({cislo(ku)} katastrálních území)</span></div>
-<div class="tile"><b>{round(100 * po_1945 / plocha)} %</b><span>území se po roce 1945 nově osídlilo (na mapě šrafou)</span></div>
-</div>
+        ("regiony", "Regiony", "Regiony na mapě", f"""{W.cisla([(len(stat), "regionů"),
+          (f"{cislo(plocha)} km²", "Morava a České Slezsko v hranicích do roku 1928"),
+          (cislo(obce), f"obcí ({cislo(ku)} katastrálních území)"),
+          (f"{round(100 * po_1945 / plocha)} %", "území se po roce 1945 nově osídlilo (na mapě šrafou)")])}
 {regiony}
 <p class="pozn">Šrafa označuje tyto regiony: {W.e(", ".join(MAPA.PO_1945))}. Žilo zde převážně německé obyvatelstvo.
 Jeho odsun po roce 1945 přerušil místní tradici. Počty platí pro hranice na mapě; obec se počítá k regionu, ve kterém leží největší část jejích katastrů.</p>"""),

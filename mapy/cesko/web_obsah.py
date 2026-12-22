@@ -22,13 +22,14 @@ KONCEPTY = [
 ]
 
 TITUL = "Etnografická mapa – národopisné oblasti České republiky"
-NADPIS = "Etnografická mapa Česka"
+PODTITUL = "etnografická mapa Česka"
 POPIS = ("Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku jako plakát: deset širších oblastí Čech s Chodskem, "
          "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska včetně přesahu Hřebečska do Čech.")
 POPIS_KRATCE = "Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku."
 ROZCESTNIK = (f"Celá republika na jednom listu: {len(CECHY)} širších oblastí Čech, v nich Chodsko, Plzeňsko, Blata a další, a 21 regionů "
               "Moravy a Slezska.")
 NAHLED = "koncept_A_prehledna"
+OKRAJ = "1 : 1 240 000"
 UVOD = f"""<p class="lead">Mapa národopisných oblastí celé České republiky – od Chodska a Plzeňska přes Podkrkonoší a Horácko po Hanou, Valašsko
 a Slovácko – volně ke stažení pro každého, kdo si ji chce vytisknout jako plakát nebo ji použít v dalších materiálech.</p>
 <p class="uvod">Čechy nemají tak ustálené národopisné dělení jako Morava: prameny jmenují řadu oblastí, hranice však vyznačují
@@ -77,25 +78,21 @@ PRAMENY = [
 
 
 def oddily():
-    tab, stat = W.tabulka_regionu(MAPA, CECHY + ["Hřebečsko", NEZARAZENO], MAPA.BARVY, {},
-                                  nadpis="Oblast", uzsi="Užší oblasti", zeme="Čechy")
-    tab = tab.replace(f"<strong>{NEZARAZENO}</strong>", "bez zařazení")
+    tab, stat = W.legenda_regionu(MAPA, CECHY + ["Hřebečsko", NEZARAZENO], MAPA.BARVY, {},
+                                  uzsi="Užší oblasti", zeme="Čechy", jmena={NEZARAZENO: "bez zařazení"})
     bez = stat[NEZARAZENO]["plocha"]
     cechy = sum(s["plocha"] for s in stat.values())
     morava = MAPA.LEGENDA[len(CECHY):]
     return [
         ("mapy", "Mapa", "Mapa ke stažení", f"""<p class="pozn">Vektorové PDF je připravené pro tisk na A3. Pro větší plakát můžete zvolit formát A1 až B0.
-Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>
-{W.karty(MAPA, KONCEPTY)}"""),
+Pouze stínování terénu je vložené jako rastrový obrázek. Kliknutím na náhled mapu zvětšíte.</p>"""),
 
-        ("regiony", "Oblasti", "Oblasti na mapě", f"""<div class="tiles">
-<div class="tile"><b>{len(CECHY)}</b><span>širších oblastí Čech a navíc česká část Hřebečska</span></div>
-<div class="tile"><b>{len(morava)}</b><span>regionů na Moravě a ve Slezsku</span></div>
-<div class="tile"><b>{round(100 * bez / cechy)} %</b><span>rozlohy Čech dosud bez zařazení</span></div>
-</div>
+        ("regiony", "Oblasti", "Oblasti na mapě", f"""{W.cisla([(len(CECHY), "širších oblastí Čech a navíc česká část Hřebečska"),
+          (len(morava), "regionů na Moravě a ve Slezsku"),
+          (f"{round(100 * bez / cechy)} %", "rozlohy Čech dosud bez zařazení")])}
 <h3>Čechy</h3>
 {tab}
-<p class="pozn">Tabulka zahrnuje pouze českou část Hřebečska. Obec se počítá k oblasti, ve které leží největší část jejího území
+<p class="pozn">Přehled zahrnuje pouze českou část Hřebečska. Obec se počítá k oblasti, ve které leží největší část jejího území
 v Čechách. České Horácko je samo jednou z Vařekových oblastí. Šikmá tmavá šrafa odlišuje Podkrušnohoří, Chebsko a Hřebečsko,
 kde před rokem 1945 převažovalo německé obyvatelstvo.</p>
 <h3>Morava a Slezsko</h3>

@@ -34,7 +34,8 @@ skripty/                 společné skripty
   stahni_podklady.py     stáhne podklady jedné mapy
   priprav_podklad.py     z podkladů připraví vrstvy pro kreslení
   koncepty_spolecne.py   kreslicí nástroje: popisky, reliéf, měřítko, tiráž
-  web.py                 sestaví celý web (web_spolecne.py = kostra stránky, styl, licence)
+  web.py                 sestaví celý web (web_spolecne.py = společné části stránek, licence)
+  web_sablony/           styl, skript stránky, písma a oddíl „Jak mapy číst“
 gis/                     stažená data společná všem mapám (RÚIAN, výškový model, sčítání)
 literatura/              prameny; mapy_hranic/ = cizí mapy k porovnání hranic (většinou pokrývají celou Moravu)
 web/                     vygenerovaný web (mimo git)
@@ -72,12 +73,17 @@ je zastanou.
 ## 4. Web
 
 `skripty/web.py` vytvoří pro každou mapu s `NA_WEB = True` složku `web/<mapa>/` (stránka, zmenšené obrázky, PDF, data)
-a úvodní stránku `web/index.html`: rozcestník s kartou každé mapy; stránky map na sebe navzájem odkazují. Odkazy na oddíly
+a úvodní stránku `web/index.html`: náhled každé mapy, oddíl „Jak mapy číst“, licence a kontakt; stránky map na sebe navzájem odkazují. Odkazy na oddíly
 někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby byla na webu jediná mapa, úvodní stránka na ni přesměruje.
 
-- Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, kostra stránky, styl a texty licencí podkladových dat
-  ve `skripty/web_spolecne.py`.
-- Oddíl „Sporná území“ na stránce Slovácka se skládá z textů v `mapy/slovacko/skripty/sporne_prehled.py` (názory pramenů
+- Texty stránky mapy jsou v `mapy/<mapa>/web_obsah.py`, stavba stránek ve `skripty/web.py`, společné části (listy map, legenda
+  regionů, záhlaví, patička) a texty licencí podkladových dat ve `skripty/web_spolecne.py`.
+- Styl `styl.css`, skript `web.js` (zvětšení mapy, hledání obce, lišta sporných území), oddíl úvodní stránky „Jak mapy číst“
+  `cteni.html` a písma jsou ve `skripty/web_sablony/`. Bez JavaScriptu je na stránkách všechno kromě hledání obce.
+- Písma Libre Franklin a Yrsa (SIL Open Font License 1.1) se načítají z webu samotného, ne z cizích serverů.
+- Stránka Slovácka má hledání obce: seznam katastrů `web/slovacko/obce.js` se zapisuje z vrstvy `ku` podkladu mapy.
+- Stránka Slovácka ukazuje přehled sporných území, podrobně jsou na podstránce `web/slovacko/sporna/`. Starší odkazy
+  `/slovacko/#uzemi-5` na ni vedou dál. Podstránka se skládá z textů v `mapy/slovacko/skripty/sporne_prehled.py` (názory pramenů
   a doklady) a z vlastních detailních map `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují.
 - Na mapách je vytištěná adresa `etnomapa.kosarky.cz/#licence`: oddíl `licence` proto musí mít úvodní stránka i stránka
   každé mapy.
