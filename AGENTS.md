@@ -67,6 +67,9 @@ Ke kroku 5:
 - `sporne_mapy.py` kreslí detailní mapy a překryvy do `sporne_body/mapy/`;
 - `sporne_prehled.py` vytvoří `sporne_body/PREHLED.md`, `index.html` a zúženou `seznamy_obci/cteni_map_KU.csv` (jen
   katastry, které ukazuje web);
+- u map `morava`, `cesko`, `slovensko` a `madarsko` je krok 5 jen `mapy/<mapa>/skripty/sporne_prehled.py [kód území …]`: nakreslí detaily
+  a zapíše `PREHLED.md` (u Moravy a Česka i `cteni_map_KU.csv`). Formát textů, výběr katastrů a kresbu má společný modul
+  `skripty/sporna_uzemi.py` (popis v jeho záhlaví), stránky na webu `skripty/web_sporna.py`;
 - `cti_mapy.py` strojově čte georeferencované mapy podle `gis/georeference_zdrojovych_map.json` do
   `seznamy_obci/cteni_map_KU_vse.csv` (jen místně; potřebuje skeny map, které v gitu nejsou);
 - `seznamy_obci/doplnky/mkcsv_*.py` doplní prameny do seznamu obcí (před krokem 1).
@@ -149,7 +152,8 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    přehledná podoba `skripty/koncept_prehledny.py` (regiony, reliéf, města, řeky); skript mapy jí jen předá nastavení. Když se novější mapě hodí funkce
    z `koncepty.py` jiné mapy, přesuňte ji do `koncepty_spolecne.py`, nekopírujte ji.
 6. **Web.** `mapy/<mapa>/web_obsah.py` podle Slovácka: konstanty vypsané v jeho záhlaví a funkce `oddily()`. Oddíly si mapa
-   volí sama (sporná území mít nemusí); `mapy`, `postup`, `prameny`, `licence` a `kontakt` mít musí. Legendu regionů
+   volí sama; sporná území přidá `mapy/<mapa>/skripty/sporne_prehled.py` podle Moravy a `web_sporna.oddil()`
+   s `podstranky()`, mapa je ale mít nemusí; `mapy`, `postup`, `prameny`, `licence` a `kontakt` mít musí. Legendu regionů
    s počty obcí a rozlohou udělá `legenda_regionu()`, licence podkladových dat se skládají z `LIC_…`
    a `lic_…()` ve `skripty/web_spolecne.py`.
 7. **Zveřejnění.** `NA_WEB = True` a `skripty/web.py`. Od druhé mapy je na úvodní stránce výběr map; adresy dosavadních map

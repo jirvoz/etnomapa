@@ -6,10 +6,12 @@ popisuje záhlaví mapy/slovacko/web_obsah.py.
 from pathlib import Path
 import katalog
 import web_spolecne as W
+import web_sporna
 from uzemi import NEZARAZENO
 from web_spolecne import e
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
+SP = katalog.modul(MAPA.SKRIPTY / "sporne_prehled.py")
 CECHY = MAPA.LEGENDA[:MAPA.LEGENDA.index("Slovácko")]      # dál následují regiony Moravy a Slezska
 
 KONCEPTY = [
@@ -73,8 +75,31 @@ PRAMENY = [
     ("F. Lego, V. Petrů a E. Fryšová o krojích na Táborsku, Český lid IX, s. 45, 211 a 292", ""),
     ("F. Krejča a P. Luniaczek, [Lidová architektura Zbudovských blat], kap. 2–3",
      "https://www.masrozkvet.cz/e_download.php?file=data%2Feditor%2F111cs_6.pdf&original=lidova-architektura-zbudovskych-blat.pdf#page=9"),
+    ("[Národopisná encyklopedie], hesla Chebsko, Chodové a Chodsko, Horácko a Podhorácko, Plzeňsko, Podkrkonoší a Podkrušnohoří",
+     "https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/"),
+    ("NPÚ: [Plošný průzkum lidové architektury a venkovských sídel] (2014)",
+     "https://www.npu.cz/publikace/plosny-pruzkum-lidove-architektury-a-venkovskych-sidel.pdf"),
+    ("[Chrudimsko a Nasavrcko III], s. 427–644", "https://www.knihovna-cr.cz/chrudimsko-nasavrcko-dil-3-str-427-644"),
+    ("Podrobné doklady k jednotlivým sporným územím: [přehled v repozitáři projektu]",
+     f"{W.REPO}/blob/main/mapy/cesko/sporne_body/PREHLED.md"),
     ("Morava a Slezsko podle pramenů uvedených na stránce [mapy Moravy a Slezska]", "../morava/#prameny"),
 ]
+
+SPORNE_UVOD = f"""<p>Národopisné oblasti Čech nemají ustálené hranice. Jedny prameny je vymezují krojem nebo tancem, jiné starými výsadami, panstvími
+či kraji a některé oblasti jen jmenují. Tady je {len(SP.BODY)} území, na jejichž zařazení nebo rozsahu se prameny neshodnou, a u každého
+jednotlivé názory: kdo je zastává a o co se opírají. Moravu a Slezsko popisují stejným způsobem mapy <a href="/morava/sporna/">Moravy
+a Slezska</a> a <a href="/slovacko/sporna/">Slovácka</a>.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Kam mapa katastr řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních
+názorů to nic neříká.</p>"""
+
+
+def pripravit():
+    web_sporna.pripravit(MAPA, SP.BODY)
+
+
+def podstranky():
+    """Podstránka /cesko/sporna/: všechna sporná území podrobně."""
+    return web_sporna.podstranky(SP.SU, SPORNE_UVOD)
 
 
 def oddily():
@@ -105,6 +130,8 @@ zemskou hranici navazují.</p>"""),
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
+        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech třináct území podrobně: názory, doklady a detailní mapy"),
+
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Širší oblasti Čech vycházejí z přehledné mapy Kartografie Praha, užší oblasti uvnitř nich z mapy J. Vařeky.</li>
 <li>Obě mapy jsou v malém měřítku a přehledná je schematická. Hranice proto vedou <strong>po správních obvodech</strong> obcí s pověřeným
@@ -124,7 +151,9 @@ protože pro okolní vsi zatím chybí vymezení.</li>
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 
         ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA],
-                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")]))),
+                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")])) + f"""
+<p class="pozn">Na sloupec „J. Vařeka“ v tabulkách po katastrech u sporných území (orientační strojové čtení jeho mapy) se licence CC BY 4.0
+nevztahuje.</p>"""),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
 Zvlášť mě zajímají soupisy obcí jednotlivých oblastí Čech a doklady k místům bez zařazení.</p>

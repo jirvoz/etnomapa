@@ -13,6 +13,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 | zařazení Moravy a Slezska | přebírá se z mapy `morava` |
 | podklad pro kresbu | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | podoba A „přehledná“ (A3, 1 : 1 240 000) | `skripty/koncepty.py` → `koncepty/` |
+| sporná území: názory pramenů, detailní mapy a tabulky po katastrech | `skripty/sporne_prehled.py` → `sporne_body/PREHLED.md`, `sporne_body/mapy/`; zúžené čtení map `seznamy_obci/cteni_map_KU.csv` |
 | čtení Vařekovy mapy Čech po katastrech spojené se čtením map Moravy, jen k porovnání a jen místně | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
 
 Hranice katastrů jsou zjednodušené o 40 m (`ZJEDNODUSENI`), vodstvo o 25 m. Nejdřív se spouští `navrh_regionu.py` mapy

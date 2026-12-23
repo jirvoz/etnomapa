@@ -12,36 +12,33 @@ Výřezy zdrojových map jsou chráněná díla: jen pro vlastní studium, NEPAT
 Georeference (afinní transformace TM -> pixely) je v gis/georeference_zdrojovych_map.json;
 přesnost zhruba 150-400 m, hranice ve zdrojových mapách jsou navíc generalizované.
 
+Výběr katastrů a kresbu detailu má společný modul skripty/sporna_uzemi.py.
+
 Spuštění z kořene projektu:  .venv/bin/python -I mapy/slovacko/skripty/sporne_mapy.py [bod ...]
 """
 import json
 import pathlib
 import sys
 
-import geopandas as gpd
-import matplotlib
 import numpy as np
-
-matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import patheffects as pe
-from matplotlib.patches import Patch
 from PIL import Image
 from shapely.ops import transform
 import warnings
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "skripty"))
 import katalog
+import sporna_uzemi
 from katalog import ROOT
+from sporna_uzemi import popis
 
 warnings.filterwarnings("ignore")
 
 Image.MAX_IMAGE_PIXELS = None
 MAPA = katalog.mapa_skriptu(__file__)
-G = MAPA.PODKLAD
 OUT = MAPA.SPORNE / "mapy"
 GEO = json.loads((MAPA.GIS / "georeference_zdrojovych_map.json").read_text())
-BARVY = MAPA.BARVY
 
 # bod -> (titulek, obce určující výřez [(obec, okres) nebo obec], okraj v km)
 BODY = {
@@ -79,98 +76,8 @@ BODY = {
         ("Bílovice", "Uherské Hradiště"), "Nedachlebice", "Otrokovice", "Březolupy", "Šarovy"], 3),
 }
 
-_v = {}
-
-
-def vrstva(n):
-    if n not in _v:
-        _v[n] = gpd.read_file(G, layer=n)
-    return _v[n]
-
-
-def okno(obce, okraj_km):
-    ku = vrstva("ku")
-    m = np.zeros(len(ku), bool)
-    for o in obce:
-        if isinstance(o, str) and o.startswith("@"):
-            mm = (ku["region"] == o[1:]).values
-        elif isinstance(o, tuple):
-            mm = ((ku["OBEC"] == o[0]) & (ku["OKRES"] == o[1])).values
-        else:
-            mm = (ku["OBEC"] == o).values
-        if not mm.any():
-            print("   ! obec nenalezena:", o)
-        m |= mm
-    b = ku[m].total_bounds
-    k = okraj_km * 1000
-    return (b[0] - k, b[1] - k, b[2] + k, b[3] + k), set(ku[m]["KOD"].astype(str))
-
-
-def popis(n):
-    return n.replace(" u ", "\nu ").replace(" nad ", "\nn. ").replace(" pod ", "\np. ").replace(" na ", "\nna ")
-
-
-def navrh(kod, titul, bb, vyber):
-    ku = vrstva("ku").cx[bb[0]:bb[2], bb[1]:bb[3]].copy()
-    ku["region"] = ku["region"].fillna("")
-    ku["sporne"] = ku["sporne"].fillna("")
-    w, h = bb[2] - bb[0], bb[3] - bb[1]
-    S = 12.0
-    HL = 1.15  # výška záhlaví v palcích
-    VY = S * h / w + HL
-    fig = plt.figure(figsize=(S, VY), dpi=150)
-    ax = fig.add_axes([0, 0, 1, (S * h / w) / VY])
-    ku[ku["region"] == ""].plot(ax=ax, color="#f1efe9", edgecolor="#b9b4a8", linewidth=0.4)
-    for r, c in BARVY.items():
-        d = ku[ku["region"] == r]
-        if len(d):
-            d.plot(ax=ax, color=c, edgecolor="#5c5a55", linewidth=0.45, alpha=0.92)
-    ku["prechod"] = ku["prechod"].fillna("")
-    pr = ku[(ku["prechod"] != "") & (ku["prechod"] != "po roce 1945")]
-    if len(pr):
-        pr.plot(ax=ax, facecolor="none", edgecolor="#2b2b2b", hatch="///", linewidth=0.0, alpha=0.6)
-    n45 = ku[ku["prechod"] == "po roce 1945"]
-    if len(n45):
-        n45.plot(ax=ax, facecolor="none", edgecolor="#2b2b2b", hatch="..", linewidth=0.0, alpha=0.7)
-    vrstva("regiony").boundary.plot(ax=ax, color="#1c1c1c", linewidth=1.9)
-    try:
-        vrstva("okresy").boundary.plot(ax=ax, color="#7b2fa0", linewidth=0.9, linestyle=(0, (6, 3)), alpha=0.8)
-    except Exception:
-        pass
-    vrstva("reky").cx[bb[0]:bb[2], bb[1]:bb[3]].plot(ax=ax, color="#3f8fd0", linewidth=0.7, alpha=0.7)
-    vrstva("staty").query("kod == 'CZ'").boundary.plot(ax=ax, color="#c0392b", linewidth=1.6)
-    for r in ku.itertuples():
-        p = r.geometry.representative_point()
-        if not (bb[0] < p.x < bb[2] and bb[1] < p.y < bb[3]):
-            continue
-        tucne = str(r.KOD) in vyber
-        ax.text(p.x, p.y, popis(r.NAZEV), fontsize=7.4 if tucne else 6.4, ha="center", va="center",
-                fontweight="bold" if tucne else "normal", color="#111" if r.region else "#6d6a63", linespacing=0.9,
-                path_effects=[pe.withStroke(linewidth=1.8, foreground="white", alpha=0.8)], zorder=6)
-    ax.set_xlim(bb[0], bb[2]); ax.set_ylim(bb[1], bb[3]); ax.set_aspect("equal"); ax.axis("off")
-    # měřítko 5 km
-    x0, y0 = bb[0] + 0.03 * w, bb[1] + 0.03 * h
-    ax.plot([x0, x0 + 5000], [y0, y0], color="#111", linewidth=3, solid_capstyle="butt", zorder=8)
-    ax.text(x0 + 2500, y0 + 0.012 * h, "5 km", ha="center", fontsize=8, zorder=8,
-            path_effects=[pe.withStroke(linewidth=2, foreground="white")])
-    # tiráž: zdroje dat podle licencí
-    ax.text(bb[2] - 0.006 * w, bb[1] + 0.008 * h,
-            "Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, CC BY 4.0; upraveno: výběr, generalizace)\n"
-            "Mapa © 2026 Etnomapa Kosárky.cz, CC BY 4.0 · licence a podmínky: etnomapa.kosarky.cz/#licence",
-            ha="right", va="bottom", fontsize=5.6, color="#444", zorder=8, linespacing=1.3,
-            path_effects=[pe.withStroke(linewidth=1.8, foreground="white", alpha=0.85)])
-    reg = [r for r in BARVY if (ku["region"] == r).any()]
-    hnd = [Patch(facecolor=BARVY[r], edgecolor="#5c5a55", label=r) for r in reg]
-    hnd += [Patch(facecolor="white", edgecolor="#2b2b2b", hatch="///", label="přechodné pásmo"),
-            Patch(facecolor="white", edgecolor="#2b2b2b", hatch="..", label="tradice po roce 1945"),
-            Patch(facecolor="#f1efe9", edgecolor="#b9b4a8", label="mimo vymezení v mapě")]
-    fig.text(0.006, 1 - 0.07 / VY, f"{titul} – zařazení v mapě po katastrech", fontsize=11, fontweight="bold", va="top")
-    fig.text(0.006, 1 - 0.34 / VY, "tučně: katastry sporného území · černě: hranice podregionů v mapě · "
-             "fialově čárkovaně: okresy · červeně: státní hranice", fontsize=7.5, va="top", color="#333")
-    fig.legend(handles=hnd, loc="upper left", ncol=len(hnd), fontsize=7.2, frameon=False, columnspacing=1.0,
-               handlelength=1.4, bbox_to_anchor=(0.0, 1 - 0.56 / VY))
-    fig.savefig(OUT / f"{kod}_0_navrh.png", dpi=150)
-    plt.close(fig)
+SU = sporna_uzemi.Sporna(MAPA, [])
+vrstva, okno = SU.vrstva, SU.okno
 
 
 def tm2px(M):
@@ -251,7 +158,7 @@ def main():
         titul, obce, okraj = BODY[kod]
         bb, vyber = okno(obce, okraj)
         print(f"{kod}: {(bb[2]-bb[0])/1000:.0f} × {(bb[3]-bb[1])/1000:.0f} km, {len(vyber)} katastrů")
-        navrh(kod, titul, bb, vyber)
+        SU.detail(kod, titul, bb, vyber, popisy_vse=True, legenda_pevna=True)
         hot = []
         for i, klic in enumerate(["plocek", "malach_valka", "jmk", "jerabek"], 1):
             if prekryv(kod, i, klic, titul, bb, vyber):

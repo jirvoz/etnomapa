@@ -7,10 +7,10 @@ kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 | mapa | složka | stránka | obsah |
 |---|---|---|---|
 | **Slovácko** | [`mapy/slovacko/`](mapy/slovacko/README.md) | https://etnomapa.kosarky.cz/slovacko/ | devět podregionů po katastrech, dvanáct podob mapy (A–L), dvanáct sporných území s názory pramenů |
-| **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapa.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3 |
-| **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapa.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3 |
-| **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapa.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky |
-| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapa.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky |
+| **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapa.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3, třináct sporných území |
+| **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapa.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3, třináct sporných území v Čechách |
+| **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapa.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky, sedmnáct sporných území |
+| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapa.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky, sedmnáct sporných území |
 
 Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.
@@ -34,6 +34,7 @@ skripty/                 společné skripty
   stahni_podklady.py     stáhne podklady jedné mapy
   priprav_podklad.py     z podkladů připraví vrstvy pro kreslení
   koncepty_spolecne.py   kreslicí nástroje: popisky, reliéf, měřítko, tiráž
+  sporna_uzemi.py        sporná území: výběr katastrů, detailní mapy, tabulky a PREHLED.md (web_sporna.py = jejich stránky)
   web.py                 sestaví celý web (web_spolecne.py = společné části stránek, licence)
   web_sablony/           styl, skript stránky, písma a oddíly úvodní stránky „Jak mapy číst“ a „Upravte si mapu podle sebe“
 gis/                     stažená data společná všem mapám (RÚIAN, výškový model, sčítání)
@@ -85,8 +86,8 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
   u sporných katastrů s číslem území, na které výsledek odkazuje.
 - Odkaz na PDF ukazuje velikost souboru. Úvodní stránka má pro menší mapy náhled `*_maly.jpg` (560 px), prohlížeč si vybere podle šířky.
 - Stránky se dají vytisknout: `@media print` ve `styl.css` vynechá navigaci, hledání a tlačítka.
-- Stránka Slovácka ukazuje přehled sporných území, podrobně jsou na podstránce `web/slovacko/sporna/`. Starší odkazy
-  `/slovacko/#uzemi-5` na ni vedou dál. Podstránka se skládá z textů v `mapy/slovacko/skripty/sporne_prehled.py` (názory pramenů
+- Stránka každé mapy ukazuje přehled sporných území, podrobně jsou na podstránce `web/<mapa>/sporna/`. Starší odkazy
+  `/slovacko/#uzemi-5` na ni vedou dál. Podstránka se skládá z textů v `mapy/<mapa>/skripty/sporne_prehled.py` (názory pramenů
   a doklady) a z vlastních detailních map `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují.
 - Na mapách je vytištěná adresa `etnomapa.kosarky.cz/#licence`: oddíl `licence` proto musí mít úvodní stránka i stránka
   každé mapy.
@@ -105,7 +106,7 @@ a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 
 ## 5. Úpravy, tisk a licence
 - **Jiné zařazení obcí:** zapsat do `mapy/slovacko/seznamy_obci/navrh_regionu_rucni_opravy.csv` a spustit kroky 2–6. Nové
-  prameny ke sporným územím se doplňují do textů v `mapy/slovacko/skripty/sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
+  prameny ke sporným územím se doplňují do textů v `mapy/<mapa>/skripty/sporne_prehled.py`. Podrobný návod je v `AGENTS.md`.
 - **Prameny:** které jsou přečtené a které ne, uvádí `mapy/slovacko/sporne_body/PREHLED.md`.
 - **Tisk:** PDF jsou vektorová a dají se zvětšit na A1 až B0; jen stínovaný reliéf a textura papíru jsou vložené
   obrázky, při velkém zvětšení měkčí než kresba. Nejmenší písmo (popisky, legenda i tiráž) má na A3 5 bodů, aby se dalo
@@ -119,7 +120,7 @@ KSH („Forrás: KSH“, CC BY 4.0). Všechna podkladová data od 12. 12. 2026 d
 a DIBAVOD byly nahrazeny). Jednotný
 text pro mapy z těchto dat je `ZDROJE` v `skripty/koncepty_spolecne.py`. Mapa J. Plocka (Gnosis) je chráněná autorským právem; byla podnětem k projektu a slouží k porovnání hranic, převzaté je z ní
 jen zařazení Strání a Březové (sporné území 2 na mapě Slovácka).
-Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015) v `mapy/slovacko/seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `mapy/slovacko/sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
+Sloupce se čtením cizích map (Plocek 2002, Jeřábek, Malach–Válka 2015, Vařeka) v `mapy/*/seznamy_obci/cteni_map_KU.csv`, v tabulkách „Po katastrech“ v `mapy/*/sporne_body/PREHLED.md` a na webu jsou orientační strojové čtení, ne údaje autorů map, a licence projektu se na ně nevztahuje.
 Nevztahuje se ani na zařazení maďarských obcí do středních regionů podle mapy B. Borsose a na výčty obcí převzaté z maďarské
 Wikipedie (CC BY-SA 4.0) v `mapy/madarsko/seznamy_obci/`; přesně to uvádí `LICENSE`.
 

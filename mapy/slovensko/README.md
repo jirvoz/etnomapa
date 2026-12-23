@@ -18,6 +18,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 | zařazení A (sloupec `region`) | **`seznamy_obci/pravidla_zarazeni.csv`** po okresech a obcích, výjimky po katastrech `zarazeni_KU.csv` |
 | zařazení B (sloupec `region_2025`) podle soupisu obcí z roku 2025; bez regionu je jen vojenský obvod Valaškovce (3 katastry) | výsledek obou členění `seznamy_obci/navrh_prirazeni_KU.csv` (mimo git) |
 | podklad pro kresbu ve stejných vrstvách jako u map v ČR | `skripty/priprav_podklad.py` → `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
+| sporná území: názory pramenů, detailní mapy a tabulky po katastrech | `skripty/sporne_prehled.py` → `sporne_body/PREHLED.md`, `sporne_body/mapy/` |
 | obě mapy „přehledné“ (A3, 1 : 1 080 000), texty slovensky | `skripty/koncepty.py [A B]` → `koncepty/` |
 
 Data místo českých zdrojů: hranice ZBGIS® (`gis/ugkk_usj_sk/`, CC BY 4.0), obyvatelé obcí 2022 (`gis/ugkk_geonazvy_sk/`,

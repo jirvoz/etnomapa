@@ -24,6 +24,7 @@ import pandas as pd
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "skripty"))
 import katalog
+from sporna_uzemi import md2html, nazory_kratce
 
 warnings.filterwarnings("ignore")
 MAPA = katalog.mapa_skriptu(__file__)
@@ -539,11 +540,6 @@ def bod_ku(kod, sporne):
     return next((b for vzor, b in BOD_PODLE_TEXTU if vzor in sporne), "")
 
 
-def nazory_kratce(b):
-    """Názory na území do přehledové tabulky: [(část území bez závorky, „názor · názor · …“)]."""
-    return [(re.sub(r"\s*\(.*\)$", "", cast), " · ".join(n for n, _ in nazory)) for cast, nazory in b["nazory"]]
-
-
 PRAMENY_STAV = [
     "**Volně online, už staženo** (digitální knihovna NÚLK): R. Jeřábek, Etnické a etnografické skupiny a oblasti, in Lidová "
     "kultura na Moravě (Vlastivěda moravská 10, 2000), s. 9–29; J. Pajer, Zvláštnosti lidové kultury strážnického Dolňácka "
@@ -587,13 +583,6 @@ def tabulka_ku(kody, data):
 def kratce(s):
     s = re.sub(r"\s*\|\s*", "; ", str(s))
     return (s[:58] + "…") if len(s) > 60 else (s or "—")
-
-
-def md2html(t):
-    t = html.escape(t)
-    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
-    t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
-    return t
 
 
 def kody_na_webu():

@@ -2,11 +2,17 @@
 """Strojové čtení mapy B. Borsose (A magyar népi kultúra régiói, Magyarország Nemzeti Atlasza – Állam és nemzet, 2024, s. 100)
 po obcích (místní pomůcka k vedení hranic; sken mapy ani plné čtení do gitu nepatří).
 
-Mapa je georeferencovaná podle 23 měst (bod města na mapě a jeho zeměpisné souřadnice, `BODY`): polynom 2. stupně z místního
-příčného Mercatoru mapy na pixely, střední odchylka asi 5 px (1 km). Barvy mapy se roztřídí do středních regionů podle vzorků
-odebraných kolem bodů v `SEMENA` (vzdálenost v prostoru Lab, světlost s poloviční vahou; nevybarvené, šedé a tmavé pixely
-se nepočítají). Obec dostane region, který pokrývá největší část jejích vybarvených pixelů. Nevybarvené obce (na mapě bílé:
-v letech 1880–1910 v nich bylo méně než 20 % obyvatel s maďarskou mateřštinou) zůstanou bez údaje.
+Mapa kreslí každý střední region uprostřed sytě a k okraji ho zesvětluje; hranice regionů vedou po hranicích obcí tam, kde je
+barva nejbledší. Odstín bledého okraje proto o regionu nic neříká (okraj jednoho regionu vypadá jako střed jiného) a region se
+hledá od středu k okraji:
+1. mapa se georeferencuje podle 23 měst (`BODY`; polynom 2. stupně z místního příčného Mercatoru mapy na pixely, odchylka asi 1 km);
+2. popisky, řeky a síť se nahradí okolím, sytý střed každého regionu se najde podle barvy kolem bodů v `SEMENA`;
+3. od středů se plocha zaplavuje od nejsytějších pixelů k nejbledším (watershed), modrá, oranžová a ostatní barvy se nemísí; části
+   oddělené nevybarvenými obcemi mají region podle své barvy, bledé podle nejbližší plochy téže barvy;
+4. nalezené hranice se přiloží k hranicím obcí a georeference se zpřesní (polynom 3. stupně);
+5. obec dostane region, který pokrývá největší část jejích vybarvených pixelů.
+Obce, které jsou na mapě z větší části nevybarvené (v letech 1880–1910 v nich bylo méně než 20 % obyvatel s maďarskou mateřštinou),
+zůstanou bez údaje.
 
 Výstup: seznamy_obci/cteni_map_KU_vse.csv (KOD, NAZEV, OKRES, OBVOD, Borsos = region, Borsos_podil = jeho podíl, Borsos_2 a
 Borsos_2_podil = druhý nejčastější region, Borsos_pixelu = počet vybarvených pixelů) – jen místně.
@@ -14,6 +20,7 @@ Borsos_2_podil = druhý nejčastější region, Borsos_pixelu = počet vybarven�
 Spuštění z kořene projektu:  .venv/bin/python -I mapy/madarsko/skripty/cti_mapy.py   (předtím navrh_regionu.py)
 """
 from pathlib import Path
+import heapq
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "skripty"))
 import geopandas as gpd
@@ -22,6 +29,7 @@ import pandas as pd
 import shapely
 from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
+from scipy.spatial import cKDTree
 import katalog
 
 MAPA = katalog.mapa_skriptu(__file__)
@@ -44,7 +52,7 @@ BODY = {"Budapest": (19.0513, 47.4925, 1534.0, 1519.9), "Győr": (17.6358, 47.68
 SEMENA = {
     "Kisalföld és Nyugat-Dunántúl": [(17.25, 47.61), (16.93, 47.25), (17.15, 47.26), (17.27, 47.87), (16.75, 46.95)],
     "Közép- és Kelet-Dunántúl": [(18.20, 47.37), (18.24, 46.93), (18.93, 46.96), (17.87, 47.26), (18.60, 47.20)],
-    "Dél-Dunántúl": [(17.80, 46.36), (17.80, 46.05), (18.28, 46.63), (17.45, 46.55), (18.10, 45.88)],
+    "Dél-Dunántúl": [(17.80, 46.36), (17.80, 46.05), (18.28, 46.63), (17.45, 46.55), (18.10, 45.88), (18.53, 46.305)],
     "Észak-alföldi peremvidék": [(19.93, 47.78), (19.68, 47.67), (20.58, 47.81), (20.20, 47.75)],
     "Nyugat- és Közép-Felföld": [(19.70, 47.92), (19.80, 48.10), (20.30, 48.22), (19.30, 48.07)],
     "Kelet-Felföld": [(21.12, 48.33), (20.94, 48.20), (20.73, 48.30), (21.30, 48.40)],
@@ -57,9 +65,10 @@ SEMENA = {
     "Szatmár és Bereg": [(22.52, 47.99), (22.31, 48.13), (22.32, 47.95), (22.70, 48.05)],
     "Érmellék és Szilágyság": [(22.05, 47.42), (22.20, 47.55), (22.40, 47.40)],
 }
+# barevná skupina regionu: 1 modrá, 2 oranžová, 3 žlutá a zelená
+SKUPINA = np.array([0, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2])
 VAHY = np.array([0.5, 1.0, 1.0])     # váhy L, a, b
-MEZ = 22                             # nejdál od vzorku regionu (v Lab s vahami), jinak pixel není vybarvený
-LEM = 5                              # poloměr otevření v px zmenšeného obrázku (asi 1 km)
+VYREZ = (210, 1460, 460, 1240)       # výřez s Maďarskem v px zmenšeného obrázku (x0, x1, y0, y1)
 
 
 def lab(rgb):
@@ -76,6 +85,11 @@ def clen(x, y):
     return np.c_[np.ones_like(x), x, y, x * x, x * y, y * y]
 
 
+def clen3(x, y):
+    a, b = np.asarray(x) / 1e5, np.asarray(y) / 1e5
+    return np.c_[clen(x, y), a ** 3, a * a * b, a * b * b, b ** 3]
+
+
 def georeference():
     """Polynom 2. stupně: (x, y) v TM mapy → pixely zmenšeného obrázku."""
     b = np.array(list(BODY.values()))
@@ -86,55 +100,121 @@ def georeference():
     return K / ZMENSENI
 
 
-def tridy(a, K):
-    """Číslo regionu (pořadí v SEMENA) pro každý pixel, 255 = nevybarveno."""
-    L = lab(a / 255.0)
-    stredy = []
-    for jmeno, body in SEMENA.items():
-        x, y = MAPA.lon_lat(*np.array(body).T)
-        vz = []
-        for px, py in clen(x, y) @ K:
-            w = L[int(py) - 12:int(py) + 13, int(px) - 12:int(px) + 13].reshape(-1, 3)
-            vz.append(w[(w[:, 0] > 45) & (np.hypot(w[:, 1], w[:, 2]) > 18)])
-        stredy.append(np.median(np.vstack(vz), axis=0))
-    d = np.stack([(((L - s) * VAHY) ** 2).sum(-1) for s in stredy], -1)
-    t = d.argmin(-1).astype(np.uint8)
-    vybarveno = (np.hypot(L[..., 1], L[..., 2]) > 15) & (L[..., 0] > 40) & (np.sqrt(d.min(-1)) < MEZ)
-    t = np.where(vybarveno, t, 255)
-    # na rozhraní dvou regionů přechází mapa plynule z jedné barvy do druhé a mezi nimi vzniká úzký lem barvy, která
-    # připomíná třetí region; lemy užší než asi 2 km se odstraní a pixely dostanou nejbližší zbylý region
-    kruh = np.hypot(*np.mgrid[-LEM:LEM + 1, -LEM:LEM + 1]) <= LEM
-    cista = np.full(t.shape, 255, np.uint8)
-    for k in range(len(SEMENA)):
-        cista[ndi.binary_opening(t == k, kruh)] = k
-    nejbl = ndi.distance_transform_edt(cista == 255, return_distances=False, return_indices=True)
-    return np.where(t < 255, cista[tuple(nejbl)], 255)
+def kruh(r):
+    return np.hypot(*np.mgrid[-r:r + 1, -r:r + 1]) <= r
+
+
+def nejblizsi(plati):
+    """Pro každý pixel souřadnice nejbližšího pixelu, kde platí podmínka."""
+    return tuple(ndi.distance_transform_edt(~plati, return_distances=False, return_indices=True))
+
+
+def regiony(a, K):
+    """Číslo regionu (pořadí v SEMENA od 1; 0 = neurčeno) pro pixely výřezu, maska nevybarvených ploch a vybarvených pixelů."""
+    x0, x1, y0, y1 = VYREZ
+    L = lab(a[y0:y1, x0:x1] / 255.0)
+    bila = ndi.binary_opening((np.hypot(L[..., 1], L[..., 2]) < 11) & (L[..., 0] > 75), iterations=2)
+    okoli = np.kron(ndi.median_filter(L[::2, ::2, 0], 11), np.ones((2, 2)))
+    cary = ndi.binary_dilation(L[..., 0] < okoli - 9)      # popisky, řeky, síť
+    i = nejblizsi(~cary)
+    F = np.stack([ndi.median_filter(L[..., k][i], 5) for k in range(3)], -1)
+    # 0 = bez barvy: nevybarvené obce a šedé pixely na jejich okraji
+    barva = np.where(bila | (np.hypot(F[..., 1], F[..., 2]) < 9), 0, np.where(F[..., 2] < -3, 1, np.where((F[..., 1] > -1) & (F[..., 2] > 5), 2, 3)))
+    body, d = [], []
+    for b in SEMENA.values():
+        P = clen(*MAPA.lon_lat(*np.array(b).T)) @ K - [x0, y0]
+        body.append([(int(x), int(y)) for x, y in P if 10 <= x < x1 - x0 - 10 and 10 <= y < y1 - y0 - 10])
+        stred = np.median(np.vstack([F[y - 8:y + 9, x - 8:x + 9].reshape(-1, 3) for x, y in body[-1]]), 0)
+        d.append(np.sqrt((((F - stred) * VAHY) ** 2).sum(-1)))
+    d = np.stack(d, -1)
+    blizko = d.argmin(-1)
+    t = np.zeros(bila.shape, int)
+    for k, b in enumerate(body):
+        volne = k >= 12              # regiony na okraji výřezu mají v Maďarsku jen malý sytý střed
+        s, _ = ndi.label(ndi.binary_erosion((blizko == k) & (d[..., k] < (16 if volne else 9)), kruh(2 if volne else 5)))
+        cisla = set().union(*(np.unique(s[y - 8:y + 9, x - 8:x + 9]) for x, y in b)) - {0}
+        t[np.isin(s, list(cisla)) & (barva == SKUPINA[k + 1])] = k + 1
+        for x, y in b:               # i malý oddělený kus, ve kterém leží bod
+            m = np.s_[y - 2:y + 3, x - 2:x + 3]
+            t[m] = np.where(barva[m] == SKUPINA[k + 1], k + 1, t[m])
+    # části úplně oddělené nevybarvenými obcemi: region podle barvy, když se blíží barvě některého středu
+    s, n = ndi.label(barva > 0)
+    maji = set(np.unique(s[t > 0]))
+    for c in set(range(1, n + 1)) - maji:
+        m = s == c
+        if m.sum() > 20 and np.median(d[m].min(-1)) < 9:
+            t[m] = np.bincount(blizko[m]).argmax() + 1
+    # zaplavení od sytých pixelů k bledým
+    bledost = 100 - np.hypot(F[..., 1], F[..., 2]) + bila * 200
+    H, W = t.shape
+    q, n = [], 0
+    for y, x in zip(*np.nonzero(ndi.binary_dilation(t == 0) & (t > 0))):
+        q.append((bledost[y, x], n, y, x))
+        n += 1
+    heapq.heapify(q)
+    while q:
+        e, _, y, x = heapq.heappop(q)
+        for v, u in ((y - 1, x), (y + 1, x), (y, x - 1), (y, x + 1)):
+            if 0 <= v < H and 0 <= u < W and t[v, u] == 0 and barva[v, u] in (0, SKUPINA[t[y, x]]):
+                t[v, u] = t[y, x]
+                heapq.heappush(q, (max(e, bledost[v, u]), n, v, u))
+                n += 1
+    for g in (1, 2, 3):
+        chybi = (barva == g) & (t == 0)
+        t[chybi] = t[nejblizsi((t > 0) & (SKUPINA[t] == g))][chybi]
+    return t, bila, barva > 0
+
+
+def zpresni(t, bila, obce, K):
+    """Přiloží nalezené hranice k hranicím obcí; vrací polynom 3. stupně (x, y) v TM mapy → pixely výřezu."""
+    u = np.where(bila, 99, t)
+    h = np.zeros(t.shape, bool)
+    for osa in (0, 1):
+        r = np.roll(u, 1, osa)
+        h |= (u != r) & (u > 0) & (r > 0)
+    h[:3] = h[-3:] = h[:, :3] = h[:, -3:] = False
+    cil = np.argwhere(h)[:, ::-1].astype(float)
+    xy = np.unique(np.round(shapely.get_coordinates(shapely.segmentize(obce.boundary.values, 600))), axis=0)
+    P = P0 = clen(*xy.T) @ K - [VYREZ[0], VYREZ[2]]
+    cil = cil[cKDTree(P).query(cil)[0] < 12]                 # jen hranice uvnitř Maďarska
+    for i in range(15):
+        dalka, j = cKDTree(P).query(cil)
+        ok = dalka < max(2.0, 6 - i * 0.4)
+        K3 = np.linalg.lstsq(clen3(*xy[j[ok]].T), cil[ok], rcond=None)[0]
+        P = clen3(*xy.T) @ K3
+    print(f"zpřesnění podle hranic obcí: posun nejvíc {np.hypot(*(P - P0).T).max():.1f} px")
+    return K3
 
 
 def main():
     Image.MAX_IMAGE_PIXELS = None
     a = np.asarray(Image.open(SOUBOR).convert("RGB"))[::ZMENSENI, ::ZMENSENI].astype(float)
     K = georeference()
-    t = tridy(a, K)
+    t, bila, barevne = regiony(a, K)
     ku = gpd.read_file(MAPA.REGIONY_GPKG, layer="KU_navrh").to_crs(MAPA.TM)
+    K3 = zpresni(t, bila, ku.geometry, K)
     jmena = list(SEMENA)
+    H, W = t.shape
     radky = []
     for g in ku.geometry:
-        g = shapely.transform(g, lambda c: clen(c[:, 0], c[:, 1]) @ K)
-        x0, y0 = np.floor(g.bounds[:2]).astype(int)
-        x1, y1 = np.ceil(g.bounds[2:]).astype(int)
-        maska = Image.new("1", (x1 - x0 + 1, y1 - y0 + 1), 0)
+        g = shapely.transform(g, lambda c: clen3(c[:, 0], c[:, 1]) @ K3)
+        uvnitr = g.buffer(-1.2)                    # bez pixelů na samé hranici
+        g = uvnitr if uvnitr.area > 8 else g
+        x0, y0 = np.maximum(np.floor(g.bounds[:2]).astype(int), 0)
+        x1, y1 = np.minimum(np.ceil(g.bounds[2:]).astype(int) + 1, [W, H])
+        maska = Image.new("1", (int(x1 - x0), int(y1 - y0)), 0)
         kresli = ImageDraw.Draw(maska)
         for cast in getattr(g, "geoms", [g]):
             kresli.polygon([(x - x0, y - y0) for x, y in cast.exterior.coords], fill=1)
             for dira in cast.interiors:
                 kresli.polygon([(x - x0, y - y0) for x, y in dira.coords], fill=0)
-        px = t[y0:y1 + 1, x0:x1 + 1][np.asarray(maska, bool)]
-        px = px[px < 255]
-        if not len(px):
+        m = np.asarray(maska, bool)
+        px = t[y0:y1, x0:x1][m & barevne[y0:y1, x0:x1]]
+        px = px[px > 0]
+        if len(px) < max(3, 0.3 * m.sum()):
             radky.append(("", np.nan, "", np.nan, 0))
             continue
-        c = np.bincount(px, minlength=len(jmena)) / len(px)
+        c = np.bincount(px, minlength=len(jmena) + 1)[1:] / len(px)
         i, j = np.argsort(c)[::-1][:2]
         radky.append((jmena[i], round(c[i], 2), jmena[j] if c[j] else "", round(c[j], 2), len(px)))
     vys = ku[["KOD", "NAZEV", "OKRES", "OBVOD", "region"]].copy()

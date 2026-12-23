@@ -145,7 +145,7 @@ Odpovídá dnešnímu okresu Jászberény.
 
 **Kiskunság.** MNL: pět větších obcí počátkem 18. stol. (Kiskunlacháza, Kunszentmiklós, Szabadszállás, Fülöpszállás,
 Kiskunhalas), dále Kiskunfélegyháza a Kiskundorozsma; varuje, že se název dnes nesprávně rozšiřuje na celé meziříčí.
-Wikipédie vyjmenovává 39 položek včetně Kecskemétu, Kiskőröse a Kiskundorozsmy; výčet tedy odpovídá širšímu pojetí. Seznam obcí historického
+Wikipédie vyjmenovává 42 míst včetně Kecskemétu, Kiskőröse a Kiskundorozsmy; výčet tedy odpovídá širšímu pojetí. Seznam obcí historického
 Kiskunského distriktu (redemptus obce a pusty) zatím chybí.
 
 **Tápió mente.** MNL: sprašová pahorkatina podél Tápió ve východní části župy Pest, přechod mezi Alföldem a Felföldem;

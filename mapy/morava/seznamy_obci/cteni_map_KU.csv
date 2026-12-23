@@ -1,0 +1,166 @@
+# Strojové čtení mapy R. Malacha a M. Války, Etnografická rajonizace Moravy a Slezska (MU 2015), po katastrech
+# (skripty/cti_mapy.py). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.
+# Orientační: mapa je v měřítku 1 : 900 000, sloupec *_podil = podíl převažující barvy v katastru.
+# Nejsou to údaje autorů mapy; licence projektu se na tyto sloupce nevztahuje.
+KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
+600041,Adamov,Adamov,Blansko,Posvitaví,1.0
+602361,Benešov u Boskovic,Benešov,Blansko,Drahansko,0.99
+604861,Bítov,Bítov,Znojmo,Podyjí,0.49
+605018,Blansko,Blansko,Blansko,Posvitaví,1.0
+605816,Bludov,Bludov,Šumperk,Šumpersko,0.83
+606987,Bolatice,Bolatice,Opava,Hlučínsko,1.0
+608327,Boskovice,Boskovice,Blansko,Malá Haná,0.88
+608696,Bouzov,Bouzov,Olomouc,Horní Haná,0.91
+612405,Líšeň,Brno,Brno-město,Brněnsko,1.0
+612707,Brodek u Konice,Brodek u Konice,Prostějov,Drahansko,0.93
+612715,Dešná,Brodek u Konice,Prostějov,Drahansko,0.8
+612723,Lhota u Konice,Brodek u Konice,Prostějov,Drahansko,0.92
+615161,Bučovice,Bučovice,Vyškov,Haná,1.0
+617113,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,"Kelečsko, Pobečví a Záhoří",0.53
+617865,Cizkrajov,Cizkrajov,Jindřichův Hradec,Podyjí,1.0
+619825,Černá Hora,Černá Hora,Blansko,Posvitaví,0.6
+623105,Český Rudolec,Český Rudolec,Jindřichův Hradec,Podyjí,1.0
+624403,Dačice,Dačice,Jindřichův Hradec,Horácko,0.98
+626872,Dobešov,Odry,Nový Jičín,Jesenicko,0.9
+626988,Dobrá u Frýdku-Místku,Dobrá,Frýdek-Místek,Těšínské Slezsko,1.0
+631523,Drahany,Drahany,Prostějov,Drahansko,1.0
+631949,Drahotuše,Hranice,Přerov,"Kelečsko, Pobečví a Záhoří",1.0
+633020,Dřevohostice,Dřevohostice,Přerov,"Kelečsko, Pobečví a Záhoří",0.55
+634719,Frenštát pod Radhoštěm,Frenštát pod Radhoštěm,Nový Jičín,Lašsko,0.66
+634824,Místek,Frýdek-Místek,Frýdek-Místek,Lašsko,0.99
+634956,Frýdek,Frýdek-Místek,Frýdek-Místek,Těšínské Slezsko,0.99
+635171,Frýdlant nad Ostravicí,Frýdlant nad Ostravicí,Frýdek-Místek,Lašsko,1.0
+635359,Fryšták,Fryšták,Zlín,Valašsko,1.0
+635448,Fulnek,Fulnek,Nový Jičín,Kravařsko,1.0
+635561,Zlín,Zlín,Zlín,Valašsko,1.0
+635863,Jaroslavice u Zlína,Zlín,Zlín,Valašsko,1.0
+638544,Heřmanice u Oder,Heřmanice u Oder,Nový Jičín,Jesenicko,1.0
+638552,Véska u Oder,Heřmanice u Oder,Nový Jičín,Kravařsko,0.69
+639664,Hluboké Mašůvky,Hluboké Mašůvky,Znojmo,Podhorácko,1.0
+639711,Hlučín,Hlučín,Opava,Hlučínsko,1.0
+640620,Hodslavice,Hodslavice,Nový Jičín,Lašsko,0.48
+640786,Holasovice,Holasovice,Opava,Opavské Slezsko,0.97
+640972,Holešov,Holešov,Kroměříž,Haná,0.99
+647683,Hranice,Hranice,Přerov,"Kelečsko, Pobečví a Záhoří",0.96
+647993,Hrčava,Hrčava,Frýdek-Místek,Těšínské Slezsko,1.0
+648469,Hrotovice,Hrotovice,Třebíč,Podhorácko,1.0
+649864,Hustopeče u Brna,Hustopeče,Břeclav,Podyjí,0.8
+651788,Chlumec u Dačic,Dačice,Jindřichův Hradec,Horácko,1.0
+655724,Ivančice,Ivančice,Brno-venkov,Podhorácko,0.91
+656305,Jablunkov,Jablunkov,Frýdek-Místek,Těšínské Slezsko,1.0
+656500,Heřmánky nad Odrou,Heřmánky,Nový Jičín,Jesenicko,0.88
+656518,Jakubčovice nad Odrou,Jakubčovice nad Odrou,Nový Jičín,Jesenicko,1.0
+656534,Loučky nad Odrou,Odry,Nový Jičín,Jesenicko,1.0
+658227,Jemnice,Jemnice,Třebíč,Horácko,1.0
+659321,Jevíčko-město,Jevíčko,Svitavy,Malá Haná,1.0
+659673,Jihlava,Jihlava,Jihlava,Horácko,1.0
+662682,Kamenka,Odry,Nový Jičín,Jesenicko,0.64
+664758,Kelč-Nové Město,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",1.0
+664766,Kelč-Staré Město,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",0.79
+666319,Klimkovice,Klimkovice,Ostrava-město,Opavské Slezsko,0.89
+666408,Klobouky u Brna,Klobouky u Brna,Břeclav,Slovácko,1.0
+667897,Kojetín,Kojetín,Přerov,Haná,1.0
+669091,Konice,Konice,Prostějov,Drahansko,1.0
+670146,Štípa,Zlín,Zlín,Valašsko,1.0
+671771,Kozlovice,Kozlovice,Frýdek-Místek,Lašsko,1.0
+671789,Měrkovice,Kozlovice,Frýdek-Místek,Lašsko,1.0
+673391,Krásná pod Lysou Horou,Krásná,Frýdek-Místek,Těšínské Slezsko,1.0
+674737,Krnov-Horní Předměstí,Krnov,Bruntál,Krnovsko – Osoblažsko,1.0
+676454,Křižanov,Křižanov,Žďár nad Sázavou,Horácko,1.0
+676730,Křtiny,Křtiny,Blansko,Drahansko,1.0
+677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Lašsko,1.0
+677434,Kunštát na Moravě,Kunštát,Blansko,Horácko,0.99
+679828,Lednice na Moravě,Lednice,Břeclav,Podyjí,0.57
+680711,Letovice,Letovice,Blansko,Posvitaví,1.0
+681407,Lhotka u Frýdku-Místku,Lhotka,Frýdek-Místek,Lašsko,1.0
+684112,Lipná,Potštát,Přerov,Jesenicko,0.9
+684261,Lipník nad Bečvou,Lipník nad Bečvou,Přerov,Haná,0.61
+685119,Líšnice u Mohelnice,Líšnice,Šumperk,Horní Haná,0.48
+685127,Vyšehorky,Líšnice,Šumperk,Hřebečsko,0.55
+685909,Litovel,Litovel,Olomouc,Haná,0.66
+686883,Loštice,Loštice,Šumperk,Horní Haná,1.0
+693341,Městečko Trnávka,Městečko Trnávka,Svitavy,Hřebečsko,0.67
+694193,Mikulov na Moravě,Mikulov,Břeclav,Podyjí,1.0
+698032,Mohelnice,Mohelnice,Šumperk,Horní Haná,0.58
+698679,Morávka,Morávka,Frýdek-Místek,Těšínské Slezsko,1.0
+698903,Moravské Budějovice,Moravské Budějovice,Třebíč,Podhorácko,1.0
+699128,Moravský Krumlov,Moravský Krumlov,Znojmo,Podhorácko,1.0
+699331,Mořkov,Mořkov,Nový Jičín,Lašsko,0.65
+699896,Mosty u Jablunkova,Mosty u Jablunkova,Frýdek-Místek,Těšínské Slezsko,1.0
+699934,Mošnov,Mošnov,Nový Jičín,Kravařsko,0.78
+701564,Náměšť nad Oslavou,Náměšť nad Oslavou,Třebíč,Podhorácko,1.0
+701572,Napajedla,Napajedla,Zlín,Slovácko,1.0
+702307,Nedvědice pod Pernštejnem,Nedvědice,Brno-venkov,Horácko,1.0
+704911,Nošovice,Nošovice,Frýdek-Místek,Těšínské Slezsko,1.0
+707414,Nový Jičín-město,Nový Jičín,Nový Jičín,Kravařsko,1.0
+709085,Odry,Odry,Nový Jičín,Jesenicko,0.96
+709158,Veselí u Oder,Odry,Nový Jičín,Jesenicko,0.99
+710415,Olešnice na Moravě,Olešnice,Blansko,Horácko,1.0
+710504,Olomouc-město,Olomouc,Olomouc,Haná,0.99
+713180,Oslavany,Oslavany,Brno-venkov,Podhorácko,1.0
+716731,Otrokovice,Otrokovice,Zlín,Haná,0.8
+718467,Pavlov u Loštic,Pavlov,Šumperk,Horní Haná,1.0
+718475,Svinov u Pavlova,Pavlov,Šumperk,Horní Haná,0.72
+718483,Zavadilka,Pavlov,Šumperk,Horní Haná,1.0
+718726,Peč,Peč,Jindřichův Hradec,Podyjí,0.98
+721557,Plaveč,Plaveč,Znojmo,Podhorácko,1.0
+721964,Plumlov,Plumlov,Prostějov,Haná,1.0
+723797,Podhradní Lhota,Podhradní Lhota,Kroměříž,Valašsko,0.99
+724815,Pohoř,Odry,Nový Jičín,Kravařsko,0.92
+725081,Polanka nad Odrou,Ostrava,Ostrava-město,Opavské Slezsko,0.98
+725757,Popice,Popice,Břeclav,Podyjí,0.99
+733059,Pražmo,Pražmo,Frýdek-Místek,Těšínské Slezsko,1.0
+733491,Prostějov,Prostějov,Prostějov,Haná,1.0
+733822,Protivanov,Protivanov,Prostějov,Drahansko,1.0
+733938,Provodov na Moravě,Provodov,Zlín,Slovácko,0.93
+734713,Přerov,Přerov,Přerov,Haná,1.0
+735329,Příbor,Příbor,Nový Jičín,Lašsko,0.8
+736121,Přímětice,Znojmo,Znojmo,Podhorácko,1.0
+736465,Pstruží,Pstruží,Frýdek-Místek,Lašsko,1.0
+736902,Pustějov,Pustějov,Nový Jičín,Kravařsko,1.0
+739006,Rajnochovice,Rajnochovice,Kroměříž,Valašsko,0.98
+739502,Raškovice,Raškovice,Frýdek-Místek,Těšínské Slezsko,1.0
+741221,Rosice u Brna,Rosice,Brno-venkov,Podhorácko,0.89
+742490,Rozstání pod Kojálem,Rozstání,Prostějov,Drahansko,1.0
+743615,Runářov,Konice,Prostějov,Drahansko,0.85
+743666,Rusava,Rusava,Kroměříž,Valašsko,0.95
+746983,Sedliště ve Slezsku,Sedliště,Frýdek-Místek,Těšínské Slezsko,1.0
+747009,Sedlnice,Sedlnice,Nový Jičín,Kravařsko,0.92
+748293,Sklenov,Hukvaldy,Frýdek-Místek,Lašsko,1.0
+748561,Skotnice,Skotnice,Nový Jičín,Kravařsko,0.9
+748927,Skřípov,Skřípov,Prostějov,Drahansko,0.89
+750301,Slavkov u Brna,Slavkov u Brna,Vyškov,Haná,0.59
+750361,Slavonice,Slavonice,Jindřichův Hradec,Podyjí,1.0
+752754,Spálov,Spálov,Nový Jičín,Jesenicko,0.99
+754323,Staré Hobzí,Staré Hobzí,Jindřichův Hradec,Podyjí,0.99
+755036,Starý Jičín,Starý Jičín,Nový Jičín,Kravařsko,1.0
+758396,Studénka nad Odrou,Studénka,Nový Jičín,Kravařsko,0.93
+759112,Labutice,Suchdol,Prostějov,Drahansko,0.87
+763527,Šternberk,Šternberk,Olomouc,Jesenicko,0.96
+764116,Štramberk,Štramberk,Nový Jičín,Lašsko,0.83
+764264,Šumperk,Šumperk,Šumperk,Šumpersko,0.99
+766992,Tichá na Moravě,Tichá,Nový Jičín,Lašsko,1.0
+767379,Tišnov,Tišnov,Brno-venkov,Podhorácko,1.0
+767786,Tošovice,Odry,Nový Jičín,Jesenicko,0.71
+768499,Trojanovice,Trojanovice,Nový Jičín,Lašsko,0.61
+769738,Třebíč,Třebíč,Třebíč,Podhorácko,0.99
+774502,Uničov,Uničov,Olomouc,Jesenicko,0.88
+776696,Valtice,Valtice,Břeclav,Podyjí,0.97
+778214,Velká Bíteš,Velká Bíteš,Žďár nad Sázavou,Podhorácko,1.0
+779091,Velké Meziříčí,Velké Meziříčí,Žďár nad Sázavou,Horácko,0.59
+779229,Velké Němčice,Velké Němčice,Břeclav,Slovácko,0.61
+780367,Veřovice,Veřovice,Nový Jičín,Lašsko,0.59
+780651,Vacetín,Pavlov,Šumperk,Horní Haná,1.0
+780863,Veselíčko u Lipníka nad Bečvou,Veselíčko,Přerov,Haná,0.62
+782998,Vítkov,Vítkov,Opava,Jesenicko,0.93
+783196,Vizovice,Vizovice,Zlín,Valašsko,1.0
+785415,Vranov nad Dyjí,Vranov nad Dyjí,Znojmo,Podyjí,1.0
+785512,Vranovice nad Svratkou,Vranovice,Brno-venkov,Slovácko,0.56
+785601,Vratimov,Vratimov,Ostrava-město,Těšínské Slezsko,1.0
+788571,Vyškov,Vyškov,Vyškov,Haná,0.99
+788929,Vyšní Lhoty,Vyšní Lhoty,Frýdek-Místek,Těšínské Slezsko,1.0
+789429,Zábřeh na Moravě,Zábřeh,Šumperk,Horní Haná,0.84
+793418,Znojmo-město,Znojmo,Znojmo,Podyjí,0.62
+795909,Želechovice nad Dřevnicí,Želechovice nad Dřevnicí,Zlín,Valašsko,0.91
+796409,Ženklava,Ženklava,Nový Jičín,Kravařsko,0.82
+796701,Židlochovice,Židlochovice,Brno-venkov,Slovácko,0.49

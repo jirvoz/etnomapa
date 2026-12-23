@@ -6,9 +6,11 @@ popisuje záhlaví mapy/slovacko/web_obsah.py.
 from pathlib import Path
 import katalog
 import web_spolecne as W
+import web_sporna
 from web_spolecne import cislo, e
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
+SP = katalog.modul(MAPA.SKRIPTY / "sporne_prehled.py")
 ATLAS = "https://nemzetiatlasz.hu/MNA/MNA_1_8.pdf"
 ATLAS_EN = "https://nemzetiatlasz.hu/MNA/National-Atlas-of-Hungary_Vol1_Ch8.pdf"
 BORSOS_2009 = "https://nti.abtk.hu/images/evkonyv/2009/borsosbalazs.pdf"
@@ -54,9 +56,9 @@ POPIS_REGIONU = {
                                 "a Dunajem.",
     "Dél-Dunántúl": "Somogy, Baranya a západ Tolny: pahorkatiny kolem Mecseku a podél Drávy.",
     "Észak-alföldi peremvidék": "Jižní úpatí Mátry a Bükku a údolí Galgy a Zagyvy, přechod hor do nížiny; L. Kósa sem řadí i okolí Pešti.",
-    "Nyugat- és Közép-Felföld": "Kotliny Nógrádu a severního Hevesu, údolí Ipoly, Cserhát a severní svahy Mátry a Bükku až k řekám "
-                                "Sajó a Rima; kraj Palóců.",
-    "Kelet-Felföld": "Východně od Sajó: údolí Bódvy a Hernádu, Cserehát a Zemplínské vrchy.",
+    "Nyugat- és Közép-Felföld": "Kotliny Nógrádu a severního Hevesu, údolí Ipoly, Cserhát a severní svahy Mátry a Bükku až k Ózdu; "
+                                "kraj Palóců.",
+    "Kelet-Felföld": "Miskolc a dolní Sajó, údolí Bódvy a Hernádu, Cserehát, kras u Aggteleku a Zemplínské vrchy.",
     "Jászság és Közép-Tisza mente": "Jászság kolem Jászberény a střední Potisí kolem Szolnoku, s okolím Ceglédu.",
     "Kiskunság és Duna mente": "Kiskunság mezi Dunajem a Tisou s Kecskemétem a dunajská niva od ostrova Csepel po Kalocsu a tolnai Sárköz.",
     "Nagykunság, Hajdúság és Körösök vidéke": "Nagykunság, Hajdúság s Debrecínem a Hortobágy, na jihu Sárrét a povodí Körösů.",
@@ -94,6 +96,10 @@ PRAMENY = [
      "https://tet.rkk.hu/index.php/TeT/article/download/1865/3796"),
     ("G. Kiss: Ormányság (1937) – soupis obcí Ormánságu, citovaný podle T. Kovács: [A sellyei (–siklósi) KSH-térség rövid leírása] "
      "(MTA Kisebbségkutató Intézet 2005)", "https://kisebbsegkutato.tk.hu/uploads/files/archive/394.pdf"),
+    ("F. Gönczi (1914) a Z. Lendvai Kepe (2007) o rozsahu Hetése, citovaní podle prezentace [Hetés bemutatkozik] (2015)",
+     "https://termeszetvedelem.hu/_user/browser/File/Taj/Tajdij_2015/Hetes_bemutatkozik_Bedo_Andrea_Horvath_Ferenc%20(Hetes).pdf"),
+    ("Závěrečná zpráva grantu [OTKA T 042789] (2008) – shrnutí kapitoly o kulturních regionech ze svazku Magyar Néprajz I.1",
+     "https://real.mtak.hu/794/"),
     ("[Magyar Wikipédia] – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
      "Bodrogköz, Hegyköz a dalších (stav prosinec 2026)", "https://hu.wikipedia.org/"),
 ]
@@ -101,6 +107,21 @@ LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí:</strong> st
 v <a href="{ATLAS}" rel="noopener">Národním atlase Maďarska</a> (2024), skupiny a malé kraje podle
 <a href="{MNL}" rel="noopener">Magyar Néprajzi Lexikonu</a> a soupisů obcí uvedených v <a href="{PRAVIDLA}">tabulce zařazení</a>;
 vlastní zařazení obcí.</li>"""
+
+SPORNE_UVOD = f"""<p>Maďarský národopis se u velkých krajů většinou shodne na jménech, méně už na tom, kudy mezi nimi vede hranice. Malé kraje
+a skupiny vymezují prameny jednou výsadami nebo vyznáním, jindy řekami či výčtem obcí. Tady je {len(SP.BODY)} území, na jejichž zařazení
+nebo rozsahu se neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Kam mapa obec řadí, ukazuje u každého území detail a sloupec „v mapě“. O správnosti ostatních
+názorů to nic neříká.</p>"""
+
+
+def pripravit():
+    web_sporna.pripravit(MAPA, SP.BODY)
+
+
+def podstranky():
+    """Podstránka /madarsko/sporna/: všechna sporná území podrobně."""
+    return web_sporna.podstranky(SP.SU, SPORNE_UVOD)
 
 
 def oddily():
@@ -127,12 +148,15 @@ většinou shodnou, střední úroveň a průběh hranic se liší. Pořadí nev
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
+        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech sedmnáct území podrobně: názory, doklady a detailní mapy"),
+
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Regiony se skládají z <strong>obcí</strong> (Maďarsko katastry v českém smyslu nemá). Hranice obcí jsou z OpenStreetMap, názvy,
 župy, okresy a počty obyvatel z helységnévtáru KSH; Budapešť je jedna obec.</li>
-<li><strong>Střední regiony</strong> vycházejí z mapy B. Borsose v Národním atlase Maďarska (2024). Na ní barvy mezi regiony přecházejí
-plynule; obce jsou zařazené podle převažující barvy, po okresech (járás) a tam, kde hranice vede jinudy, po jednotlivých obcích.
-Tabulka s pramenem u každého řádku je <a href="{PRAVIDLA}">v repozitáři</a>. Hranice na pomezí regionů jsou proto přibližné.</li>
+<li><strong>Střední regiony</strong> vycházejí z mapy B. Borsose v Národním atlase Maďarska (2024). Na ní každý
+region k okraji bledne a hranice vede po obcích; podle ní jsou obce zařazené po okresech (járás) a tam, kde hranice vede jinudy, po
+jednotlivých obcích. Skupiny a malé kraje zůstávají vcelku, i když jimi hranice na Borsosově mapě prochází.
+Tabulka s pramenem u každého řádku je <a href="{PRAVIDLA}">v repozitáři</a>. Hranice čtené z malé mapy jsou přibližné.</li>
 <li>Borsosova mapa zahrnuje jen obce, kde v letech 1880–1910 mluvilo maďarsky aspoň 20 % obyvatel. Obce s převahou Němců, Slováků,
 Chorvatů, Srbů nebo Slovinců patří k regionu, ve kterém leží; národopisné regiony jsou podle maďarské literatury společné
 více národům.</li>

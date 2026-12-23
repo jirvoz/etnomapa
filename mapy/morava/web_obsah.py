@@ -6,9 +6,11 @@ popisuje záhlaví mapy/slovacko/web_obsah.py.
 from pathlib import Path
 import katalog
 import web_spolecne as W
+import web_sporna
 from web_spolecne import cislo
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
+SP = katalog.modul(MAPA.SKRIPTY / "sporne_prehled.py")
 
 KONCEPTY = [
     ("A", "koncept_A_prehledna", "Přehledná",
@@ -97,8 +99,36 @@ PRAMENY = [
      "https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau/die-orte.php"),
     ("L. Kučerová, [Odersko po 2. světové válce v životních příbězích jeho obyvatel], s. 26–27",
      "https://dspace.cuni.cz/bitstream/handle/20.500.11956/81031/120236698.pdf?isAllowed=y&sequence=1#page=27"),
+    ("R. Jeřábek: Etnografické a etnické skupiny a národopisné oblasti Moravy a Slezska, in Vlastivěda moravská, "
+     "Lidová kultura na Moravě (Brno 2000), s. 9–29", ""),
+    ("[Národopisná encyklopedie Čech, Moravy a Slezska] (2007), hesla Haná, Horácko a Podhorácko, Hřebečsko, Kravařsko, Lašsko, Záhoří a další",
+     "https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/"),
+    ("J. Pešta: [Plošný průzkum lidové architektury a venkovských sídel] (NPÚ, 2014)",
+     "https://www.npu.cz/publikace/plosny-pruzkum-lidove-architektury-a-venkovskych-sidel.pdf"),
+    ("D. Drápala, M. Pavlicová: Etnografická rajonizace: úvahy nad jejím historickým vývojem a smyslem současné existence, "
+     "Národopisná revue 3/2014", ""),
+    ("Databáze [Cimiterium, Kravařsko], popis jazykové hranice", "https://sitemaps.cimiterium.cz/kravarsko"),
+    ("K. Wiltsch, [Poodří 1/2011]", "https://casopispoodri.cz/starsicisla/pdf/POODRI%201-2011.pdf#page=60"),
+    ("Podrobné doklady k jednotlivým sporným územím: [přehled v repozitáři projektu]",
+     f"{W.REPO}/blob/main/mapy/morava/sporne_body/PREHLED.md"),
     ("Slovácko podle pramenů uvedených na stránce [mapy Slovácka]", "../slovacko/#prameny"),
 ]
+
+SPORNE_UVOD = f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí
+z kroje, nářečí, tance, hospodaření nebo ze správy. Tady je {len(SP.BODY)} území Moravy a Slezska, na jejichž zařazení nebo rozsahu se prameny
+neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Území uvnitř Slovácka a na jeho okraji popisuje
+<a href="/slovacko/sporna/">mapa Slovácka</a>.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu regionu; kam ho řadí, ukazuje u každého území
+detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>"""
+
+
+def pripravit():
+    web_sporna.pripravit(MAPA, SP.BODY)
+
+
+def podstranky():
+    """Podstránka /morava/sporna/: všechna sporná území podrobně."""
+    return web_sporna.podstranky(SP.SU, SPORNE_UVOD)
 
 
 def oddily():
@@ -123,6 +153,8 @@ i kam sahají. Pořadí nevyjadřuje jejich váhu.</p>
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
+        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech třináct území podrobně: názory, doklady a detailní mapy"),
+
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Regiony se skládají z <strong>katastrálních území</strong>. Zařazené jsou po správních obvodech obcí s pověřeným úřadem a tam, kde hranice
 vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je
@@ -140,7 +172,9 @@ a Štramberk do Lašska. Na Odersku se bílá šrafa kříží s tmavou šrafou 
         ("prameny", "Prameny", "Prameny", W.prameny(PRAMENY)),
 
         ("licence", "Licence", "Licence a podkladová data", W.licence([W.LIC_CUZK, W.LIC_RELIEF, W.lic_osm(MAPA), W.LIC_IKONA],
-                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")]))),
+                                                                    W.citace(MAPA, [("", "podkladová data ČÚZK, OpenStreetMap, Copernicus")])) + f"""
+<p class="pozn">Na sloupec „Malach–Válka“ v tabulkách po katastrech u sporných území (orientační strojové čtení této mapy) se licence CC BY 4.0
+nevztahuje.</p>"""),
 
         ("kontakt", "Kontakt", "Kontakt", f"""<p>Podněty, opravy a dotazy posílejte na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.
 Zvlášť mě zajímají soupisy obcí jednotlivých regionů a doklady k jejich okrajům.</p>

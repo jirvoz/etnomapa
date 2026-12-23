@@ -6,9 +6,11 @@ popisuje záhlaví mapy/slovacko/web_obsah.py. Jsou na ní dvě členění tého
 from pathlib import Path
 import katalog
 import web_spolecne as W
+import web_sporna
 from web_spolecne import e
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
+SP = katalog.modul(MAPA.SKRIPTY / "sporne_prehled.py")
 PUBLIKACE = "https://www.scitanie.sk/analyzy/kulturne-regiony-slovenska"
 KNIHA = ("https://www.sav.sk/uploads/monography/40/119/fulltext/10121347Kulin%C3%A1rna%20kult%C3%BAra%20regi%C3%B3nov%20Slovenska.pdf")
 LEXIKON = ("https://slovak.statistics.sk/wps/wcm/connect/dfc58c55-73de-4f75-b408-6d5cae8fba71/"
@@ -94,6 +96,15 @@ PRAMENY = [
     ("Á. Ravasz, Ľ. Kovács, A. Zamišková: [Atlas rozmanitosti Zamaguria] (2022) – obce regionu Zamagurie", ATLAS),
     ("Z. Podmanická (ed.): [Kultúrne regióny Slovenska] (Štatistický úrad SR, Bratislava 2025) – vymezení dnešních regionů a soupis obcí",
      PUBLIKACE),
+    ("V. Nosáľová o variantách hontského kroje, [Slovenský národopis 2/1974]",
+     "https://www.sav.sk/journals/uploads/10061726SN_2_1974%20B%20%5B13%20Pages%5D.pdf"),
+    ("J. Dudášová-Kriššáková: [Goralské nárečia z pohľadu súčasnej slovenskej jazykovedy]",
+     "https://www.unipo.sk/sites/default/files/content/83253/Goralske-narecia_web-_s-obalkou.pdf"),
+    ("[Kroj ako inšpirácia] – piešťanský kroj", "https://www.cestakroja.sk/wp-content/uploads/2026/03/Kniha-KROJ-AKO-INSPIRACIA.pdf#page=26"),
+    ("J. Liszka: maďarský národopisný lexikon, heslo [Csilizköz]", "https://adatbank.sk/lexikon/csilizkoz/"),
+    ("Studie o stravě [Podpoľania]", "https://regionalnyproduktpodpolanie.sk/wp-content/uploads/2018/12/studia-final.pdf#page=10"),
+    ("Obecní kroniky, rozvojové programy a další doklady ke sporným územím: [prameny v repozitáři projektu]",
+     f"{W.REPO}/blob/main/mapy/slovensko/pomezi.md"),
     ("M. Benža: [Regionalizácia Slovenska] (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
 ]
 LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí, mapa A:</strong>
@@ -102,6 +113,20 @@ LIC_REGIONY = f"""<li><strong>Vymezení regionů a zařazení obcí, mapa A:</st
 Zamagurie podle <a href="{ATLAS}" rel="noopener">Atlasu rozmanitosti Zamaguria</a> (2022), vlastní zařazení obcí.</li>
 <li><strong>Vymezení regionů a zařazení obcí, mapa B:</strong> <a href="{PUBLIKACE}" rel="noopener">Kultúrne regióny Slovenska</a>,
 Štatistický úrad SR ve spolupráci s Ústavem etnológie a sociálnej antropológie SAV, 2025. Při dalším užití mapy B uveďte i tento zdroj.</li>"""
+
+SPORNE_UVOD = f"""<p>Slovenské regiony se tradičně odvozují od bývalých žup, ale kroj, nářečí ani farnosti se s jejich hranicemi vždy nekryjí. Tady je
+{len(SP.BODY)} území, na jejichž zařazení se prameny neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají.</p>
+<p>Pořadí názorů nevyjadřuje jejich váhu. Detail ukazuje barvou regiony mapy A (tradiční) a růžovou čárkovanou čarou hranice mapy B (dnešní),
+v tabulkách jsou obě zařazení vedle sebe. O správnosti ostatních názorů to nic neříká.</p>"""
+
+
+def pripravit():
+    web_sporna.pripravit(MAPA, SP.BODY)
+
+
+def podstranky():
+    """Podstránka /slovensko/sporna/: všechna sporná území podrobně."""
+    return web_sporna.podstranky(SP.SU, SPORNE_UVOD)
 
 
 def oddily():
@@ -123,6 +148,8 @@ a ve středu Slovenska, jinde se obě členění v hlavních rysech kryjí.</p>
 {dnesni}
 <p class="pozn">Počty platí pro hranice na mapách; za obce se počítají i městské části Bratislavy a Košic a vojenské obvody. Vojenský
 obvod Valaškovce nemá v soupisu z roku 2025 žádný region, na mapě B je proto bez barvy.</p>"""),
+
+        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech sedmnáct území podrobně: názory, doklady a detailní mapy"),
 
         ("postup", "Jak mapy vznikly", "Jak mapy vznikly", f"""<ul class="fakta">
 <li><strong>Mapa A, regiony:</strong> vymezuje je kniha Kulinárna kultúra regiónov Slovenska, a to slovně: bývalou župou, pohořími,

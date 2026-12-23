@@ -13,13 +13,13 @@ Nepovinné:
 """
 from functools import cache
 from pathlib import Path
-import re
 import geopandas as gpd
 import numpy as np
 import pandas as pd
 import shapely
 import katalog
 import web_spolecne as W
+import web_sporna
 from web_spolecne import cislo, e
 
 MAPA = katalog.nacti(Path(__file__).resolve().parent.name)
@@ -260,31 +260,7 @@ PRAMENY = [
 
 
 def pripravit():
-    """Detaily zařazení ve sporných územích (vlastní kresba z otevřených dat; překryvy cizích map na web nepatří)."""
-    img = W.WEB / MAPA.KOD / "img"
-    W.uklid(img, "sporne_*", {f"sporne_{b['kod']}" for b in SP.BODY if b["kod"]})
-    for b in SP.BODY:
-        if not b["kod"]:
-            continue
-        src = MAPA.SPORNE / "mapy" / f"{b['kod']}_0_navrh.png"
-        if not src.exists():
-            print(f"! chybí {src.relative_to(MAPA.SLOZKA)} – detail se vynechá (spusťte sporne_mapy.py)")
-            continue
-        W.zmensi(src, img / f"sporne_{b['kod']}.jpg", 1800, 86)
-        W.zmensi(src, img / f"sporne_{b['kod']}_nahled.jpg", 900, 82)
-
-
-def web_text(t):
-    """Text ze sporne_prehled.py -> HTML pro veřejnou stránku."""
-    t = re.sub(r"\s*\(`[^`]*`\)", "", t)
-    t = t.replace("`", "")
-    return SP.md2html(t)
-
-
-def tab_ku(kody, dku):
-    hl, radky = SP.tabulka_ku(kody, dku)
-    return (f'<div {W.POSUVNA}><table class="ku"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in hl) + "</tr></thead><tbody>" +
-            "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in radky) + "</tbody></table></div>")
+    web_sporna.pripravit(MAPA, SP.BODY)
 
 
 def uzemi_ku(kod, sporne):
@@ -298,54 +274,13 @@ def uzemi_hledani():
     return {b["cislo"]: b["nazev"] for b in SP.BODY}, SP.bod_ku
 
 
-def prehled_uzemi(cil, kotvy=False):
-    """Přehledová tabulka sporných území; `cil` = začátek odkazu na území. S `kotvy` má řádek kotvu #uzemi-N, na kterou vedou
-    starší odkazy, a skript stránky z ní přejde na podstránku."""
-    radky = []
-    for b in SP.BODY:
-        c = b["cislo"]
-        kr = "<br>".join((f"<strong>{e(cast)}:</strong> " if cast else "") + e(nazor) for cast, nazor in SP.nazory_kratce(b))
-        kotva = f' id="uzemi-{c}" data-presun="{cil}#uzemi-{c}"' if kotvy else ""
-        radky.append(f'<tr{kotva}><td class="c"><a href="{cil}#uzemi-{c}">{c}</a></td><td>{e(b["nazev"])}</td><td>{kr}</td></tr>')
-    return (f'<div {W.POSUVNA.replace("tab", "tab prehled", 1)}><table class="prehled-uzemi"><thead><tr><th>Č.</th><th>Území</th>'
-            f"<th>Názory v pramenech</th></tr></thead><tbody>{''.join(radky)}</tbody></table></div>")
-
-
 def clanek_uzemi(b, dku):
-    """Jedno sporné území na podstránce: názory s doklady, co ukazují mapy, detail mapy a tabulka po katastrech."""
-    h = [f'<article class="uzemi" id="uzemi-{b["cislo"]}"><h2><span class="kod">{b["cislo"]}</span>{e(b["nazev"])}</h2>'
-         f"""<div class="u-mrizka"><div class="u-nazory"><p>{web_text(b['uvod'])}</p>"""]
-    for cast, nazory in b["nazory"]:
-        if cast:
-            h.append(f'<h3 class="cast">{e(cast)}</h3>')
-        nh = "h4" if cast else "h3"
-        h.append('<div class="nazory">' + "".join(
-            f"<div class=\"nazor\"><{nh}>{e(nazor)}</{nh}><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in doklady) + "</ul></div>"
-            for nazor, doklady in nazory) + "</div>")
-    mapka = ""
-    if b["kod"] and (MAPA.SPORNE / "mapy" / f"{b['kod']}_0_navrh.png").exists():
-        nahled = W.obrazek(f"{MAPA.KOD}/img/sporne_{b['kod']}_nahled.jpg", f"Zařazení v mapě po katastrech: {b['nazev']}", "../../", lazy=True)
-        mapka = (f'<a class="mapka" href="../img/sporne_{b["kod"]}.jpg">{nahled}'
-                 "<span>Zařazení v mapě po katastrech (kliknutím zvětšit)</span></a>")
-    mapy = "<h3>Co ukazují mapy</h3><ul>" + "".join(f"<li>{web_text(x)}</li>" for x in b["mapy"]) + "</ul>"
-    h.append(f'</div><div class="dva"><div>{mapy}</div>{mapka}</div></div>')
-    if b["kod"]:
-        _, obce, okraj = SP.SM.BODY[b["kod"]]
-        _, kody = SP.SM.okno(obce, okraj)
-        h.append("<details><summary>Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map</summary>" + tab_ku(kody, dku) +
-                 '<p class="pozn">Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných '
-                 "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
-                 "barev).</p></details>")
-    i = SP.BODY.index(b)
-    pred, po = SP.BODY[i - 1], SP.BODY[(i + 1) % len(SP.BODY)]
-    h.append(f"""<nav class="prechod" aria-label="Další sporná území">
-<a rel="prev" href="#uzemi-{pred['cislo']}">← {pred['cislo']} {e(pred['nazev'])}</a><a href="#prehled">přehled území</a>
-<a rel="next" href="#uzemi-{po['cislo']}">{po['cislo']} {e(po['nazev'])} →</a></nav></article>""")
-    return "".join(h)
-
-
-SPORNE_NADPIS = "Sporná území"
-SPORNE_PODTITUL = "různé názory na rozdělení"
+    """Jedno sporné území na podstránce; tabulka po katastrech má navíc krojové typy a seznamy NÚLK."""
+    tab = SP.tabulka_ku(SP.SM.okno(*SP.SM.BODY[b["kod"]][1:])[1], dku) if b["kod"] else None
+    return web_sporna.clanek(MAPA, SP.BODY, b, tab, "Po katastrech: zařazení v mapě, krojové okrsky, NÚLK a čtení map",
+                             "Sloupce „Plocek 2002“, „Malach–Válka“ a „Jeřábek“ jsou strojově přečtené z georeferencovaných "
+                             "map a jsou orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6 (katastr leží na hranici "
+                             "barev).")
 
 
 def sporne_uvod(duk):
@@ -365,36 +300,15 @@ def podstranky():
     cm = SP.cteni_map()
     dku = mat.merge(nav[["KOD", "region", "podoblast", "sporne"]], on="KOD", how="left").merge(
         cm[["KOD", "Plocek2002", "Plocek2002_podil", "MalachValka2015", "Jerabek"]], on="KOD", how="left").fillna("")
-    lista = "".join(f'<li><a href="#uzemi-{b["cislo"]}" title="{e(b["nazev"])}">{b["cislo"]}</a></li>' for b in SP.BODY)
-    clanky = "\n".join(clanek_uzemi(b, dku) for b in SP.BODY)
     sp_html = "".join(
         f"<tr><td>{e(r.NAZEV)}</td><td>{e(r.OBEC)}</td><td>{W.chip(MAPA.BARVY[r.region])}"
         f"{e(r.region)}</td><td>{e(r.sporne)}</td><td class=\"c\">{uzemi_ku(r.KOD, r.sporne)}</td></tr>" for r in sp.itertuples())
-    telo = f"""<section id="prehled">
-<p class="zpet"><a href="../">Zpět na mapu Slovácka</a></p>
-{sporne_uvod(duk)}
-{prehled_uzemi("")}
-</section>
-
-<nav class="cisla-uzemi" id="cisla-uzemi" aria-label="Sporná území">
-<span>Území</span>
-<ol>{lista}</ol>
-<span class="ktere" id="ktere"></span>
-</nav>
-
-{clanky}
-
-<section id="vsechny-katastry">
-<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
+    konec = f"""<details><summary>Všech {len(sp)} katastrů, u kterých se prameny rozcházejí nebo zařazení neuvádějí</summary>
 <div {W.POSUVNA}><table>
 <thead><tr><th>Katastrální území</th><th>Obec</th><th>V mapě</th><th>V čem se prameny liší</th><th>Území</th></tr></thead>
 <tbody>{sp_html}</tbody></table></div></details>
-<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
-Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
-</section>"""
-    return [{"adresa": "sporna", "titul": f"{SPORNE_NADPIS} Slovácka – {SPORNE_PODTITUL} | Etnomapa", "nadpis": SPORNE_NADPIS,
-             "podtitul": f"{SPORNE_PODTITUL} Slovácka na regiony", "trida": "sporna", "telo": telo,
-             "popis": f"{len(SP.BODY)} území Slovácka, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."}]
+"""
+    return [web_sporna.podstranka(MAPA, SP.BODY, sporne_uvod(duk), [clanek_uzemi(b, dku) for b in SP.BODY], konec)]
 
 
 @cache
@@ -458,8 +372,8 @@ Nejmenší písmo má na A3 pět bodů; na A4 už vychází hodně drobné, tam 
         ("regiony", "Podregiony", "Podregiony na mapě", f"""{regiony}
 <p class="pozn">Počty platí pro hranice na mapě. Obec se počítá k podregionu, ve kterém leží největší část jejích katastrů.</p>"""),
 
-        ("sporne", "Sporná území", f"{SPORNE_NADPIS}: {SPORNE_PODTITUL}", f"""{sporne_uvod(duk)}
-{prehled_uzemi("sporna/", kotvy=True)}
+        ("sporne", "Sporná území", f"{web_sporna.NADPIS}: {web_sporna.PODTITUL}", f"""{sporne_uvod(duk)}
+{web_sporna.prehled(SP.BODY, "sporna/", kotvy=True)}
 <p class="dal"><a href="sporna/">Všech {POCET[len(SP.BODY)]} území podrobně: názory, doklady a detailní mapy</a></p>"""),
 
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", """<ul class="fakta">

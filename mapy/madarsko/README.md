@@ -18,6 +18,7 @@ Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 | odborný rámec členění | `cleneni.md` |
 | strojové čtení mapy B. Borsose po obcích (jen místně) | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
 | podklad pro kresbu ve stejných vrstvách jako u map v ČR | `skripty/priprav_podklad.py` → `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
+| sporná území: názory pramenů, detailní mapy a tabulky po obcích | `skripty/sporne_prehled.py` → `sporne_body/PREHLED.md`, `sporne_body/mapy/` |
 | mapa „přehledná“ (A3, 1 : 1 400 000) | `skripty/koncepty.py` → `koncepty/` |
 
 Data místo českých zdrojů: hranice obcí a státu, vodstvo, sídla a silnice z OpenStreetMap (ODbL), názvy obcí, župy, okresy,
@@ -30,8 +31,8 @@ CC BY 4.0, uvádět „Forrás: KSH“). Maďarsko nemá katastry v českém smy
 - **B. Borsos: A hagyományos magyar népi kultúra történeti-térbeli tagolódása** (Magyarország Nemzeti Atlasza – Állam és nemzet,
   2024, s. 94–101; `literatura/madarsko_borsos_regiony/`). Pět velkých, 18 středních a 103 malých regionů maďarské lidové kultury
   kolem roku 1900, syntéza prací L. Kósy a shlukové analýzy dat Magyar Néprajzi Atlasz. Mapa na s. 100 vybarvuje jen obce, kde
-  v letech 1880–1910 mluvilo maďarsky trvale přes 20 % obyvatel; střední regiony rozlišuje jen odstínem barvy a mezi nimi
-  barvy přecházejí plynule. Jména středních regionů mapa neuvádí, na mapě Etnomapy jsou podle textu kapitoly, Kósových
+  v letech 1880–1910 mluvilo maďarsky trvale přes 20 % obyvatel; střední regiony rozlišuje jen odstínem barvy a barva
+  k okraji regionu bledne. Jména středních regionů mapa neuvádí, na mapě Etnomapy jsou podle textu kapitoly, Kósových
   středních krajů a malých regionů, které do nich patří.
 - **L. Kósa** (1975, 1990/1998; v přehledu B. Borsose 2009, `literatura/madarsko_borsos_regiony/`): 4 velké, 26 středních a 90
   malých krajů. Od Borsose se liší hlavně tím, že okolí Pešti a předhůří Mátry a Bükku řadí k Alföldu.
@@ -45,21 +46,18 @@ Podrobný přehled pojmů, úrovní a pramenů je v [cleneni.md](cleneni.md).
 ## 3. Jak jsou vedené hranice
 
 - **Střední regiony** podle strojového čtení Borsosovy mapy (`skripty/cti_mapy.py`): mapa je georeferencovaná podle 23 měst
-  (střední odchylka asi 1 km), barvy se roztřídí podle vzorků z každého regionu a obec dostane převažující region.
-  Úzké lemy na rozhraní regionů (plynulý přechod barev vypadá jako třetí region) se odstraní.
-- Návrh tabulky: okres podle převažujícího regionu, obce s jiným čtením jako výjimky. Region se bere jen z těch, které v župě
-  na mapě skutečně jsou (lem jiné barvy kolem nevybarvených obcí se tím nepočítá), a ostrůvky do pěti obcí převezmou
-  region okolí. V Borsodu východně od Sajó (zhruba 20,7° v. d.) se nepočítá Nyugat- és Közép-Felföld a region Szatmár és Bereg
-  je jen v župě Szabolcs-Szatmár-Bereg: plynulý přechod barev tam vytváří široké lemy.
+  a zpřesněná podle hranic obcí. Každý region je na ní uprostřed sytý a k okraji bledne, hranice vede po hranicích obcí tam, kde
+  je barva nejbledší. Region se proto hledá od sytého středu k okraji, ne podle odstínu, a obec dostane region, který v ní převažuje.
+- Tabulka: okres podle převažujícího regionu, obce s jiným čtením jako výjimky. Obce, u kterých čtení nedává jasnou většinu
+  (pod 55 %), zůstávají v regionu okolí. Mohács a Szekszárd hranice půlí; jsou v regionu Dél-Dunántúl.
 - Skupina leží celá v jednom regionu, v tom, kam patří většina jejích obcí (například celý Tokaj-Hegyalja v Kelet-Felföld,
-  Taktaköz a Rétköz v Nyírség és környéke).
-- **Nevybarvené obce** (30: hlavně německé v Baranyi a Tolně, dále slovinské u Szentgotthárdu, chorvatské a slovenské) mají region
+  Taktaköz a Rétköz v Nyírség és környéke), i když jí hranice na Borsosově mapě prochází.
+- **Nevybarvené obce** (hlavně německé v Baranyi a Tolně, dále slovinské u Szentgotthárdu, chorvatské a slovenské) mají region
   podle okresu a sousedů. Národopisné regiony
   jsou podle Paládiho-Kovácse společné více národům; národnosti mapa nevyznačuje.
 - **Budapešť** je jedna obec a patří k regionu Észak-alföldi peremvidék (Kósa řadí okolí Pešti k severnímu okraji Alföldu).
-- **Szatmár a Bereg**: Szamos–Tisza vidék má na Borsosově mapě stejný odstín jako Kárpátalja; tmavší stínování reliéfu ho při
-  čtení posouvalo k Érmelléku, proto se v župě Szabolcs-Szatmár-Bereg čte jako Szatmár és Bereg. Érmellék a Szilágyság leží
-  téměř celé v Rumunsku; několik obcí u hranice převzalo region sousedů.
+- **Szatmár a Bereg**: Szamos–Tisza vidék má na Borsosově mapě stejný odstín jako Kárpátalja, čte se jako Szatmár és Bereg. Érmellék
+  a Szilágyság leží téměř celé v Rumunsku; Ömböly u hranice převzalo region sousedů.
 - **Bácska a Bánság**: v Maďarsku jen čtyři obce u jižní hranice (Tompa, Kelebia, Csikéria, Kiszombor); na mapě patří k sousedním regionům.
 - **Skupiny a malé kraje** (sloupec `podoblast`) jen tam, kde pramen vyjmenovává obce: Őrség, Hetés, Vendvidék, Göcsej,
   Kemenesalja, Rábaköz, Szigetköz, Sokoróalja, Ormánság, Sárköz, Zselic, Völgység, Jászság, Matyóföld, Nagykunság, Hajdúság,

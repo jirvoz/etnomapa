@@ -12,6 +12,7 @@ zčásti přibližné (oddíl 3). Postup od podkladů k mapě je v `AGENTS.md`, 
 | zařazení: 21 regionů; Slovácko se přebírá z mapy Slovácka, ostatní určují pravidla po správních obvodech, obcích a katastrech | **`seznamy_obci/pravidla_zarazeni.csv`** (tady se zařazení mění), výjimky po katastrech `zarazeni_KU.csv`, výsledek `navrh_prirazeni_KU.csv` |
 | podklad pro kresbu | `gis/podklad_mapy_TM.gpkg`, `gis/relief_TM.npz` |
 | podoba A „přehledná“ (A3) | `skripty/koncepty.py` → `koncepty/` |
+| sporná území: názory pramenů, detailní mapy a tabulky po katastrech | `skripty/sporne_prehled.py` → `sporne_body/PREHLED.md`, `sporne_body/mapy/`; zúžené čtení map `seznamy_obci/cteni_map_KU.csv` |
 | čtení dvou přehledných map po katastrech, jen k porovnání a jen místně | `skripty/cti_mapy.py` → `seznamy_obci/cteni_map_KU_vse.csv` |
 
 Po změně pravidel: `mapy/morava/skripty/navrh_regionu.py`, `skripty/priprav_podklad.py morava`, `mapy/morava/skripty/koncepty.py`

@@ -1,0 +1,221 @@
+# Strojové čtení mapy J. Vařeky, Národopisné oblasti Čech (Národopisná encyklopedie 2007), po katastrech
+# (skripty/cti_mapy.py). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.
+# Orientační: mapa je v malém měřítku a vybarvených má jen osm oblastí, sloupec *_podil = podíl převažující barvy.
+# Šrafované hornické celky jsou doplněné ručně. Nejsou to údaje autora mapy; licence projektu se na tyto sloupce nevztahuje.
+KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
+600521,Aš,Aš,Cheb,mimo vybarvení,1.0
+600857,Banín,Banín,Svitavy,mimo vybarvení,1.0
+601683,Bělá nad Svitavou,Bělá nad Svitavou,Svitavy,mimo vybarvení,1.0
+603210,Besednice,Besednice,Český Krumlov,Doudlebsko,0.97
+604208,Bílina,Bílina,Teplice,mimo vybarvení,1.0
+605735,Blovice,Blovice,Plzeň-jih,Plzeňsko,1.0
+606171,Lázně Bohdaneč,Lázně Bohdaneč,Pardubice,mimo vybarvení,1.0
+607606,Borkovice,Borkovice,Tábor,Blata,1.0
+609846,Brloh pod Kletí,Brloh,Český Krumlov,mimo vybarvení,0.97
+609927,Brněnec,Brněnec,Svitavy,mimo vybarvení,1.0
+609960,Podzámčí,Kdyně,Domažlice,Chodsko,1.0
+614050,Březina u Deštné,Březina,Jindřichův Hradec,mimo vybarvení,0.94
+615421,Budislav,Budislav,Tábor,mimo vybarvení,0.78
+617474,Cerekvice nad Bystřicí,Cerekvice nad Bystřicí,Jičín,mimo vybarvení,1.0
+617725,Zámezí,Železnice,Jičín,mimo vybarvení,1.0
+617954,Ctětín,Ctětín,Chrudim,mimo vybarvení,1.0
+619485,Čenkov u Malšic,Malšice,Tábor,mimo vybarvení,0.98
+619507,Třebelice,Malšice,Tábor,mimo vybarvení,1.0
+620106,Černice,Plzeň,Plzeň-město,Plzeňsko,1.0
+622711,České Velenice,České Velenice,Jindřichův Hradec,mimo vybarvení,1.0
+624004,Čistá u Litomyšle,Čistá,Svitavy,mimo vybarvení,1.0
+624128,Čížkrajice,Čížkrajice,České Budějovice,mimo vybarvení,0.65
+625744,Deštná u Jindřichova Hradce,Deštná,Jindřichův Hradec,Blata,0.71
+626082,Díly,Díly,Domažlice,Chodsko,1.0
+626180,Dívčice,Dívčice,České Budějovice,Blata,
+626210,Mydlovary u Dívčic,Mydlovary,České Budějovice,Blata,0.84
+630586,Domanín u Třeboně,Domanín,Jindřichův Hradec,mimo vybarvení,0.52
+631400,Doudleby,Doudleby,České Budějovice,Doudlebsko,1.0
+632112,Draženov,Draženov,Domažlice,Chodsko,0.91
+632236,Dražičky,Dražičky,Tábor,mimo vybarvení,0.83
+633712,Duchcov,Duchcov,Teplice,hornický revír (šrafa),
+633925,Dvory nad Lužnicí,Dvory nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
+633968,Dvůr Králové nad Labem,Dvůr Králové nad Labem,Trutnov,mimo vybarvení,0.91
+634646,Františkovy Lázně,Františkovy Lázně,Cheb,Chebsko,1.0
+636827,Halámky,Halámky,Jindřichův Hradec,mimo vybarvení,1.0
+637084,Hamry u Hlinska,Hamry,Chrudim,České Horácko,1.0
+637092,Hamry nad Křetínkou,Bystré,Svitavy,mimo vybarvení,1.0
+637823,Havlíčkův Brod,Havlíčkův Brod,Havlíčkův Brod,České Horácko,1.0
+638129,Skalka u Hazlova,Hazlov,Cheb,Chebsko,0.86
+638404,Mezilesí u Lanškrouna,Cotkytle,Ústí nad Orlicí,mimo vybarvení,1.0
+638731,Heřmanův Městec,Heřmanův Městec,Chrudim,mimo vybarvení,1.0
+638935,Hlavatce,Hlavatce,Tábor,Blata,0.77
+638943,Vyhnanice,Hlavatce,Tábor,Blata,0.68
+639303,Hlinsko v Čechách,Hlinsko,Chrudim,mimo vybarvení,0.52
+639346,Blatno u Hlinska,Hlinsko,Chrudim,České Horácko,1.0
+640263,Hodětín,Hodětín,Tábor,Blata,0.68
+642533,Lipka,Horní Bradlo,Chrudim,mimo vybarvení,1.0
+642568,Velká Střítež,Horní Bradlo,Chrudim,mimo vybarvení,1.0
+642771,Horní Dobrouč,Dolní Dobrouč,Ústí nad Orlicí,mimo vybarvení,1.0
+643327,Horní Libchavy,Libchavy,Ústí nad Orlicí,mimo vybarvení,1.0
+644871,Horšovský Týn,Horšovský Týn,Domažlice,mimo vybarvení,1.0
+645168,Hořice v Podkrkonoší,Hořice,Jičín,mimo vybarvení,1.0
+646873,Hradec Králové,Hradec Králové,Hradec Králové,mimo vybarvení,1.0
+647888,Hranice u Nových Hradů,Hranice,České Budějovice,mimo vybarvení,1.0
+649325,Humpolec,Humpolec,Pelhřimov,mimo vybarvení,0.86
+650919,Cheb,Cheb,Cheb,Chebsko,0.99
+651460,Chlum u Křemže,Křemže,Český Krumlov,Doudlebsko,0.75
+652130,Chodov u Domažlic,Chodov,Domažlice,Chodsko,
+652253,Chodská Lhota,Chodská Lhota,Domažlice,Chodsko,0.85
+652458,Chomutov I,Chomutov,Chomutov,hornický revír (šrafa),
+653161,Chotěšov,Chotěšov,Plzeň-jih,Plzeňsko,0.63
+653888,Chrastavec,Chrastavec,Svitavy,mimo vybarvení,1.0
+654299,Chrudim,Chrudim,Chrudim,mimo vybarvení,1.0
+656577,Jakubovice,Dolní Čermná,Ústí nad Orlicí,mimo vybarvení,1.0
+656950,Janov u Litomyšle,Janov,Svitavy,mimo vybarvení,1.0
+657336,Jaroměř,Jaroměř,Náchod,mimo vybarvení,1.0
+658081,Jedlová u Poličky,Jedlová,Svitavy,mimo vybarvení,1.0
+659541,Jičín,Jičín,Jičín,mimo vybarvení,1.0
+660523,Jindřichův Hradec,Jindřichův Hradec,Jindřichův Hradec,mimo vybarvení,0.51
+661686,Kadaň,Kadaň,Chomutov,mimo vybarvení,1.0
+661864,Prunéřov,Kadaň,Chomutov,mimo vybarvení,1.0
+662224,Zaliny,Ledenice,České Budějovice,mimo vybarvení,0.83
+663069,Kaplice,Kaplice,Český Krumlov,mimo vybarvení,0.92
+663204,Kardašova Řečice,Kardašova Řečice,Jindřichův Hradec,Blata,0.93
+664677,Kdyně,Kdyně,Domažlice,Chodsko,1.0
+666068,Klenčí pod Čerchovem,Klenčí pod Čerchovem,Domažlice,Chodsko,
+666106,Klenovice u Soběslavi,Klenovice,Tábor,Blata,0.87
+666238,Klíčov u Mrákova,Mrákov,Domažlice,Chodsko,0.54
+666831,Knapovec,Ústí nad Orlicí,Ústí nad Orlicí,mimo vybarvení,1.0
+668664,Komárov u Soběslavi,Komárov,Tábor,Blata,0.82
+669296,Kopidlno,Kopidlno,Jičín,mimo vybarvení,1.0
+670430,Kostelní Bříza,Březová,Sokolov,Chebsko,1.0
+670804,Doubí nad Lužnicí,Košice,Tábor,Kozácko,0.98
+671053,Koterov,Plzeň,Plzeň-město,Plzeňsko,1.0
+672262,Krajková,Krajková,Sokolov,Chebsko,1.0
+672645,Kralovice u Rakovníka,Kralovice,Plzeň-sever,Plzeňsko,1.0
+673293,Kraslice,Kraslice,Sokolov,mimo vybarvení,1.0
+673692,Krásné,Krásné,Chrudim,mimo vybarvení,1.0
+674176,Krátošice,Krátošice,Tábor,Kozácko,1.0
+678279,Květná,Květná,Svitavy,mimo vybarvení,1.0
+678929,Lanškroun,Lanškroun,Ústí nad Orlicí,mimo vybarvení,1.0
+679330,Lázně Bělohrad,Lázně Bělohrad,Jičín,mimo vybarvení,1.0
+679372,Lázně Kynžvart,Lázně Kynžvart,Cheb,mimo vybarvení,0.54
+679712,Ledeč nad Sázavou,Ledeč nad Sázavou,Havlíčkův Brod,mimo vybarvení,1.0
+686131,Dolní Litvínov,Litvínov,Most,hornický revír (šrafa),
+686514,Loket,Loket,Sokolov,mimo vybarvení,1.0
+686697,Lomnice nad Lužnicí,Lomnice nad Lužnicí,Jindřichův Hradec,Blata,1.0
+686751,Lomnice nad Popelkou,Lomnice nad Popelkou,Semily,mimo vybarvení,0.73
+688151,Luby I,Luby,Cheb,Chebsko,0.77
+689025,Luková,Luková,Ústí nad Orlicí,mimo vybarvení,1.0
+689165,Lutová,Chlum u Třeboně,Jindřichův Hradec,mimo vybarvení,0.78
+689301,Luženice,Luženičky,Domažlice,Chodsko,0.69
+689769,Mahouš,Mahouš,Prachatice,mimo vybarvení,1.0
+691275,Malšice,Malšice,Tábor,mimo vybarvení,0.8
+691496,Manětín,Manětín,Plzeň-sever,Plzeňsko,1.0
+691585,Mariánské Lázně,Mariánské Lázně,Cheb,mimo vybarvení,0.8
+692573,Medlešice,Chrudim,Chrudim,mimo vybarvení,1.0
+693791,Mezná u Soběslavi,Mezná,Tábor,Blata,1.0
+694665,Miletín,Miletín,Jičín,mimo vybarvení,1.0
+697907,Modřec,Polička,Svitavy,mimo vybarvení,1.0
+699357,Most I,Most,Most,hornický revír (šrafa),
+700070,Mrákov,Mrákov,Domažlice,Chodsko,1.0
+700690,Myslkovice,Myslkovice,Tábor,mimo vybarvení,0.5
+701637,Nasavrky,Nasavrky,Chrudim,mimo vybarvení,1.0
+702471,Nechanice,Nechanice,Hradec Králové,mimo vybarvení,1.0
+702625,Nejdek,Nejdek,Karlovy Vary,mimo vybarvení,1.0
+703940,Netolice,Netolice,Prachatice,mimo vybarvení,1.0
+705128,Nová Paka,Nová Paka,Jičín,Podkrkonoší,0.87
+705730,Krabonoš,Nová Ves nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
+705756,Nová Ves nad Lužnicí,Nová Ves nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
+706248,Nakolice,Nové Hrady,České Budějovice,mimo vybarvení,1.0
+707163,Nový Bydžov,Nový Bydžov,Hradec Králové,mimo vybarvení,1.0
+710491,Olešník,Olešník,České Budějovice,Blata,0.83
+717215,Pacov,Pacov,Pelhřimov,mimo vybarvení,1.0
+717657,Pardubice,Pardubice,Pardubice,mimo vybarvení,1.0
+718131,Pasečnice,Pasečnice,Domažlice,Chodsko,0.82
+718203,Paseky nad Jizerou,Paseky nad Jizerou,Semily,mimo vybarvení,0.99
+718629,Pec,Pec,Domažlice,mimo vybarvení,0.99
+718912,Pelhřimov,Pelhřimov,Pelhřimov,mimo vybarvení,0.65
+721107,Pašice,Pištín,České Budějovice,Blata,0.63
+721115,Pištín,Pištín,České Budějovice,Blata,
+721336,Planá nad Lužnicí,Planá nad Lužnicí,Tábor,Kozácko,1.0
+721531,Plasy,Plasy,Plzeň-sever,Plzeňsko,1.0
+722294,Božkov,Plzeň,Plzeň-město,Plzeňsko,1.0
+722936,Pocinovice,Pocinovice,Domažlice,Chodsko,0.78
+723002,Počátky,Počátky,Pelhřimov,České Horácko,0.75
+723231,Podbořany,Podbořany,Louny,mimo vybarvení,1.0
+725552,Pomezí,Pomezí,Svitavy,mimo vybarvení,1.0
+725943,Pořešín,Kaplice,Český Krumlov,Doudlebsko,1.0
+726168,Postřekov,Postřekov,Domažlice,Chodsko,0.57
+732800,Prachovice,Prachovice,Chrudim,mimo vybarvení,1.0
+734560,Přelouč,Přelouč,Pardubice,mimo vybarvení,1.0
+736392,Psárov,Psárov,Tábor,mimo vybarvení,0.54
+736406,Tříklasovice,Psárov,Tábor,Kozácko,0.85
+737887,Libějice,Libějice,Tábor,Kozácko,0.92
+737909,Radimovice u Želče,Radimovice u Želče,Tábor,Kozácko,1.0
+737950,Radimovice u Tábora,Radimovice u Tábora,Tábor,mimo vybarvení,0.79
+738107,Radnice u Rokycan,Radnice,Rokycany,Plzeňsko,0.88
+739375,Rapšach,Rapšach,Jindřichův Hradec,mimo vybarvení,1.0
+740471,Rohozná u Poličky,Rohozná,Svitavy,mimo vybarvení,1.0
+740691,Rokycany,Rokycany,Rokycany,Plzeňsko,0.78
+741591,Roudná nad Lužnicí,Roudná,Tábor,mimo vybarvení,0.8
+743500,Rudoltice u Lanškrouna,Rudoltice,Ústí nad Orlicí,mimo vybarvení,1.0
+743984,Rybník u České Třebové,Rybník,Ústí nad Orlicí,mimo vybarvení,1.0
+744361,Rychnov u Nových Hradů,Horní Stropnice,České Budějovice,mimo vybarvení,1.0
+746461,Seč,Seč,Chrudim,mimo vybarvení,1.0
+746681,Hlavatce u Českých Budějovic,Hlavatce,České Budějovice,mimo vybarvení,1.0
+746703,Malé Chrášťany,Sedlec,České Budějovice,mimo vybarvení,1.0
+746711,Plástovice,Sedlec,České Budějovice,mimo vybarvení,0.66
+746720,Sedlec u Českých Budějovic,Sedlec,České Budějovice,mimo vybarvení,1.0
+746738,Vlhlavy,Sedlec,České Budějovice,mimo vybarvení,1.0
+747157,Semanín,Semanín,Ústí nad Orlicí,mimo vybarvení,1.0
+747891,Skalice nad Lužnicí,Skalice,Tábor,Kozácko,0.55
+748102,Skalná,Skalná,Cheb,Chebsko,0.96
+748722,Dudov,Skrýchov u Malšic,Tábor,mimo vybarvení,1.0
+749907,Mohuřice,Slavče,České Budějovice,Doudlebsko,0.72
+750948,Smidary,Smidary,Hradec Králové,mimo vybarvení,1.0
+751081,Smiřice,Smiřice,Hradec Králové,mimo vybarvení,1.0
+752096,Sobotka,Sobotka,Jičín,mimo vybarvení,1.0
+752118,Staňkova Lhota,Sobotka,Jičín,mimo vybarvení,1.0
+752223,Sokolov,Sokolov,Sokolov,"Chebsko, hornický celek (šrafa)",
+753572,Staňkov-město,Staňkov,Domažlice,Chodsko,0.75
+755320,Stašov,Stašov,Svitavy,mimo vybarvení,1.0
+756041,Strakov,Strakov,Svitavy,mimo vybarvení,1.0
+756342,Stráž u Domažlic,Stráž,Domažlice,Chodsko,1.0
+757837,Stříbro,Stříbro,Tachov,Plzeňsko,1.0
+758493,Studnice u Hlinska,Studnice,Chrudim,České Horácko,1.0
+758825,Bechyňská Smoleč,Sudoměřice u Bechyně,Tábor,mimo vybarvení,0.99
+760510,Světlá nad Sázavou,Světlá nad Sázavou,Havlíčkův Brod,mimo vybarvení,1.0
+760901,Sviny,Sviny,Tábor,Blata,1.0
+764051,Štoky,Štoky,Havlíčkův Brod,České Horácko,1.0
+766003,Teplice,Teplice,Teplice,hornický revír (šrafa),
+767573,Tlumačov u Domažlic,Tlumačov,Domažlice,Chodsko,0.59
+768120,Trhová Kamenice,Trhová Kamenice,Chrudim,mimo vybarvení,1.0
+770019,Třebiště,Skalice,Tábor,Kozácko,0.67
+770469,Třebovice,Třebovice,Ústí nad Orlicí,mimo vybarvení,1.0
+770850,Tři Sekery u Kynžvartu,Tři Sekery,Cheb,Chebsko,1.0
+771180,Brandlín u Tučap,Tučapy,Tábor,Kozácko,0.73
+771198,Dvorce u Tučap,Tučapy,Tábor,mimo vybarvení,0.73
+771937,Tušť,Suchdol nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
+773620,Újezd u Domažlic,Újezd,Domažlice,Chodsko,0.95
+774651,Úpice,Úpice,Trutnov,mimo vybarvení,0.65
+774871,Ústí nad Labem,Ústí nad Labem,Ústí nad Labem,hornický revír (šrafa),
+777579,Vejprty,Vejprty,Chomutov,mimo vybarvení,1.0
+780430,Vesce u Soběslavi,Vesce,Tábor,Blata,1.0
+783404,Svinky,Vlastiboř,Tábor,Blata,0.98
+783412,Vlastiboř u Soběslavi,Vlastiboř,Tábor,Blata,1.0
+783421,Záluží u Vlastiboře,Vlastiboř,Tábor,Blata,1.0
+785008,Vortová,Vortová,Chrudim,České Horácko,1.0
+785105,Vrábče,Vrábče,České Budějovice,Doudlebsko,1.0
+786721,Vřesová,Vřesová,Sokolov,Chebsko,1.0
+787370,Všeruby u Plzně,Všeruby,Plzeň-sever,Plzeňsko,1.0
+787868,Dřevíkov,Vysočina,Chrudim,mimo vybarvení,0.94
+788074,Vysoká Libyně,Vysoká Libyně,Plzeň-sever,Plzeňsko,0.74
+788864,Obora u Vyšného,Nové Hrady,České Budějovice,mimo vybarvení,1.0
+788872,Vyšné,Nové Hrady,České Budějovice,mimo vybarvení,1.0
+790702,Klečaty,Zálší,Tábor,Blata,0.92
+790711,Mažice,Mažice,Tábor,Blata,1.0
+790729,Zálší,Zálší,Tábor,Blata,1.0
+790851,Záluží u Budislavě,Budislav,Tábor,mimo vybarvení,0.84
+793043,Zlatá Koruna,Zlatá Koruna,Český Krumlov,Doudlebsko,0.99
+794732,Žatec,Žatec,Louny,mimo vybarvení,1.0
+795828,Želeč u Tábora,Želeč,Tábor,mimo vybarvení,0.59
+796123,Železnice,Železnice,Jičín,mimo vybarvení,1.0
+796891,Žihle,Žihle,Plzeň-sever,mimo vybarvení,0.75
+797154,Žirovnice,Žirovnice,Pelhřimov,mimo vybarvení,0.64

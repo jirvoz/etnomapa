@@ -11,7 +11,7 @@ PORADI = 5
 NA_WEB = True
 
 VERZE = "prosinec 2026"
-DATUM = "18. 12. 2026"
+DATUM = "22. 12. 2026"
 
 # --- zobrazení a výřez
 STRED_TM = (19.50, 47.15)
