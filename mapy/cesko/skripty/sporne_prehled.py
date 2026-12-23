@@ -313,7 +313,7 @@ BODY = [
             (["k:Kardašova Řečice", "k:Deštná u Jindřichova Hradce", "k:Jindřichův Hradec"], "východní dosah širokého vymezení"),
             (["k:Netolice"], "západní dosah širokého vymezení; dosah doudlebského kroje"),
             (["k:Hlavatce u Českých Budějovic", "k:Mydlovary u Dívčic", "k:Pašice", "k:Pištín", "k:Plástovice",
-              "k:Sedlec u Českých Budějovic"], "z devíti vsí Zbudovských blat"),
+              "k:Sedlec u Českých Budějovic"], "jedna z devíti vsí Zbudovských blat"),
             (["k:Dívčice"], "v katastru leží Česká Lhota, Novosedly a Zbudov, tři z devíti vsí Zbudovských blat"),
             (["k:Mahouš", "k:Malé Chrášťany", "k:Olešník", "k:Vlhlavy", "k:Zaliny"], "stavby podle zbudovských vzorů")]),
     dict(

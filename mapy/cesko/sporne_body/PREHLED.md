@@ -513,12 +513,12 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Jindřichův Hradec | Jindřichův Hradec | — | mimo vybarvení (0.51) | východní dosah širokého vymezení |
 | Kardašova Řečice | Kardašova Řečice | — | Blata | východní dosah širokého vymezení |
 | Netolice | Netolice | Povltaví | mimo vybarvení | západní dosah širokého vymezení; dosah doudlebského kroje |
-| Hlavatce u Českých Budějovic | Hlavatce | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
-| Mydlovary u Dívčic | Mydlovary | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
-| Pašice | Pištín | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
-| Pištín | Pištín | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
-| Plástovice | Sedlec | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
-| Sedlec u Českých Budějovic | Sedlec | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
+| Hlavatce u Českých Budějovic | Hlavatce | Povltaví (Blata) | mimo vybarvení | jedna z devíti vsí Zbudovských blat |
+| Mydlovary u Dívčic | Mydlovary | Povltaví (Blata) | Blata | jedna z devíti vsí Zbudovských blat |
+| Pašice | Pištín | Povltaví (Blata) | Blata | jedna z devíti vsí Zbudovských blat |
+| Pištín | Pištín | Povltaví (Blata) | Blata | jedna z devíti vsí Zbudovských blat |
+| Plástovice | Sedlec | Povltaví (Blata) | mimo vybarvení | jedna z devíti vsí Zbudovských blat |
+| Sedlec u Českých Budějovic | Sedlec | Povltaví (Blata) | mimo vybarvení | jedna z devíti vsí Zbudovských blat |
 | Dívčice | Dívčice | Povltaví (Blata) | Blata | v katastru leží Česká Lhota, Novosedly a Zbudov, tři z devíti vsí Zbudovských blat |
 | Mahouš | Mahouš | Povltaví | mimo vybarvení | stavby podle zbudovských vzorů |
 | Malé Chrášťany | Sedlec | Povltaví | mimo vybarvení | stavby podle zbudovských vzorů |

@@ -30,8 +30,8 @@ Licence projektu se nevztahuje na:
      HUN-REN CSFK, Budapest 2024, s. 100): sloupec „region“ v pravidla_zarazeni.csv a navrh_prirazeni_KU.csv ve složce
      mapy/madarsko/seznamy_obci/, sloupec „v mapě“ v mapy/madarsko/sporne_body/PREHLED.md a totéž zařazení na webu;
    - zařazení slovenských obcí do dnešních regionů podle publikace Kultúrne regióny Slovenska (Štatistický úrad SR, 2025):
-     sloupec „mapa B (dnešní)“ v mapy/slovensko/sporne_body/PREHLED.md, údaje v mapy/slovensko/pomezi.md a totéž zařazení
-     na webu;
+     sloupec „mapa B (dnešní)“ v mapy/slovensko/sporne_body/PREHLED.md, údaje v mapy/slovensko/pomezi.md
+     a mapy/slovensko/srovnani.md a totéž zařazení na webu;
    - výčty obcí maďarských skupin a krajů převzaté z maďarské Wikipedie (CC BY-SA 4.0) v mapy/madarsko/seznamy_obci/;
      u každého řádku v soupisy_skupin.csv je odkaz na heslo;
    - citace z literatury a pramenů (patří jejich autorům, u každé je pramen).
