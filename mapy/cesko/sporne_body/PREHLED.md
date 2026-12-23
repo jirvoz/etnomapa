@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Česka
 
-Stav k 16. 12. 2026. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
+Stav k 23. 12. 2026. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -513,13 +513,13 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Jindřichův Hradec | Jindřichův Hradec | — | mimo vybarvení (0.51) | východní dosah širokého vymezení |
 | Kardašova Řečice | Kardašova Řečice | — | Blata | východní dosah širokého vymezení |
 | Netolice | Netolice | Povltaví | mimo vybarvení | západní dosah širokého vymezení; dosah doudlebského kroje |
-| Dívčice | Dívčice | Povltaví (Blata) | Blata | devět vsí Zbudovských blat |
-| Hlavatce u Českých Budějovic | Hlavatce | Povltaví (Blata) | mimo vybarvení | devět vsí Zbudovských blat |
-| Mydlovary u Dívčic | Mydlovary | Povltaví (Blata) | Blata | devět vsí Zbudovských blat |
-| Pašice | Pištín | Povltaví (Blata) | Blata | devět vsí Zbudovských blat |
-| Pištín | Pištín | Povltaví (Blata) | Blata | devět vsí Zbudovských blat |
-| Plástovice | Sedlec | Povltaví (Blata) | mimo vybarvení | devět vsí Zbudovských blat |
-| Sedlec u Českých Budějovic | Sedlec | Povltaví (Blata) | mimo vybarvení | devět vsí Zbudovských blat |
+| Hlavatce u Českých Budějovic | Hlavatce | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
+| Mydlovary u Dívčic | Mydlovary | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
+| Pašice | Pištín | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
+| Pištín | Pištín | Povltaví (Blata) | Blata | z devíti vsí Zbudovských blat |
+| Plástovice | Sedlec | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
+| Sedlec u Českých Budějovic | Sedlec | Povltaví (Blata) | mimo vybarvení | z devíti vsí Zbudovských blat |
+| Dívčice | Dívčice | Povltaví (Blata) | Blata | v katastru leží Česká Lhota, Novosedly a Zbudov, tři z devíti vsí Zbudovských blat |
 | Mahouš | Mahouš | Povltaví | mimo vybarvení | stavby podle zbudovských vzorů |
 | Malé Chrášťany | Sedlec | Povltaví | mimo vybarvení | stavby podle zbudovských vzorů |
 | Olešník | Olešník | Povltaví (Blata) | Blata | stavby podle zbudovských vzorů |
@@ -761,7 +761,7 @@ Podrobné prameny: [vychodni_cechy.md](../vychodni_cechy.md), Chrudimsko a Nasav
 
 **Německý jazykový ostrov**
 
-- Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) Jihlavsko z Horácka vyčleňuje. Zachycuje ale jen moravskou stranu, o Štokách nevypovídá.
+- Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) Jihlavsko z Horácka vyčleňuje. Mapka zachycuje jen moravskou stranu.
 
 ### Co ukazují mapy
 

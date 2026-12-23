@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Slovenska
 
-Stav k 16. 12. 2026. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
+Stav k 23. 12. 2026. Území, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. Slovensko má dvě mapy, A s tradičními regiony první poloviny 20. století a B s dnešními kulturními regiony; tabulky uvádějí obě. Z publikace *Kultúrne regióny Slovenska* (Štatistický úrad SR, 2025) je tu zařazení jen u jmenovaných katastrů. Katastr je slovensky *katastrálne územie*.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -242,7 +242,7 @@ Myjavské kopanice leží mezi Záhorím a Pováží. Rozhraní u Staré Turé a
 
 ### Co ukazují mapy
 
-- **Obě členění na našich mapách** se tu shodují, liší se jen jména: Myjavsko a Kopanice, Trenčiansko a Stredné Považie.
+- **Obě mapy** se tu shodují, liší se jen jména: Myjavsko a Kopanice, Trenčiansko a Stredné Považie.
 
 ### Po katastrech
 
@@ -399,7 +399,7 @@ Kraj u ústí Hronu a Ipľa patřil ke třem župám. Tradiční členění nem�
 
 **Oblast krátkých sukní na dolním Hronu**
 
-- Program obce Bruty (s. 9) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy. Kroj tu tedy přecházel župní hranici.
+- Program obce Bruty (s. 9) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy.
 
 ### Co ukazují mapy
 
@@ -887,7 +887,7 @@ Zemplín se dělí na horní a dolní. Po obcích jejich hranici uvádí jen sou
 
 ### Co ukazují mapy
 
-- **Obě členění na našich mapách** tu vedou stejnou hranici.
+- **Obě mapy** tu vedou stejnou hranici.
 
 ### Po katastrech
 

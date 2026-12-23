@@ -28,7 +28,7 @@ BODY = [
         podklady=[("../cesko/okraje.md", "oddíl Morava a Slezsko")],
         uvod="Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč po Moravské Budějovice. Prameny se liší v tom, zda "
              "je Podhorácko samostatná oblast, východní část Horácka, nebo přechod k Hané, a kudy mezi nimi vést hranici.",
-        nazory=[("Je Podhorácko samostatná oblast?", [
+        nazory=[("Samostatnost Podhorácka", [
             ("Podhorácko zvlášť, s hranicí vůči Horácku",
              ["J. F. Svoboda (mapka V. Urbánka v knize Moravské Horácko, 1940) vede hranici od Olešnice přes Křižanov, Velké Meziříčí "
               "a Moravské Budějovice k Novému Bítovu. Lid na východ od Náměště, Velké Bíteše, Tišnova "
@@ -72,7 +72,7 @@ BODY = [
         podklady=[("../cesko/okraje.md", "oddíl Morava a Slezsko")],
         uvod="Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, zda jde o svébytnou oblast, ani na jejím rozsahu: "
              "někdy je to jen město s předměstími, jindy celý kruh od Rosic po Vyškov a Klobouky.",
-        nazory=[("Má Brněnsko vlastní ráz?", [
+        nazory=[("Ráz Brněnska", [
             ("Osobitá oblast, „kraj brněnských Hanáků“",
              ["Z. Jelínková (NÚLK, Brno a Brněnsko) píše, že užší i širší Brněnsko je podle kroje, písní, tanců, hudby a zvyků zcela "
               "osobité a pro množství „hanakismů“ se mu říká i kraj brněnských Hanáků.",

@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Maďarska
 
-Stav k 18. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
+Stav k 23. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -15,7 +15,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 5 | Matyóföld, Bükkalja a Mátraalja | **Matyóové:** K Horní zemi · K okraji Alföldu<br>**Mátraalja:** Užší, místní význam · Širší význam<br>**Emőd:** Do Bükkalje · Do Borsodi Mezőség |
 | 6 | Sárköz a Mezőföld | **Sárköz:** K Zadunají · K Podunají a Alföldu<br>**Mezőföld:** Zeměpisně Alföld · Kulturně Zadunají · Kulturně blízko Alföldu |
 | 7 | Őrség, Vendvidék, Göcsej a Hetés | **Őrség:** 18 historických obcí · 21 dnešních obcí<br>**Vendvidék:** Šest obcí a části Szentgotthárdu · Širší okruh · Část slovinského jazykového území<br>**Hetés:** Čtyři obce v dnešním Maďarsku · Sedmnáct obcí · Jedenáct vsí mezi potoky Kebele a Lendva · Osmnáct vsí<br>**Göcsej:** Bez ostré hranice · 52 obcí |
-| 8 | Rábaköz a Tóköz | **Tárnokréti, Rábcakapi a Farád:** K Tóközu · K Rábaközu<br>**Rozsah Rábaköze:** Mezi Rábou, Hanságem a Nagyerdő<br>**Společné jméno Vízköz:** Tóköz se Szigetközem a Csilizközem |
+| 8 | Rábaköz a Tóköz | **Tárnokréti, Rábcakapi a Farád:** K Tóközu · K Rábaközu<br>**Rozsah Rábaközu:** Mezi Rábou, Hanságem a lesem Nagyerdő<br>**Společné jméno Vízköz:** Tóköz se Szigetközem a Csilizközem |
 | 9 | Ormánság | 45 reformovaných maďarských vsí · 22 až 45 obcí · 52 obcí<br>**Drávaszabolcs, Drávapalkonya a Márfa:** K Ormánságu · Mimo Ormánság |
 | 10 | Belső-Somogy, Külső-Somogy a Zselic | **Marcali:** Ke kraji Külső-Somogy (vnější) · Ke kraji Belső-Somogy (vnitřní)<br>**Zselic:** Lesnatá pahorkatina mezi župami Somogy a Baranya · 52 obcí i s městy<br>**Údolí Kaposu:** Samostatné Víz mente |
 | 11 | Völgység a baranyský Hegyhát | **Obce v severní Baranyi:** K Völgységu · K Hegyhátu<br>**Zomba:** K Völgységu · Mimo Völgység<br>**Hegyhát v Tolně:** Hegyhát tolnaský i baranyský · Hegyhát a Völgység spolu |
@@ -23,7 +23,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 13 | Kalocsai Sárköz | Od Géderlaku po Szeremle · 24 obcí<br>**Dunapataj a Uszód:** Zvláštní reformované obce |
 | 14 | Nagykunság a Tiszazug | **Nagykunság:** Šest obcí samosprávy · Širší kraj po roce 1876 · I obce na kumánských pustách<br>**Tiszazug:** Šest obcí · Dvanáct obcí |
 | 15 | Hajdúság a Hortobágy | **Hajdúság:** Šest hajduckých měst · Celá župa Hajdú (1876–1950) · I Polgár<br>**Hortobágy:** Pastviny kolem řeky<br>**Karcag a Kunmadaras:** Nagykunság, zčásti Hortobágy |
-| 16 | Tokaj-Hegyalja, Taktaköz a Bodrogköz | **Tarcal a Tokaj:** K Tokaj-Hegyalji · K Taktaközu<br>**Rozsah Tokaj-Hegyalje:** Městečka a německé osady · 27 obcí vinařské oblasti<br>**Zalkod, Kenézlő a Viss:** Zvláštní část Bodrogzug<br>**Sárospatak a Sátoraljaújhely:** K Tokaj-Hegyalji, na okraji Bodrogköze |
+| 16 | Tokaj-Hegyalja, Taktaköz a Bodrogköz | **Tarcal a Tokaj:** K Tokaj-Hegyalji · K Taktaközu<br>**Rozsah Tokaj-Hegyalje:** Městečka a německé osady · 27 obcí vinařské oblasti<br>**Zalkod, Kenézlő a Viss:** Zvláštní část Bodrogzug<br>**Sárospatak a Sátoraljaújhely:** K Tokaj-Hegyalji, na okraji Bodrogközu |
 | 17 | Nyírség, Rétköz, Szatmár a Bereg | **Nyírség a Rétköz:** Rétköz jako bývalá bažina · Pět obcí v obou výčtech<br>**Nyírség a Szatmár:** K Nyírségu · K Szatmáru<br>**Bereg:** Jen pravý břeh Tisy · Okres Vásárosnamény<br>**Vnitřní členění Szatmáru:** Tiszahát, Erdőhát, Szamoshát a Túrhát |
 
 ## 1. Okolí Pešti a předhůří Mátry a Bükku
@@ -57,7 +57,7 @@ Pás od Budapešti po Miskolc leží mezi rovinou a horami. Hranici Horní země
 ### Co ukazují mapy
 
 - **Mapa B. Borsose (2024)** kreslí střední regiony bez hraniční čáry, barva každého regionu k okraji bledne. Předhůří od Vácu po Mezőkövesd má v jednom regionu, Budapešť dělí mezi tři velké regiony.
-- **Naše mapa** se tu řídí Borsosovou mapou; Budapešť je na ní celá v regionu Észak-alföldi peremvidék.
+- **Tato mapa** se tu řídí Borsosovou mapou; Budapešť je na ní celá v regionu Észak-alföldi peremvidék.
 
 ### Po obcích
 
@@ -101,7 +101,7 @@ Kraj na horní Tise s Nyírségem, Szatmárem a Beregem se od zbytku Alföldu li
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na naší mapě jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg.
+- **Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na této mapě jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg.
 
 ### Po obcích
 
@@ -138,7 +138,7 @@ Malá uherská nížina kolem Győru leží na pravém břehu Dunaje, tedy země
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na naší mapě.
+- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na této mapě.
 
 ### Po obcích
 
@@ -177,7 +177,7 @@ Jménem Palócové se označují maďarští rolníci v kotlinách severně od M
 
 **Asi 50 obcí kolem Ózdu**
 
-- Maďarský národopisný lexikon (heslo 1-588) klade skupinu Barkó na pomezí čtyř žup mezi Slanou (Sajó) a prameny Zagyvy. Z dnešních obcí jmenuje Ózd a Hangony. Obce po jedné mapuje monografie A. Paládiho-Kovácse *A Barkóság és népe* (1982), volně dostupná není.
+- Maďarský národopisný lexikon (heslo 1-588) klade skupinu Barkó na pomezí čtyř žup mezi Slanou (Sajó) a prameny Zagyvy. Z dnešních obcí jmenuje Ózd a Hangony. Obce po jedné mapuje monografie A. Paládiho-Kovácse *A Barkóság és népe* (1982).
 
 **Větev Palóců**
 
@@ -249,7 +249,7 @@ Pod Mátrou a Bükkem je několik malých krajů. O jejich jádru se prameny vě
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na naší mapě vyznačený uvnitř něj. Parád na severní straně Mátry je na obou mapách v sousedním regionu Nyugat- és Közép-Felföld.
+- **Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na této mapě vyznačený uvnitř něj. Parád na severní straně Mátry je na obou mapách v sousedním regionu Nyugat- és Közép-Felföld.
 
 ### Po obcích
 
@@ -305,7 +305,7 @@ Dunaj se bere za kulturní hranici Zadunají a Alföldu. Dva kraje na jeho prav�
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na naší mapě je proto v regionu Kiskunság és Duna mente.
+- **Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na této mapě je proto v regionu Kiskunság és Duna mente.
 
 ### Po obcích
 
@@ -384,7 +384,7 @@ V jihozápadním cípu Maďarska leží těsně vedle sebe čtyři známé malé
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na naší mapě podle soupisů obcí v pramenech.
+- **Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na této mapě podle soupisů obcí v pramenech.
 
 ### Po obcích
 
@@ -426,11 +426,11 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 
 **K Rábaközu**
 
-- Maďarská Wikipedie je zahrnuje do výčtu 64 obcí Rábaköze a jádro od okraje nerozlišuje.
+- Maďarská Wikipedie je zahrnuje do výčtu 64 obcí Rábaközu a jádro od okraje nerozlišuje.
 
-### Rozsah Rábaköze
+### Rozsah Rábaközu
 
-**Mezi Rábou, Hanságem a Nagyerdő**
+**Mezi Rábou, Hanságem a lesem Nagyerdő**
 
 - Maďarský národopisný lexikon (heslo 4-809) ho klade do Šoproňské župy se středisky Kapuvár a Csorna, obce nevypočítává.
 
@@ -442,7 +442,7 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na naší mapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není.
+- **Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na této mapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není.
 
 ### Po obcích
 
@@ -451,8 +451,8 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 | Farád | Kisalföld és Nyugat-Dunántúl | Tóköz (lexikon) i Rábaköz (Wikipedie) |
 | Rábcakapi | Kisalföld és Nyugat-Dunántúl | Tóköz (lexikon) i Rábaköz (Wikipedie) |
 | Tárnokréti | Kisalföld és Nyugat-Dunántúl | Tóköz (lexikon) i Rábaköz (Wikipedie) |
-| Csorna | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaköze |
-| Kapuvár | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaköze |
+| Csorna | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaközu |
+| Kapuvár | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaközu |
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích.
 
@@ -485,7 +485,7 @@ Ormánság v jihozápadní Baranyi patří k nejznámějším malým krajům. Vy
 
 ### Co ukazují mapy
 
-- **Naše mapa** vyznačuje 39 obcí, na kterých se shodnou oba soupisy. Borsosova mapa Ormánság barvou neodlišuje.
+- **Tato mapa** vyznačuje 39 obcí, na kterých se shodnou oba soupisy. Borsosova mapa Ormánság barvou neodlišuje.
 
 ### Po obcích
 
@@ -544,7 +544,7 @@ Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Ka
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na naší mapě je vyznačený Zselic bez tří okrajových měst.
+- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na této mapě je vyznačený Zselic bez tří okrajových měst.
 
 ### Po obcích
 
@@ -604,7 +604,7 @@ Völgység v Tolně a Hegyhát v severní Baranyi na sebe plynule navazují. Pra
 
 ### Co ukazují mapy
 
-- **Naše mapa** vyznačuje jako Völgység jen dvanáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce.
+- **Tato mapa** vyznačuje jako Völgység jen dvanáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce.
 
 ### Po obcích
 
@@ -647,7 +647,7 @@ Malá Kumánie vznikla jako samosprávný obvod Kumánů. Dnes se tím jménem �
 ### Co ukazují mapy
 
 - **Mapa B. Borsose (2024)** rozděluje obce širšího Kiskunságu mezi region Kiskunság és Duna mente, jih s okolím Szegedu a na severovýchodě region Jászság és Közép-Tisza mente. Tři města dělí: Kecskemét má v Kiskunságu, Cegléd a Nagykőrös u Jászságu.
-- **Naše mapa** Kiskunság jako malý kraj nevyznačuje, protože soupis obcí někdejšího obvodu v použitých pramenech chybí. Kiskunfélegyháza a Kiskunmajsa jsou na ní i na Borsosově mapě v regionu Kiskunság és Duna mente.
+- **Tato mapa** Kiskunság jako malý kraj nevyznačuje, protože soupis obcí někdejšího obvodu v použitých pramenech chybí. Kiskunfélegyháza a Kiskunmajsa jsou na ní i na Borsosově mapě v regionu Kiskunság és Duna mente.
 
 ### Po obcích
 
@@ -689,7 +689,7 @@ Okolí Kalocsy na levém břehu Dunaje proslavily výšivky a malování skupiny
 
 ### Co ukazují mapy
 
-- **Naše mapa** vyznačuje pět obcí, které lexikon spojuje se skupinou poták. Mapa B. Borsose (2024) má celé Podunají v jednom regionu.
+- **Tato mapa** vyznačuje pět obcí, které lexikon spojuje se skupinou poták. Mapa B. Borsose (2024) má celé Podunají v jednom regionu.
 
 ### Po obcích
 
@@ -740,7 +740,7 @@ Velká Kumánie byla podobně jako Kiskunság samosprávným obvodem. Na jihu so
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na naší mapě v Nagykunságu.
+- **Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na této mapě v Nagykunságu.
 
 ### Po obcích
 
@@ -805,7 +805,7 @@ Hajdúság dostal jméno podle měst, která získali hajduci výsadami. Pozděj
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Naše mapa vyznačuje šest hajduckých měst; ta spolu nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, na naší je v jednom regionu s ostatními hajduckými městy.
+- **Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Tato mapa vyznačuje šest hajduckých měst; ta spolu nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, tady je v jednom regionu s ostatními hajduckými městy.
 
 ### Po obcích
 
@@ -840,7 +840,7 @@ U Tokaje se setkávají vinařské kopce s nížinami podél Bodrogu, Takty a Ti
 
 **K Taktaközu**
 
-- Maďarská Wikipedie je uvádí mezi důležitými obcemi Taktaköze.
+- Maďarská Wikipedie je uvádí mezi důležitými obcemi Taktaközu.
 - Podle lexikonu (heslo 5-317) leží zemplínské obce při Taktě mimo něj, jejich katastry do něj ale zasahují.
 
 ### Rozsah Tokaj-Hegyalje
@@ -857,18 +857,18 @@ U Tokaje se setkávají vinařské kopce s nížinami podél Bodrogu, Takty a Ti
 
 **Zvláštní část Bodrogzug**
 
-- Maďarský národopisný lexikon (heslo 1-804) je odlišuje jako jihozápadní cíp Bodrogköze, který patřil k Szabolcsi, ne k Zemplínu.
+- Maďarský národopisný lexikon (heslo 1-804) je odlišuje jako jihozápadní cíp Bodrogközu, který patřil k Szabolcsi, ne k Zemplínu.
 
 ### Sárospatak a Sátoraljaújhely
 
-**K Tokaj-Hegyalji, na okraji Bodrogköze**
+**K Tokaj-Hegyalji, na okraji Bodrogközu**
 
 - Patří k hegyaljaským městečkům, pro Bodrogköz byly podle lexikonu trhovými středisky.
 
 ### Co ukazují mapy
 
 - **Mapa B. Borsose (2024)** vede mezi kopci a nížinou hranici velkých regionů, Horní země a severovýchodu Alföldu. Tokaj a Tarcal na ní mají barvu severovýchodu, Taktaharkány a Tiszalúc barvu Horní země.
-- **Naše mapa** nechává každý z těchto malých krajů celý v jednom regionu: Tokaj-Hegyalja v regionu Kelet-Felföld, Taktaköz a Bodrogköz v regionu Nyírség és környéke.
+- **Tato mapa** nechává každý z těchto malých krajů celý v jednom regionu: Tokaj-Hegyalja v regionu Kelet-Felföld, Taktaköz a Bodrogköz v regionu Nyírség és környéke.
 
 ### Po obcích
 
@@ -876,8 +876,8 @@ U Tokaje se setkávají vinařské kopce s nížinami podél Bodrogu, Takty a Ti
 |---|---|---|
 | Tarcal | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja (lexikon); Taktaköz (Wikipedie) |
 | Tokaj | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja (lexikon); Taktaköz (Wikipedie) |
-| Sárospatak | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja; střediska na okraji Bodrogköze |
-| Sátoraljaújhely | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja; střediska na okraji Bodrogköze |
+| Sárospatak | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja; střediska na okraji Bodrogközu |
+| Sátoraljaújhely | Kelet-Felföld (Tokaj-Hegyalja) | Tokaj-Hegyalja; střediska na okraji Bodrogközu |
 | Prügy | Nyírség és környéke (Taktaköz) | Taktaköz (lexikon) |
 | Taktaharkány | Nyírség és környéke (Taktaköz) | Taktaköz (lexikon) |
 | Tiszalúc | Nyírség és környéke (Taktaköz) | Taktaköz (lexikon) |
@@ -900,7 +900,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 **Pět obcí v obou výčtech**
 
-- Maďarská Wikipedie uvádí Dombrád, Kemecse, Kótaj, Nyírbogdány a Rétközberencs v Rétközi i v Nyírségu.
+- Maďarská Wikipedie uvádí Dombrád, Kemecse, Kótaj, Nyírbogdány a Rétközberencs v Rétközu i v Nyírségu.
 
 ### Nyírség a Szatmár (Mérk, Vállaj, Nagyecsed)
 
@@ -911,7 +911,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 **K Szatmáru**
 
 - Nagyecsed a Vállaj uvádí tatáž encyklopedie i na Szatmárské rovině.
-- Na Borsosově i na naší mapě jsou všechny tři v barvě Szatmáru.
+- Na Borsosově i na této mapě jsou všechny tři v barvě Szatmáru.
 
 ### Bereg
 
@@ -931,7 +931,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na naší mapě. Naše mapa řadí všech pět obcí uvedených v obou výčtech do Rétköze.
+- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na této mapě. Tato mapa řadí všech pět obcí uvedených v obou výčtech do Rétközu.
 
 ### Po obcích
 

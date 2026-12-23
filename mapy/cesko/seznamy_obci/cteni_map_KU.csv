@@ -1,7 +1,8 @@
 # Strojové čtení mapy J. Vařeky, Národopisné oblasti Čech (Národopisná encyklopedie 2007), po katastrech
 # (skripty/cti_mapy.py). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.
 # Orientační: mapa je v malém měřítku a vybarvených má jen osm oblastí, sloupec *_podil = podíl převažující barvy.
-# Šrafované hornické celky jsou doplněné ručně. Nejsou to údaje autora mapy; licence projektu se na tyto sloupce nevztahuje.
+# Šrafované hornické celky a čtyři katastry na okraji barevné plochy (Klenčí pod Čerchovem, Chodov u Domažlic, Pištín, Dívčice)
+# jsou doplněné ručně. Nejsou to údaje autora mapy; licence projektu se na tyto sloupce nevztahuje.
 KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 600521,Aš,Aš,Cheb,mimo vybarvení,1.0
 600857,Banín,Banín,Svitavy,mimo vybarvení,1.0

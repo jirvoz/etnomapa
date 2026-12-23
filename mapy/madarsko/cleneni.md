@@ -266,7 +266,7 @@ Z 90 Kósových malých krajů jich asi 45 leží celé v dnešním Maďarsku a 
 | Hanság | 2.1.06 | Nízké bažinaté území mezi Fertő-vidékem, Rábaközem, Tóközem a Mošonskou rovinou; severozápad je v Rakousku. | krajina (bažina), okolní kraje | 2-1067.html |
 | Fertő-vidék | (u Borsose jen v hesle o Kisalföldu) | Širší okolí Neziderského jezera v bývalých župách Sopron a Moson; větší severní část je v Rakousku. | jezero, župy | 2-290.html |
 | Rábaköz | 2.1.07 | Nízké území mezi Rábou, Hanságem a Nagyerdő v bývalé Sopronské župě, historické i živé lidové jméno; centrum Kapuvár. | řeka, okolní kraje | 4-809.html |
-| Tóköz | (v 2.1) | Rovina severovýchodně od Rábaköze u Hanságu, se starými rameny Ráby, Rábce a Mošonského Dunaje. | řeky, okolní kraje | 5-689.html |
+| Tóköz | (v 2.1) | Rovina severovýchodně od Rábaközu u Hanságu, se starými rameny Ráby, Rábce a Mošonského Dunaje. | řeky, okolní kraje | 5-689.html |
 | „Bakony előtere“ (Sokoróalja, Győri puszták) | 2.1.08 | Sokoróalja: okolí pahorkatiny Sokoró, zhruba mezi železnicí Győr–Pápa a silnicí Győr–Székesfehérvár, včetně okolí Pannonhalmy; jméno žilo i jako název okresu (Sokoróalji járás). | okres, dopravní linie | 4-1260.html, 4-1259.html |
 | Kemeneshát, Kemenesalja | 2.1.09 | Kemenesalja: území na východ od hřbetu Kemeneshát mezi Rábou, Zalou a Marcalem; obce leží na úpatí hřbetu. | řeky, hřbet | 3-259.html, 3-260.html |
 | „Rábántúl“ | 2.1.10 | Jméno zeměpisné, ne lidové (v uvozovkách u Borsose); území v župě Vas na pravém břehu Ráby. MNL samostatné heslo nemá. | – | – |
@@ -349,7 +349,7 @@ Pozor: Bükkalja, matyók a Mátraalja leží na hranici; u Kósy spadá „Mát
 | Nyírség | 1.07.4 | Rozsáhlá písčina na severu Tiszántúlu mezi Tisou, Hortobágyem, Hajdúságem, Sárrétem, Érmellékem, Ecsedi-láp a Krasnou. | půda, okolní kraje | 4-116.html |
 | Rétköz | 1.07.2 | Nížina na severu Szabolcse mezi Tisou a písky Nyírségu; bažina v chotářích 28–30 obcí. | řeka, výčet obcí | 4-934.html |
 | Bodrogköz | 1.07.1 (částečně) | Rovina mezi Bodrogem a Tisou, na severu ohraničená Latorcou; severní část na Slovensku. | řeky | 1-801.html |
-| Bodrogzug | (1.07.1) | Jihozápadní konec Bodrogköze (Zalkod, Kenézlő, Viss a bodrogközské okraje hegyaljaských obcí po Tokaj); patřil k Szabolcsi, ne k Zemplénu. | řeky, historická župa | 1-804.html |
+| Bodrogzug | (1.07.1) | Jihozápadní konec Bodrogközu (Zalkod, Kenézlő, Viss a bodrogközské okraje hegyaljaských obcí po Tokaj); patřil k Szabolcsi, ne k Zemplénu. | řeky, historická župa | 1-804.html |
 | Taktaköz | (1.07 nebo 1.09.5, nejisté) | Území mezi Taktou a Tisou; dnes v župě Borsod-Abaúj-Zemplén, dříve skoro celé v Szabolcsi. | řeky | 5-317.html |
 | Szabolcsi Tiszahát | (1.07) | Levý břeh Tisy mezi Tiszaeszlárem a Polgárem. | řeka | 5-649.html |
 | „Kárpátalja“ (Bereg, Ugocsa, Ung) | 1.07.3 (částečně) | V Maďarsku jen Beregi Tiszahát: pravý břeh Tisy naproti szatmárskému Tiszahátu na jihu a východě Beregské roviny. | řeka | 5-649.html |

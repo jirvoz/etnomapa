@@ -208,7 +208,7 @@ skeny ani plné čtení do gitu nepatří.
 2. **Zařazení obcí v mapě určuje její autor.** Je zapsané v `navrh_regionu_rucni_opravy.csv`; bez pokynu autora ho neměnit.
    **Sporná území se popisují neutrálně.** Na webu a v `sporne_body/` jsou jen různé názory na rozdělení: kdo je zastává
    a o co se opírá. Nepatří tam doporučení, míra jistoty, stav ani rozhodnutí autora mapy. Jak je území nakreslené, ukazuje
-   detail mapy a sloupec „v mapě“. Území jsou číslovaná průběžně (1–12); stejná čísla používají poznámky
+   detail mapy a sloupec „v mapě“. Území jsou na každé mapě číslovaná průběžně; u Slovácka stejná čísla používají poznámky
    v `navrh_regionu_rucni_opravy.csv`.
 3. **Stahování.** Každý podklad patří do vlastní složky se záznamem `ZDROJ.txt`: URL, licence, datum,
    co soubor obsahuje. Data pro celou ČR patří do `gis/`, data ve výřezu jedné mapy do `mapy/<mapa>/gis/`, literatura

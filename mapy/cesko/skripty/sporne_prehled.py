@@ -19,10 +19,11 @@ CTENI_HLAVICKA = [
     "# Strojové čtení mapy J. Vařeky, Národopisné oblasti Čech (Národopisná encyklopedie 2007), po katastrech",
     "# (skripty/cti_mapy.py). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.",
     "# Orientační: mapa je v malém měřítku a vybarvených má jen osm oblastí, sloupec *_podil = podíl převažující barvy.",
-    "# Šrafované hornické celky jsou doplněné ručně. Nejsou to údaje autora mapy; licence projektu se na tyto sloupce nevztahuje.",
+    "# Šrafované hornické celky a čtyři katastry na okraji barevné plochy (Klenčí pod Čerchovem, Chodov u Domažlic, Pištín, Dívčice)",
+    "# jsou doplněné ručně. Nejsou to údaje autora mapy; licence projektu se na tyto sloupce nevztahuje.",
 ]
 
-# Ruční doplnění: šrafované hornické celky čte strojové čtení jako místo bez barvy.
+# Ruční doplnění: šrafované hornické celky vycházejí ve strojovém čtení jako místo bez barvy.
 SRAFY = {**dict.fromkeys(["Chomutov I", "Dolní Litvínov", "Most I", "Duchcov", "Teplice", "Ústí nad Labem"], "hornický revír (šrafa)"),
          "Sokolov": "Chebsko, hornický celek (šrafa)",
          # body na samém okraji plochy, které čtení po katastrech mine
@@ -311,8 +312,9 @@ BODY = [
             (["k:Lutová", "k:Domanín u Třeboně"], "jižní okraj širokého vymezení"),
             (["k:Kardašova Řečice", "k:Deštná u Jindřichova Hradce", "k:Jindřichův Hradec"], "východní dosah širokého vymezení"),
             (["k:Netolice"], "západní dosah širokého vymezení; dosah doudlebského kroje"),
-            (["k:Dívčice", "k:Hlavatce u Českých Budějovic", "k:Mydlovary u Dívčic", "k:Pašice", "k:Pištín", "k:Plástovice",
-              "k:Sedlec u Českých Budějovic"], "devět vsí Zbudovských blat"),
+            (["k:Hlavatce u Českých Budějovic", "k:Mydlovary u Dívčic", "k:Pašice", "k:Pištín", "k:Plástovice",
+              "k:Sedlec u Českých Budějovic"], "z devíti vsí Zbudovských blat"),
+            (["k:Dívčice"], "v katastru leží Česká Lhota, Novosedly a Zbudov, tři z devíti vsí Zbudovských blat"),
             (["k:Mahouš", "k:Malé Chrášťany", "k:Olešník", "k:Vlhlavy", "k:Zaliny"], "stavby podle zbudovských vzorů")]),
     dict(
         kod="09_doudlebsko", cislo="9", nazev="Doudlebsko",
@@ -446,8 +448,8 @@ BODY = [
                 ("K Horácku",
                  ["Z. Jelínková (NÚLK, Horácko) popisuje Jihlavsko jako „kraj skřipáků“, který přesahuje do Čech ke Štokům a Havlíčkovu Brodu."]),
                 ("Německý jazykový ostrov",
-                 ["Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) Jihlavsko z Horácka vyčleňuje. Zachycuje ale jen "
-                  "moravskou stranu, o Štokách nevypovídá."])])],
+                 ["Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) Jihlavsko z Horácka vyčleňuje. Mapka "
+                  "zachycuje jen moravskou stranu."])])],
         mapy=["**J. Vařeka (Národopisná encyklopedie 2007):** České Horácko je pás podél zemské hranice, zhruba polovina zdejšího. Pelhřimov, Humpolec "
               "a Chotěboř leží na jeho okraji. Severně od Humpolce píše jméno Voplešácko, mezi Humpolcem a Pelhřimovem Zálesí, "
               "obojí bez vlastní plochy.",

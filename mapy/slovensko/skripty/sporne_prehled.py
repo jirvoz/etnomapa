@@ -127,7 +127,7 @@ BODY = [
             ("Hranice se Záhorím", [
                 ("Přibližná čára Jablonica – Prietrž – Turá Lúka – Vrbovce",
                  ["Uvádějí ji shodně kapitoly o Myjavsku i o Záhorí (2012, s. 175 a 382)."])])],
-        mapy=["**Obě členění na našich mapách** se tu shodují, liší se jen jména: Myjavsko a Kopanice, Trenčiansko a Stredné Považie."],
+        mapy=["**Obě mapy** se tu shodují, liší se jen jména: Myjavsko a Kopanice, Trenčiansko a Stredné Považie."],
         vyrez=(["k:Myjava", "k:Vrbovce", "k:Moravské Lieskové", "k:Čachtice", "k:Jablonica", "k:Bošáca", "k:Horná Súča"], 4),
         ku=[(["k:Stará Turá"], "Myjavsko (2012); roku 1910 okres Nové Mesto nad Váhom"),
             (["k:Lubina", "k:Dolné Bzince", "k:Horné Bzince", "k:Hrušové"], "roku 1910 okres Nové Mesto nad Váhom"),
@@ -205,8 +205,7 @@ BODY = [
                 ("K Podunajsku", [f"Tak je řadí {DNES}."])]),
             ("Podle kroje", [
                 ("Oblast krátkých sukní na dolním Hronu",
-                 ["Program obce Bruty (s. 9) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy. "
-                  "Kroj tu tedy přecházel župní hranici."])])],
+                 ["Program obce Bruty (s. 9) k ní počítá Pavlovou a Sikeničku z Hontu i Bruty, Bíňu, Kamenný Most a Kamenín z Ostrihomské župy."])])],
         mapy=["**Mapa podle členění z roku 2025** spojuje obě strany Hronu do Podunajska."],
         vyrez=(["k:Štúrovo", "k:Salka", "k:Pavlová", "k:Bruty", "k:Farná|Levice", "k:Veľké Ludince"], 5),
         ku=[(["k:Bajtava", "k:Chľaba", "k:Kamenica nad Hronom", "k:Leľa", "k:Salka", "k:Malé Kosihy"], "roku 1910 Hontianská župa"),
@@ -427,7 +426,7 @@ BODY = [
               "a Beňatina byly roku 1910 v okrese Sobrance v Užské župě (s. 853)."]),
             ("Starší farní vazba na sever",
              ["Soupis z roku 1746 uvádí Inovce jako mateřskou farnost Hrabové Roztoky, která leží v Horním Zemplíně."])])],
-        mapy=["**Obě členění na našich mapách** tu vedou stejnou hranici."],
+        mapy=["**Obě mapy** tu vedou stejnou hranici."],
         vyrez=(["k:Ruská Bystrá", "k:Beňatina", "k:Hrabová Roztoka", "k:Podhoroď", "k:Ruský Hrabovec"], 6),
         ku=[(["k:Ruská Bystrá"], "zmíněná u Horního Zemplína (2012); farnost Ruský Hrabovec"),
             (["k:Ruský Hrabovec"], "roku 1910 okres Snina"),

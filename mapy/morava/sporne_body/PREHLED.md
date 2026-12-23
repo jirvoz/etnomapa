@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Moravy a Slezska
 
-Stav k 16. 12. 2026. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
+Stav k 23. 12. 2026. Území, na jejichž zařazení se prameny o národopisném členění Moravy a Slezska neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí detail a sloupec „v mapě“. Okraje Slovácka popisuje [přehled u jeho mapy](../../slovacko/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -8,8 +8,8 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 
 | č. | území | názory v pramenech |
 |---|---|---|
-| 1 | Horácko a Podhorácko | **Je Podhorácko samostatná oblast?:** Podhorácko zvlášť, s hranicí vůči Horácku · Horácko s Podhoráckem dohromady · Podhorácko jako přechod k Hané<br>**Vnitřní členění:** Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý · Jihlavsko jako zvláštní část Horácka |
-| 2 | Brněnsko | **Má Brněnsko vlastní ráz?:** Osobitá oblast, „kraj brněnských Hanáků“ · Umělé jméno pro přechodné pásmo<br>**Rozsah:** Užší: Brno a nejbližší okolí · Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím · Nejširší: i se Svitavskem a Moravskotřebovskem · Okolí Brna jako okraj velké Hané |
+| 1 | Horácko a Podhorácko | **Samostatnost Podhorácka:** Podhorácko zvlášť, s hranicí vůči Horácku · Horácko s Podhoráckem dohromady · Podhorácko jako přechod k Hané<br>**Vnitřní členění:** Třebíčsko, Náměšťsko a Velkobítešsko jako jeden celek, jih jako druhý · Jihlavsko jako zvláštní část Horácka |
+| 2 | Brněnsko | **Ráz Brněnska:** Osobitá oblast, „kraj brněnských Hanáků“ · Umělé jméno pro přechodné pásmo<br>**Rozsah:** Užší: Brno a nejbližší okolí · Širší: až k Vyškovu, Slavkovu, Kloboukám a Ivančicím · Nejširší: i se Svitavskem a Moravskotřebovskem · Okolí Brna jako okraj velké Hané |
 | 3 | Malá Haná a Drahanská vrchovina | **Malá Haná a vrchovina:** Jedna oblast s rovinnou a horskou částí · Drahanská vrchovina zvlášť · Malá Haná k Podhorácku nebo k Hané<br>**Okraje:** Letovicko a Blanensko jako Posvitaví · Letovicko k Malé Hané, Adamov a Křtiny k Brněnsku · Plumlovsko k Drahanské vrchovině · Plumlovsko k Hané |
 | 4 | Rozsah Hané a její sever | **Celá Haná:** Úzké jádro · Střední Haná s pevnými hranicemi · Velká Haná<br>**Sever: Zábřežsko, Mohelnicko a Šumpersko:** Součást Hané · Horní Haná zvlášť, Šumpersko mimo ni<br>**Vyškovsko:** K Hané, nebo mimo ni |
 | 5 | Okraje Hřebečska: Mohelnicko a brodecký ostrov u Konice | **Vsi u Mohelnice:** K Hřebečsku · K Horní Hané<br>**Brodecko u Konice:** Samostatný ostrov mezi Hanou a Hřebečskem · Část Hřebečska |
@@ -26,7 +26,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 
 Jihozápad Moravy od Kunštátu a Tišnova přes Velké Meziříčí a Třebíč po Moravské Budějovice. Prameny se liší v tom, zda je Podhorácko samostatná oblast, východní část Horácka, nebo přechod k Hané, a kudy mezi nimi vést hranici.
 
-### Je Podhorácko samostatná oblast?
+### Samostatnost Podhorácka
 
 **Podhorácko zvlášť, s hranicí vůči Horácku**
 
@@ -92,7 +92,7 @@ Podrobné prameny: [../cesko/okraje.md](../../cesko/okraje.md), oddíl Morava a 
 
 Okolí Brna leží mezi Hanou, Podhoráckem a Slováckem. Prameny se neshodnou, zda jde o svébytnou oblast, ani na jejím rozsahu: někdy je to jen město s předměstími, jindy celý kruh od Rosic po Vyškov a Klobouky.
 
-### Má Brněnsko vlastní ráz?
+### Ráz Brněnska
 
 **Osobitá oblast, „kraj brněnských Hanáků“**
 

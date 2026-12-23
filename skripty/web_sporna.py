@@ -117,8 +117,11 @@ def oddil(su, uvod, dal):
 
 
 def podstranky(su, uvod):
-    pozn = ("Sloupce " + " a ".join(f"„{n}“" for _, n in su.cteni) + " jsou strojově přečtené z georeferencovaných map a jsou "
-            "orientační; číslo v závorce je podíl převažující barvy, pokud je pod 0,6" + su.cteni_pozn + ".") if su.cteni else ""
+    jeden = len(su.cteni) == 1
+    pozn = (("Sloupec " if jeden else "Sloupce ") + " a ".join(f"„{n}“" for _, n in su.cteni) +
+            (" je strojově přečtený z georeferencované mapy a je orientační;" if jeden else
+             " jsou strojově přečtené z georeferencovaných map a jsou orientační;") +
+            " číslo v závorce je podíl převažující barvy, pokud je pod 0,6" + su.cteni_pozn + ".") if su.cteni else ""
     souhrn = f"{su.jednotka[2][0].upper()}{su.jednotka[2][1:]}: zařazení v mapě a co uvádějí prameny"
     return [podstranka(su.mapa, su.body, uvod,
                        [clanek(su.mapa, su.body, b, su.tabulka(b), souhrn, pozn, su.jednotka[2]) for b in su.body])]

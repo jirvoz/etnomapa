@@ -46,7 +46,7 @@ BODY = [
                  [f"{MNL} (heslo 5-412) tak popisuje pahorkatinu podél Tápió a jmenuje v ní Nagykátu, Tápiószele, Tápiógyörgye a Újszász."])])],
         mapy=["**Mapa B. Borsose (2024)** kreslí střední regiony bez hraniční čáry, barva každého regionu k okraji bledne. Předhůří od Vácu po "
               "Mezőkövesd má v jednom regionu, Budapešť dělí mezi tři velké regiony.",
-              "**Naše mapa** se tu řídí Borsosovou mapou; Budapešť je na ní celá v regionu Észak-alföldi peremvidék."],
+              "**Tato mapa** se tu řídí Borsosovou mapou; Budapešť je na ní celá v regionu Észak-alföldi peremvidék."],
         vyrez=(["Budapest", "Vác", "Ócsa", "Nagykáta", "Újszász", "Gyöngyös", "Mezőkövesd", "Miskolc"], 8),
         ku=[(["Budapest"], "styk tří velkých krajů (Borsos); severní okraj Alföldu (Kósa)"),
             (["Vác", "Gödöllő", "Ócsa"], "pešťské okolí (lexikon)"),
@@ -68,7 +68,7 @@ BODY = [
               "obyvatelstvo tu je od středověku kontinuální, zatímco ve středním Potisí ho za turecké vlády silně ubylo."])]),
             ("Debrecín", [
                 ("Středisko Alföldu", ["Kósa ho i s okolím počítá k centrům velkého kraje. Borsosova linie vede přímo kolem něj."])])],
-        mapy=["**Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na naší mapě jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg."],
+        mapy=["**Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na této mapě jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg."],
         vyrez=(["Miskolc", "Debrecen", "Nyíregyháza", "Vásárosnamény", "Tiszabecs", "Tokaj"], 6),
         ku=[(["Miskolc", "Debrecen"], "body Borsosovy linie"),
             (["Nyíregyháza", "Mátészalka"], "Nyírség a okolí (Kósa: část Alföldu)"),
@@ -89,7 +89,7 @@ BODY = [
             ("Původ pojmu", [
                 ("Novější jméno",
                  ["Podle lexikonu vznikl kraj jako pojem až v 18. století. Uvnitř se rozlišují starší vodní kraje, například Szigetköz, Rábaköz a Tóköz."])])],
-        mapy=["**Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na naší mapě."],
+        mapy=["**Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na této mapě."],
         vyrez=(["Mosonmagyaróvár", "Sopron", "Győr", "Komárom", "Kapuvár", "Pápa"], 8),
         ku=[(["Mosonmagyaróvár"], "bývalá župa Moson; Kisalföld podle lexikonu"),
             (["Győr", "Komárom"], "bývalé župy Győr a Komárom; Kisalföld podle lexikonu"),
@@ -112,7 +112,7 @@ BODY = [
             ("Barkóság", [
                 ("Asi 50 obcí kolem Ózdu",
                  [f"{MNL} (heslo 1-588) klade skupinu Barkó na pomezí čtyř žup mezi Slanou (Sajó) a prameny Zagyvy. Z dnešních obcí jmenuje Ózd a Hangony. "
-                  "Obce po jedné mapuje monografie A. Paládiho-Kovácse *A Barkóság és népe* (1982), volně dostupná není."]),
+                  "Obce po jedné mapuje monografie A. Paládiho-Kovácse *A Barkóság és népe* (1982)."]),
                 ("Větev Palóců",
                  ["Podle téhož hesla je maďarský národopis často probíral spolu s Palóci nebo jako jejich větev. Balassa a Ortutay píšou, že je "
                   "někteří za část Palóců pokládají."])]),
@@ -146,7 +146,7 @@ BODY = [
             ("Emőd", [
                 ("Do Bükkalje", [f"{MNL} (heslo 1-1072) ho jmenuje spolu s obcemi Cserépfalu a Sály."]),
                 ("Do Borsodi Mezőség", [f"{WIKI} ho uvádí mezi obcemi roviny."])])],
-        mapy=["**Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na naší mapě vyznačený uvnitř něj. "
+        mapy=["**Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na této mapě vyznačený uvnitř něj. "
               "Parád na severní straně Mátry je na obou mapách v sousedním regionu Nyugat- és Közép-Felföld."],
         vyrez=(["Mezőkövesd", "Szentistván", "Emőd", "Sály", "Parád", "Gyöngyös", "Rózsaszentmárton"], 5),
         ku=[(["Mezőkövesd", "Szentistván"], "Matyóové (všechny prameny)"),
@@ -174,7 +174,7 @@ BODY = [
                 ("Kulturně blízko Alföldu",
                  [f"Podle hesla lexikonu (3-1801) mají hospodaření, sídla i lidová kultura přes polohu v Zadunají alföldské rysy.",
                   "Podle shrnutí Magyar Néprajz I.1 na pravý břeh Dunaje zasahuje i alföldský typ domu."])])],
-        mapy=["**Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na naší mapě je proto v regionu Kiskunság és Duna mente."],
+        mapy=["**Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na této mapě je proto v regionu Kiskunság és Duna mente."],
         vyrez=(["Báta", "Decs", "Sárbogárd", "Enying", "Kalocsa", "Dunaújváros"], 6),
         ku=[(["Decs", "Alsónyék", "Báta", "Őcsény", "Sárpilis"], "Sárköz, pět obcí podle lexikonu"),
             (["Sárbogárd", "Enying", "Cece"], "Mezőföld (lexikon)"),
@@ -208,7 +208,7 @@ BODY = [
                 ("Bez ostré hranice",
                  [f"{MNL} (heslo 2-678) ho klade mezi Zalu, Kerku a Válicku a upozorňuje, že doklady platí pro celé jihozápadní Zadunají."]),
                 ("52 obcí", [f"{WIKI} je vyjmenovává podle zeměpisného celku, ne podle národopisu."])])],
-        mapy=["**Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na naší mapě podle soupisů obcí v pramenech."],
+        mapy=["**Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na této mapě podle soupisů obcí v pramenech."],
         vyrez=(["#Őrség", "#Vendvidék", "#Hetés", "Zalaegerszeg", "Rönök"], 5),
         ku=[(["Bajánsenye", "Kercaszomor", "Kerkáskápolna", "Magyarszombatfa", "Szatta", "Velemér"], "Őrség; zeměpisně na Kerce"),
             (["Kondorfa", "Szalafő"], "Őrség i širší Vendvidék"),
@@ -222,16 +222,16 @@ BODY = [
         uvod="Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj navazuje menší Tóköz. Tři obce na okraji uvádějí prameny v obou krajích.",
         nazory=[("Tárnokréti, Rábcakapi a Farád", [
             ("K Tóközu", [f"{MNL} (heslo 5-689) je jmenuje jako jediné příklady obcí Tóközu."]),
-            ("K Rábaközu", [f"{WIKI} je zahrnuje do výčtu 64 obcí Rábaköze a jádro od okraje nerozlišuje."])]),
-            ("Rozsah Rábaköze", [
-                ("Mezi Rábou, Hanságem a Nagyerdő",
+            ("K Rábaközu", [f"{WIKI} je zahrnuje do výčtu 64 obcí Rábaközu a jádro od okraje nerozlišuje."])]),
+            ("Rozsah Rábaközu", [
+                ("Mezi Rábou, Hanságem a lesem Nagyerdő",
                  [f"{MNL} (heslo 4-809) ho klade do Šoproňské župy se středisky Kapuvár a Csorna, obce nevypočítává."])]),
             ("Společné jméno Vízköz", [
                 ("Tóköz se Szigetközem a Csilizközem", [f"{MNL} (heslo 5-1425) zaznamenává toto lidové jméno. Csilizköz leží na Slovensku."])])],
-        mapy=["**Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na naší mapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není."],
+        mapy=["**Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na této mapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není."],
         vyrez=(["#Rábaköz", "Tárnokréti", "Rábcakapi", "Farád"], 5),
         ku=[(["Tárnokréti", "Rábcakapi", "Farád"], "Tóköz (lexikon) i Rábaköz (Wikipedie)"),
-            (["Kapuvár", "Csorna"], "střediska Rábaköze")]),
+            (["Kapuvár", "Csorna"], "střediska Rábaközu")]),
     dict(
         kod="09_ormansag", cislo="9", nazev="Ormánság",
         podklady=[ZADUNAJI],
@@ -245,7 +245,7 @@ BODY = [
               "Zároveň uvádí Kissovu výhradu, že Drávasztára a Drávakeresztúr k Ormánságu nepatří."])]),
             ("Drávaszabolcs, Drávapalkonya a Márfa", [
                 ("K Ormánságu", ["Uvádí je Kiss."]), ("Mimo Ormánság", [f"Ve výčtu maďarské Wikipedie chybějí."])])],
-        mapy=["**Naše mapa** vyznačuje 39 obcí, na kterých se shodnou oba soupisy. Borsosova mapa Ormánság barvou neodlišuje."],
+        mapy=["**Tato mapa** vyznačuje 39 obcí, na kterých se shodnou oba soupisy. Borsosova mapa Ormánság barvou neodlišuje."],
         vyrez=(["#Ormánság", "Drávasztára", "Királyegyháza", "Márfa", "Felsőszentmárton"], 5),
         ku=[(["Sellye", "Vajszló"], "střediska ve všech pramenech"),
             (["Drávaszabolcs", "Drávapalkonya", "Márfa"], "jen Kiss (1937)"),
@@ -266,7 +266,7 @@ BODY = [
                  [f"{WIKI} vychází ze zeměpisu, proto uvádí i Kaposvár, Szigetvár a Sásd a z Tolny Jágónak a Kaposszekcső."])]),
             ("Údolí Kaposu", [
                 ("Samostatné Víz mente", [f"{MNL} (heslo 5-1427) tak nazývá řadu obcí v údolí Kaposu se střediskem Kaposvár."])])],
-        mapy=["**Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na naší mapě je vyznačený Zselic bez tří okrajových měst."],
+        mapy=["**Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na této mapě je vyznačený Zselic bez tří okrajových měst."],
         vyrez=(["#Zselic", "Marcali", "Karád", "Tab", "Csurgó"], 5),
         ku=[(["Marcali"], "Külső-Somogy (lexikon) i Belső-Somogy (Wikipedie)"),
             (["Karád", "Tab", "Igal"], "Külső-Somogy (lexikon)"),
@@ -290,7 +290,7 @@ BODY = [
             ("Hegyhát v Tolně", [
                 ("Hegyhát tolnaský i baranyský", ["Kósův malý kraj podle Borsosovy legendy (2009) zahrnuje obě části."]),
                 ("Hegyhát a Völgység spolu", ["Borsos (2024) má jeden malý region Baranyai-Hegyhát és Völgység."])])],
-        mapy=["**Naše mapa** vyznačuje jako Völgység jen dvanáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 "
+        mapy=["**Tato mapa** vyznačuje jako Völgység jen dvanáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 "
               "nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce."],
         vyrez=(["#Völgység", "Mágocs", "Szászvár", "Zomba", "Köblény"], 5),
         ku=[(["Bonyhád", "Lengyel", "Nagymányok"], "Völgység"),
@@ -314,7 +314,7 @@ BODY = [
                  ["Podle Borsose (2024, s. 101) jsou dnes méně samostatná a tvoří spíš celek s Kiskunságem. Také Kósův střední kraj zahrnuje "
                   "Kiskunság i Tři města."])])],
         mapy=["**Mapa B. Borsose (2024)** rozděluje obce širšího Kiskunságu mezi region Kiskunság és Duna mente, jih s okolím Szegedu a na severovýchodě region Jászság és Közép-Tisza mente. Tři města dělí: Kecskemét má v Kiskunságu, Cegléd a Nagykőrös u Jászságu.",
-              "**Naše mapa** Kiskunság jako malý kraj nevyznačuje, protože soupis obcí někdejšího obvodu v použitých pramenech chybí. Kiskunfélegyháza "
+              "**Tato mapa** Kiskunság jako malý kraj nevyznačuje, protože soupis obcí někdejšího obvodu v použitých pramenech chybí. Kiskunfélegyháza "
               "a Kiskunmajsa jsou na ní i na Borsosově mapě v regionu Kiskunság és Duna mente."],
         vyrez=(["Kiskunlacháza", "Kiskunhalas", "Kiskunfélegyháza", "Kecskemét", "Szeged", "Cegléd"], 6),
         ku=[(["Kiskunlacháza", "Kunszentmiklós", "Szabadszállás", "Fülöpszállás", "Kiskunhalas"], "pět obcí na začátku 18. století (lexikon)"),
@@ -334,7 +334,7 @@ BODY = [
              [f"{WIKI} vychází ze zeměpisného celku; navíc jmenuje Hartu, Dunapataj, Érsekcsanád a Miske."])]),
             ("Dunapataj a Uszód", [
                 ("Zvláštní reformované obce", [f"{MNL} je od skupiny poták odlišuje jako podunajské reformované obce."])])],
-        mapy=["**Naše mapa** vyznačuje pět obcí, které lexikon spojuje se skupinou poták. Mapa B. Borsose (2024) má celé Podunají v jednom regionu."],
+        mapy=["**Tato mapa** vyznačuje pět obcí, které lexikon spojuje se skupinou poták. Mapa B. Borsose (2024) má celé Podunají v jednom regionu."],
         vyrez=(["#Kalocsai Sárköz", "Harta", "Szeremle", "Dunapataj"], 5),
         ku=[(["Kalocsa", "Homokmégy", "Szakmár", "Öregcsertő", "Drágszél"], "poták (lexikon)"),
             (["Géderlak", "Szeremle"], "krajní obce podle lexikonu"),
@@ -358,7 +358,7 @@ BODY = [
                 ("Šest obcí", [f"{MNL} (heslo 5-657): Tiszainoka, Tiszakürt, Tiszaug, Tiszasas, Csépa a Szelevény."]),
                 ("Dvanáct obcí",
                  [f"{WIKI} přidává mimo jiné Kunszentmárton, Mesterszállás, Öcsöd a Cibakházu. Tiszaföldvár připojuje jen z národopisného hlediska."])])],
-        mapy=["**Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na naší mapě v Nagykunságu."],
+        mapy=["**Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na této mapě v Nagykunságu."],
         vyrez=(["#Nagykunság", "#Tiszazug", "Mezőtúr", "Törökszentmiklós", "Dévaványa"], 5),
         ku=[(["Karcag", "Kisújszállás", "Kunhegyes", "Kunmadaras", "Túrkeve"], "Nagykunság, stará samospráva"),
             (["Kunszentmárton"], "stará samospráva; Tiszazug (Wikipedie)"),
@@ -382,8 +382,8 @@ BODY = [
                  [f"{MNL} (heslo 2-1392) mluví o rovině, kterou od 18. století užíval hlavně Debrecín. Podíl na ní měly i Hajdúböszörmény, Balmazújváros, Nádudvar, Püspökladány, Karcag a Kunmadaras."])]),
             ("Karcag a Kunmadaras", [
                 ("Nagykunság, zčásti Hortobágy", ["Lexikon je jmenuje u obou krajů: jako kumánské obce i jako podílníky na hortobágyských pastvinách."])])],
-        mapy=["**Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Naše mapa vyznačuje šest hajduckých měst; ta spolu "
-              "nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, na naší je v jednom regionu s ostatními hajduckými městy."],
+        mapy=["**Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Tato mapa vyznačuje šest hajduckých měst; ta spolu "
+              "nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, tady je v jednom regionu s ostatními hajduckými městy."],
         vyrez=(["#Hajdúság", "Polgár", "Debrecen", "Karcag", "Hortobágy", "Püspökladány"], 5),
         ku=[(["Hajdúszoboszló", "Hajdúböszörmény", "Hajdúnánás", "Hajdúhadház", "Hajdúdorog", "Vámospércs"], "šest hajduckých měst"),
             (["Polgár"], "staré hajducké město jen podle Wikipedie"),
@@ -397,22 +397,22 @@ BODY = [
         uvod="U Tokaje se setkávají vinařské kopce s nížinami podél Bodrogu, Takty a Tisy. Několik obcí leží na úpatí, a prameny je uvádějí ve dvou krajích.",
         nazory=[("Tarcal a Tokaj", [
             ("K Tokaj-Hegyalji", [f"{MNL} (heslo 2-1214) je jmenuje mezi jedenácti hegyaljaskými městečky."]),
-            ("K Taktaközu", [f"{WIKI} je uvádí mezi důležitými obcemi Taktaköze.",
+            ("K Taktaközu", [f"{WIKI} je uvádí mezi důležitými obcemi Taktaközu.",
                                "Podle lexikonu (heslo 5-317) leží zemplínské obce při Taktě mimo něj, jejich katastry do něj ale zasahují."])]),
             ("Rozsah Tokaj-Hegyalje", [
                 ("Městečka a německé osady", [f"{MNL}: jedenáct městeček od Szerencse po Sátoraljaújhely, dále Hercegkút a Károlyfalva."]),
                 ("27 obcí vinařské oblasti", [f"{WIKI} přebírá právní vymezení tokajské vinařské oblasti."])]),
             ("Zalkod, Kenézlő a Viss", [
                 ("Zvláštní část Bodrogzug",
-                 [f"{MNL} (heslo 1-804) je odlišuje jako jihozápadní cíp Bodrogköze, který patřil k Szabolcsi, ne k Zemplínu."])]),
+                 [f"{MNL} (heslo 1-804) je odlišuje jako jihozápadní cíp Bodrogközu, který patřil k Szabolcsi, ne k Zemplínu."])]),
             ("Sárospatak a Sátoraljaújhely", [
-                ("K Tokaj-Hegyalji, na okraji Bodrogköze",
+                ("K Tokaj-Hegyalji, na okraji Bodrogközu",
                  ["Patří k hegyaljaským městečkům, pro Bodrogköz byly podle lexikonu trhovými středisky."])])],
         mapy=["**Mapa B. Borsose (2024)** vede mezi kopci a nížinou hranici velkých regionů, Horní země a severovýchodu Alföldu. Tokaj a Tarcal na ní mají barvu severovýchodu, Taktaharkány a Tiszalúc barvu Horní země.",
-              "**Naše mapa** nechává každý z těchto malých krajů celý v jednom regionu: Tokaj-Hegyalja v regionu Kelet-Felföld, Taktaköz a Bodrogköz v regionu Nyírség és környéke."],
+              "**Tato mapa** nechává každý z těchto malých krajů celý v jednom regionu: Tokaj-Hegyalja v regionu Kelet-Felföld, Taktaköz a Bodrogköz v regionu Nyírség és környéke."],
         vyrez=(["#Tokaj-Hegyalja", "#Taktaköz", "#Bodrogköz"], 4),
         ku=[(["Tarcal", "Tokaj"], "Tokaj-Hegyalja (lexikon); Taktaköz (Wikipedie)"),
-            (["Sárospatak", "Sátoraljaújhely"], "Tokaj-Hegyalja; střediska na okraji Bodrogköze"),
+            (["Sárospatak", "Sátoraljaújhely"], "Tokaj-Hegyalja; střediska na okraji Bodrogközu"),
             (["Prügy", "Taktaharkány", "Tiszalúc"], "Taktaköz (lexikon)"),
             (["Zalkod", "Kenézlő", "Viss"], "Bodrogzug, historicky Szabolcs"),
             (["Hercegkút"], "německá osada Hegyalje")]),
@@ -425,11 +425,11 @@ BODY = [
             ("Rétköz jako bývalá bažina",
              [f"{MNL} (heslo 4-934) ho klade mezi Tisu a písky Nyírségu do katastrů 28 až 30 obcí a jmenuje Dombrád, Nagyhalász a Paszab."]),
             ("Pět obcí v obou výčtech",
-             [f"{WIKI} uvádí Dombrád, Kemecse, Kótaj, Nyírbogdány a Rétközberencs v Rétközi i v Nyírségu."])]),
+             [f"{WIKI} uvádí Dombrád, Kemecse, Kótaj, Nyírbogdány a Rétközberencs v Rétközu i v Nyírségu."])]),
             ("Nyírség a Szatmár (Mérk, Vállaj, Nagyecsed)", [
                 ("K Nyírségu", [f"{WIKI} je má ve výčtu Nyírségu."]),
                 ("K Szatmáru", ["Nagyecsed a Vállaj uvádí tatáž encyklopedie i na Szatmárské rovině.",
-                                 "Na Borsosově i na naší mapě jsou všechny tři v barvě Szatmáru."])]),
+                                 "Na Borsosově i na této mapě jsou všechny tři v barvě Szatmáru."])]),
             ("Bereg", [
                 ("Jen pravý břeh Tisy", [f"{MNL} (heslo 5-649) má jen heslo Beregi Tiszahát: pravý břeh Tisy naproti szatmárskému Tiszahátu."]),
                 ("Okres Vásárosnamény",
@@ -438,7 +438,7 @@ BODY = [
             ("Vnitřní členění Szatmáru", [
                 ("Tiszahát, Erdőhát, Szamoshát a Túrhát",
                  [f"{MNL} popisuje tyto části zvlášť a shrnuje je pod jménem Szamosköz (heslo 4-1506); heslo Szatmár nemá. Erdőhát podle něj splývá se západem Túrhátu."])])],
-        mapy=["**Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na naší mapě. Naše mapa řadí všech pět obcí uvedených v obou výčtech do Rétköze."],
+        mapy=["**Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na této mapě. Tato mapa řadí všech pět obcí uvedených v obou výčtech do Rétközu."],
         vyrez=(["#Rétköz", "Vásárosnamény", "Nagyecsed", "Vállaj", "Mátészalka", "Tarpa"], 5),
         ku=[(["Dombrád", "Kemecse", "Kótaj", "Nyírbogdány", "Rétközberencs"], "Rétköz i Nyírség"),
             (["Nagyhalász", "Paszab"], "Rétköz (lexikon)"),
