@@ -306,11 +306,12 @@ def legenda(polozky, trida, uroven=3, jazyk=None):
 
 
 def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, zeme=None, katastry=True, jmena=None, uroven=3, jazyk=None,
-                    abecedne=False):
+                    abecedne=False, strediska=None):
     """Legenda regionů: města, stručný popis, počet obcí a katastrů a rozloha. `sloupec` vrstvy ku určuje členění;
     `uzsi` = název užších oblastí (sloupec podoblast), None = bez nich; `popisy` (HTML) můžou být prázdné ({}); `katastry=False` vynechá
     počet katastrů (mapy, kde je nejmenší jednotkou obec); `jmena` = jiné jméno regionu na webu; `uroven` a `jazyk` viz legenda();
-    `abecedne` = regiony jsou podle abecedy, proto se sloupce čtou shora dolů. Vrací (html, statistika po regionech)."""
+    `abecedne` = regiony jsou podle abecedy, proto se sloupce čtou shora dolů. `strediska` = největší obce regionů, ve kterých
+    není město. Vrací (html, statistika po regionech)."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku").fillna("")
     if zeme is not None:  # region muze presahovat zemskou hranici (Hrebecsko)
         ku = ku[ku["zeme"] == zeme]
@@ -327,7 +328,7 @@ def legenda_regionu(mapa, regiony, barvy, popisy, sloupec="region", uzsi=None, z
         k = ku[ku[sloupec] == r]
         stat[r] = {"obce": int(obce.get(r, 0)), "ku": len(k), "plocha": k["plocha"].sum()}
         uz = ", ".join(sorted({p for p in k["podoblast"] if p})) if uzsi else ""
-        polozky.append({"barva": barvy[r], "nazev": (jmena or {}).get(r, r), "mesta": ", ".join(list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]),
+        polozky.append({"barva": barvy[r], "nazev": (jmena or {}).get(r, r), "mesta": ", ".join(list(dict.fromkeys(sid.loc[sid[sloupec] == r, "nazev"]))[:5]) or (strediska or {}).get(r, ""),
                         "strucne": popisy.get(r, ""), "navic": f"{uzsi}: {uz}" if uz else "",
                         **stat[r], "ku": len(k) if katastry else None})
     return legenda(polozky, ("dvojita" if popisy or uzsi else "trojita") + (" abecedne" if abecedne else ""), uroven, jazyk), stat
@@ -511,6 +512,6 @@ def data_hledani(mapa, uzemi, cislo_uzemi):
     „sporné“ je číslo území, 0 = zařazení není sporné, -1 = sporné zařazení mimo popsaná území."""
     ku = gpd.read_file(mapa.PODKLAD, layer="ku", ignore_geometry=True).fillna("")
     ku = ku[ku["region"] != ""].sort_values(["region", "OBEC", "NAZEV"])
-    obce = [[r.NAZEV, r.OBEC, r.region, r.okrsek, int(bool(r.prechod)), int(cislo_uzemi(r.KOD, r.sporne) or -1) if r.sporne else 0] for r in ku.itertuples()]
+    obce = [[r.NAZEV, r.OBEC, r.region, r.okrsek, int(bool(r.prechod)), int(cislo_uzemi(r.KOD, r.sporne) or (-1 if r.sporne else 0))] for r in ku.itertuples()]
     data = {"nenalezeno": f"Na mapě {mapa.NAZEV_2P} taková obec není.", "barvy": mapa.BARVY, "uzemi": uzemi, "obce": obce}
     (WEB / mapa.KOD / "obce.js").write_text(f"const HLEDANI={json.dumps(data, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf-8")

@@ -1,0 +1,5 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-24.
+Obsah: hranice Slovensko–Polsko; výřez 48,4–51,0° s. š., 16,0–20,6° v. d. (větší než mapa, aby čára přesáhla její rám)
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

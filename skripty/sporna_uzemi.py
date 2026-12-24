@@ -64,6 +64,7 @@ class Sporna:
     """Sporná území jedné mapy. Co se mezi mapami liší, jsou pojmenované parametry:
 
     cteni       [(sloupec v cteni_map_KU, nadpis)] – strojově přečtené mapy jiných autorů do tabulky po katastrech
+    matice      [(sloupec v matice_KU_x_zdroje.csv, nadpis)] – výčty obcí ze starších pramenů do téže tabulky; `matice_pozn` je vysvětlí
     cteni_hlavicka  řádky komentáře do zúžené cteni_map_KU.csv
     barvy, druhe    barvy regionů; druhý sloupec s regiony (Slovensko: dnešní členění), kreslí se čárkovaně
     jednotka    (jeden, více, „po katastrech“) – Maďarsko má místo katastrů obce
@@ -72,12 +73,14 @@ class Sporna:
     """
 
     def __init__(self, mapa, body, cteni=(), cteni_hlavicka=(), cteni_opravy=None, cteni_pozn="", barvy=None, druhe=None,
-                 jednotka=("katastr", "katastry", "po katastrech"), tiraz=TIRAZ_CUZK, nadpis_v_mape="v mapě", okresy="okresy", uvod=""):
+                 jednotka=("katastr", "katastry", "po katastrech"), tiraz=TIRAZ_CUZK, nadpis_v_mape="v mapě", okresy="okresy", uvod="",
+                 matice=(), matice_pozn=""):
         self.mapa, self.body, self.cteni, self.cteni_hlavicka = mapa, body, list(cteni), cteni_hlavicka
         self.cteni_opravy = cteni_opravy or {}      # {jméno katastru: údaj}, kde strojové čtení nestačí (šrafa); jen první mapa
         self.barvy, self.druhe, self.jednotka, self.tiraz = barvy or mapa.BARVY, druhe, jednotka, tiraz
         self.cteni_pozn = cteni_pozn                # vysvětlivka podílu pod tabulku (Morava: šrafa přechodných pásem)
         self.nadpis_v_mape, self.okresy, self.uvod = nadpis_v_mape, okresy, uvod
+        self.matice, self.matice_pozn = list(matice), matice_pozn
         self.obrazky = mapa.SPORNE / "mapy"
         self._vrstvy = {}
 
@@ -148,6 +151,10 @@ class Sporna:
                 cm[sl].sort_values("KOD").to_csv(f, index=False, lineterminator="\n")
         return cm.set_index("KOD")
 
+    @cached_property
+    def matice_ku(self):
+        return pd.read_csv(self.mapa.SEZNAMY / "matice_KU_x_zdroje.csv", dtype=str, comment="#").fillna("").set_index("KOD")
+
     def zarazeni(self, r, sloupec="region"):
         """Zařazení katastru v mapě slovy: region, v závorce podoblast, za lomítkem druhý region přechodného pásma."""
         t = {"nezařazeno": "", None: ""}.get(r[sloupec], r[sloupec]) or "—"
@@ -162,12 +169,14 @@ class Sporna:
             return None
         obec = self.jednotka[0] != "obec"
         hl = [self.jednotka[0]] + (["obec"] if obec else []) + [self.nadpis_v_mape] + ([self.druhe[1]] if self.druhe else []) + \
-             [n for _, n in self.cteni] + ["co uvádějí prameny"]
+             [n for _, n in self.matice + self.cteni] + ["co uvádějí prameny"]
         radky = []
         for kde, doklad in b["ku"]:
             for _, r in self.vyber(kde).fillna("").sort_values(["region", "NAZEV"]).iterrows():
                 rd = [r["NAZEV"]] + ([r["OBEC"]] if obec else []) + [self.zarazeni(r)] + \
                      ([self.zarazeni(r, self.druhe[0])] if self.druhe else [])
+                for c, _ in self.matice:
+                    rd.append((self.matice_ku.at[r["KOD"], c] if r["KOD"] in self.matice_ku.index else "") or "—")
                 for c, _ in self.cteni:
                     m = self.cteni_map.loc[r["KOD"]] if r["KOD"] in self.cteni_map.index else {}
                     p = m.get(f"{c}_podil", "")
@@ -310,7 +319,7 @@ class Sporna:
             t = self.tabulka(b)
             if t:
                 hl, radky = t
-                md += [f"### {jm[2][0].upper()}{jm[2][1:]}", ""] + \
+                md += [f"### {jm[2][0].upper()}{jm[2][1:]}", ""] + ([self.matice_pozn, ""] if self.matice_pozn else []) + \
                       ([f"Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud je pod 0,6{self.cteni_pozn}.", ""] if self.cteni else []) + \
                       ["| " + " | ".join(hl) + " |", "|" + "---|" * len(hl)] + ["| " + " | ".join(r) + " |" for r in radky] + [""]
             if b.get("podklady"):

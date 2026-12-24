@@ -1,0 +1,181 @@
+# Strojové čtení mapy R. Malacha a M. Války, Etnografická rajonizace Moravy a Slezska (MU 2015), po katastrech
+# (mapy/morava/skripty/cti_mapy.py). Jen katastry, které přehled a web ukazují u sporných území; plné čtení zůstává u autora.
+# Orientační: mapa je v měřítku 1 : 900 000, sloupec *_podil = podíl převažující barvy v katastru.
+# Nejsou to údaje autorů mapy; licence projektu se na tyto sloupce nevztahuje.
+KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
+600687,Babice u Kelče,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",1.0
+606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,Valašsko,1.0
+606570,Bohuslavice u Zlína,Bohuslavice u Zlína,Zlín,Valašsko,0.83
+606979,Bojkovice,Bojkovice,Uherské Hradiště,Valašsko,0.87
+607444,Bordovice,Bordovice,Nový Jičín,Lašsko,0.66
+609404,Branky,Branky,Vsetín,Valašsko,1.0
+609676,Bratřejov u Vizovic,Bratřejov,Zlín,Valašsko,1.0
+614408,Březnice u Zlína,Březnice,Zlín,Valašsko,0.98
+614696,Březová u Zlína,Březová,Zlín,Valašsko,1.0
+616591,Bynina,Valašské Meziříčí,Vsetín,Valašsko,0.84
+617113,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,"Kelečsko, Pobečví a Záhoří",0.53
+619116,Čeladná,Čeladná,Frýdek-Místek,Lašsko,0.99
+625710,Dešná u Zlína,Dešná,Zlín,Valašsko,1.0
+629537,Dolní Lhota u Luhačovic,Dolní Lhota,Zlín,Slovácko,0.84
+632741,Držková,Držková,Zlín,Valašsko,1.0
+634581,Francova Lhota,Francova Lhota,Vsetín,Valašsko,1.0
+634719,Frenštát pod Radhoštěm,Frenštát pod Radhoštěm,Nový Jičín,Lašsko,0.66
+635341,Dolní Ves,Fryšták,Zlín,Valašsko,0.98
+635359,Fryšták,Fryšták,Zlín,Valašsko,1.0
+635367,Horní Ves u Fryštáku,Fryšták,Zlín,Valašsko,1.0
+635405,Vítová,Fryšták,Zlín,Valašsko,1.0
+635561,Zlín,Zlín,Zlín,Valašsko,1.0
+635812,Příluky u Zlína,Zlín,Zlín,Valašsko,1.0
+635863,Jaroslavice u Zlína,Zlín,Zlín,Valašsko,1.0
+635898,Kudlov,Zlín,Zlín,Valašsko,1.0
+635987,Malenovice u Zlína,Zlín,Zlín,Valašsko,0.98
+636029,Tečovice,Tečovice,Zlín,Haná,0.86
+636053,Lhotka u Zlína,Zlín,Zlín,Valašsko,0.89
+636118,Louky nad Dřevnicí,Zlín,Zlín,Valašsko,1.0
+636142,Prštné,Zlín,Zlín,Valašsko,1.0
+636177,Mladcová,Zlín,Zlín,Valašsko,1.0
+636878,Halenkov,Halenkov,Vsetín,Valašsko,1.0
+636908,Halenkovice,Halenkovice,Zlín,Slovácko,0.97
+636959,Haluzice,Haluzice,Zlín,Valašsko,1.0
+640620,Hodslavice,Hodslavice,Nový Jičín,Lašsko,0.48
+643289,Horní Lhota u Luhačovic,Horní Lhota,Zlín,Slovácko,0.89
+643351,Horní Lideč,Horní Lideč,Vsetín,Valašsko,0.99
+645613,Hostašovice,Hostašovice,Nový Jičín,Lašsko,0.61
+648248,Hrobice na Moravě,Hrobice,Zlín,Valašsko,1.0
+649988,Hustopeče nad Bečvou,Hustopeče nad Bečvou,Přerov,"Kelečsko, Pobečví a Záhoří",1.0
+650315,Hvozdná,Hvozdná,Zlín,Valašsko,1.0
+652776,Choryně,Choryně,Vsetín,"Kelečsko, Pobečví a Záhoří",0.79
+653918,Chrastěšov,Vizovice,Zlín,Valašsko,1.0
+654892,Chvalčov,Chvalčov,Kroměříž,Valašsko,0.79
+654906,Chvalčova Lhota,Chvalčov,Kroměříž,Valašsko,0.59
+656267,Jablůnka,Jablůnka,Vsetín,Valašsko,1.0
+656844,Jankovice u Uherského Hradiště,Jankovice,Uherské Hradiště,Slovácko,0.94
+657662,Jasenice u Valašského Meziříčí,Lešná,Vsetín,Valašsko,0.54
+657689,Jasenná na Moravě,Jasenná,Zlín,Valašsko,1.0
+659622,Jičina,Starý Jičín,Nový Jičín,Kravařsko,1.0
+663379,Karlovice u Zlína,Karlovice,Zlín,Valašsko,0.78
+664341,Kašava,Kašava,Zlín,Valašsko,1.0
+664499,Kateřinice u Vsetína,Kateřinice,Vsetín,Valašsko,1.0
+664758,Kelč-Nové Město,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",1.0
+664766,Kelč-Staré Město,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",0.79
+664898,Kladeruby,Kladeruby,Vsetín,"Kelečsko, Pobečví a Záhoří",0.82
+666041,Klečůvka,Zlín,Zlín,Valašsko,1.0
+668621,Komárno,Komárno,Kroměříž,Valašsko,0.81
+668745,Komárovice,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",0.87
+669393,Kopřivnice,Kopřivnice,Nový Jičín,Lašsko,1.0
+670138,Kostelec u Zlína,Zlín,Zlín,Valašsko,1.0
+670146,Štípa,Zlín,Zlín,Valašsko,1.0
+670880,Košíky,Košíky,Uherské Hradiště,Slovácko,0.98
+671771,Kozlovice,Kozlovice,Frýdek-Místek,Lašsko,1.0
+671789,Měrkovice,Kozlovice,Frýdek-Místek,Lašsko,1.0
+674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,Valašsko,0.89
+676934,Kudlovice,Kudlovice,Uherské Hradiště,Slovácko,1.0
+677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Lašsko,1.0
+677353,Kunovice,Kunovice,Vsetín,Valašsko,0.99
+678864,Lačnov,Lačnov,Vsetín,Valašsko,1.0
+679445,Lázy u Valašského Meziříčí,Loučka,Vsetín,Valašsko,1.0
+680001,Leskovec,Leskovec,Vsetín,Valašsko,1.0
+680451,Lešná,Lešná,Vsetín,"Kelečsko, Pobečví a Záhoří",0.99
+680982,Lhota u Zlína,Lhota,Zlín,Valašsko,0.91
+681156,Lhota u Choryně,Valašské Meziříčí,Vsetín,Valašsko,1.0
+681181,Lhota u Kelče,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",1.0
+681407,Lhotka u Frýdku-Místku,Lhotka,Frýdek-Místek,Lašsko,1.0
+681423,Lhotka nad Bečvou,Lešná,Vsetín,Valašsko,0.55
+681512,Lhotsko,Lhotsko,Zlín,Valašsko,1.0
+683671,Lidečko,Lidečko,Vsetín,Valašsko,1.0
+683787,Lichnov u Nového Jičína,Lichnov,Nový Jičín,Lašsko,0.99
+684082,Křekov,Křekov,Zlín,Valašsko,1.0
+684589,Lipová u Slavičína,Lipová,Zlín,Valašsko,1.0
+686981,Loučka I,Loučka,Zlín,Valašsko,1.0
+687022,Loučka u Valašského Meziříčí,Loučka,Vsetín,Valašsko,1.0
+688576,Luhačovice,Luhačovice,Zlín,Slovácko,0.92
+688975,Lukov u Zlína,Lukov,Zlín,Valašsko,1.0
+689050,Lukoveček,Lukoveček,Zlín,Valašsko,0.87
+689131,Lutonina,Lutonina,Zlín,Valašsko,1.0
+689416,Lužná u Vsetína,Lužná,Vsetín,Valašsko,1.0
+690040,Malá Bystřice,Malá Bystřice,Vsetín,Valašsko,1.0
+690121,Malá Lhota u Valašského Meziříčí,Velká Lhota,Vsetín,Valašsko,1.0
+694479,Mikulůvka,Mikulůvka,Vsetín,Valašsko,1.0
+695165,Milotice nad Bečvou,Milotice nad Bečvou,Přerov,"Kelečsko, Pobečví a Záhoří",1.0
+697664,Mniší,Kopřivnice,Nový Jičín,Lašsko,1.0
+699331,Mořkov,Mořkov,Nový Jičín,Lašsko,0.65
+700312,Mštěnovice,Lešná,Vsetín,Valašsko,1.0
+701670,Návojná,Návojná,Zlín,Valašsko,1.0
+702188,Nedašov,Nedašov,Zlín,Valašsko,1.0
+702196,Nedašova Lhota,Nedašova Lhota,Zlín,Valašsko,1.0
+703095,Němetice,Kelč,Vsetín,"Kelečsko, Pobečví a Záhoří",1.0
+704156,Neubuz,Neubuz,Zlín,Valašsko,1.0
+704369,Nevšová,Slavičín,Zlín,Valašsko,0.99
+705039,Nová Dědina,Nová Dědina,Kroměříž,Haná,0.98
+707384,Nový Hrozenkov,Nový Hrozenkov,Vsetín,Valašsko,1.0
+710024,Oldřichovice u Napajedel,Oldřichovice,Zlín,Slovácko,0.97
+713074,Osíčko,Osíčko,Kroměříž,"Kelečsko, Pobečví a Záhoří",0.57
+713422,Ostrata,Ostrata,Zlín,Valašsko,1.0
+715671,Ostravice 1,Ostravice,Frýdek-Místek,Lašsko,1.0
+719251,Perná u Valašského Meziříčí,Lešná,Vsetín,"Kelečsko, Pobečví a Záhoří",0.8
+720399,Petrůvka u Slavičína,Petrůvka,Zlín,Valašsko,0.86
+721131,Hostětín,Hostětín,Uherské Hradiště,Valašsko,0.99
+721158,Pitín,Pitín,Uherské Hradiště,Valašsko,0.92
+723797,Podhradní Lhota,Podhradní Lhota,Kroměříž,Valašsko,0.99
+723843,Podkopná Lhota,Podkopná Lhota,Zlín,Valašsko,1.0
+723941,Brňov,Valašské Meziříčí,Vsetín,Valašsko,1.0
+724335,Podolí u Valašského Meziříčí,Podolí,Vsetín,Valašsko,0.99
+724882,Pohořelice u Napajedel,Pohořelice,Zlín,Slovácko,1.0
+725315,Police u Valašského Meziříčí,Police,Vsetín,Valašsko,1.0
+726851,Pozděchov,Pozděchov,Vsetín,Valašsko,1.0
+733083,Prlov,Prlov,Vsetín,Valašsko,1.0
+733938,Provodov na Moravě,Provodov,Zlín,Slovácko,0.93
+734063,Pržno u Vsetína,Pržno,Vsetín,Valašsko,1.0
+736058,Přílepy u Holešova,Přílepy,Kroměříž,Haná,0.92
+736082,Příluky,Lešná,Vsetín,Valašsko,1.0
+736465,Pstruží,Pstruží,Frýdek-Místek,Lašsko,1.0
+736783,Pulčín,Francova Lhota,Vsetín,Valašsko,1.0
+737283,Racková,Racková,Zlín,Haná,0.92
+739006,Rajnochovice,Rajnochovice,Kroměříž,Valašsko,0.98
+739847,Ratiboř u Vsetína,Ratiboř,Vsetín,Valašsko,1.0
+740888,Rokytnice u Slavičína,Rokytnice,Zlín,Valašsko,1.0
+743275,Rudimov,Rudimov,Zlín,Valašsko,0.98
+743666,Rusava,Rusava,Kroměříž,Valašsko,0.95
+745952,Salaš u Zlína,Zlín,Zlín,Valašsko,1.0
+747106,Sehradice,Sehradice,Zlín,Slovácko,0.86
+750069,Divnice,Slavičín,Zlín,Valašsko,1.0
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,Valašsko,1.0
+750085,Slavičín,Slavičín,Zlín,Valašsko,1.0
+750611,Slopné,Slopné,Zlín,Slovácko,0.52
+750794,Slušovice,Slušovice,Zlín,Valašsko,1.0
+754285,Staré Hamry 1,Staré Hamry,Frýdek-Místek,Těšínské Slezsko,0.94
+755036,Starý Jičín,Starý Jičín,Nový Jičín,Kravařsko,1.0
+757471,Střelná na Moravě,Střelná,Vsetín,Valašsko,1.0
+757942,Střítež nad Bečvou,Střítež nad Bečvou,Vsetín,Valašsko,1.0
+761966,Šanov,Šanov,Zlín,Valašsko,1.0
+764116,Štramberk,Štramberk,Nový Jičín,Lašsko,0.83
+766992,Tichá na Moravě,Tichá,Nový Jičín,Lašsko,1.0
+768278,Trnava u Zlína,Trnava,Zlín,Valašsko,1.0
+768499,Trojanovice,Trojanovice,Nový Jičín,Lašsko,0.61
+772534,Ublo,Ublo,Zlín,Valašsko,1.0
+776254,Valašská Bystřice,Valašská Bystřice,Vsetín,Valašsko,1.0
+776271,Valašská Polanka,Valašská Polanka,Vsetín,Valašsko,1.0
+776297,Valašská Senice,Valašská Senice,Vsetín,Valašsko,1.0
+778028,Velíková,Zlín,Zlín,Valašsko,1.0
+778541,Velká Lhota u Valašského Meziříčí,Velká Lhota,Vsetín,Valašsko,1.0
+778958,Malé Karlovice,Velké Karlovice,Vsetín,Valašsko,1.0
+779016,Velké Karlovice,Velké Karlovice,Vsetín,Valašsko,1.0
+780367,Veřovice,Veřovice,Nový Jičín,Lašsko,0.59
+780588,Veselá u Zlína,Veselá,Zlín,Valašsko,1.0
+780596,Veselá u Valašského Meziříčí,Zašová,Vsetín,Valašsko,1.0
+783196,Vizovice,Vizovice,Zlín,Valašsko,1.0
+783269,Vlachova Lhota,Vlachova Lhota,Zlín,Valašsko,1.0
+783277,Vlachovice,Vlachovice,Zlín,Valašsko,1.0
+783285,Vrbětice,Vlachovice,Zlín,Valašsko,1.0
+783846,Vlčková,Vlčková,Zlín,Valašsko,1.0
+787167,Všemina,Všemina,Zlín,Valašsko,1.0
+788031,Vysoká u Valašského Meziříčí,Lešná,Vsetín,Valašsko,0.68
+789739,Raková,Zádveřice-Raková,Zlín,Valašsko,1.0
+789747,Zádveřice,Zádveřice-Raková,Zlín,Valašsko,0.97
+791164,Zašová,Zašová,Vsetín,Valašsko,0.69
+795861,Lípa nad Dřevnicí,Lípa,Zlín,Valašsko,0.93
+795887,Lužkovice,Zlín,Zlín,Valašsko,1.0
+795909,Želechovice nad Dřevnicí,Želechovice nad Dřevnicí,Zlín,Valašsko,0.91
+797723,Žlutava,Žlutava,Zlín,Slovácko,0.95
+797782,Žopy,Holešov,Kroměříž,Haná,1.0
+798452,Loučka II,Loučka,Zlín,Valašsko,1.0

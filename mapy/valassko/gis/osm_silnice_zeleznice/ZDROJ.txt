@@ -1,0 +1,5 @@
+Zdroj: OpenStreetMap přes Overpass API, instance https://overpass-api.de/api/interpreter (jednorázový dotaz), staženo 2026-12-24.
+Obsah: dálnice a silnice až po II. třídu, hlavní a vedlejší železnice; výřez 48,60–50,05° s. š., 16,90–19,20° v. d.
+Dotaz: dotaz_overpass.txt
+Licence: Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Na mapách uvádět „mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright“ (adresu vypsat).

@@ -1,0 +1,278 @@
+# Výčty obcí ve starších členěních Valašska převedené na dnešní katastry; prázdné pole = pramen obec nejmenuje
+# Vaclavek1898: M. Václavek, Adresář a popis Valašska, s. 17–22 („dle starého rozdělení Valašska“)
+# Klvana: krojové okrsky – J. Klvaňa, Soupis krojů valašských na Moravě (1916); (1918) = Lidové kroje na moravském Slovensku;
+#   (Kubeša 1947) = doplněk A. Kubeši v Našem Valašsku 10
+KOD,NAZEV,OBEC,OKRES,Vaclavek1898,Klvana
+600687,Babice u Kelče,Kelč,Vsetín,Kelecko,Kelecko
+602850,Bernartice nad Odrou,Bernartice nad Odrou,Nový Jičín,Jicko,Starojicko
+604780,Biskupice u Luhačovic,Biskupice,Zlín,,luhačovsko-pozlovský (1918)
+606561,Bohuslavice nad Vláří,Bohuslavice nad Vláří,Zlín,,slavičínsko-bojkovský (1918)
+606570,Bohuslavice u Zlína,Bohuslavice u Zlína,Zlín,,Malenovsko
+606979,Bojkovice,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+607444,Bordovice,Bordovice,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+609404,Branky,Branky,Vsetín,Meziříčsko,Kelecko – Podhoří
+609676,Bratřejov u Vizovic,Bratřejov,Zlín,Vyzovsko,Vizovsko
+613061,Brumov,Brumov-Bylnice,Zlín,Brumovsko,Brumovsko
+613070,Bylnice,Brumov-Bylnice,Zlín,Brumovsko,Brumovsko
+614408,Březnice u Zlína,Březnice,Zlín,,Malenovsko
+614696,Březová u Zlína,Březová,Zlín,Slušovsko,Vizovsko
+614831,Březůvky,Březůvky,Zlín,,luhačovsko-pozlovský (1918)
+616591,Bynina,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+617113,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,,Bystřicko (Kubeša 1947)
+617148,Bystřička II,Bystřička,Vsetín,Vsacko,Vsacko
+617156,Bystřička I,Bystřička,Vsetín,Vsacko,Vsacko
+617202,Býškovice,Býškovice,Přerov,,kroj hanácký
+617326,Bzová u Uherského Brodu,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+619116,Čeladná,Čeladná,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
+620483,Černotín,Černotín,Přerov,,Hustopečsko
+625710,Dešná u Zlína,Dešná,Zlín,Slušovsko,Vizovsko
+628522,Dolní Bečva,Dolní Bečva,Vsetín,Rožnovsko,Rožnovsko
+629537,Dolní Lhota u Luhačovic,Dolní Lhota,Zlín,,luhačovsko-pozlovský (1918)
+631949,Drahotuše,Hranice,Přerov,,Hranicko
+632546,Drnovice u Valašských Klobouk,Drnovice,Zlín,Záhorsko,Újezdsko
+632741,Držková,Držková,Zlín,Fryštácko,Hvozdensko
+634581,Francova Lhota,Francova Lhota,Vsetín,Údolí Senice,Vsacko – údolí Senice
+634719,Frenštát pod Radhoštěm,Frenštát pod Radhoštěm,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+635341,Dolní Ves,Fryšták,Zlín,Fryštácko,Fryštácko
+635359,Fryšták,Fryšták,Zlín,Fryštácko,Fryštácko
+635367,Horní Ves u Fryštáku,Fryšták,Zlín,Fryštácko,Fryštácko
+635405,Vítová,Fryšták,Zlín,Fryštácko,Fryštácko
+635561,Zlín,Zlín,Zlín,,Zlínsko
+635812,Příluky u Zlína,Zlín,Zlín,,Zlínsko
+635863,Jaroslavice u Zlína,Zlín,Zlín,,Zlínsko
+635898,Kudlov,Zlín,Zlín,,Zlínsko
+635987,Malenovice u Zlína,Zlín,Zlín,,Malenovsko
+636029,Tečovice,Tečovice,Zlín,,kroj hanácký
+636053,Lhotka u Zlína,Zlín,Zlín,,Malenovsko
+636118,Louky nad Dřevnicí,Zlín,Zlín,,Malenovsko
+636142,Prštné,Zlín,Zlín,,Zlínsko
+636177,Mladcová,Zlín,Zlín,,Zlínsko
+636878,Halenkov,Halenkov,Vsetín,Vsacko,Vsacko – Nový Hrozenkov
+636959,Haluzice,Haluzice,Zlín,Záhorsko,
+639958,Hluzov,Černotín,Přerov,,Hustopečsko
+640620,Hodslavice,Hodslavice,Nový Jičín,Jicko,Hodslavsko
+642169,Horní Bečva,Horní Bečva,Vsetín,Rožnovsko,Rožnovsko
+643289,Horní Lhota u Luhačovic,Horní Lhota,Zlín,,luhačovsko-pozlovský (1918)
+643351,Horní Lideč,Horní Lideč,Vsetín,Údolí Senice,Vsacko – údolí Senice
+645613,Hostašovice,Hostašovice,Nový Jičín,Jicko,Hodslavsko
+646059,Hošťálková,Hošťálková,Vsetín,Vsacko,Vsacko – Hošťálková
+646342,Hovězí,Hovězí,Vsetín,Vsacko,Vsacko
+646598,Hrabůvka u Hranic,Hrabůvka,Přerov,,Hranicko
+647624,Hrachovec,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+647683,Hranice,Hranice,Přerov,,Hranicko
+648248,Hrobice na Moravě,Hrobice,Zlín,Slušovsko,Vizovsko
+649163,Hřivínův Újezd,Hřivínův Újezd,Zlín,,luhačovsko-pozlovský (1918)
+649562,Hůrka,Jeseník nad Odrou,Nový Jičín,Jicko,
+649988,Hustopeče nad Bečvou,Hustopeče nad Bečvou,Přerov,Jicko,Hustopečsko
+650013,Hutisko,Hutisko-Solanec,Vsetín,Rožnovsko,Rožnovsko
+650064,Solanec pod Soláněm,Hutisko-Solanec,Vsetín,Rožnovsko,Rožnovsko
+650315,Hvozdná,Hvozdná,Zlín,Slušovsko,Hvozdensko
+652776,Choryně,Choryně,Vsetín,Meziříčsko,
+653918,Chrastěšov,Vizovice,Zlín,Vyzovsko,Vizovsko
+654892,Chvalčov,Chvalčov,Kroměříž,,Bystřicko (Kubeša 1947)
+654906,Chvalčova Lhota,Chvalčov,Kroměříž,,Bystřicko (Kubeša 1947)
+656267,Jablůnka,Jablůnka,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
+657026,Janová,Janová,Vsetín,Vsacko,Vsacko
+657115,Janovice u Nového Jičína,Starý Jičín,Nový Jičín,Jicko,Starojicko
+657271,Jarcová,Jarcová,Vsetín,Meziříčsko,Valašskomeziříčsko
+657662,Jasenice u Valašského Meziříčí,Lešná,Vsetín,Meziříčsko,Valašskomeziříčsko
+657689,Jasenná na Moravě,Jasenná,Zlín,Vyzovsko,Vizovsko
+658987,Jestřabí nad Vláří,Jestřabí,Zlín,Brumovsko,Brumovsko
+659622,Jičina,Starý Jičín,Nový Jičín,Jicko,Starojicko
+660345,Jindřichov u Hranic,Jindřichov,Přerov,,Hranicko
+661554,Juřinka,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+663034,Kaňovice u Luhačovic,Kaňovice,Zlín,,luhačovsko-pozlovský (1918)
+663379,Karlovice u Zlína,Karlovice,Zlín,,Malenovsko
+664341,Kašava,Kašava,Zlín,Fryštácko,Hvozdensko
+664499,Kateřinice u Vsetína,Kateřinice,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
+664758,Kelč-Nové Město,Kelč,Vsetín,Kelecko,Kelecko
+664766,Kelč-Staré Město,Kelč,Vsetín,Kelecko,Kelecko
+664782,Kelníky,Kelníky,Zlín,,luhačovsko-pozlovský (1918)
+664898,Kladeruby,Kladeruby,Vsetín,Kelecko,Kelecko
+664944,Kladná Žilín,Luhačovice,Zlín,,luhačovsko-pozlovský (1918)
+666041,Klečůvka,Zlín,Zlín,,Zlínsko
+666459,Klokočí,Klokočí,Přerov,,Hranicko
+667889,Kojetín u Starého Jičína,Nový Jičín,Nový Jičín,Jicko,Starojicko
+668621,Komárno,Komárno,Kroměříž,Kelecko,Kelecko
+668745,Komárovice,Kelč,Vsetín,Kelecko,Kelecko
+668800,Komňa,Komňa,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+669393,Kopřivnice,Kopřivnice,Nový Jičín,,Příborsko (Kubeša 1947)
+670138,Kostelec u Zlína,Zlín,Zlín,Fryštácko,Fryštácko
+670146,Štípa,Zlín,Zlín,Fryštácko,Fryštácko
+671771,Kozlovice,Kozlovice,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
+671789,Měrkovice,Kozlovice,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
+674401,Krhov u Bojkovic,Bojkovice,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
+677353,Kunovice,Kunovice,Vsetín,Kelecko,Kelecko
+678864,Lačnov,Lačnov,Vsetín,Údolí Senice,Vsacko – údolí Senice
+679445,Lázy u Valašského Meziříčí,Loučka,Vsetín,Meziříčsko,Kelecko – Podhoří
+680001,Leskovec,Leskovec,Vsetín,Vsacko,Vsacko – údolí Senice
+680451,Lešná,Lešná,Vsetín,Meziříčsko,Hustopečsko
+680982,Lhota u Zlína,Lhota,Zlín,,Malenovsko
+681156,Lhota u Choryně,Valašské Meziříčí,Vsetín,Meziříčsko,
+681181,Lhota u Kelče,Kelč,Vsetín,Kelecko,Kelecko
+681245,Lhota u Vsetína,Lhota u Vsetína,Vsetín,Vsacko,Vsacko – Liptál
+681423,Lhotka nad Bečvou,Lešná,Vsetín,Meziříčsko,Hustopečsko
+681512,Lhotsko,Lhotsko,Zlín,Vyzovsko,Vizovsko
+683671,Lidečko,Lidečko,Vsetín,Údolí Senice,Vsacko – údolí Senice
+683787,Lichnov u Nového Jičína,Lichnov,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+684082,Křekov,Křekov,Zlín,Klobucko,slavičínsko-bojkovský (1918)
+684091,Lipina,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
+684589,Lipová u Slavičína,Lipová,Zlín,,slavičínsko-bojkovský (1918)
+684767,Liptál,Liptál,Vsetín,Vsacko,Vsacko – Liptál
+686981,Loučka I,Loučka,Zlín,Záhorsko,Újezdsko
+687006,Loučka u Nového Jičína,Nový Jičín,Nový Jičín,Jicko,Starojicko
+687022,Loučka u Valašského Meziříčí,Loučka,Vsetín,Meziříčsko,Kelecko – Podhoří
+687961,Drnholec nad Lubinou,Kopřivnice,Nový Jičín,,Příborsko (Kubeša 1947)
+687987,Větřkovice u Lubiny,Kopřivnice,Nový Jičín,,Příborsko (Kubeša 1947)
+688444,Ludkovice,Ludkovice,Zlín,,luhačovsko-pozlovský (1918)
+688576,Luhačovice,Luhačovice,Zlín,,luhačovsko-pozlovský (1918)
+688975,Lukov u Zlína,Lukov,Zlín,Fryštácko,Fryštácko
+689050,Lukoveček,Lukoveček,Zlín,Fryštácko,Fryštácko
+689131,Lutonina,Lutonina,Zlín,Vyzovsko,Vizovsko
+689416,Lužná u Vsetína,Lužná,Vsetín,Údolí Senice,Vsacko – údolí Senice
+690040,Malá Bystřice,Malá Bystřice,Vsetín,Meziříčsko,Valašskomeziříčsko
+690121,Malá Lhota u Valašského Meziříčí,Velká Lhota,Vsetín,Meziříčsko,Valašskomeziříčsko
+690937,Malhotice,Malhotice,Přerov,,kroj hanácký
+694479,Mikulůvka,Mikulůvka,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
+694592,Milenov,Milenov,Přerov,,Hranicko
+695165,Milotice nad Bečvou,Milotice nad Bečvou,Přerov,Jicko,Hustopečsko
+697664,Mniší,Kopřivnice,Nový Jičín,,Frenštátsko (Kubeša 1947)
+699331,Mořkov,Mořkov,Nový Jičín,Jicko,Hodslavsko
+700312,Mštěnovice,Lešná,Vsetín,Meziříčsko,Valašskomeziříčsko
+701670,Návojná,Návojná,Zlín,Brumovsko,Brumovsko
+702188,Nedašov,Nedašov,Zlín,Brumovsko,Brumovsko
+702196,Nedašova Lhota,Nedašova Lhota,Zlín,Brumovsko,Brumovsko
+703095,Němetice,Kelč,Vsetín,Kelecko,Kelecko
+704156,Neubuz,Neubuz,Zlín,Slušovsko,Vizovsko
+704369,Nevšová,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
+707384,Nový Hrozenkov,Nový Hrozenkov,Vsetín,Vsacko,Vsacko – Nový Hrozenkov
+710024,Oldřichovice u Napajedel,Oldřichovice,Zlín,,Malenovsko
+711187,Olšovec,Olšovec,Přerov,,Hranicko
+713074,Osíčko,Osíčko,Kroměříž,Kelecko,
+713082,Příkazy u Osíčka,Osíčko,Kroměříž,Kelecko,
+713422,Ostrata,Ostrata,Zlín,Slušovsko,Hvozdensko
+715671,Ostravice 1,Ostravice,Frýdek-Místek,Frenštátsko,Frenštátsko (Kubeša 1947)
+717169,Oznice,Oznice,Vsetín,Meziříčsko,Kelecko – Podhoří
+717380,Palačov,Starý Jičín,Nový Jičín,Jicko,Starojicko
+718122,Partutovice,Partutovice,Přerov,,Hranicko
+719251,Perná u Valašského Meziříčí,Lešná,Vsetín,Meziříčsko,Hustopečsko
+720399,Petrůvka u Slavičína,Petrůvka,Zlín,,luhačovsko-pozlovský (1918)
+720461,Petřkovice u Starého Jičína,Starý Jičín,Nový Jičín,Jicko,Starojicko
+721131,Hostětín,Hostětín,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+721158,Pitín,Pitín,Uherské Hradiště,,slavičínsko-bojkovský (1918)
+723797,Podhradní Lhota,Podhradní Lhota,Kroměříž,Kelecko,Kelecko – Podhoří
+723843,Podkopná Lhota,Podkopná Lhota,Zlín,Fryštácko,Hvozdensko
+723941,Brňov,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+723959,Křivé,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+724335,Podolí u Valašského Meziříčí,Podolí,Vsetín,Meziříčsko,Kelecko – Podhoří
+724882,Pohořelice u Napajedel,Pohořelice,Zlín,,Malenovsko
+725315,Police u Valašského Meziříčí,Police,Vsetín,Meziříčsko,Kelecko
+725455,Poličná,Poličná,Vsetín,Meziříčsko,Valašskomeziříčsko
+725901,Poruba nad Bečvou,Hustopeče nad Bečvou,Přerov,Jicko,Hustopečsko
+726371,Poteč,Poteč,Zlín,Klobucko,Valašskokloboucko
+726851,Pozděchov,Pozděchov,Vsetín,Vyzovsko,Vsacko – údolí Senice
+726877,Podhradí u Luhačovic,Podhradí,Zlín,,luhačovsko-pozlovský (1918)
+726885,Pozlovice,Pozlovice,Zlín,,luhačovsko-pozlovský (1918)
+733083,Prlov,Prlov,Vsetín,Vyzovsko,
+733750,Prostřední Bečva,Prostřední Bečva,Vsetín,Rožnovsko,Rožnovsko
+733938,Provodov na Moravě,Provodov,Zlín,,luhačovsko-pozlovský (1918)
+733946,Provodovice,Provodovice,Přerov,Kelecko,Kelecko
+734063,Pržno u Vsetína,Pržno,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
+734195,Přečkovice,Bojkovice,Uherské Hradiště,,luhačovsko-pozlovský (1918)
+736082,Příluky,Lešná,Vsetín,Meziříčsko,Hustopečsko
+736783,Pulčín,Francova Lhota,Vsetín,Údolí Senice,Vsacko – údolí Senice
+737755,Radíkov u Hranic,Radíkov,Přerov,,Hranicko
+739006,Rajnochovice,Rajnochovice,Kroměříž,Kelecko,Kelecko – Podhoří
+739847,Ratiboř u Vsetína,Ratiboř,Vsetín,Vsacko,Valašskomeziříčsko – Pržensko
+740888,Rokytnice u Slavičína,Rokytnice,Zlín,,slavičínsko-bojkovský (1918)
+741957,Rouské,Rouské,Přerov,Kelecko,Kelecko
+742937,Rožnov pod Radhoštěm,Rožnov pod Radhoštěm,Vsetín,Rožnovsko,Rožnovsko
+743275,Rudimov,Rudimov,Zlín,,slavičínsko-bojkovský (1918)
+743666,Rusava,Rusava,Kroměříž,Fryštácko,Rusavsko
+743739,Růžďka,Růžďka,Vsetín,Vsacko,Vsacko
+744727,Hážovice,Rožnov pod Radhoštěm,Vsetín,Rožnovsko,Rožnovsko
+744743,Tylovice,Rožnov pod Radhoštěm,Vsetín,Rožnovsko,Rožnovsko
+745341,Řetechov,Luhačovice,Zlín,,luhačovsko-pozlovský (1918)
+745952,Salaš u Zlína,Zlín,Zlín,,Malenovsko
+747106,Sehradice,Sehradice,Zlín,,luhačovsko-pozlovský (1918)
+747483,Seninka,Seninka,Vsetín,Vsacko,Vsacko – Liptál
+748021,Skalička u Hranic,Skalička,Přerov,Kelecko,Kelecko
+750042,Slavíč,Hranice,Přerov,,Hranicko
+750077,Hrádek na Vlárské dráze,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
+750085,Slavičín,Slavičín,Zlín,,slavičínsko-bojkovský (1918)
+750611,Slopné,Slopné,Zlín,Záhorsko,luhačovsko-pozlovský (1918)
+750794,Slušovice,Slušovice,Zlín,Slušovsko,Vizovsko
+751103,Smolina,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
+754854,Starojická Lhota,Starý Jičín,Nový Jičín,Jicko,Starojicko
+755036,Starý Jičín,Starý Jičín,Nový Jičín,Jicko,Starojicko
+755044,Vlčnov u Starého Jičína,Starý Jičín,Nový Jičín,Jicko,Starojicko
+756130,Straník,Nový Jičín,Nový Jičín,Jicko,Starojicko
+757471,Střelná na Moravě,Střelná,Vsetín,Údolí Senice,Vsacko – údolí Senice
+757942,Střítež nad Bečvou,Střítež nad Bečvou,Vsetín,Meziříčsko,Rožnovsko
+757969,Střítež nad Ludinou,Střítež nad Ludinou,Přerov,,Hranicko
+761966,Šanov,Šanov,Zlín,,slavičínsko-bojkovský (1918)
+762954,Špičky,Špičky,Přerov,Kelecko,
+763934,Popov nad Vláří,Štítná nad Vláří-Popov,Zlín,Brumovsko,Brumovsko
+763942,Štítná nad Vláří,Štítná nad Vláří-Popov,Zlín,Brumovsko,Brumovsko
+764116,Štramberk,Štramberk,Nový Jičín,,Štrambersko (Kubeša 1947)
+764132,Študlov,Študlov,Zlín,Klobucko,Valašskokloboucko
+766712,Dolní Těšice,Dolní Těšice,Přerov,Kelecko,Kelecko
+766721,Horní Těšice,Horní Těšice,Přerov,Kelecko,Kelecko
+766992,Tichá na Moravě,Tichá,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+767034,Tichov,Tichov,Zlín,Klobucko,Valašskokloboucko
+768278,Trnava u Zlína,Trnava,Zlín,Fryštácko,Vizovsko
+768499,Trojanovice,Trojanovice,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+772534,Ublo,Ublo,Zlín,Vyzovsko,Vizovsko
+773450,Uhřínov u Hranic,Hranice,Přerov,,Hranicko
+773697,Újezd u Valašských Klobouk,Újezd,Zlín,Záhorsko,Újezdsko
+774839,Ústí,Ústí,Přerov,,Kelecko
+774847,Ústí u Vsetína,Ústí,Vsetín,Vsacko,Vsacko
+776254,Valašská Bystřice,Valašská Bystřice,Vsetín,Rožnovsko,Valašskomeziříčsko
+776271,Valašská Polanka,Valašská Polanka,Vsetín,Vsacko,Vsacko – údolí Senice
+776297,Valašská Senice,Valašská Senice,Vsetín,Údolí Senice,Vsacko – údolí Senice
+776301,Mirošov u Valašských Klobouk,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
+776319,Valašské Klobouky,Valašské Klobouky,Zlín,Klobucko,Valašskokloboucko
+776360,Valašské Meziříčí-město,Valašské Meziříčí,Vsetín,Meziříčsko,Valašskomeziříčsko
+776432,Krásno nad Bečvou,Valašské Meziříčí,Vsetín,Meziříčsko,
+776505,Krhová,Krhová,Vsetín,Meziříčsko,Valašskomeziříčsko
+776521,Valašské Příkazy,Valašské Příkazy,Zlín,Klobucko,Valašskokloboucko
+778028,Velíková,Zlín,Zlín,Slušovsko,Fryštácko
+778176,Lhotka u Hranic,Hranice,Přerov,,Hranicko
+778184,Velká u Hranic,Hranice,Přerov,,Hranicko
+778541,Velká Lhota u Valašského Meziříčí,Velká Lhota,Vsetín,Meziříčsko,Valašskomeziříčsko
+778958,Malé Karlovice,Velké Karlovice,Vsetín,Rožnovsko,Rožnovsko
+779016,Velké Karlovice,Velké Karlovice,Vsetín,Rožnovsko,Rožnovsko
+779679,Velký Ořechov,Velký Ořechov,Zlín,,luhačovsko-pozlovský (1918)
+780367,Veřovice,Veřovice,Nový Jičín,Jicko,Hodslavsko
+780588,Veselá u Zlína,Veselá,Zlín,Slušovsko,Hvozdensko / Vizovsko
+780596,Veselá u Valašského Meziříčí,Zašová,Vsetín,Meziříčsko,Valašskomeziříčsko
+781525,Vidče,Vidče,Vsetín,Rožnovsko,Rožnovsko
+781762,Vigantice,Vigantice,Vsetín,Rožnovsko,Rožnovsko
+783196,Vizovice,Vizovice,Zlín,Vyzovsko,Vizovsko
+783269,Vlachova Lhota,Vlachova Lhota,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
+783277,Vlachovice,Vlachovice,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
+783285,Vrbětice,Vlachovice,Zlín,Brumovsko,slavičínsko-bojkovský (1918)
+783846,Vlčková,Vlčková,Zlín,Fryštácko,Hvozdensko
+783901,Vlčovice,Kopřivnice,Nový Jičín,Frenštátsko,Frenštátsko (Kubeša 1947)
+786764,Vsetín,Vsetín,Vsetín,Vsacko,Vsacko
+786951,Rokytnice u Vsetína,Vsetín,Vsetín,Vsacko,Vsacko
+786969,Jasenka,Vsetín,Vsetín,Vsacko,Vsacko
+787086,Všechovice,Všechovice,Přerov,Kelecko,Kelecko
+787167,Všemina,Všemina,Zlín,Slušovsko,Vizovsko
+788023,Vysoká u Hustopečí nad Bečvou,Hustopeče nad Bečvou,Přerov,Jicko,Hustopečsko
+788031,Vysoká u Valašského Meziříčí,Lešná,Vsetín,Meziříčsko,Hustopečsko
+788317,Vysoké Pole,Vysoké Pole,Zlín,Záhorsko,Újezdsko
+789739,Raková,Zádveřice-Raková,Zlín,Slušovsko,Vizovsko
+789747,Zádveřice,Zádveřice-Raková,Zlín,Slušovsko,Zádveřicko
+790974,Zámrsky,Zámrsky,Přerov,Kelecko,Kelecko
+791164,Zašová,Zašová,Vsetín,Meziříčsko,Rožnovsko
+791261,Závišice,Závišice,Nový Jičín,,Příborsko (Kubeša 1947)
+792225,Zděchov,Zděchov,Vsetín,Vsacko,Vsacko
+792993,Zlámanec,Zlámanec,Uherské Hradiště,,luhačovsko-pozlovský (1918)
+793787,Zubří,Zubří,Vsetín,Rožnovsko,Rožnovsko
+795861,Lípa nad Dřevnicí,Lípa,Zlín,,Zlínsko
+795887,Lužkovice,Zlín,Zlín,,Zlínsko
+795909,Želechovice nad Dřevnicí,Želechovice nad Dřevnicí,Zlín,,Zlínsko
+797375,Životice u Nového Jičína,Životice u Nového Jičína,Nový Jičín,,Hodslavsko
+798452,Loučka II,Loučka,Zlín,Záhorsko,Újezdsko

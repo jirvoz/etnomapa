@@ -6,7 +6,7 @@ nebo AI agent. Přehled projektu a jeho složek je v `README.md`; co se zjistilo
 Tenhle soubor říká, jak projekt rozběhnout, kde co změnit a čeho se držet.
 
 Projekt: vektorové plakátové mapy národopisných regionů. Každá mapa má svoji složku `mapy/<mapa>/`; na webu jsou mapy
-Slovácka (`slovacko`), Moravy a Slezska (`morava`) a Česka (`cesko`). Podnětem k mapě Slovácka byla *Folklorní mapa Moravy* (J. Plocek, Gnosis Brno 2002), kresba
+Slovácka (`slovacko`), Valašska (`valassko`), Moravy a Slezska (`morava`) a Česka (`cesko`). Podnětem k mapě Slovácka byla *Folklorní mapa Moravy* (J. Plocek, Gnosis Brno 2002), kresba
 i rozvržení jsou ale vlastní.
 Mapy kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou u Slovácka koncepty vzhledu A–L
 (PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statický web https://etnomapy.kosarky.cz,
@@ -67,8 +67,8 @@ Ke kroku 5:
 - `sporne_mapy.py` kreslí detailní mapy a překryvy do `sporne_body/mapy/`;
 - `sporne_prehled.py` vytvoří `sporne_body/PREHLED.md`, `index.html` a zúženou `seznamy_obci/cteni_map_KU.csv` (jen
   katastry, které ukazuje web);
-- u map `morava`, `cesko`, `slovensko` a `madarsko` je krok 5 jen `mapy/<mapa>/skripty/sporne_prehled.py [kód území …]`: nakreslí detaily
-  a zapíše `PREHLED.md` (u Moravy a Česka i `cteni_map_KU.csv`). Formát textů, výběr katastrů a kresbu má společný modul
+- u map `valassko`, `morava`, `cesko`, `slovensko` a `madarsko` je krok 5 jen `mapy/<mapa>/skripty/sporne_prehled.py [kód území …]`: nakreslí detaily
+  a zapíše `PREHLED.md` (u Valašska, Moravy a Česka i `cteni_map_KU.csv`). Formát textů, výběr katastrů a kresbu má společný modul
   `skripty/sporna_uzemi.py` (popis v jeho záhlaví), stránky na webu `skripty/web_sporna.py`;
 - `cti_mapy.py` strojově čte georeferencované mapy podle `gis/georeference_zdrojovych_map.json` do
   `seznamy_obci/cteni_map_KU_vse.csv` (jen místně; potřebuje skeny map, které v gitu nejsou);
@@ -136,7 +136,7 @@ Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/`
    pravidla zařazení po okresech, správních obvodech, obcích a katastrech (`seznamy_obci/pravidla_zarazeni.csv`; platí
    nejpodrobnější řádek), výjimky po katastrech `seznamy_obci/zarazeni_KU.csv` a zápis všech tří vrstev; o kolik metrů se zjednoduší hranice, říká
    `ZJEDNODUSENI` v `mapa.py`. Katastry, které region zatím nemají, dostanou region „nezařazeno“.
-   Používají ho mapy `morava`, `cesko`, `slovensko` a `madarsko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
+   Používají ho mapy `valassko`, `morava`, `cesko`, `slovensko` a `madarsko`. Mapa může mít i víc členění téhož území (Slovensko: sloupce `region`
    a `region_2025`); které se kreslí, říkají parametry `sloupec` a `regiony` funkce `nacti`.
 
    Pravidla a tabulky Slovácka (`sparuj_obce.py`, `navrh_regionu.py`, `seznamy_obci/`) jsou psané pro jeho prameny a dají

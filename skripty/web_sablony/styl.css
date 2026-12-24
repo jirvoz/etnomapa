@@ -44,8 +44,11 @@ a.ram:hover{box-shadow:0 0 0 1.5px var(--ink)}
 .okraj{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1.5em;margin:7px 2px 0;font-size:.86rem;font-variant-numeric:tabular-nums}
 
 /* úvodní stránka */
-.listy{display:grid;grid-template-columns:minmax(0,2.12fr) minmax(0,1fr) minmax(0,1fr);gap:30px 28px;align-items:start}
-.hlavni{grid-row:span 2}
+/* v první řadě velký list a vedle něj druhý, pod nimi po čtyřech */
+.listy{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 28px;align-items:start}
+.list{grid-column:span 3}
+.hlavni{grid-column:span 8}
+.hlavni+.list{grid-column:span 4}
 .list h2{margin:0;font-size:1.02rem;line-height:1.25;font-weight:800}
 .list h2 a{text-decoration:none}
 .list h2 a:hover{text-decoration:underline}
@@ -228,7 +231,8 @@ main>section>.zpet{margin:0 0 1em;font-size:.93rem}
 
 @media (max-width:900px){
   .listy{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 18px}
-  .hlavni{grid-column:1/-1;grid-row:auto}
+  .list,.hlavni+.list{grid-column:auto}
+  .hlavni{grid-column:1/-1}
   .mimoram,.dva-sloupce,.tiraz-oddily,.u-mrizka,.velky-list,.dvojice,.cisla-a-fakta{grid-template-columns:minmax(0,1fr)}
   .titul h1{font-size:2rem}
   .titul p{font-size:1.15rem}

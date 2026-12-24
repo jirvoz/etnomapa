@@ -5,7 +5,7 @@ v mapy/slovacko/mapa.py.
 """
 NAZEV = "Česko"
 NAZEV_2P = "Česka"
-PORADI = 3
+PORADI = 4
 NA_WEB = True
 
 VERZE = "prosinec 2026"

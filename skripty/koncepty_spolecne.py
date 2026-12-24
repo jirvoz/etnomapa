@@ -132,6 +132,42 @@ def vyhlad2(geom, r):
     return geom.buffer(r).buffer(-r).buffer(-r * 0.3).buffer(r * 0.3)
 
 
+def zaobli(c, kroky=3):
+    """Zaoblí lomenou čáru ořezáváním rohů (Chaikin); krajní body zůstávají na místě."""
+    c = np.asarray(c)
+    for _ in range(kroky if len(c) > 2 else 0):
+        rohy = np.stack([0.75 * c[:-1] + 0.25 * c[1:], 0.25 * c[:-1] + 0.75 * c[1:]], axis=1).reshape(-1, 2)
+        c = np.vstack([c[:1], rohy[1:-1], c[-1:]])
+    return shapely.LineString(c)
+
+
+def hladke_regiony(D, tolerance):
+    """Zjednodušené a zaoblené plochy podregionů {podregion: plocha}. Upravují se společné úseky hranic mezi
+    styčnými body, takže sousední plochy na sebe dál přesně navazují."""
+    ku = D["ku"][D["ku"]["region"] != ""]
+    reg = {r: shapely.coverage_union_all(g.geometry.values) for r, g in ku.groupby("region")}
+    hrube = shapely.coverage_simplify(list(reg.values()), tolerance)        # podle plochy: úzké výběžky zmizí
+    cary = shapely.line_merge(shapely.union_all([g.boundary for g in hrube]))
+    useky = [zaobli(u.coords) for u in shapely.get_parts(cary)]
+    plochy = shapely.get_parts(shapely.polygonize([shapely.union_all(useky)]))
+    return {r: shapely.union_all([p for p in plochy if p.intersection(g).area > 0.5 * p.area]) for r, g in reg.items()}
+
+
+def hladka_reka(D, nazev, hranice, tolerance, dosah):
+    """Zjednodušený tok; kde teče nejvýš `dosah` metrů od hranice, vede se přesně po ní."""
+    casti = []
+    for u in shapely.get_parts(shapely.line_merge(D["reky"][D["reky"]["nazev"] == nazev].geometry.union_all())):
+        c = []
+        for x, y in u.simplify(tolerance).segmentize(250).coords:
+            q = Point(x, y)
+            d = hranice.distance(q)
+            if d < dosah:
+                q = hranice.interpolate(hranice.project(q))
+            c.append((q.x, q.y))
+        casti.append(zaobli(shapely.LineString(c).simplify(30).coords, 2))
+    return shapely.union_all(casti)
+
+
 # ----------------------------------------------------------------- reliéf
 
 def stinovani(D, podvzorek=2, prevyseni=6.0, az=315, alt=45, vyhlazeni=1.2):

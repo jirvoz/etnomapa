@@ -26,7 +26,8 @@ from koncepty_spolecne import (nacti, osy_mapy, osy_volne, kresli, okno, vyhlad,
                                Popisovac, HALO, zkrat, meritko_graficke, ruzice, papir, uloz, mm,
                                popisy_nutnych_okrsku, polozky_okrsku, polozky_sidel, polozky_vrcholu, sirka_mm,
                                ztmav, zesvetli, ctverec, jas, sidla_vyber, popis_reky, vyber_vrcholy, hlas_nepopsana,
-                               okoli_popisky, ZDROJE, ZDROJE_BEZ_RELIEFU, LICENCE_MAPY, blok, zalom)
+                               okoli_popisky, ZDROJE, ZDROJE_BEZ_RELIEFU, LICENCE_MAPY, blok, zalom, zaobli, hladke_regiony,
+                               hladka_reka)
 
 MAPA = katalog.mapa_skriptu(__file__)
 REGIONY, LEGENDA, PRECHODNE_REGIONY = MAPA.REGIONY, MAPA.LEGENDA, MAPA.PRECHODNE_REGIONY
@@ -897,42 +898,6 @@ MESTA_G = {  # popisek, strana značky (vodorovně, svisle), posun v bodech; nem
     "Bzenec": ("Bzenec", 0, 1, 0, 0), "Lanžhot": ("Lanžhot", 0, 1, 0, 0), "Napajedla": ("Napajedla", -1, 0, 0, 0),
     "Bojkovice": ("Bojkovice", -1, 1, 0, 0)}
 OKOLI_G = [("Haná", -18.0, 27.5), ("Valašsko", 34.0, 31.0), ("Slovensko", 2.0, -23.0), ("Rakousko", -57.0, -31.5)]
-
-
-def zaobli(c, kroky=3):
-    """Zaoblí lomenou čáru ořezáváním rohů (Chaikin); krajní body zůstávají na místě."""
-    c = np.asarray(c)
-    for _ in range(kroky if len(c) > 2 else 0):
-        rohy = np.stack([0.75 * c[:-1] + 0.25 * c[1:], 0.25 * c[:-1] + 0.75 * c[1:]], axis=1).reshape(-1, 2)
-        c = np.vstack([c[:1], rohy[1:-1], c[-1:]])
-    return shapely.LineString(c)
-
-
-def hladke_regiony(D, tolerance):
-    """Zjednodušené a zaoblené plochy podregionů {podregion: plocha}. Upravují se společné úseky hranic mezi
-    styčnými body, takže sousední plochy na sebe dál přesně navazují."""
-    ku = D["ku"][D["ku"]["region"] != ""]
-    reg = {r: shapely.coverage_union_all(g.geometry.values) for r, g in ku.groupby("region")}
-    hrube = shapely.coverage_simplify(list(reg.values()), tolerance)        # podle plochy: úzké výběžky zmizí
-    cary = shapely.line_merge(shapely.union_all([g.boundary for g in hrube]))
-    useky = [zaobli(u.coords) for u in shapely.get_parts(cary)]
-    plochy = shapely.get_parts(shapely.polygonize([shapely.union_all(useky)]))
-    return {r: shapely.union_all([p for p in plochy if p.intersection(g).area > 0.5 * p.area]) for r, g in reg.items()}
-
-
-def hladka_reka(D, nazev, hranice, tolerance, dosah):
-    """Zjednodušený tok; kde teče nejvýš `dosah` metrů od hranice, vede se přesně po ní."""
-    casti = []
-    for u in shapely.get_parts(shapely.line_merge(D["reky"][D["reky"]["nazev"] == nazev].geometry.union_all())):
-        c = []
-        for x, y in u.simplify(tolerance).segmentize(250).coords:
-            q = Point(x, y)
-            d = hranice.distance(q)
-            if d < dosah:
-                q = hranice.interpolate(hranice.project(q))
-            c.append((q.x, q.y))
-        casti.append(zaobli(shapely.LineString(c).simplify(30).coords, 2))
-    return shapely.union_all(casti)
 
 
 def koncept_G(D):

@@ -7,7 +7,7 @@ NAZEV_2P = "Maďarska"
 NAZEV_DOMACI = "Maďarsko"      # domácí stát ve vrstvě staty
 HRANICE_DOMACI = "Maďarska z OSM (osm_hranice_obci, ODbL)"      # do popisu dat z OSM na webu
 STATUS_ZDROJ = ("helységnévtáru KSH", "(Forrás: KSH, CC BY 4.0)")
-PORADI = 5
+PORADI = 6
 NA_WEB = True
 
 VERZE = "prosinec 2026"

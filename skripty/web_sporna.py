@@ -122,6 +122,7 @@ def podstranky(su, uvod):
             (" je strojově přečtený z georeferencované mapy a je orientační;" if jeden else
              " jsou strojově přečtené z georeferencovaných map a jsou orientační;") +
             " číslo v závorce je podíl převažující barvy, pokud je pod 0,6" + su.cteni_pozn + ".") if su.cteni else ""
+    pozn = " ".join(t for t in (su.matice_pozn, pozn) if t)
     souhrn = f"{su.jednotka[2][0].upper()}{su.jednotka[2][1:]}: zařazení v mapě a co uvádějí prameny"
     return [podstranka(su.mapa, su.body, uvod,
                        [clanek(su.mapa, su.body, b, su.tabulka(b), souhrn, pozn, su.jednotka[2]) for b in su.body])]

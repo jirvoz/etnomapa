@@ -48,7 +48,8 @@ POPIS_REGIONU = {
     "Horní Haná": "Severní část Hané kolem Zábřehu, Loštic a Úsova.",
     "Malá Haná": "Rovina pod západními svahy Drahanské vrchoviny od Boskovic a Letovic k Jevíčku.",
     "Záhoří": "Po obou stranách Bečvy mezi Hranicemi, Lipníkem a Bystřicí pod Hostýnem; okraj je přechodný k Hané.",
-    "Valašsko": "Kolem Vsetína, Valašského Meziříčí, Rožnova, Frenštátu, Zlína a Valašských Klobouk.",
+    "Valašsko": 'Kolem Vsetína, Valašského Meziříčí, Rožnova, Frenštátu, Zlína a Valašských Klobouk; třináct podoblastí ukazuje '
+                '<a href="../valassko/">mapa Valašska</a>.',
     "Lašsko": "Mezi Ostravou a Frenštátem, na východě přes řeku Ostravici k Frýdku a Morávce.",
     "Těšínské Slezsko": "Od Bohumína a Karviné přes Těšín a Třinec k Jablunkovu.",
     "Opavské Slezsko": "Okolí Opavy a výběžky Nízkého Jeseníku ke Klimkovicím a Bílovci.",
@@ -117,7 +118,7 @@ PRAMENY = [
 SPORNE_UVOD = f"""<p>Hranice národopisných oblastí nejsou čáry, ale přechodná pásma, a badatelé je vedou různě podle toho, zda vycházejí
 z kroje, nářečí, tance, hospodaření nebo ze správy. Tady je {len(SP.BODY)} území Moravy a Slezska, na jejichž zařazení nebo rozsahu se prameny
 neshodnou, a u každého jednotlivé názory: kdo je zastává a o co se opírají. Území uvnitř Slovácka a na jeho okraji popisuje
-<a href="/slovacko/sporna/">mapa Slovácka</a>.</p>
+<a href="/slovacko/sporna/">mapa Slovácka</a>, okraje Valašska podrobněji <a href="/valassko/sporna/">mapa Valašska</a>.</p>
 <p>Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen k jednomu regionu; kam ho řadí, ukazuje u každého území
 detail a sloupec „v mapě“. O správnosti ostatních názorů to nic neříká.</p>"""
 

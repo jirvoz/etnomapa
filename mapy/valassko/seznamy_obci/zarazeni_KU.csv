@@ -1,0 +1,186 @@
+# Podoblasti Valašska po katastrech. Rozsah mapy (180 katastrů) je stejný jako region Valašsko na mapě Moravy a Slezska.
+# region: podoblast podle převahy pramenů – M. Václavek (Adresář a popis Valašska, 1898), krojové okrsky J. Klvani (1916),
+#   doplněk A. Kubeši (1947) a členění Valašského muzea v přírodě (2015); kde se neshodnou, je to v poznámce.
+# okrsek: menší skupina obcí s vlastním jménem v pramenech (Klvaňa, Kubeša, Václavek; Závrší: A. Jeřábková)
+# prechod: sousední region, kde aspoň dva prameny kladou obec na okraj Valašska nebo mimo ně (viz README.md mapy)
+KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka
+628522;Dolní Bečva;Dolní Bečva;Vsetín;Rožnovsko;;;;
+642169;Horní Bečva;Horní Bečva;Vsetín;Rožnovsko;;;;
+650013;Hutisko;Hutisko-Solanec;Vsetín;Rožnovsko;;;;
+650064;Solanec pod Soláněm;Hutisko-Solanec;Vsetín;Rožnovsko;;;;
+733750;Prostřední Bečva;Prostřední Bečva;Vsetín;Rožnovsko;;;;
+744727;Hážovice;Rožnov pod Radhoštěm;Vsetín;Rožnovsko;;;;
+742937;Rožnov pod Radhoštěm;Rožnov pod Radhoštěm;Vsetín;Rožnovsko;;;;
+744743;Tylovice;Rožnov pod Radhoštěm;Vsetín;Rožnovsko;;;;
+757942;Střítež nad Bečvou;Střítež nad Bečvou;Vsetín;Rožnovsko;;;;"Václavek 1898 Meziříčsko; Klvaňa 1916 Rožnovsko; muzeum v Rožnově Rožnovsko"
+776254;Valašská Bystřice;Valašská Bystřice;Vsetín;Rožnovsko;;;;
+778958;Malé Karlovice;Velké Karlovice;Vsetín;Rožnovsko;;Karlovicko;;"Václavek 1898 Rožnovsko; Klvaňa 1916 Rožnovsko; dnes častěji Vsetínsko"
+779016;Velké Karlovice;Velké Karlovice;Vsetín;Rožnovsko;;Karlovicko;;"Václavek 1898 Rožnovsko; Klvaňa 1916 Rožnovsko; dnes častěji Vsetínsko"
+781525;Vidče;Vidče;Vsetín;Rožnovsko;;;;
+781762;Vigantice;Vigantice;Vsetín;Rožnovsko;;;;
+791164;Zašová;Zašová;Vsetín;Rožnovsko;;;;"Václavek 1898 Meziříčsko; Klvaňa 1916 Rožnovsko; muzeum v Rožnově Rožnovsko"
+793787;Zubří;Zubří;Vsetín;Rožnovsko;;;;
+657271;Jarcová;Jarcová;Vsetín;Valašskomeziříčsko;;;;
+776505;Krhová;Krhová;Vsetín;Valašskomeziříčsko;;;;
+657662;Jasenice u Valašského Meziříčí;Lešná;Vsetín;Valašskomeziříčsko;;;Kravařsko;
+680451;Lešná;Lešná;Vsetín;Valašskomeziříčsko;;Hustopečsko;Kravařsko;
+681423;Lhotka nad Bečvou;Lešná;Vsetín;Valašskomeziříčsko;;Hustopečsko;Kravařsko;
+700312;Mštěnovice;Lešná;Vsetín;Valašskomeziříčsko;;;Kravařsko;
+719251;Perná u Valašského Meziříčí;Lešná;Vsetín;Valašskomeziříčsko;;Hustopečsko;Kravařsko;
+736082;Příluky;Lešná;Vsetín;Valašskomeziříčsko;;Hustopečsko;Kravařsko;
+788031;Vysoká u Valašského Meziříčí;Lešná;Vsetín;Valašskomeziříčsko;;Hustopečsko;Kravařsko;
+690040;Malá Bystřice;Malá Bystřice;Vsetín;Valašskomeziříčsko;;;;
+717169;Oznice;Oznice;Vsetín;Valašskomeziříčsko;;;;"Klvaňa 1916 Podhoří; muzeum v Rožnově Valašskomeziříčsko"
+725455;Poličná;Poličná;Vsetín;Valašskomeziříčsko;;;;
+723941;Brňov;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+616591;Bynina;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;Kravařsko;
+647624;Hrachovec;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+661554;Juřinka;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+776432;Krásno nad Bečvou;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+723959;Křivé;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+681156;Lhota u Choryně;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;muzeum v Rožnově Kelečsko
+776360;Valašské Meziříčí-město;Valašské Meziříčí;Vsetín;Valašskomeziříčsko;;;;
+690121;Malá Lhota u Valašského Meziříčí;Velká Lhota;Vsetín;Valašskomeziříčsko;;;;
+778541;Velká Lhota u Valašského Meziříčí;Velká Lhota;Vsetín;Valašskomeziříčsko;;;;
+780596;Veselá u Valašského Meziříčí;Zašová;Vsetín;Valašskomeziříčsko;;;;
+609404;Branky;Branky;Vsetín;Podhoří;;;Záhoří;
+654892;Chvalčov;Chvalčov;Kroměříž;Podhoří;;Bystřicko;Záhoří;
+654906;Chvalčova Lhota;Chvalčov;Kroměříž;Podhoří;;Bystřicko;Záhoří;
+668621;Komárno;Komárno;Kroměříž;Podhoří;;Kelecko;Záhoří;
+677353;Kunovice;Kunovice;Vsetín;Podhoří;;Kelecko;Záhoří;
+687022;Loučka u Valašského Meziříčí;Loučka;Vsetín;Podhoří;;;Záhoří;
+679445;Lázy u Valašského Meziříčí;Loučka;Vsetín;Podhoří;;;Záhoří;
+723797;Podhradní Lhota;Podhradní Lhota;Kroměříž;Podhoří;;;Záhoří;
+724335;Podolí u Valašského Meziříčí;Podolí;Vsetín;Podhoří;;;Záhoří;
+725315;Police u Valašského Meziříčí;Police;Vsetín;Podhoří;;Kelecko;Záhoří;
+739006;Rajnochovice;Rajnochovice;Kroměříž;Podhoří;;;Záhoří;
+607444;Bordovice;Bordovice;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+634719;Frenštát pod Radhoštěm;Frenštát pod Radhoštěm;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+640620;Hodslavice;Hodslavice;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+645613;Hostašovice;Hostašovice;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+699331;Mořkov;Mořkov;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+768499;Trojanovice;Trojanovice;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+780367;Veřovice;Veřovice;Nový Jičín;Frenštátsko a Hodslavsko;;;Lašsko;
+617156;Bystřička I;Bystřička;Vsetín;Vsetínsko;;;;
+617148;Bystřička II;Bystřička;Vsetín;Vsetínsko;;;;
+636878;Halenkov;Halenkov;Vsetín;Vsetínsko;;Novohrozenkovsko;;
+646342;Hovězí;Hovězí;Vsetín;Vsetínsko;;;;
+646059;Hošťálková;Hošťálková;Vsetín;Vsetínsko;;;;
+649767;Huslenky;Huslenky;Vsetín;Vsetínsko;;;;
+656267;Jablůnka;Jablůnka;Vsetín;Vsetínsko;;Pržensko;;
+657026;Janová;Janová;Vsetín;Vsetínsko;;;;
+663778;Karolinka;Karolinka;Vsetín;Vsetínsko;;Novohrozenkovsko;;
+664499;Kateřinice u Vsetína;Kateřinice;Vsetín;Vsetínsko;;Pržensko;;
+681245;Lhota u Vsetína;Lhota u Vsetína;Vsetín;Vsetínsko;;;;
+684767;Liptál;Liptál;Vsetín;Vsetínsko;;;;
+694479;Mikulůvka;Mikulůvka;Vsetín;Vsetínsko;;Pržensko;;
+707384;Nový Hrozenkov;Nový Hrozenkov;Vsetín;Vsetínsko;;Novohrozenkovsko;;
+734063;Pržno u Vsetína;Pržno;Vsetín;Vsetínsko;;Pržensko;;
+739847;Ratiboř u Vsetína;Ratiboř;Vsetín;Vsetínsko;;Pržensko;;
+743739;Růžďka;Růžďka;Vsetín;Vsetínsko;;;;
+747483;Seninka;Seninka;Vsetín;Vsetínsko;;;;
+786969;Jasenka;Vsetín;Vsetín;Vsetínsko;;;;
+786951;Rokytnice u Vsetína;Vsetín;Vsetín;Vsetínsko;;;;
+786764;Vsetín;Vsetín;Vsetín;Vsetínsko;;;;
+792225;Zděchov;Zděchov;Vsetín;Vsetínsko;;;;
+774847;Ústí u Vsetína;Ústí;Vsetín;Vsetínsko;;;;
+634581;Francova Lhota;Francova Lhota;Vsetín;Údolí Senice;;;;
+736783;Pulčín;Francova Lhota;Vsetín;Údolí Senice;;;;
+643351;Horní Lideč;Horní Lideč;Vsetín;Údolí Senice;;;;
+678864;Lačnov;Lačnov;Vsetín;Údolí Senice;;;;
+680001;Leskovec;Leskovec;Vsetín;Údolí Senice;;;;"Václavek 1898 Vsacko; Klvaňa 1916 údolí Senice; muzeum v Rožnově Senicko"
+683671;Lidečko;Lidečko;Vsetín;Údolí Senice;;;;
+689416;Lužná u Vsetína;Lužná;Vsetín;Údolí Senice;;;;
+726851;Pozděchov;Pozděchov;Vsetín;Údolí Senice;;;;"Václavek 1898 Vyzovsko; muzeum v Rožnově Senicko"
+733083;Prlov;Prlov;Vsetín;Údolí Senice;;;;"Václavek 1898 Vyzovsko; muzeum v Rožnově Senicko"
+757471;Střelná na Moravě;Střelná;Vsetín;Údolí Senice;;;;
+776271;Valašská Polanka;Valašská Polanka;Vsetín;Údolí Senice;;;;"Václavek 1898 Vsacko; Klvaňa 1916 údolí Senice; muzeum v Rožnově Senicko"
+776297;Valašská Senice;Valašská Senice;Vsetín;Údolí Senice;;;;
+684082;Křekov;Křekov;Zlín;Valašskokloboucko;;;;"Václavek 1898 Klobucko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+726371;Poteč;Poteč;Zlín;Valašskokloboucko;;;;
+767034;Tichov;Tichov;Zlín;Valašskokloboucko;;;;
+684091;Lipina;Valašské Klobouky;Zlín;Valašskokloboucko;;;;
+776301;Mirošov u Valašských Klobouk;Valašské Klobouky;Zlín;Valašskokloboucko;;;;
+751103;Smolina;Valašské Klobouky;Zlín;Valašskokloboucko;;;;
+776319;Valašské Klobouky;Valašské Klobouky;Zlín;Valašskokloboucko;;;;
+776521;Valašské Příkazy;Valašské Příkazy;Zlín;Valašskokloboucko;;;;
+764132;Študlov;Študlov;Zlín;Valašskokloboucko;;;;
+613061;Brumov;Brumov-Bylnice;Zlín;Brumovsko;;;;
+613070;Bylnice;Brumov-Bylnice;Zlín;Brumovsko;;;;
+747793;Sidonie;Brumov-Bylnice;Zlín;Brumovsko;;;;
+763357;Svatý Štěpán;Brumov-Bylnice;Zlín;Brumovsko;;;;
+658987;Jestřabí nad Vláří;Jestřabí;Zlín;Brumovsko;;;;
+702188;Nedašov;Nedašov;Zlín;Brumovsko;;Závrší;;
+702196;Nedašova Lhota;Nedašova Lhota;Zlín;Brumovsko;;Závrší;;
+701670;Návojná;Návojná;Zlín;Brumovsko;;Závrší;;
+658995;Kochavec;Rokytnice;Zlín;Brumovsko;;;;část obce Rokytnice, katastr na jihu u Štítné
+783269;Vlachova Lhota;Vlachova Lhota;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+783277;Vlachovice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+783285;Vrbětice;Vlachovice;Zlín;Brumovsko;;Vlachovsko;;"Václavek 1898 Brumovsko; Klvaňa 1918 okrsek slavičínsko-bojkovský"
+763934;Popov nad Vláří;Štítná nad Vláří-Popov;Zlín;Brumovsko;;;;
+763942;Štítná nad Vláří;Štítná nad Vláří-Popov;Zlín;Brumovsko;;;;
+632546;Drnovice u Valašských Klobouk;Drnovice;Zlín;Újezdsko;;;;
+636959;Haluzice;Haluzice;Zlín;Újezdsko;;;;"Václavek 1898 Záhorsko; Klvaňa neuvádí"
+686981;Loučka I;Loučka;Zlín;Újezdsko;;;;
+798452;Loučka II;Loučka;Zlín;Újezdsko;;;;
+788317;Vysoké Pole;Vysoké Pole;Zlín;Újezdsko;;;;
+773697;Újezd u Valašských Klobouk;Újezd;Zlín;Újezdsko;;;;
+609676;Bratřejov u Vizovic;Bratřejov;Zlín;Vizovicko;;;;
+614696;Březová u Zlína;Březová;Zlín;Vizovicko;;Slušovsko;;
+625710;Dešná u Zlína;Dešná;Zlín;Vizovicko;;Slušovsko;;
+648248;Hrobice na Moravě;Hrobice;Zlín;Vizovicko;;Slušovsko;;
+657689;Jasenná na Moravě;Jasenná;Zlín;Vizovicko;;;;
+681512;Lhotsko;Lhotsko;Zlín;Vizovicko;;;;
+689131;Lutonina;Lutonina;Zlín;Vizovicko;;;;
+704156;Neubuz;Neubuz;Zlín;Vizovicko;;Slušovsko;;
+750794;Slušovice;Slušovice;Zlín;Vizovicko;;Slušovsko;;
+768278;Trnava u Zlína;Trnava;Zlín;Vizovicko;;;;"Václavek 1898 Fryštácko; Klvaňa 1916 Vizovsko"
+772534;Ublo;Ublo;Zlín;Vizovicko;;;;
+780588;Veselá u Zlína;Veselá;Zlín;Vizovicko;;Slušovsko;Haná;Klvaňa 1916 na rozhraní Hvozdenska a Vizovska
+653918;Chrastěšov;Vizovice;Zlín;Vizovicko;;;;
+783196;Vizovice;Vizovice;Zlín;Vizovicko;;;;
+787167;Všemina;Všemina;Zlín;Vizovicko;;Slušovsko;;
+789739;Raková;Zádveřice-Raková;Zlín;Vizovicko;;Slušovsko;Haná;
+789747;Zádveřice;Zádveřice-Raková;Zlín;Vizovicko;;Zádveřicko;Haná;
+632741;Držková;Držková;Zlín;Fryštácko;;Hvozdensko;;
+635341;Dolní Ves;Fryšták;Zlín;Fryštácko;;;Haná;
+635359;Fryšták;Fryšták;Zlín;Fryštácko;;;Haná;
+635367;Horní Ves u Fryštáku;Fryšták;Zlín;Fryštácko;;;Haná;
+635405;Vítová;Fryšták;Zlín;Fryštácko;;;Haná;
+650315;Hvozdná;Hvozdná;Zlín;Fryštácko;;Hvozdensko;;
+664341;Kašava;Kašava;Zlín;Fryštácko;;Hvozdensko;;
+688975;Lukov u Zlína;Lukov;Zlín;Fryštácko;;;Haná;
+689050;Lukoveček;Lukoveček;Zlín;Fryštácko;;;Haná;
+713422;Ostrata;Ostrata;Zlín;Fryštácko;;Hvozdensko;;
+723843;Podkopná Lhota;Podkopná Lhota;Zlín;Fryštácko;;Hvozdensko;;
+743666;Rusava;Rusava;Kroměříž;Fryštácko;;Rusavsko;;"Klvaňa 1916 samostatný okrsek XI; muzeum v Rožnově valašská enkláva"
+783846;Vlčková;Vlčková;Zlín;Fryštácko;;Hvozdensko;;
+670138;Kostelec u Zlína;Zlín;Zlín;Fryštácko;;;Haná;
+778028;Velíková;Zlín;Zlín;Fryštácko;;;;"Klvaňa 1916 Fryštácko; Václavek 1898 Slušovsko"
+670146;Štípa;Zlín;Zlín;Fryštácko;;;Haná;
+614408;Březnice u Zlína;Březnice;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+663379;Karlovice u Zlína;Karlovice;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+680982;Lhota u Zlína;Lhota;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+795861;Lípa nad Dřevnicí;Lípa;Zlín;Zlínsko;;;Haná a Slovácko;
+635863;Jaroslavice u Zlína;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+666041;Klečůvka;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+635898;Kudlov;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+636053;Lhotka u Zlína;Zlín;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+636118;Louky nad Dřevnicí;Zlín;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+795887;Lužkovice;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+635987;Malenovice u Zlína;Zlín;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+636177;Mladcová;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+636142;Prštné;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+635812;Příluky u Zlína;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+745952;Salaš u Zlína;Zlín;Zlín;Zlínsko;;Malenovsko;Haná a Slovácko;
+635561;Zlín;Zlín;Zlín;Zlínsko;;;Haná a Slovácko;
+795909;Želechovice nad Dřevnicí;Želechovice nad Dřevnicí;Zlín;Zlínsko;;;Haná a Slovácko;
+606561;Bohuslavice nad Vláří;Bohuslavice nad Vláří;Zlín;Slavičínsko;;;Slovácko;
+684589;Lipová u Slavičína;Lipová;Zlín;Slavičínsko;;;Slovácko;
+740888;Rokytnice u Slavičína;Rokytnice;Zlín;Slavičínsko;;;Slovácko;
+743275;Rudimov;Rudimov;Zlín;Slavičínsko;;;Slovácko;
+750069;Divnice;Slavičín;Zlín;Slavičínsko;;;Slovácko;
+750077;Hrádek na Vlárské dráze;Slavičín;Zlín;Slavičínsko;;;Slovácko;
+704369;Nevšová;Slavičín;Zlín;Slavičínsko;;;Slovácko;
+750085;Slavičín;Slavičín;Zlín;Slavičínsko;;;Slovácko;
+761966;Šanov;Šanov;Zlín;Slavičínsko;;;Slovácko;

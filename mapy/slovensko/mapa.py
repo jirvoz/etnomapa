@@ -4,7 +4,7 @@ Podklady a prameny popisuje README.md v této složce, význam hodnot mapy/slova
 """
 NAZEV = "Slovensko"
 NAZEV_2P = "Slovenska"
-PORADI = 4
+PORADI = 5
 NA_WEB = True
 
 VERZE = "prosinec 2026"
