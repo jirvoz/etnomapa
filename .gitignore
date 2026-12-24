@@ -1,4 +1,4 @@
-# Etnomapa – v gitu je vlastní práce: skripty, tabulky obcí a katastrů, rozhodnutí, poznámky.
+# Etnomapy – v gitu je vlastní práce: skripty, tabulky obcí a katastrů, rozhodnutí, poznámky.
 # Mimo git zůstávají stažené podklady a všechno, co skripty vykreslí (obrázky, PDF, HTML,
 # binární GIS mezivýsledky). Textové výstupy (CSV, přehledy .md) v gitu jsou: v rozdílech
 # je vidět, co se změnilo. Jak co znovu vytvořit, popisuje README.md (oddíl Verzování).

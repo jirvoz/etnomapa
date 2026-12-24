@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Maďarska (https://etnomapa.kosarky.cz/madarsko/). Texty mapy jsou česky, jména maďarsky.
+"""Obsah webové stránky mapy Maďarska (https://etnomapy.kosarky.cz/madarsko/). Texty mapy jsou česky, jména maďarsky.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py.
@@ -27,7 +27,7 @@ KONCEPTY = [
      "Popsaná jsou jen města. Hranice regionů jsou na pomezí přibližné a skupiny jsou vyznačené jen tam, kde existuje soupis obcí."),
 ]
 
-TITUL = "Maďarsko – etnografická mapa národopisných regionů | Etnomapa"
+TITUL = "Maďarsko – etnografická mapa národopisných regionů | Etnomapy"
 PODTITUL = "etnografická mapa Maďarska"
 POPIS = (f"Mapa {len(MAPA.REGIONY)} národopisných regionů Maďarska kolem roku 1900 a jeho známých skupin – Őrség, Göcsej, Matyóföld, "
          "Jászság, Hajdúság a další – volně ke stažení a k tisku jako plakát. Přehled regionů, prameny a postup.")

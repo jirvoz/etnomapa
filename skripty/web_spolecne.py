@@ -17,9 +17,9 @@ from PIL import Image
 from katalog import ROOT
 
 WEB = ROOT / "web"
-URL = "https://etnomapa.kosarky.cz"
-KONTAKT = "etnomapa@kosarky.cz"
-REPO = "https://github.com/jirvoz/etnomapa"
+URL = "https://etnomapy.kosarky.cz"
+KONTAKT = "etnomapy@kosarky.cz"
+REPO = "https://github.com/jirvoz/etnomapy"
 CC_BY = '<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>'
 
 LOGO = ROOT / "logo"
@@ -92,7 +92,7 @@ def styl_a_pisma():
 
 
 def logo_a_ikony():
-    shutil.copyfile(LOGO / "etnomapa.svg", WEB / "logo.svg")
+    shutil.copyfile(LOGO / "etnomapy.svg", WEB / "logo.svg")
     # Ctvercove platno zachova pomer stran spendliku i v malych ikonach.
     ET.register_namespace("", "http://www.w3.org/2000/svg")
     znak = ET.parse(LOGO / "znak.svg")
@@ -161,7 +161,7 @@ def data_osm(mapa, koncepty):
         ku[["NAZEV", "OKRES", "OBVOD", "region", "podoblast", "geometry"]].rename(
             columns={"NAZEV": "obec", "OKRES": "zupa", "OBVOD": "okres"}).to_crs(4326).to_file(d / gpkg, layer="obce", driver="GPKG")
         navic += ("  obce      – hranice obcí (OSM boundary=administrative, admin_level=8) zjednodušené jako souvislé pokrytí, se župou\n"
-                  f"              a okresem a s regionem a skupinou, do kterých obec řadí Etnomapa {mapa.NAZEV_2P}; odkud jsou,\n"
+                  f"              a okresem a s regionem a skupinou, do kterých obec řadí etnografická mapa {mapa.NAZEV_2P}; odkud jsou,\n"
                   "              popisuje zdroj_hranice_obci.txt, vybírá je skript stahni_hranice.py\n")
         shutil.copyfile(mapa.GIS / "osm_hranice_obci/ZDROJ.txt", d / "zdroj_hranice_obci.txt")
         shutil.copyfile(mapa.SKRIPTY / "stahni_hranice.py", d / "stahni_hranice.py")
@@ -183,11 +183,11 @@ def data_osm(mapa, koncepty):
     domaci = getattr(mapa, "NAZEV_DOMACI", "Slovensko" if vlastni else "Česko")
     hranice_domaci = getattr(mapa, "HRANICE_DOMACI", "Slovenska ze ZBGIS® (GKÚ Bratislava, CC BY 4.0)" if vlastni else "ČR z RÚIAN (ČÚZK, 2026, CC BY 4.0)")
     sousede = ", ".join(nazev for nazev, _ in mapa.SOUSEDI.values())
-    (d / "README.txt").write_text(f"""Etnomapa {mapa.NAZEV_2P} – data odvozená z OpenStreetMap (stav {mapa.DATUM})
+    (d / "README.txt").write_text(f"""Etnografická mapa {mapa.NAZEV_2P} – data odvozená z OpenStreetMap (stav {mapa.DATUM})
 
 {gpkg} (GeoPackage, WGS84, EPSG:4326), vrstvy tak, jak vstupují do map:
   sidla     – sídla (OSM place=*) s názvem a počtem obyvatel; přidané atributy: stat (kód státu podle vrstvy staty),
-              {"" if vlastni else f"region (region, do kterého sídlo řadí Etnomapa {mapa.NAZEV_2P}), "}status (status obce podle {status[0]}
+              {"" if vlastni else f"region (region, do kterého sídlo řadí etnografická mapa {mapa.NAZEV_2P}), "}status (status obce podle {status[0]}
               {status[1]})
   silnice   – hlavní silnice (OSM highway=*), sloučené podle třídy a zjednodušené
   zeleznice – železnice (OSM railway=rail), sloučené a zjednodušené
@@ -408,7 +408,7 @@ a další zveřejňování statistických údajů ČSÚ</a>. Upraveno: sečteno 
 def citace(mapa, radky, poznamka=""):
     """Hotové řádky, jak mapu citovat: [(které mapy, zdroje)], „které mapy“ je prázdné, když řádek platí pro všechny.
     Klepnutí označí celý řádek (styl.css)."""
-    h = "".join(f'<p class="citace">{f"<b>{e(ktera)}:</b> " if ktera else ""}<span>Mapa: Etnomapa Kosárky.cz, '
+    h = "".join(f'<p class="citace">{f"<b>{e(ktera)}:</b> " if ktera else ""}<span>Mapa: Etnomapy Kosárky.cz, '
                 f'{URL.removeprefix("https://")}/{mapa.KOD}/, CC BY 4.0; {e(zdroje)}</span></p>' for ktera, zdroje in radky)
     return f"""<h3>Jak mapu citovat</h3>
 {h}
@@ -419,7 +419,7 @@ bez tiráže uveďte i povinná znění ze seznamu podkladových dat.</p>
 
 def licence(polozky, citovat):
     """Text oddílu „Licence a podkladová data“: jak mapu citovat (citace()) a seznam podkladových dat (LIC_CUZK, lic_osm …)."""
-    return f"""<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026 Etnomapa Kosárky.cz, licence
+    return f"""<p><strong>Vlastní mapy, texty a tabulky:</strong> © 2026 Etnomapy Kosárky.cz, licence
 {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</p>
 {citovat}<h3>Podkladová data</h3>
 <p>Podkladová data mají vlastní licence a jejich podmínky platí dál:</p>
@@ -475,14 +475,14 @@ def zahlavi(mapy, zde, titul, podtitul, koren, vedle=""):
         nav = '<nav aria-label="Mapy">' + "".join(
             f'<a href="{koren}{m.KOD}/"{" aria-current=" + chr(34) + "page" + chr(34) if m is zde else ""}>{e(m.NAZEV)}</a>' for m in mapy) + "</nav>\n"
     return f"""<header class="hlava">
-<a class="domu" href="{koren}">{logo(koren, "Etnomapa – všechny mapy")}</a>
+<a class="domu" href="{koren}">{logo(koren, "Etnomapy – všechny mapy")}</a>
 {nav}<div class="titul">{f"<div>{nadpis}</div>{chr(10)}{vedle}" if vedle else nadpis}</div>
 </header>"""
 
 
 def pata(co, licence="#licence"):
     """Patička; `co` = co je to za stránku (a její verze)."""
-    return f"""<footer class="pata"><p>{co} © 2026 Etnomapa Kosárky.cz, vlastní mapy a texty pod licencí {CC_BY};
+    return f"""<footer class="pata"><p>{co} © 2026 Etnomapy Kosárky.cz, vlastní mapy a texty pod licencí {CC_BY};
 podkladová data mají vlastní licence (<a href="{licence}">Licence a podkladová data</a>).
 Podněty, dotazy a tisk: <a href="mailto:{KONTAKT}">{KONTAKT}</a>, <a href="{REPO}">repozitář</a>.</p></footer>"""
 

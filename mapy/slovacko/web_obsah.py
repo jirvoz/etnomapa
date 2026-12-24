@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Slovácka (https://etnomapa.kosarky.cz/slovacko/): texty, zajímavosti, sporná území, prameny.
+"""Obsah webové stránky mapy Slovácka (https://etnomapy.kosarky.cz/slovacko/): texty, zajímavosti, sporná území, prameny.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. web.py čte:
   TITUL, PODTITUL, POPIS, POPIS_KRATCE, ROZCESTNIK, NAHLED, OKRAJ, UVOD, KONCEPTY – viz komentáře níže;
@@ -120,7 +120,7 @@ HLEDANI_BEZ_JS = "Hledání obce potřebuje JavaScript. Abecední rejstřík vš
 POCET = {9: "devět", 10: "deset", 11: "jedenáct", 12: "dvanáct", 13: "třináct", 14: "čtrnáct",
          15: "patnáct", 16: "šestnáct"}
 
-TITUL = "Slovácko – etnografická mapa národopisných regionů | Etnomapa"       # titulek v prohlížeči a při sdílení
+TITUL = "Slovácko – etnografická mapa národopisných regionů | Etnomapy"       # titulek v prohlížeči a při sdílení
 PODTITUL = "etnografická mapa moravského Slovácka"             # pod názvem mapy v záhlaví stránky
 POPIS = (f"Mapa národopisných regionů Slovácka volně ke stažení a k tisku jako plakát: {POCET[len(KONCEPTY)]} podob mapy od podrobné po uměleckou, "
          "zajímavosti a sporná území s přehledem různých názorů. Data a skripty k vlastním úpravám jsou v otevřeném repozitáři.")

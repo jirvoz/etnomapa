@@ -1,6 +1,6 @@
 # Česko
 
-Mapa národopisných oblastí celé České republiky (kód `cesko`, https://etnomapa.kosarky.cz/cesko/).
+Mapa národopisných oblastí celé České republiky (kód `cesko`, https://etnomapy.kosarky.cz/cesko/).
 Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 ## 1. Co je připravené

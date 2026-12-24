@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Moravy a Slezska (https://etnomapa.kosarky.cz/morava/).
+"""Obsah webové stránky mapy Moravy a Slezska (https://etnomapy.kosarky.cz/morava/).
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py.
@@ -22,7 +22,7 @@ KONCEPTY = [
      "obec na pomezí."),
 ]
 
-TITUL = "Morava a Slezsko – etnografická mapa národopisných regionů | Etnomapa"
+TITUL = "Morava a Slezsko – etnografická mapa národopisných regionů | Etnomapy"
 PODTITUL = "etnografická mapa Moravy a Slezska"
 POPIS = ("Mapa 21 národopisných a kulturních regionů Moravy a Českého Slezska kolem roku 1900, volně ke stažení a k tisku jako plakát: "
          "Haná, Valašsko, Slovácko, Lašsko, Horácko a další. Přehled regionů, prameny a postup.")

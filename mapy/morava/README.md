@@ -1,6 +1,6 @@
 # Morava a Slezsko
 
-Mapa 21 národopisných regionů Moravy a Českého Slezska (kód `morava`, https://etnomapa.kosarky.cz/morava/). Okraje regionů jsou
+Mapa 21 národopisných regionů Moravy a Českého Slezska (kód `morava`, https://etnomapy.kosarky.cz/morava/). Okraje regionů jsou
 zčásti přibližné (oddíl 3). Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 
 ## 1. Co je připravené

@@ -583,7 +583,7 @@ def okoli_popisky(P, ax, D, font, barva="#777", fs=8, staty=True, hledat=0, hled
 # (ČÚZK) místo DIBAVOD a okolní státy z RÚIAN + OSM místo Eurostat GISCO.
 # Odkazy na licence a podmínky a odvozená data z OSM (ODbL 4.6) jsou na webu
 # v oddílu #licence (CC BY 4.0, čl. 3(a)(2) dovoluje splnit uvedení odkazem na stránku s těmito údaji).
-WEB = "etnomapa.kosarky.cz"
+WEB = "etnomapy.kosarky.cz"
 ZDROJE_BEZ_RELIEFU = ("Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, licence CC BY 4.0; upraveno: výběr území, generalizace, "
                       "převod zobrazení) · "
                       "mapová data z OpenStreetMap, licence ODbL, openstreetmap.org/copyright")
@@ -591,7 +591,7 @@ ZDROJE_DAT = (ZDROJE_BEZ_RELIEFU + " · reliéf: produced using Copernicus "
               "WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by "
               "the European Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou "
               "odpovědnost za jakékoli užití Copernicus WorldDEM-30.")
-LICENCE_MAPY = (f"Mapa © 2026 Etnomapa Kosárky.cz, licence CC BY 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
+LICENCE_MAPY = (f"Mapa © 2026 Etnomapy Kosárky.cz, licence CC BY 4.0. Odkazy na licence a podmínky ČÚZK, odvozená data "
                 f"z OpenStreetMap a postup jejich vzniku: {WEB}/#licence")
 ZDROJE = ZDROJE_DAT + " · " + LICENCE_MAPY
 

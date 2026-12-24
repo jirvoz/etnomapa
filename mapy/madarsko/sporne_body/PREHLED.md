@@ -101,7 +101,7 @@ Kraj na horní Tise s Nyírségem, Szatmárem a Beregem se od zbytku Alföldu li
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na mapě Etnomapy jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg.
+- **Mapa B. Borsose (2024)** má pro severovýchod vlastní barvu. Na etnomapě jí odpovídají regiony Nyírség és környéke a Szatmár és Bereg.
 
 ### Po obcích
 
@@ -138,7 +138,7 @@ Malá uherská nížina kolem Győru leží na pravém břehu Dunaje, tedy země
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na mapě Etnomapy.
+- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na etnomapě.
 
 ### Po obcích
 
@@ -249,7 +249,7 @@ Pod Mátrou a Bükkem je několik malých krajů. O jejich jádru se prameny vě
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na mapě Etnomapy vyznačený uvnitř něj. Parád na severní straně Mátry je na obou mapách v sousedním regionu Nyugat- és Közép-Felföld.
+- **Mapa B. Borsose (2024)** dává jižní předpolí hor do stejného regionu jako okolí Pešti; Matyóföld je na etnomapě vyznačený uvnitř něj. Parád na severní straně Mátry je na obou mapách v sousedním regionu Nyugat- és Közép-Felföld.
 
 ### Po obcích
 
@@ -305,7 +305,7 @@ Dunaj se bere za kulturní hranici Zadunají a Alföldu. Dva kraje na jeho prav�
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na mapě Etnomapy je proto v regionu Kiskunság és Duna mente.
+- **Mapa B. Borsose (2024)** má Sárköz v barvě levého břehu. Na etnomapě je proto v regionu Kiskunság és Duna mente.
 
 ### Po obcích
 
@@ -384,7 +384,7 @@ V jihozápadním cípu Maďarska leží těsně vedle sebe čtyři známé malé
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na mapě Etnomapy podle soupisů obcí v pramenech.
+- **Mapa B. Borsose (2024)** má celý tento kout v jednom středním regionu. Malé kraje jsou na etnomapě podle soupisů obcí v pramenech.
 
 ### Po obcích
 
@@ -442,7 +442,7 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na mapě Etnomapy je Rábaköz bez tří sporných obcí a Tóköz vyznačený není.
+- **Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na etnomapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není.
 
 ### Po obcích
 
@@ -544,7 +544,7 @@ Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Ka
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na mapě Etnomapy je vyznačený Zselic bez tří okrajových měst.
+- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na etnomapě je vyznačený Zselic bez tří okrajových měst.
 
 ### Po obcích
 
@@ -740,7 +740,7 @@ Velká Kumánie byla podobně jako Kiskunság samosprávným obvodem. Na jihu so
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na mapě Etnomapy v Nagykunságu.
+- **Mapa B. Borsose (2024)** vede mezi oběma kraji hranici středních regionů. Kunszentmárton je na etnomapě v Nagykunságu.
 
 ### Po obcích
 
@@ -805,7 +805,7 @@ Hajdúság dostal jméno podle měst, která získali hajduci výsadami. Pozděj
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Etnomapa vyznačuje šest hajduckých měst; ta spolu nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, na mapě Etnomapy je v jednom regionu s ostatními hajduckými městy.
+- **Mapa B. Borsose (2024)** má Hajdúság, Hortobágy i Nagykunság v jednom středním regionu. Etnomapa vyznačuje šest hajduckých měst; ta spolu nesousedí všechna. Hajdúhadház má Borsosova mapa v barvě Nyírségu, na etnomapě je v jednom regionu s ostatními hajduckými městy.
 
 ### Po obcích
 
@@ -911,7 +911,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 **K Szatmáru**
 
 - Nagyecsed a Vállaj uvádí tatáž encyklopedie i na Szatmárské rovině.
-- Na mapě B. Borsose i na mapě Etnomapy jsou všechny tři v barvě Szatmáru.
+- Na mapě B. Borsose i na etnomapě jsou všechny tři v barvě Szatmáru.
 
 ### Bereg
 
@@ -931,7 +931,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na mapě Etnomapy. Etnomapa řadí všech pět obcí uvedených v obou výčtech do Rétközu.
+- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na etnomapě. Etnomapa řadí všech pět obcí uvedených v obou výčtech do Rétközu.
 
 ### Po obcích
 

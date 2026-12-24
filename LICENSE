@@ -1,4 +1,4 @@
-Licence projektu Etnomapa (https://etnomapa.kosarky.cz)
+Licence projektu Etnomapy (https://etnomapy.kosarky.cz)
 
 Repozitář má dvě licence podle druhu obsahu.
 
@@ -12,11 +12,11 @@ Repozitář má dvě licence podle druhu obsahu.
    https://creativecommons.org/licenses/by/4.0/legalcode (shrnutí česky: .../by/4.0/deed.cs)
    Mapy vykreslené skripty projektu, texty (README.md, AGENTS.md, mapy/*/*.md, mapy/*/sporne_body/*.md
    a texty map a webu) a tabulky (mapy/*/seznamy_obci/*.csv, mapy/*/sporne_body/*.csv).
-   Patří sem i logo a ikona webu (logo/etnomapa.svg, logo/znak.svg): kohout z loga projektu Kosárky.cz v mapovém
+   Patří sem i logo a ikona webu (logo/etnomapy.svg, logo/znak.svg): kohout z loga projektu Kosárky.cz v mapovém
    špendlíku.
    Patří sem i dřívější ikona skripty/web_ikona.svg: vektorový obtah výšivky z mužské vesty z Vápenice podle fotografie
    Národního ústavu lidové kultury (inv. č. 1518, eSbírky, CC BY 4.0); původ je uvedený v souboru.
-   Uvedení původu: „Etnomapa Kosárky.cz, etnomapa.kosarky.cz, licence CC BY 4.0“ a údaj o případných úpravách.
+   Uvedení původu: „Etnomapy Kosárky.cz, etnomapy.kosarky.cz, licence CC BY 4.0“ a údaj o případných úpravách.
 
 Licence projektu se nevztahuje na:
    - písma webu Libre Franklin a Yrsa ve skripty/web_sablony/pisma/: SIL Open Font License 1.1, plné znění je u nich
@@ -40,7 +40,7 @@ Licence projektu se nevztahuje na:
 
 MIT License
 
-Copyright (c) 2026 Etnomapa Kosárky.cz
+Copyright (c) 2026 Etnomapy Kosárky.cz
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

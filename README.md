@@ -1,16 +1,16 @@
-# Etnomapa – etnografické mapy
+# Etnomapy – etnografické mapy
 
 Vektorové mapy národopisných regionů pro tisk na velký plakát, kreslené vlastním kódem v Pythonu z otevřených dat,
-a jejich stránka **https://etnomapa.kosarky.cz**. Každá mapa má vlastní složku v `mapy/` a vlastní část webu;
+a jejich stránka **https://etnomapy.kosarky.cz**. Každá mapa má vlastní složku v `mapy/` a vlastní část webu;
 kreslicí nástroje, data pro celou ČR a web mají mapy společné.
 
 | mapa | složka | stránka | obsah |
 |---|---|---|---|
-| **Slovácko** | [`mapy/slovacko/`](mapy/slovacko/README.md) | https://etnomapa.kosarky.cz/slovacko/ | devět podregionů po katastrech, dvanáct podob mapy (A–L), dvanáct sporných území s názory pramenů |
-| **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapa.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3, třináct sporných území |
-| **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapa.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3, třináct sporných území v Čechách |
-| **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapa.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky, sedmnáct sporných území |
-| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapa.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky, sedmnáct sporných území |
+| **Slovácko** | [`mapy/slovacko/`](mapy/slovacko/README.md) | https://etnomapy.kosarky.cz/slovacko/ | devět podregionů po katastrech, dvanáct podob mapy (A–L), dvanáct sporných území s názory pramenů |
+| **Morava a Slezsko** | [`mapy/morava/`](mapy/morava/README.md) | https://etnomapy.kosarky.cz/morava/ | 21 regionů včetně oblastí nově osídlených po roce 1945, přehledná mapa na A3, třináct sporných území |
+| **Česko** | [`mapy/cesko/`](mapy/cesko/README.md) | https://etnomapy.kosarky.cz/cesko/ | deset širších oblastí Čech s oblastmi J. Vařeky a česká část Hřebečska, Morava a Slezsko podle vlastní mapy, přehledná mapa na A3, třináct sporných území v Čechách |
+| **Slovensko** | [`mapy/slovensko/`](mapy/slovensko/README.md) | https://etnomapy.kosarky.cz/slovensko/ | dvě členění: 22 tradičních etnografických regionů a 31 dnešních kulturních regionů, přehledné mapy na A3, texty slovensky, sedmnáct sporných území |
+| **Maďarsko** | [`mapy/madarsko/`](mapy/madarsko/README.md) | https://etnomapy.kosarky.cz/madarsko/ | 12 národopisných regionů ve čtyřech velkých oblastech a 23 pojmenovaných skupin, přehledná mapa na A3, texty česky, jména maďarsky, sedmnáct sporných území |
 
 Jak s projektem pracovat, jak si mapu upravit a jak přidat další,
 popisuje **`AGENTS.md`**. Co se o území zjistilo a z jakých pramenů, je v `README.md` ve složce mapy.
@@ -89,16 +89,16 @@ někdejší úvodní stránky (`/#sporne`) vedou na stránku Slovácka. Kdyby by
 - Stránka každé mapy ukazuje přehled sporných území, podrobně jsou na podstránce `web/<mapa>/sporna/`. Starší odkazy
   `/slovacko/#uzemi-5` na ni vedou dál. Podstránka se skládá z textů v `mapy/<mapa>/skripty/sporne_prehled.py` (názory pramenů
   a doklady) a z vlastních detailních map `sporne_body/mapy/*_0_navrh.png`; překryvy cizích map se na web nekopírují.
-- Na mapách je vytištěná adresa `etnomapa.kosarky.cz/#licence`: oddíl `licence` proto musí mít úvodní stránka i stránka
+- Na mapách je vytištěná adresa `etnomapy.kosarky.cz/#licence`: oddíl `licence` proto musí mít úvodní stránka i stránka
   každé mapy.
 - Ve složce `web/<mapa>/data/` jsou kvůli ODbL 4.6 data odvozená z OpenStreetMap (GeoPackage), dotazy Overpass, skript
   `priprav_podklad.py` a nastavení `mapa.py`.
 - `web/img`, `web/pdf` a `web/data` jsou odkazy do `web/slovacko/`, aby platily adresy z doby, kdy web nabízel jen
   Slovácko.
-- Logo v záhlaví je v `logo/etnomapa.svg`. Ze symbolu `logo/znak.svg` vytváří `skripty/web.py` favicon
+- Logo v záhlaví je v `logo/etnomapy.svg`. Ze symbolu `logo/znak.svg` vytváří `skripty/web.py` favicon
   ve formátech SVG a ICO i ikony PNG pro mobilní zařízení.
 
-Kontakt pro návrhy a dotazy: etnomapa@kosarky.cz. Nasazení: obsah složky `web/` nahrát na webový server, např.
+Kontakt pro návrhy a dotazy: etnomapy@kosarky.cz. Nasazení: obsah složky `web/` nahrát na webový server, např.
 `rsync -az --delete web/ <server>:<cesta>/` (nejdřív zkušebně s `-n --itemize-changes`). Stránka je veřejná
 a indexovatelná, bez osobních údajů (kromě kontaktní adresy projektu).
 

@@ -17,7 +17,7 @@ ZDROJE = ("Podkladové údaje: GKÚ Bratislava, ZBGIS®, licencia CC BY 4.0 (upr
           "mapové údaje z OpenStreetMap, licencia ODbL, openstreetmap.org/copyright · reliéf: produced using Copernicus WorldDEM-30 "
           "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and "
           "ESA; all rights reserved. Organizácie zodpovedné za program Copernicus nenesú zodpovednosť za akékoľvek použitie Copernicus "
-          "WorldDEM-30. · Mapa © 2026 Etnomapa Kosárky.cz, licencia CC BY 4.0. Odkazy na licencie a odvodené údaje "
+          "WorldDEM-30. · Mapa © 2026 Etnomapy Kosárky.cz, licencia CC BY 4.0. Odkazy na licencie a odvodené údaje "
           f"z OpenStreetMap: {WEB}/#licence")
 SPOLECNE = dict(stred=(-1400, -2500), meritko=1080000, zdroje=ZDROJE, pata=51, mesto_od=9000, popis_meritka="pri tlači na A3",
                 reky=[("Váh", 0.3), ("Váh", 0.7), ("Hron", 0.4), ("Hron", 0.8), ("Nitra", 0.5), ("Dunaj", 0.5), ("Hornád", 0.5), ("Ipeľ", 0.5),

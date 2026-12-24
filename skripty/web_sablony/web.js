@@ -1,4 +1,4 @@
-// Web Etnomapy: zvětšení mapy v okně, hledání obce, lišta s čísly sporných území. Bez JavaScriptu vede náhled na obrázek.
+// Web Etnomap: zvětšení mapy v okně, hledání obce, lišta s čísly sporných území. Bez JavaScriptu vede náhled na obrázek.
 const $ = id => document.getElementById(id);
 
 // starší odkaz na oddíl, který je teď na podstránce (/slovacko/#uzemi-5)

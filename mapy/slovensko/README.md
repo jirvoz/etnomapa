@@ -5,7 +5,7 @@ Mapa regionů Slovenska (kód `slovensko`) ve dvou členěních téhož území:
 - **A – tradiční etnografické regiony** první poloviny 20. století (22 regionů);
 - **B – dnešní kultúrne regióny** z roku 2025 (31 regionů).
 
-Obě jsou na stránce https://etnomapa.kosarky.cz/slovensko/.
+Obě jsou na stránce https://etnomapy.kosarky.cz/slovensko/.
 
 Postup od podkladů k mapě je v `AGENTS.md`, oddíl 4.
 

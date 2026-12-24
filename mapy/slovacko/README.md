@@ -1,11 +1,11 @@
-# Etnomapa Slovácka – podklady a rešerše
+# Etnografická mapa Slovácka – podklady a rešerše
 
 Vektorová mapa etnografických podregionů Slovácka pro tisk na velký plakát. Podnětem byla „Folklorní mapa
 Moravy“ (J. Plocek, Gnosis Brno 2002, soubor `mapy_hranic/plocek_2002_folklorni_mapa_moravy/mapa moravy.png`);
 kresba a rozvržení jsou vlastní.
 
 Výsledek: **dvanáct podob mapy** (A–L, seřazené od nejpraktičtější po nejvíc uměleckou; `koncepty/`), přiřazení katastrů
-k podregionům, přehled sporných území s různými názory pramenů a veřejná stránka **https://etnomapa.kosarky.cz/slovacko/**
+k podregionům, přehled sporných území s různými názory pramenů a veřejná stránka **https://etnomapy.kosarky.cz/slovacko/**
 s mapami ke stažení, zajímavostmi a spornými územími. Verze: prosinec 2026. Zařazení katastrů v mapě určují pravidla
 ve `skripty/navrh_regionu.py` a ruční opravy v `seznamy_obci/navrh_regionu_rucni_opravy.csv`.
 

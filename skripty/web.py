@@ -92,7 +92,7 @@ def stranka_mapy(mapa, obsah, mapy):
         "<div>\n" + "\n".join(oddil(i, *oddily[i][1:]) for i in s) + "\n</div>" for s in sloupce) + "\n</div>")
     koren = W.cesta_ke_koreni(adresa)
     telo = (W.zahlavi(mapy, mapa, mapa.NAZEV, obsah.PODTITUL, koren, pole) + f"\n\n{MAIN}\n{vysledky}" + "\n\n".join(casti) + "\n</main>\n\n"
-            + W.pata(f"Etnomapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}."))
+            + W.pata(f"Etnografická mapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}."))
     hlava = W.hlavicka(obsah.TITUL, obsah.POPIS, obsah.POPIS_KRATCE, adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, skripty)
 
@@ -102,7 +102,7 @@ def podstranka(mapa, obsah, mapy, p):
     adresa = f"{mapa.KOD}/{p['adresa']}/"
     koren = W.cesta_ke_koreni(adresa)
     telo = (W.zahlavi(mapy, mapa, p["nadpis"], p["podtitul"], koren) + f"\n\n{MAIN}\n{p['telo']}\n</main>\n\n"
-            + W.pata(f"Etnomapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}.", "../#licence"))
+            + W.pata(f"Etnografická mapa {mapa.NAZEV_2P}, verze z&nbsp;{mapa.DATUM}.", "../#licence"))
     hlava = W.hlavicka(p["titul"], p["popis"], p["popis"], adresa, f"{mapa.KOD}/img/{obsah.NAHLED}_nahled.jpg")
     return W.stranka(hlava, telo, koren, ["web.js"], p["trida"])
 
@@ -142,12 +142,12 @@ def rozcestnik(mapy, obsahy):
 </article>""")
     cteni, upravy = ((W.SABLONY / f).read_text(encoding="utf-8").replace("{{repo}}", REPO) for f in ("cteni.html", "upravy.html"))
     licence = vyjmenuj([f'<a href="{m.KOD}/#licence">{e(m.NAZEV)}</a>' for m in mapy])
-    hlava = W.hlavicka("Etnomapa – etnografické mapy národopisných regionů ke stažení", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg")
+    hlava = W.hlavicka("Etnomapy – etnografické mapy národopisných regionů ke stažení", popis, popis, "", f"{mapy[0].KOD}/img/{obsahy[0].NAHLED}_nahled.jpg")
     # než byla na webu druhá mapa, vedla úvodní adresa na tu první; odkazy na její oddíly (/#sporne) mají platit dál
     presun = ('<script>addEventListener("DOMContentLoaded",()=>{if(location.hash&&!document.getElementById(location.hash.slice(1)))'
               f'location.replace("{mapy[0].KOD}/"+location.hash)}})</script>')
     return W.stranka(hlava, f"""<header class="hlava">
-<div class="titul"><h1>{W.logo("./", "Etnomapa")}</h1><p>etnografické mapy volně ke stažení a k tisku</p></div>
+<div class="titul"><h1>{W.logo("./", "Etnomapy")}</h1><p>etnografické mapy volně ke stažení a k tisku</p></div>
 <nav aria-label="Na stránce"><a href="#mapy">Mapy</a><a href="#cteni">Jak mapy číst</a><a href="#upravy">Vlastní úpravy</a><a href="#licence">Licence</a><a href="#kontakt">Kontakt</a><a href="{REPO}">Repozitář na&nbsp;GitHubu</a></nav>
 </header>
 
@@ -178,7 +178,7 @@ použít v dalších materiálech: {e(nazvy)}. U každé mapy najdete PDF pro ti
 <h2>Licence a podkladová data</h2>
 <dl class="tiraz">
 <dt id="licence">Vlastní mapy, texty a tabulky</dt>
-<dd>© 2026 Etnomapa Kosárky.cz, licence {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</dd>
+<dd>© 2026 Etnomapy Kosárky.cz, licence {CC_BY} (uveďte zdroj; užít je smíte i komerčně).</dd>
 <dt>Podkladová data</dt>
 <dd>Podkladová data mají vlastní licence a jejich podmínky platí dál. Každá mapa má jejich seznam, povinná uvedení zdrojů
 a data odvozená z OpenStreetMap na své stránce: {licence}.</dd>
@@ -190,7 +190,7 @@ a data odvozená z OpenStreetMap na své stránce: {licence}.</dd>
 </div>
 </main>
 
-{W.pata("Etnomapa.")}""", "./", [presun], "uvodni")
+{W.pata("Etnomapy.")}""", "./", [presun], "uvodni")
 
 
 def main():

@@ -103,7 +103,7 @@ def podstranka(mapa, body, uvod, clanky, konec=""):
 {konec}<p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>
 </section>"""
-    return {"adresa": "sporna", "titul": f"{NADPIS} {mapa.NAZEV_2P} – {PODTITUL} | Etnomapa", "nadpis": NADPIS,
+    return {"adresa": "sporna", "titul": f"{NADPIS} {mapa.NAZEV_2P} – {PODTITUL} | Etnomapy", "nadpis": NADPIS,
             "podtitul": f"{PODTITUL} {mapa.NAZEV_2P} na regiony", "trida": "sporna", "telo": telo,
             "popis": f"{len(body)} území {mapa.NAZEV_2P}, na jejichž zařazení se prameny neshodnou: jednotlivé názory, doklady a detailní mapy."}
 

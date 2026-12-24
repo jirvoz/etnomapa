@@ -16,7 +16,7 @@ ZDROJE = ("Podkladová data: hranice obcí, řeky, sídla a silnice – mapová 
           "počty obyvatel obcí: Forrás: KSH (Magyarország helységnévtára 2026, licence CC BY 4.0) · reliéf: produced using Copernicus "
           "WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European "
           "Union and ESA; all rights reserved. Organizace odpovědné za program Copernicus nenesou odpovědnost za jakékoli užití "
-          "Copernicus WorldDEM-30. · Mapa © 2026 Etnomapa Kosárky.cz, licence CC BY 4.0. Odkazy na licence a odvozená data "
+          "Copernicus WorldDEM-30. · Mapa © 2026 Etnomapy Kosárky.cz, licence CC BY 4.0. Odkazy na licence a odvozená data "
           f"z OpenStreetMap: {WEB}/#licence")
 POZN = (f"Verze {MAPA.VERZE} · střední regiony podle B. Borsose (Magyarország Nemzeti Atlasza – Állam és nemzet, 2024), "
         "uvnitř nich skupiny a malé kraje podle Magyar Néprajzi Lexikonu a místních soupisů obcí. Stav kolem roku 1900, hranice "

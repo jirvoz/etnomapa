@@ -33,7 +33,7 @@ from matplotlib.patches import Patch
 warnings.filterwarnings("ignore")
 
 TIRAZ_CUZK = "Podkladová data: ČÚZK, 2026 (RÚIAN a ZABAGED®, CC BY 4.0; upraveno: výběr, generalizace)"
-TIRAZ_MAPY = "Mapa © 2026 Etnomapa Kosárky.cz, CC BY 4.0 · licence a podmínky: etnomapa.kosarky.cz/#licence"
+TIRAZ_MAPY = "Mapa © 2026 Etnomapy Kosárky.cz, CC BY 4.0 · licence a podmínky: etnomapy.kosarky.cz/#licence"
 HORNI_PALCE = 1.15      # výška záhlaví detailu v palcích
 SIRKA_PALCE = 12.0
 

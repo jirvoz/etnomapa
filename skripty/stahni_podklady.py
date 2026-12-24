@@ -31,7 +31,7 @@ import katalog
 from katalog import ROOT, SLDB
 from priprav_podklad import dlazdice_dem, okno_mapy, soubor_dem
 
-UA = {"User-Agent": "etnomapa-skripty/1.0", "Accept": "*/*"}
+UA = {"User-Agent": "etnomapy-skripty/1.0", "Accept": "*/*"}
 ZABAGED = "https://ags.cuzk.gov.cz/arcgis/rest/services/ZABAGED_POLOHOPIS/MapServer"
 OVERPASS = "https://overpass-api.de/api/interpreter"
 # výsledky dotazů Overpass: složka v gis/ mapy a název výstupu (dotaz je v <složka>/dotaz_overpass.txt)

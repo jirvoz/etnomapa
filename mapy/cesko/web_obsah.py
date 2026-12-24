@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Česka (https://etnomapa.kosarky.cz/cesko/).
+"""Obsah webové stránky mapy Česka (https://etnomapy.kosarky.cz/cesko/).
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py.
@@ -23,7 +23,7 @@ KONCEPTY = [
      "Popsaná jsou jen města."),
 ]
 
-TITUL = "Česko – etnografická mapa národopisných oblastí České republiky | Etnomapa"
+TITUL = "Česko – etnografická mapa národopisných oblastí České republiky | Etnomapy"
 PODTITUL = "etnografická mapa Česka"
 POPIS = ("Mapa národopisných oblastí Čech, Moravy a Slezska volně ke stažení a k tisku jako plakát: deset širších oblastí Čech s Chodskem, "
          "Plzeňskem, Blaty nebo Podkrkonoším a 21 regionů Moravy a Slezska včetně přesahu Hřebečska do Čech.")

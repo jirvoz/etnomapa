@@ -1,4 +1,4 @@
-# AGENTS.md – jak pokračovat na Etnomapě
+# AGENTS.md – jak pokračovat na Etnomapách
 
 Návod pro každého, kdo chce na mapách pracovat dál, upravit si je podle sebe nebo přidat další mapu, ať je to člověk,
 nebo AI agent. Přehled projektu a jeho složek je v `README.md`; co se zjistilo o území a odkud jsou podklady, popisuje
@@ -9,7 +9,7 @@ Projekt: vektorové plakátové mapy národopisných regionů. Každá mapa má 
 Slovácka (`slovacko`), Moravy a Slezska (`morava`) a Česka (`cesko`). Podnětem k mapě Slovácka byla *Folklorní mapa Moravy* (J. Plocek, Gnosis Brno 2002), kresba
 i rozvržení jsou ale vlastní.
 Mapy kreslí vlastní kód v Pythonu (matplotlib) z otevřených dat. Výsledkem jsou u Slovácka koncepty vzhledu A–L
-(PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statický web https://etnomapa.kosarky.cz,
+(PNG, PDF, SVG; seřazené od nejpraktičtějšího po nejvíc umělecký) a statický web https://etnomapy.kosarky.cz,
 na kterém má každá mapa vlastní stránku.
 
 ## 1. Rychlý start
@@ -121,7 +121,7 @@ a `sporne_prehled.py` leží v její složce `skripty/`.
 ## 4. Jak přidat další mapu
 
 Kód mapy (`morava`, `cesko`, `slovensko` …) je jméno její složky v `mapy/` a zároveň adresa na webu
-(`etnomapa.kosarky.cz/morava/`); později ho neměnit. Vzorem je `mapy/slovacko/`.
+(`etnomapy.kosarky.cz/morava/`); později ho neměnit. Vzorem je `mapy/slovacko/`.
 
 1. **Nastavení.** Zkopírujte `mapy/slovacko/mapa.py` do `mapy/<mapa>/mapa.py` a upravte všechny hodnoty; začněte
    s `NA_WEB = False`. `STRED_TM` dejte doprostřed území. U větší mapy zvyšte `REKY_MIN_KM`, `NADRZE_MIN_M2`
@@ -192,7 +192,7 @@ skeny ani plné čtení do gitu nepatří.
    Jednotný text tiráže je `ZDROJE` v `skripty/koncepty_spolecne.py` (mapa bez reliéfu smí místo něj použít
    `ZDROJE_BEZ_RELIEFU` a `LICENCE_MAPY`), na webu oddíl „Licence a podkladová data“ (`licence()` a `LIC_…`
    ve `skripty/web_spolecne.py`). Neodstraňujte je a při změně podkladů je upravte. Na mapách je vytištěná adresa
-   `etnomapa.kosarky.cz/#licence`, oddíl s touto kotvou musí mít úvodní stránka i stránka každé mapy. Data odvozená z OSM se kvůli
+   `etnomapy.kosarky.cz/#licence`, oddíl s touto kotvou musí mít úvodní stránka i stránka každé mapy. Data odvozená z OSM se kvůli
    ODbL 4.6 zveřejňují na webu v `<mapa>/data/` (`data_osm()` ve `skripty/web_spolecne.py`). Vlastní mapy, texty a tabulky jsou pod CC BY 4.0,
    programový kód pod MIT (soubor `LICENSE`); obojí dovoluje i komerční užití.
 

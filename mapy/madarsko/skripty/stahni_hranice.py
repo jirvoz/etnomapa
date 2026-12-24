@@ -22,7 +22,7 @@ import katalog
 MAPA = katalog.mapa_skriptu(__file__)
 PBF = "https://download.geofabrik.de/europe/hungary-latest.osm.pbf"
 VEN = MAPA.GIS / "osm_hranice_obci/osm_hranice_obci.gpkg"
-UA = {"User-Agent": "etnomapa-skripty/1.0"}
+UA = {"User-Agent": "etnomapy-skripty/1.0"}
 
 
 def stahni(cil):

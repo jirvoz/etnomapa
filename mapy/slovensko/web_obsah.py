@@ -1,4 +1,4 @@
-"""Obsah webové stránky mapy Slovenska (https://etnomapa.kosarky.cz/slovensko/). Mapa je slovensky, stránka česky.
+"""Obsah webové stránky mapy Slovenska (https://etnomapy.kosarky.cz/slovensko/). Mapa je slovensky, stránka česky.
 
 Stránku z něj sestaví skripty/web.py, kostra a společné části jsou ve skripty/web_spolecne.py. Co modul musí obsahovat,
 popisuje záhlaví mapy/slovacko/web_obsah.py. Jsou na ní dvě členění téhož území: A tradiční regiony, B dnešní regiony.
@@ -32,7 +32,7 @@ KONCEPTY = [
      "Historické stolice a župy nebere v úvahu, takže se od starších národopisných prací liší. Popsaná jsou jen města."),
 ]
 
-TITUL = "Slovensko – etnografická mapa tradičních a dnešních regionů | Etnomapa"
+TITUL = "Slovensko – etnografická mapa tradičních a dnešních regionů | Etnomapy"
 PODTITUL = "etnografická mapa Slovenska"
 POPIS = (f"Mapy {len(MAPA.TRADICNI)} tradičních etnografických a {len(MAPA.REGIONY)} dnešních kulturních regionů Slovenska volně ke stažení "
          "a k tisku jako plakát: od Záhoria po Šariš a Zemplín. Přehled regionů, prameny a postup.")
