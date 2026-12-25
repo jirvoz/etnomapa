@@ -9,7 +9,7 @@ PORADI = 4
 NA_WEB = True
 
 VERZE = "prosinec 2026"
-DATUM = "23. 12. 2026"
+DATUM = "25. 12. 2026"
 
 # --- zobrazení a výřez
 STRED_TM = (15.50, 49.80)
@@ -30,7 +30,7 @@ BARVY = {"Západní Čechy": "#8fa8d6", "Podkrušnohoří": "#c4bfc6", "Pošumav
          "Horní Haná": "#f0d08a", "Malá Haná": "#cf9350", "Záhoří": "#b5758f", "Valašsko": "#6aa573",
          "Lašsko": "#6b9dc2", "Těšínské Slezsko": "#9a82b8", "Opavské Slezsko": "#d995ad", "Hlučínsko": "#8fc0c9",
          "Brněnsko": "#a58cc0", "Drahansko": "#5fa8a0", "Moravské Horácko": "#93b060", "Podhorácko": "#cad492",
-         "Jesenicko": "#c9c4ba", "Podyjí": "#c6beb0", "Šumpersko": "#b9bbc0", "Hřebečsko": "#bdb3a8",
+         "Jesenicko": "#b5abc4", "Podyjí": "#c6beb0", "Šumpersko": "#b9bbc0", "Hřebečsko": "#bdb3a8",
          "Kravařsko": "#cfc6c6", "Krnovsko – Osoblažsko": "#b9b1a6", "Javornicko": "#d6d0c6", "nezařazeno": "#f3efe6"}
 # oblasti, kde se po roce 1945 vyměnilo obyvatelstvo: tlumená barva a šrafa
 PO_1945 = ("Podkrušnohoří", "Chebsko", "Jesenicko", "Podyjí", "Šumpersko",

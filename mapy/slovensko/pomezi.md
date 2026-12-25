@@ -77,9 +77,9 @@ je na s. 13 zahrnuje do širšího výzkumu pro návaznost goralského osídlen�
 (č. 64 a 75). Text na s. 12 uvádí 17 slovenských obcí užšího Zamagurí, v mapě na s. 13
 je podle čísel a seznamu na s. 14 modrých obcí 18. Tomu odpovídá mapa A.
 
-Dudášová-Kriššáková v přehledu severní skupiny goralských nářečí rozlišuje zamagurský areál
-a samostatnou podtatranskou trojici Tatranská Javorina, Ždiar a **Lendak (831344)**.
-Lendak zůstává v A i B na Spiši. Hranice B tak rozděluje tuto nářeční skupinu.
+Dudášová-Kriššáková v přehledu severní skupiny goralských nářečí (s. 22–23) uvádí vedle Zamagurí
+i tři podtatranské obce Tatranská Javorina, Ždiar a **Lendak (831344)**.
+Lendak zůstává v A i B na Spiši. Obě hranice tak tuto nářeční skupinu rozdělují.
 
 ## Kysak na jižním okraji Šariše
 

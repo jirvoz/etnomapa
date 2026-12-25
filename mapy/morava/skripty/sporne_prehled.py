@@ -30,15 +30,15 @@ BODY = [
              "je Podhorácko samostatná oblast, východní část Horácka, nebo přechod k Hané, a kudy mezi nimi vést hranici.",
         nazory=[("Samostatnost Podhorácka", [
             ("Podhorácko zvlášť, s hranicí vůči Horácku",
-             ["J. F. Svoboda (mapka V. Urbánka v knize Moravské Horácko, 1940) vede hranici od Olešnice přes Křižanov, Velké Meziříčí "
+             ["J. F. Svoboda (mapka V. Urbánka v knize Moravské Horácko, 1940, podle R. Jeřábka) vede hranici od Olešnice přes Křižanov, Velké Meziříčí "
               "a Moravské Budějovice k Novému Bítovu. Lid na východ od Náměště, Velké Bíteše, Tišnova "
               "a Kunštátu se podle něj nepovažoval za Horáky, ale za Podhoráky.",
               "R. Jeřábek (Vlastivěda moravská 2000, s. 14) mezi nimi uvádí nářeční rozdíl: Horácko mluví moravskočeským dialektem, Podhorácko "
               "spíš hanácky.",
               "R. Malach a M. Válka (2015) mají na mapě obě oblasti."]),
             ("Horácko s Podhoráckem dohromady",
-             ["Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast. Její části Velkomeziříčsko "
-              "s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem se podle ní "
+             ["Z. Jelínková (NÚLK, Horácko, s. 3) popisuje moravské Horácko jako jednu velkou oblast, která však není jednotná. Poslední jmenované části, Velkomeziříčsko "
+              "s Velkobítešskem, Nedvědicko s Tišnovskem a Třebíčsko s Moravskobudějovickem, Hrotovickem a Náměšťskem, se podle ní "
               "v literatuře označují i jako Podhorácko.",
               "R. Jeřábek popisuje Horácko s Podhoráckem společně a Svobodovu hranici označuje za umělou; upozorňuje, že sám Svoboda "
               "v monografii o Horácku zpracoval i doklady z Podhorácka.",
@@ -163,7 +163,7 @@ BODY = [
             ("Střední Haná s pevnými hranicemi",
              ["K. J. Jurende (1815): na východě Velká Bystřice, Lipník, Bystřice pod Hostýnem a Holešov, na jihu Napajedla, Střílky "
               "a Bučovice, na západě Slavkov, Pozořice a Vyškov, na severu Plumlov, Litovel, Uničov a Šternberk.",
-              "M. Václavek (Ottův slovník, 1896) uvádí v užším smyslu rovinu mezi Vyškovem, Prostějovem, Litovlí, Šternberkem, Lipníkem, "
+              "M. Václavek (Ottův slovník, 1896, podle Z. Jelínkové) uvádí v užším smyslu rovinu mezi Vyškovem, Prostějovem, Litovlí, Šternberkem, Lipníkem, "
               "Holešovem, Napajedly a Zdounkami."]),
             ("Velká Haná",
              ["Mapu Hané z počátku 19. století čte R. Jeřábek jako velkou Hanou až po Svitavu, Ivančice a Otrokovice. Podle Z. Jelínkové "
@@ -172,13 +172,18 @@ BODY = [
               "do velké části západní Moravy a na severu až po Šumperk."])]),
             ("Sever: Zábřežsko, Mohelnicko a Šumpersko", [
                 ("Součást Hané",
-                 ["M. Václavek (Ottův slovník, 1896) vede Hanou v širším smyslu od Bludova po Napajedla.",
+                 ["M. Václavek (Ottův slovník, 1896, podle Z. Jelínkové) vede Hanou v širším smyslu od Bludova po Napajedla.",
                   "NÚLK (Haná, s. 149) zahrnuje Šumpersko do severní Hané; Z. Jelínková uvádí Zábřeh a Mohelnici mezi hlavními středisky Hané.",
                   "Okolí Zábřehu, Mohelnice, Loštic a Uničova počítá k Horní Hané i Národopisná encyklopedie (s. 242): domy tu na rozdíl od vlastní "
                   "Hané zůstaly štítem k návsi."]),
                 ("Horní Haná zvlášť, Šumpersko mimo ni",
                  ["R. Malach a M. Válka (2015) mají na mapě Hanou, Horní Hanou a Šumpersko jako tři regiony.",
                   "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 74) spojuje horský typ staveb na Šumpersku s Rýmařovskem a Potštátskem."])]),
+            ("Uničov a Šternberk", [
+                ("Na okraji Hané",
+                 ["B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice a Střelice.",
+                  "Svazek Haná (NÚLK, s. 12) počítá k okraji Hané Uničovsko."]),
+                ("Mimo Hanou", ["Na mapě Malacha a Války (2015) patří obě města k Jesenicku."])]),
             ("Vyškovsko", [
                 ("K Hané, nebo mimo ni",
                  ["Jurende vede Vyškovem západní hranici Hané, na mapě z počátku 19. století leží uvnitř.",
@@ -189,8 +194,9 @@ BODY = [
               "**R. Jeřábek (Národopisná encyklopedie 2007):** Haná a Horní Haná mají společnou plochu, menší než na této mapě; "
               "ze Šumperska je vybarvený jen okraj u Bludova."],
         vyrez=(["@Haná", "@Horní Haná", "k:Šumperk"], 5),
-        ku=[(["k:Prostějov", "k:Olomouc-město", "k:Přerov", "k:Kojetín"], "Haná ve většině pojetí; Komenský má jen okrsek jižně "
-             "od Prostějova, F. J. Schwoy (1786) Kojetín a Přerov k Hanákům nepočítal"),
+        ku=[(["k:Prostějov", "k:Olomouc-město"], "Haná ve většině pojetí; Komenský má jen okrsek jižně od Prostějova"),
+            (["k:Přerov", "k:Kojetín"], "Haná ve většině pojetí; F. J. Schwoy (1786) obyvatele u Blaty a Bečvy k Hanákům nepočítal"),
+            (["k:Babice u Šternberka", "k:Želechovice u Uničova", "k:Střelice u Litovle", "k:Mladeč"], "krajní osady Hanáků (Dudík 1873)"),
             (["k:Litovel"], "úzké jádro (Jeřábek); severní mez u Jurendeho"),
             (["k:Plumlov"], "severní mez u Jurendeho; v úzkém pojetí mimo Hanou"),
             (["k:Vyškov"], "západní mez u Jurendeho; v úzkém pojetí mimo Hanou"),
@@ -200,10 +206,10 @@ BODY = [
             (["k:Bludov"], "severní mez Hané u Václavka (1896)"),
             (["k:Šumperk"], "severní Haná (NÚLK); mimo Hanou (Malach–Válka)")]),
     dict(
-        kod="05_hrebecsko_okraje", cislo="5", nazev="Okraje Hřebečska: Mohelnicko a brodecký ostrov u Konice",
+        kod="05_hrebecsko_okraje", cislo="5", nazev="Okraje Hřebečska: Mohelnicko, Jevíčsko a brodecký ostrov u Konice",
         podklady=[("../cesko/hrebecsko.md", "oddíly Mohelnicko a Konicko")],
         uvod="Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem Svitav, Moravské Třebové a Lanškrouna. Sporné je, které vsi u Mohelnice "
-             "k němu ještě patřily a zda se k němu počítá i menší ostrov šesti vsí u Konice. Hřebečsko v Čechách je popsané u mapy Česka.",
+             "a Jevíčka k němu ještě patřily a zda se k němu počítá i menší ostrov šesti vsí u Konice. Hřebečsko v Čechách je popsané u mapy Česka.",
         nazory=[("Vsi u Mohelnice (Líšnice, Vyšehorky, Svinov, Vacetín, Zavadilka)", [
             ("K Hřebečsku",
              ["Místopis spolku Hřebečsko je uvádí v heslech Líšnice, Vyšehorky, Svinov se Zavadilkou a Vacetín.",
@@ -213,6 +219,14 @@ BODY = [
             ("K Horní Hané",
              ["R. Malach a M. Válka (2015) mají Svinov, Vacetín a Zavadilku v Horní Hané, Líšnici v přechodném pásu mezi ní a Hřebečskem.",
               "Národopisná encyklopedie (s. 242) počítá k Horní Hané i okolí Mohelnice."])]),
+            ("Vsi mezi Jevíčkem a Moravskou Třebovou (Chornice, Březina, Pacov, Přední a Zadní Arnoštov)", [
+                ("K Hřebečsku",
+                 ["M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Chornice a Zadní Arnoštov a počítá je i Přední "
+                  "Arnoštov k čistě německým obcím.",
+                  "F. Held (1888) má podle sčítání z roku 1880 v Březině, Pacově a obou Arnoštovech 95 až 100 % Němců."]),
+                ("K Malé Hané",
+                 ["B. Popelka (Jevický okres, 1912, s. 2) jmenuje Chornice mezi obcemi roviny kolem Jevíčka.",
+                  "R. Malach a M. Válka (2015) mají Chornice a Zadní Arnoštov v Malé Hané, Březinu a Přední Arnoštov na rozhraní obou oblastí."])]),
             ("Brodecko u Konice (Brodek, Dešná, Lhota, Labutice, Runářov, Skřípov)", [
                 ("Samostatný ostrov mezi Hanou a Hřebečskem",
                  ["L. Novotný (sborník Státního okresního archivu Prostějov, s. 38) ho od Hřebečska odlišuje.",
@@ -224,7 +238,10 @@ BODY = [
               "**R. Jeřábek (Národopisná encyklopedie 2007):** Hřebečsko je vybarvené na moravské straně, ostrov u Konice "
               "je vyznačený jen bývalou jazykovou hranicí."],
         vyrez=(["k:Líšnice u Mohelnice", "k:Zavadilka", "k:Mohelnice", "k:Labutice", "k:Runářov", "k:Moravská Třebová", "k:Jevíčko-město"], 5),
-        ku=[(["685119", "685127", "718475", "780651", "718483"], "v obou místopisných soupisech Hřebečska"),
+        ku=[(["652725", "789551", "614084"], "na obrysu jazykového ostrova (Gehre 1886)"),
+            (["734357"], "německá obec (Gehre 1886)"),
+            (["614076", "717274"], "německá obec podle sčítání 1880 (Held 1888)"),
+            (["685119", "685127", "718475", "780651", "718483"], "v obou místopisných soupisech Hřebečska"),
             (["k:Pavlov u Loštic"], "v soupisech Hřebečska chybí"),
             (["612707", "612715", "612723", "743615", "748927"], "brodecký jazykový ostrov"),
             (["759112"], "brodecký jazykový ostrov, dřív přešly k češtině (Novotný)")]),
@@ -249,14 +266,14 @@ BODY = [
               "J. Válek počítá k severnímu Valašsku i Kelč."]),
             ("Samostatný region",
              ["R. Malach a M. Válka (2015) mají na mapě region Kelečsko, Pobečví a Záhoří.",
-              "J. H. A. Gallaš jmenuje Záhoráky jako zvláštní skupinu obyvatel; F. Přikryl vymezil Záhoří roku 1891 v Záhorské kronice "
+              "J. H. A. Gallaš (podle Z. Jelínkové) jmenuje Záhoráky jako zvláštní skupinu obyvatel; F. Přikryl vymezil Záhoří roku 1891 v Záhorské kronice "
               "(Národopisná revue 3/2014)."])]),
             ("Rozsah", [
                 ("Jen levý břeh Bečvy",
                  ["Záhorský kroj vymezuje Národopisná encyklopedie (s. 1187) na levém břehu mezi Lipníkem, Hranicemi, Bystřicí pod "
                   "Hostýnem a Dřevohosticemi."]),
                 ("Záhoráci a vedle nich Bečváři",
-                 ["J. H. A. Gallaš klade Záhoráky od Bystřice pod Hostýnem téměř k Valašskému Meziříčí a odlišuje od nich Bečváře "
+                 ["J. H. A. Gallaš (podle Z. Jelínkové) klade Záhoráky od Bystřice pod Hostýnem téměř k Valašskému Meziříčí a odlišuje od nich Bečváře "
                   "v údolí řeky u Hranic, Drahotuš a Lipníka."]),
                 ("Oba břehy",
                  ["Z. Jelínková klade Záhoří po obou stranách Bečvy a dělí ho na lipenské a hostýnské; svatební tanec dokládá i z Veselíčka "
@@ -282,7 +299,7 @@ BODY = [
             ("Součást Valašska",
              ["F. Bartoš zahrnul celé bývalé zlínské panství do Valašska podle shodných rysů kroje.",
               "J. Válek počítá Zlín a Vizovice k jižnímu Valašsku.",
-              "Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Zlínsko s Vizovickem jako část středního Valašska."]),
+              "Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Zlínsko s Vizovickem jako část středního Valašska; na téže straně ale klade Zlín a Vizovice na jih."]),
             ("Přechodná oblast Podřevnicko",
              ["Jméno zavedl J. Žíla-Lipjan po roce 1920 podle polohy na Dřevnici; R. Jeřábek (Vlastivěda moravská 2000, s. 24) ho označuje "
               "za nelidové a uznává ho jen pro místní potřebu.",
@@ -315,14 +332,14 @@ BODY = [
               "J. Válek počítá Frenštát k severnímu Valašsku, Z. Jelínková (NÚLK, Valašsko, s. 3) uvádí Frenštátsko mezi jeho podoblastmi.",
               "K. J. Jurende vedl valašskou hranici ještě severněji, přes Frenštát a Místek."]),
             ("K Lašsku",
-             ["Nářečí: F. Bartoš (1906) jmenuje Frenštát mezi městy, v jejichž okolí žijí Laši.",
+             ["Nářečí: F. Bartoš (1906, podle Z. Jelínkové) jmenuje Frenštát mezi městy, v jejichž okolí žijí Laši.",
               "Tatáž Jeřábkova studie z roku 2000 (s. 26) uvádí obyvatele Frenštátska mezi skupinami uvnitř Lašska."]),
             ("Valašsko-lašské pomezí",
-             ["Z. Jelínková (NÚLK, Lašsko, s. 3–4) vyčleňuje pás od Frenštátu a Trojanovic ke Kunčicím, Tiché, Kozlovicím a Hukvaldům. "
+             ["Z. Jelínková (NÚLK, Lašsko, s. 4 a 16) vyčleňuje pás od Frenštátu a Trojanovic ke Kunčicím, Tiché, Kozlovicím a Hukvaldům. "
               "Tance z Kunčic mají blízko k tancům z Trojanovic a Frenštátu, zápisy z pomezí jsou i ze Lhotky a Pstruží."])]),
             ("Štramberk, Kopřivnice a okolí", [
                 ("K Lašsku",
-                 ["F. Bartoš (1906) a Z. Jelínková; podle R. Jeřábka patří Štrambersko k Lašsku zčásti, na přechodu k Valašsku."]),
+                 ["F. Bartoš (1906, podle Z. Jelínkové) a Z. Jelínková; podle R. Jeřábka patří Štrambersko k Lašsku zčásti, na přechodu k Valašsku."]),
                 ("K Valašsku",
                  ["B. Dudík vedl severní hranici Valašska přes Lichnov, Štramberk, Kopřivnici, Hájov, Rychaltice a Palkovice.",
                   "J. Válek má Štramberk i Starý Jičín v severním Valašsku."])]),
@@ -360,35 +377,39 @@ BODY = [
               "R. Jeřábek připomíná, že se do počtů promítaly národnostní spory."])]),
             ("Západ: Odry a okolí", [
                 ("Odersko patří ke Kravařsku",
-                 ["J. Mňuk rozšířil starší Beckovo vymezení (1854) o Odry s okolím.",
+                 ["K. J. Jurende (1809) počítá Odry mezi místa, která ke Kravařsku patří „zcela jistě“.",
+                  "H. Schulig (1908) počítá ke Kravařsku Odry, Jakubčovice, Loučky a Tošovice však ne.",
+                  "J. Ullrich k němu řadí většinu Oderska (L. Kučerová 2016, s. 27).",
+                  "Podle Z. Vachové (1980) rozšířil o Odry s nejbližším okolím Beckovo vymezení z roku 1854 i J. Mňuk.",
                   "R. Jeřábek popisuje Kravařsko kolem Oder, Nového Jičína a Příbora.",
                   "Krajanský spolek pokládá za nejzápadnější obec Kravařska Heřmánky, podle hranice bývalého soudního okresu Odry; Lipnou řadí "
                   "jen k širšímu pojetí a Vítkov uvádí jako sousední město."]),
                 ("Odersko je sporné, nebo patří k Jeseníkům",
                  ["J. G. Meinert měl podle L. Kučerové (2016) pochybnosti u Oder, Fulneku i Nového Jičína.",
+                  "J. Beck (1854) Odry v soupisu obcí Kravařska nemá.",
                   "R. Malach a M. Válka (2015) řadí Odry na mapě k Jesenicku."])]),
             ("Východ: Příbor, Štramberk a Ženklava", [
                 ("Ke Kravařsku",
-                 ["J. Mňuk k němu připojil Příbor s okolím.",
+                 ["Kniha Moravské Kravařsko (Příbor 1898, s. 30) klade Příbor do Kravařska i v užším smyslu.",
                   "J. Ullrich počítal k jeho horské části Štramberk, Ženklavu a Životice.",
                   "Bývalá jazyková hranice vedla podle databáze německých hřbitovů Cimiterium přes Mošnov, Skorotín, Sedlnici a Ženklavu."]),
                 ("K Lašsku",
                  ["Z. Jelínková (NÚLK, Lašsko, s. 3–4) zahrnuje do Lašska okolí Kopřivnice, Štramberka, Příbora, Nového i Starého Jičína "
-                  "a píše, že se tu překrývá s Kravařskem.",
+                  "a píše, že se u Nového Jičína a Příbora v některých případech překrývá s Kravařskem.",
                   "R. Jeřábek uvádí Příbor u obou oblastí."])])],
         mapy=["**Malach–Válka 2015:** Odry, Heřmánky a dalších osm katastrů Oderska a Hranicka je v Jesenicku, okolí Příbora a Štramberka v Lašsku.",
               "**R. Jeřábek (Národopisná encyklopedie 2007):** plocha Kravařska přechází v Lašsko, dělí je bývalá jazyková hranice. Odry leží mimo ni, "
               "Příbor a Štramberk na straně Lašska.",
               "**J. Bayer (první polovina 19. století):** Kravařsko kreslí jako smíšené území vedle Vasrpoláků na severu."],
         vyrez=(["@Kravařsko", "k:Štramberk", "k:Příbor", "k:Lipná|Přerov"], 5),
-        ku=[(["709085"], "Mňukovo rozšíření Kravařska; u Meinerta sporné"),
+        ku=[(["709085"], "Kravařsko (Jurende 1809, Schulig 1908, Jeřábek); chybí u Becka 1854, u Meinerta sporné"),
             (["656500"], "nejzápadnější obec podle krajanského spolku"),
-            (["626872", "638552", "638544", "656518", "656534", "662682", "724815", "767786", "709158"],
-             "v soupisu Oderska krajanského spolku"),
+            (["626872", "638552", "638544", "662682", "724815", "709158"], "v soupisu Oderska krajanského spolku"),
+            (["656518", "656534", "767786"], "v soupisu Oderska krajanského spolku; podle H. Schuliga (1908) ke Kravařsku nepatří"),
             (["684112"], "jen v širším pojetí (krajanský spolek)"),
             (["782998"], "sousední město (krajanský spolek)"),
             (["635448", "707414"], "u Meinerta sporné"),
-            (["735329"], "Mňukovo rozšíření Kravařska; u Jeřábka v obou oblastech"),
+            (["735329"], "Kravařsko (Moravské Kravařsko 1898); u Jeřábka v obou oblastech"),
             (["764116"], "horská část Kravařska (Ullrich); Lašsko (Jelínková)"),
             (["796409"], "horská část Kravařska (Ullrich), bod jazykové hranice"),
             (["699934", "748561", "747009"], "bod bývalé jazykové hranice"),
@@ -429,7 +450,8 @@ BODY = [
         vyrez=(["k:Frýdek", "k:Morávka", "k:Staré Hamry 1", "k:Vratimov", "k:Sedliště ve Slezsku", "k:Příbor", "k:Horní Těrlicko"], 4),
         ku=[(["k:Frýdek", "k:Sedliště ve Slezsku", "k:Dobrá u Frýdku-Místku", "k:Morávka", "k:Pražmo"], "na hranici Lašska u Jelínkové; "
              "pravý břeh Ostravice, NÚLK i u těšínského Slezska"),
-            (["k:Raškovice", "k:Vyšní Lhoty", "k:Nošovice", "k:Krásná pod Lysou Horou"], "mezi Ostravicí a hranicí Jelínkové"),
+            (["k:Raškovice", "k:Nošovice", "k:Krásná pod Lysou Horou"], "podle polohy uvnitř přibližné hranice Jelínkové"),
+            (["k:Vyšní Lhoty"], "uvnitř hranice Lašska jen podle polohy; zápis tance v užším Těšínsku (NÚLK, Slezsko, s. 76)"),
             (["k:Místek", "k:Příbor", "k:Frýdlant nad Ostravicí"], "Lašsko (Bartoš, Jeřábek, Jelínková)"),
             (["k:Vratimov"], "pravý břeh Ostravice")]),
     dict(
@@ -448,12 +470,12 @@ BODY = [
             ("Okraje", [
                 ("Studénka a Pustějov k Opavsku",
                  ["Podle H. Podešvové mají opavskou lidovou kulturu, i když je od Opavska dělí pruh nově osídleného území kolem Bílovce.",
-                  "R. Malach a M. Válka (2015) mají obě obce v Kravařsku."]),
+                  "R. Malach a M. Válka (2015) mají obě obce v Kravařsku, H. Schulig (1908, s. 335) k němu počítá Studénku."]),
                 ("Spálovsko k severní Hané",
                  ["H. Podešvová píše, že ostrov českých obcí kolem Spálova se blíží severohanácké kultuře."]),
                 ("Krnovsko a Vítkovsko bez zařazení",
-                 ["Bývalé okresy Krnov a Vítkov označuje H. Podešvová za etnograficky neidentifikovatelné; obyvatelstvo se tu po válce "
-                  "vyměnilo.",
+                 ["Bývalé okresy Krnov a Vítkov označuje H. Podešvová za etnograficky neidentifikovatelné. Po válce "
+                  "byly nově osídlené.",
                   "Na mapě Malacha a Války patří Krnovsko k regionu Krnovsko – Osoblažsko a Vítkovsko k Jesenicku."])])],
         mapy=["**Malach–Válka 2015:** Hlučínsko má stejný rozsah jako na této mapě, Opavské Slezsko se liší u osmi okrajových katastrů.",
               "**R. Jeřábek (Národopisná encyklopedie 2007):** opavské Slezsko je na mapě jen jménem, bez plochy."],
@@ -481,7 +503,8 @@ BODY = [
               "**R. Jeřábek (Národopisná encyklopedie 2007):** kolem Jablunkova je plocha Goralů, ostatní Těšínsko je jen jménem."],
         vyrez=(["Jablunkov", "Hrčava", "Mosty u Jablunkova", ("Bukovec", "Frýdek-Místek"), "Třinec"], 3),
         ku=[(["k:Hrčava"], "ověnžok, tanec Goralů (Jelínková)"),
-            (["k:Jablunkov", "k:Mosty u Jablunkova"], "goralská oblast (Jelínková); horská část Těšínska")]),
+            (["k:Jablunkov"], "horská část Těšínska (Jelínková); vlastní měšťanský kroj odlišný od goralského (Národopisná encyklopedie, s. 916)"),
+            (["k:Mosty u Jablunkova"], "goralská oblast (Jelínková); horská část Těšínska")]),
     dict(
         kod="13_podyji_dacicko", cislo="13", nazev="Podyjí a Dačicko",
         podklady=[("../cesko/okraje.md", "oddíl Morava a Slezsko")],
@@ -496,12 +519,12 @@ BODY = [
               "v Dyjskosvrateckém úvalu téměř k Brnu a Břeclavi; jako národopisnou oblast ho nepojmenovává."])]),
             ("Dačicko a Jemnicko", [
                 ("K Horácku",
-                 ["Z. Jelínková (NÚLK, Horácko, s. 3) spojuje Telečsko, Dačicko a Jemnicko do jednoho celku se silnými jihočeskými vlivy.",
+                 ["Z. Jelínková (NÚLK, Horácko, s. 4) spojuje Telečsko, Dačicko a Jemnicko do jednoho celku se silnými jihočeskými vlivy.",
                   "J. Pešta (s. 77) jmenuje Dačicko u jižního Horácka.",
                   "Muzeum v Dačicích dokládá horácký ženský oděv ještě kolem roku 1920 v Chlumci."]),
                 ("Pohraniční obce k německému pásu",
-                 ["Slavonicko a obce v okolí Cizkrajova, Peče, Starého Hobzí a Českého Rudolce ležely v souvislém německém osídlení, "
-                  "které popisuje R. Jeřábek."])]),
+                 ["Slavonicko a obce v okolí Cizkrajova, Peče, Starého Hobzí a Českého Rudolce leží na mapě Malacha a Války "
+                  "za hranicí německy mluvícího obyvatelstva; souvislé německé osídlení od Slavonic ke Znojmu popisuje i R. Jeřábek."])]),
             ("České obce u Znojma (Přímětice, Plaveč, Hluboké Mašůvky)", [
                 ("Ke skupině s Moravskokrumlovskem a Moravskobudějovickem",
                  ["Z. Jelínková je spojuje zvyky, krojem a tancem s jižní částí Podhorácka.",

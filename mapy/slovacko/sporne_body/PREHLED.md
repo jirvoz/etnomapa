@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Slovácka
 
-Území, na jejichž zařazení se prameny o národopisném členění Slovácka neshodnou, stav k 23. 12. 2026. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají (kroj, nářečí, tanec, správa, dnešní praxe), a co ukazují čtyři mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí u každého území detail a sloupec „v mapě“. Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1829 řádků ze 194 pramenů).
+Území, na jejichž zařazení se prameny o národopisném členění Slovácka neshodnou, stav k 25. 12. 2026. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají (kroj, nářečí, tanec, správa, dnešní praxe), a co ukazují čtyři mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou; jak je nakreslený, uvádí u každého území detail a sloupec „v mapě“. Podrobné tabulky pramenů se stranami a odkazy jsou v souborech `podklady_A.md` až `podklady_D.md`, jednotlivé důkazy po obcích v `dukazy_po_obcich.md` (1829 řádků ze 196 pramenů).
 
 ## Přehled
 
@@ -346,7 +346,7 @@ Prameny se liší v tom, zda je Zálesí podregion Slovácka jako ostatní, pře
 ### Co ukazují mapy
 
 - **Plocek 2002:** vlastní barva; patří do ní i Březnice a Bohuslavice u Zlína, Želechovice nad Dřevnicí, Polichno a Zlámanec. Sehradice a Slopné už jsou v barvě Valašska.
-- **Malach–Válka 2015:** vzor Luhačovického Zálesí uvnitř Slovácka má 19 katastrů (jádro od Kelníků po Slopné); Bohuslavice u Zlína a Březnice jsou už Valašsko.
+- **Malach–Válka 2015:** vzor Luhačovického Zálesí uvnitř Slovácka má 20 katastrů (jádro od Kelníků po Slopné a Polichno); Bohuslavice u Zlína a Březnice jsou už Valašsko.
 - **Jeřábek:** většina Zálesí leží mimo vybarvení, nápis „(luhačovické) Zálesí“ je v bílém.
 - **Atlas krajiny ČR 2009:** Luhačovické Zálesí kurzívou vedle Závrší a Podřevnicka (`mapy_hranic/atlas_krajiny_CR/`).
 

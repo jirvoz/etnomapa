@@ -34,7 +34,7 @@ CC BY 4.0, uvádět „Forrás: KSH“). Maďarsko nemá katastry v českém smy
   v letech 1880–1910 mluvilo maďarsky trvale přes 20 % obyvatel; střední regiony rozlišuje jen odstínem barvy a barva
   k okraji regionu bledne. Jména středních regionů mapa neuvádí, na etnomapě jsou podle textu kapitoly, Kósových
   středních krajů a malých regionů, které do nich patří.
-- **L. Kósa** (1975, 1990/1998; v přehledu B. Borsose 2009, `literatura/madarsko_borsos_regiony/`): 4 velké, 26 středních a 90
+- **L. Kósa** (1990/1998; v přehledu B. Borsose 2009, `literatura/madarsko_borsos_regiony/`): 4 velké, 26 středních a 90
   malých krajů. Od Borsose se liší hlavně tím, že okolí Pešti a předhůří Mátry a Bükku řadí k Alföldu.
 - **Magyar Néprajzi Lexikon** (1977–1982, https://mek.oszk.hu/02100/02115/html/): hesla jednotlivých krajů a skupin, většinou
   slovně, se jmény jen některých obcí. Palócföld považuje za pojem vzniklý v literatuře.
@@ -63,7 +63,8 @@ Podrobný přehled pojmů, úrovní a pramenů je v [cleneni.md](cleneni.md).
   Kemenesalja, Rábaköz, Szigetköz, Sokoróalja, Ormánság, Sárköz, Zselic, Völgység, Jászság, Matyóföld, Nagykunság, Hajdúság,
   Tiszazug, Kalocsai Sárköz, Tokaj-Hegyalja, Hegyköz, Bodrogköz, Taktaköz, Rétköz. Obec ve dvou soupisech patří ke skupině
   uvedené v tomto výčtu dřív. Kde soupis vychází ze zeměpisného vymezení (Göcsej, Zselic, Sokoróalja, Rétköz, Bodrogköz),
-  je to v poznámce tabulky.
+  je to v poznámce tabulky. Mimo skupiny zůstaly obce, které samostatné studie řadí jinam: šest obcí na východě Zselicu a Kisvejke
+  (J. Zentai 1978), Tiszadob (I. Páll 1989) a Kunsziget (A. Pozsgai, G. Baranyai).
 
 ## 4. Rozhodnutí
 

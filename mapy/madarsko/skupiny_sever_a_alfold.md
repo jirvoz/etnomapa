@@ -81,7 +81,8 @@ Taktakenéz a k „důležitým obcím“ řadí i Tarcal a Tokaj, které MNL ř
 
 **Rétköz.** MNL: severní Szabolcs mezi Tisou a písky Nyírségu, močál v katastrech 28–30 obcí; jmenuje Dombrád, Nagyhalász,
 Paszab. Wikipédie vyjmenovává 35 obcí; pět z nich (Dombrád, Kemecse, Kótaj, Nyírbogdány, Rétközberencs) stojí i v seznamu
-Nyírség.
+Nyírség. I. Páll (1980, s. 43–44) má Anarcs, Győröcske, Tiszabezdéd a Záhony v severním Nyírségu. Tiszadob řadí Páll (1989, s. 205)
+a K. Kurucz (1989, s. 7) ke kraji nyíri Mezőség, na mapě je proto mimo skupinu.
 
 **Szatmár.** Samostatné národopisné heslo chybí (MNL má Szamosköz, Szamoshát, Tiszahát, Erdőhát, Túrhát; Wikipédie odkazuje
 na neexistující heslo Szatmár (tájegység)). Pro celek je v CSV jen přírodně-geografický výčet 21 obcí Szatmári-síkság,
@@ -145,7 +146,7 @@ Odpovídá dnešnímu okresu Jászberény.
 
 **Kiskunság.** MNL: pět větších obcí počátkem 18. stol. (Kiskunlacháza, Kunszentmiklós, Szabadszállás, Fülöpszállás,
 Kiskunhalas), dále Kiskunfélegyháza a Kiskundorozsma; varuje, že se název dnes nesprávně rozšiřuje na celé meziříčí.
-Wikipédie vyjmenovává 42 míst včetně Kecskemétu, Kiskőröse a Kiskundorozsmy; výčet tedy odpovídá širšímu pojetí. Seznam obcí historického
+Wikipédie vyjmenovává 39 míst včetně Kecskemétu, Kiskőröse a Kiskundorozsmy; výčet tedy odpovídá širšímu pojetí. Seznam obcí historického
 Kiskunského distriktu (redemptus obce a pusty) zatím chybí.
 
 **Tápió mente.** MNL: sprašová pahorkatina podél Tápió ve východní části župy Pest, přechod mezi Alföldem a Felföldem;

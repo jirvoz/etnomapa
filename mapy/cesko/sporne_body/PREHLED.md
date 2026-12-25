@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Česka
 
-Stav k 23. 12. 2026. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
+Stav k 25. 12. 2026. Území v Čechách, na jejichž zařazení se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají, a co ukazují mapy jiných autorů. Pořadí názorů nevyjadřuje jejich váhu. Stavební regiony J. Pešty se podle něj (s. 43, pozn. 12) nemusí krýt s národopisnými. Mapa musí každý katastr zařadit jen jednou, nebo ho nechat bez barvy; jak je nakreslený, uvádí detail a sloupec „v mapě“. Území na Moravě a ve Slezsku popisuje [přehled mapy Moravy a Slezska](../../morava/sporne_body/PREHLED.md).
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -21,6 +21,7 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 11 | Chrudimsko, Nasavrcko a Hlinecko | **Chrudimsko a Nasavrcko:** K Českému Horácku · Samostatná taneční oblast<br>**Horní Bradlo:** Dvě jména v jedné obci<br>**Hlinecko:** Severní část Horácka · Přechod k Chrudimsku · Hlinecko podle masopustních obchůzek |
 | 12 | Západní okraj Českého Horácka | Neostrá mez po úpatí vrchoviny · Až po Pelhřimovsko a Pacovsko · Podle staveb jedna oblast s Kozáckem a Posázavím<br>**Štoky a Jihlavsko:** K Horácku · Německý jazykový ostrov |
 | 13 | Vitorazsko | Jmenované zvlášť · Území připojené roku 1920 · Součást jižního pohraničí |
+| 14 | Střední Povltaví | Vlastní oblast · Společně s Posázavím · Podle starých krajů |
 
 ## 1. Chodsko
 
@@ -100,7 +101,7 @@ Chebsko (Egerland) byl kraj s německým obyvatelstvem, proslulý hrázděnými 
 
 **Egerland krajanských spolků**
 
-- Krajanské členění ženských krojů má osm okrsků. Patří k nim i Ašsko, Kraslice s Nejdkem, Tachov s Přimdou a Borem a Horšovskotýnsko.
+- Krajanské členění ženských krojů, stanovené koncem 30. let 20. století při obnově kroje, má osm okrsků. Patří k nim i Ašsko, Kraslice s Nejdkem, Tachov s Přimdou a Borem a Horšovskotýnsko.
 - Encyklopedie popisuje, že regionální povědomí trvá u vysídlených obyvatel mimo Chebsko. Krojové mapy spolků zachycují i obnovu krojů ve 20. století.
 
 ### Ašsko
@@ -295,7 +296,7 @@ Severní okraj Podkrkonoší přechází do Krkonoš, jižní do Českého ráje
 
 ### Co ukazují mapy
 
-- **J. Vařeka (Národopisná encyklopedie 2007):** Podkrkonoší je menší než na této mapě. Bez barvy nechává 111 ze zdejších 259 katastrů, hlavně u Dvora Králové, Trutnova a Úpice.
+- **J. Vařeka (Národopisná encyklopedie 2007):** Podkrkonoší je menší než na této mapě. Bez barvy nechává 111 ze zdejších 259 katastrů, hlavně u Dvora Králové, Trutnova a Úpice. Značky Lomnice nad Popelkou a Úpice leží na samém okraji plochy.
 - **Kartografie Praha:** Podkrkonoší tvoří společnou plochu s Podorlickem, Jičínsko a Hořicko jsou bez barvy.
 
 ### Po katastrech
@@ -383,7 +384,7 @@ Mezi Táborem a Soběslaví se stýkal kozácký a blatský kroj. Hranici popsal
 
 **Přes Roudnou, Brandlín a Budislav k Psárovu**
 
-- V. Petrů (s. 211), rodák z Klenovic, vychází z vlastních vzpomínek. Od Roudné vede hranici na západ přes Třebiště a Želeč k Hlavatcům, na východ přes Doubí, Brandlín, Dvorce a Budislav k Tříklasovicím a Psárovu.
+- V. Petrů (s. 211), rodák z Klenovic, vychází z vlastních vzpomínek. Od Roudné vede hranici na západ přes Třebiště a Želeč k Hlavatcům, na východ přes Doubí, Brandlín, Mirovice (polohu se nepodařilo určit), Dvorce a Budislav k Tříklasovicím a Psárovu.
 
 **Podle dochovaných oděvů, i uvnitř jedné obce**
 
@@ -402,7 +403,7 @@ Mezi Táborem a Soběslaví se stýkal kozácký a blatský kroj. Hranici popsal
 
 ### Co ukazují mapy
 
-- **J. Vařeka (Národopisná encyklopedie 2007):** rozhraní vede podobně jako na této mapě, Kozácko na severozápadě Táborska je menší a na východě přesahuje k Černovicím.
+- **J. Vařeka (Národopisná encyklopedie 2007):** rozhraní vede podobně jako na této mapě, Kozácko na severozápadě Táborska je menší a na východě přesahuje k Černovicím. Značka Želeč leží uvnitř Kozácka.
 - **Kartografie Praha:** Kozácko i Blata jsou jen jména uvnitř Povltaví.
 
 ### Po katastrech
@@ -415,7 +416,7 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Libějice | Libějice | Povltaví (Kozácko) | Kozácko | okraj kozáckého kroje (Lego) |
 | Malšice | Malšice | Povltaví (Kozácko) | mimo vybarvení | okraj kozáckého kroje (Lego) |
 | Planá nad Lužnicí | Planá nad Lužnicí | Povltaví (Kozácko) | Kozácko | okraj kozáckého kroje (Lego) |
-| Vyhnanice | Hlavatce | Povltaví (Blata), přechod: Kozácko | Blata | okraj kozáckého kroje (Lego) |
+| Vyhnanice | Hlavatce | Povltaví (Kozácko) | Blata | okraj kozáckého kroje (Lego) |
 | Čenkov u Malšic | Malšice | Povltaví (Kozácko) | mimo vybarvení | okraj kozáckého kroje (Lego) |
 | Radimovice u Tábora | Radimovice u Tábora | Povltaví | mimo vybarvení | Lego píše jen Radimovice; encyklopedie je určuje jako Radimovice u Tábora |
 | Radimovice u Želče | Radimovice u Želče | Povltaví (Kozácko) | Kozácko | Lego píše jen Radimovice; encyklopedie je určuje jako Radimovice u Tábora |
@@ -462,7 +463,7 @@ Jádrem Blat jsou podle encyklopedie vsi u Soběslavi a Veselí nad Lužnicí. P
 
 **Více blatských okruhů podle staveb**
 
-- J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko.
+- J. Pešta (2014, s. 52) dělí kraj podle zednických mistrů na Soběslavsko-veselská, Pšeničná, Hlubocká a Zbudovská blata, Třeboňsko, Lomnicko, Českobudějovicko a Vodňansko. V encyklopedii jsou Pšeničná Blata jen jiné jméno pro soběslavsko-veselská.
 
 ### Zbudovská blata
 
@@ -544,7 +545,7 @@ Doudlebsko leží mezi Českými Budějovicemi a podhůřím Novohradských hor.
 
 **I Křemžsko a okolí Zlaté Koruny**
 
-- Encyklopedie (s. 152) vymezuje Doudlebsko městy České Budějovice, Brloh, Český Krumlov, Kaplice, Trhové Sviny a Borovany, tedy i s tímto krajem.
+- Encyklopedie (s. 152) vymezuje Doudlebsko místy České Budějovice, Brloh, Český Krumlov, Kaplice, Trhové Sviny a Borovany, tedy i s tímto krajem.
 - Výstava Jihočeského muzea Střípky z Doudlebska zahrnuje i tyto vsi.
 - H. Laudová zařadila doudlebská kolečka ze Zlatokorunska do oddílu Českokrumlovsko (F.4).
 
@@ -557,7 +558,7 @@ Doudlebsko leží mezi Českými Budějovicemi a podhůřím Novohradských hor.
 
 **Za Pořešín a Besednici**
 
-- Jihočeské muzeum vede jižní mez za tyto dvě obce; Kaplici nejmenuje.
+- Jihočeské muzeum vede jižní mez za tyto dvě obce; Kaplici nejmenuje. Text výstavy z roku 2016 uvádí mezi zdroji i Wikipedii.
 
 **Podle růžičkové koledy na Trhovosvinensko**
 
@@ -603,11 +604,11 @@ Hřebečsko byl německý jazykový ostrov po obou stranách zemské hranice. Na
 **Obecně okolí Lanškrouna a území východně od Poličky**
 
 - R. Jeřábek (Národopisná encyklopedie, s. 288–289) popisuje českou část takto, bez soupisu vsí. Na severu podle něj Hřebečsko přes úzké české pásmo mezi Žamberkem a Zábřehem přecházelo do německého osídlení Jeseníků.
-- Stejně ji uvádí i J. Pešta (2014, s. 76), s příkladem Rudoltic.
+- J. Pešta (2014, s. 76) toto vymezení přebírá a přidává příklad Rudoltic.
 
 **Po jednotlivých vsích**
 
-- Český Místopis Hřebečska a německý soupis Der Schönhengstgau jmenují vsi na Lanškrounsku, Svitavsku, Litomyšlsku, Českotřebovsku, Ústeckoorlicku a Poličsku. Německý soupis připouští, že zařazení okrajových obcí může být sporné.
+- Český Místopis Hřebečska a německý soupis Der Schönhengstgau jmenují vsi na Lanškrounsku, Svitavsku, Litomyšlsku, Českotřebovsku, Ústeckoorlicku a Poličsku. Německý soupis připouští, že zařazení okrajových obcí může být sporné. Na severu má navíc Čenkovice, Orličky, Rýdrovice a Novou Ves.
 
 ### Poličsko
 
@@ -633,6 +634,7 @@ Hřebečsko byl německý jazykový ostrov po obou stranách zemské hranice. Na
 ### Co ukazují mapy
 
 - **J. Vařeka (Národopisná encyklopedie 2007):** oblast nevyznačuje, kreslí tu jen bývalou německou jazykovou hranici.
+- **Atlas krajiny ČR (2009):** píše jméno Hřebečsko a jazykovou hranici po obou stranách zemské hranice, barvu má jen moravská strana.
 - **Kartografie Praha:** Lanškrounsko, české Svitavsko i Poličsko jsou bez barvy.
 
 ### Po katastrech
@@ -741,7 +743,7 @@ Podrobné prameny: [vychodni_cechy.md](../vychodni_cechy.md), Chrudimsko a Nasav
 
 **Neostrá mez po úpatí vrchoviny**
 
-- Národopisná encyklopedie (s. 259) vede hranici po severozápadním úpatí Českomoravské vrchoviny. Zřetelnější je podle ní až od humpoleckého Zálesí k jihu; na české straně Horácko splývá se sousedy víc než na moravské.
+- Národopisná encyklopedie (s. 259) vede hranici po severozápadním úpatí Českomoravské vrchoviny. Zřetelnější je podle ní až od humpoleckého Zálesí k jihozápadu; na české straně Horácko splývá se sousedy víc než na moravské.
 
 **Až po Pelhřimovsko a Pacovsko**
 
@@ -761,7 +763,8 @@ Podrobné prameny: [vychodni_cechy.md](../vychodni_cechy.md), Chrudimsko a Nasav
 
 **Německý jazykový ostrov**
 
-- Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) Jihlavsko z Horácka vyčleňuje. Mapka zachycuje jen moravskou stranu.
+- Mapka V. Urbánka v knize J. F. Svobody Moravské Horácko (1940) podle Vlastivědy moravské 10 (2000, s. 14) Jihlavsko z Horácka vyčleňuje; zachycuje jen moravskou stranu.
+- Jazykovou hranici kolem Štok kreslí na české straně J. Vařeka.
 
 ### Co ukazují mapy
 
@@ -780,7 +783,7 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Pacov | Pacov | — | mimo vybarvení | „poslední výspa Vysočiny“ (Laudová) |
 | Počátky | Počátky | České Horácko | České Horácko | podle svazku Horácko už sousedí s Jindřichohradeckem |
 | Žirovnice | Žirovnice | České Horácko | mimo vybarvení | podle svazku Horácko už sousedí s Jindřichohradeckem; tanec u Laudové k Vysočině |
-| Ledeč nad Sázavou | Ledeč nad Sázavou | — | mimo vybarvení | horní Posázaví, stavby jako na Havlíčkobrodsku (Pešta) |
+| Ledeč nad Sázavou | Ledeč nad Sázavou | — | mimo vybarvení | horní Posázaví, stavby jako na Havlíčkobrodsku (Pešta); voplešácký kroj jako forma kroje Českého Horácka (encyklopedie, s. 259) |
 | Světlá nad Sázavou | Světlá nad Sázavou | — | mimo vybarvení | horní Posázaví, stavby jako na Havlíčkobrodsku (Pešta) |
 | Štoky | Štoky | České Horácko | České Horácko | přesah Jihlavska do Čech, „kraj skřipáků“ |
 
@@ -826,3 +829,45 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Vyšné | Nové Hrady | — | mimo vybarvení | připojeno roku 1920, okolí Nových Hradů |
 
 Podrobné prameny: [bila_mista.md](../bila_mista.md), Vysočina a jih, Vitorazsko podle sídel.
+
+## 14. Střední Povltaví
+
+Kraj po obou stranách Vltavy mezi Slapy a Orlíkem s Dobříšskem, Příbramskem, Sedlčanskem, Neveklovskem a Votickem. Prameny ho berou jako vlastní oblast, jako část Posázaví nebo ho dělí mezi několik krajů, a jeho hranice se podle nich liší.
+
+**Vlastní oblast**
+
+- L. Lišmanová (Lidová architektura středního Povltaví, 2017, s. 13) k němu počítá Příbramsko, Dobříšsko, Březnicko, Milevsko, Sedlčansko, Petrovicko, Sedlecko a Voticko, se Sedlčanskem uprostřed. Sama píše (s. 11), že oblast není v literatuře jednoznačně vymezená.
+- Národopisná encyklopedie (s. 975) klade do středního Povltaví Živohošť u Neveklova.
+- Turistický průvodce Střední Povltaví (1984, podle L. Lišmanové) vede hranici ještě dál, přes Benešov, Tábor, Bechyni, Vodňany a Horažďovice.
+
+**Společně s Posázavím**
+
+- J. Pešta (2014, s. 46) popisuje podle staveb jeden kopcovitý region z Posázaví, Podblanicka, Sedlčanska a středního Povltaví. Příbramsko s Podbrdskem má zvlášť (s. 47).
+
+**Podle starých krajů**
+
+- H. Laudová (Lidové tance, Střední Čechy) řadí tance z Benešovska, Sedlecka a Sedlčanska k Berounsku, z Choceradska a Vlašimska ke Kouřimsku.
+
+### Co ukazují mapy
+
+- **J. Vařeka (Národopisná encyklopedie 2007):** území nechává bez barvy; blízko píše jména Podbrdsko a Podblanicko.
+- **Kartografie Praha:** kraj dělí mezi Povltaví, Posázaví, Kraj pražský a Západní Čechy.
+
+### Po katastrech
+
+Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud je pod 0,6.
+
+| katastr | obec | v mapě | J. Vařeka | co uvádějí prameny |
+|---|---|---|---|---|
+| Petrovice u Sedlčan | Petrovice | Povltaví | mimo vybarvení | střední Povltaví (Lišmanová); Sedlecko a Sedlčansko u Laudové k Berounsku |
+| Sedlec u Votic | Sedlec-Prčice | Povltaví | mimo vybarvení | střední Povltaví (Lišmanová); Sedlecko a Sedlčansko u Laudové k Berounsku |
+| Sedlčany | Sedlčany | Povltaví | mimo vybarvení | střední Povltaví (Lišmanová); Sedlecko a Sedlčansko u Laudové k Berounsku |
+| Živohošť | Křečovice | Posázaví | mimo vybarvení | střední Povltaví (encyklopedie, s. 975) |
+| Velké Heřmanice | Heřmaničky | Posázaví | mimo vybarvení | střední Povltaví (Lišmanová) |
+| Votice | Votice | Posázaví | mimo vybarvení | střední Povltaví (Lišmanová) |
+| Dobříš | Dobříš | Kraj pražský | mimo vybarvení | střední Povltaví (Lišmanová); Příbramsko s Podbrdskem zvlášť (Pešta) |
+| Březnice | Březnice | Západní Čechy | mimo vybarvení | střední Povltaví (Lišmanová); Příbramsko s Podbrdskem zvlášť (Pešta) |
+| Příbram | Příbram | Západní Čechy | mimo vybarvení | střední Povltaví (Lišmanová); Příbramsko s Podbrdskem zvlášť (Pešta) |
+| Milevsko | Milevsko | Povltaví | mimo vybarvení | střední Povltaví (Lišmanová) |
+| Benešov u Prahy | Benešov | Posázaví | mimo vybarvení | Posázaví a střední Povltaví jako jeden region (Pešta) |
+| Neveklov | Neveklov | Posázaví | mimo vybarvení | Posázaví a střední Povltaví jako jeden region (Pešta) |

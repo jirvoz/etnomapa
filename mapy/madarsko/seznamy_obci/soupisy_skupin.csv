@@ -214,7 +214,7 @@ Szigetköz;Vámosszabadi;Győr-Moson-Sopron;j;Magyar Wikipédia, Szigetköz, vý
 Szigetköz;Nagybajcs;Győr-Moson-Sopron;j;Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026);https://hu.wikipedia.org/wiki/Szigetk%C3%B6z;Alsó-Szigetköz
 Szigetköz;Kisbajcs;Győr-Moson-Sopron;j;Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026);https://hu.wikipedia.org/wiki/Szigetk%C3%B6z;Alsó-Szigetköz
 Szigetköz;Vének;Győr-Moson-Sopron;j;Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026);https://hu.wikipedia.org/wiki/Szigetk%C3%B6z;Alsó-Szigetköz
-Szigetköz;Kunsziget;Győr-Moson-Sopron;j;Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026);https://hu.wikipedia.org/wiki/Szigetk%C3%B6z;Alsó-Szigetköz
+Szigetköz;Mecsér;Győr-Moson-Sopron;j;Magyar Wikipédia, heslo Szigetköz (2026) | A. Pozsgai a G. Baranyai, Szigetközi települések területhasznosítása a 18–19. században, s. 115;https://hu.wikipedia.org/wiki/Szigetk%C3%B6z | https://ojs.elte.hu/tft/article/download/3332/3060/6080;
 Szigetköz;Győr;Győr-Moson-Sopron;o;Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026);https://hu.wikipedia.org/wiki/Szigetk%C3%B6z;"Alsó-Szigetköz; jen severní část města"
 Sokoróalja;Écs;Győr-Moson-Sopron;j;"Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja";https://hu.wikipedia.org/wiki/Sokor%C3%B3i-dombs%C3%A1g;"obce Sokorói-dombság (zeměpisný výčet); MNL: obce Sokoró leží na jeho okrajích, tj. v Sokoróalja; Pannonhalma výslovně v MNL"
 Sokoróalja;Felpéc;Győr-Moson-Sopron;j;"Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja";https://hu.wikipedia.org/wiki/Sokor%C3%B3i-dombs%C3%A1g;"obce Sokorói-dombság (zeměpisný výčet); MNL: obce Sokoró leží na jeho okrajích, tj. v Sokoróalja; Pannonhalma výslovně v MNL"
@@ -281,8 +281,8 @@ Zselic;Patca;Somogy;j;Magyar Néprajzi Lexikon (Akadémiai Kiadó 1977–1982), 
 Zselic;Zselickisfalud;Somogy;j;Magyar Néprajzi Lexikon (Akadémiai Kiadó 1977–1982), heslo Zselicség, Zselic;https://mek.oszk.hu/02100/02115/html/5-1551.html;"MNL: „nevezetes magyar községei“; též ve výčtu Wikipedie"
 Zselic;Szenna;Somogy;j;Magyar Néprajzi Lexikon (Akadémiai Kiadó 1977–1982), heslo Zselicség, Zselic;https://mek.oszk.hu/02100/02115/html/5-1551.html;"MNL: „nevezetes magyar községei“; též ve výčtu Wikipedie"
 Zselic;Almamellék;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Bakóca;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Baranyajenő;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
+Zselic;Bakóca;Baranya;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
+Zselic;Baranyajenő;Baranya;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
 Zselic;Baranyaszentgyörgy;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Bárdudvarnok;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Boldogasszonyfa;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
@@ -298,17 +298,17 @@ Zselic;Hajmás;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://
 Zselic;Hetvehely;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Horváthertelend;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Ibafa;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Jágónak;Tolna;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
+Zselic;Jágónak;Tolna;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
 Zselic;Kaposgyarmat;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Kaposmérő;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Kaposszekcső;Tolna;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Kaposszerdahely;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Kercseliget;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Kisbeszterce;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
+Zselic;Kisbeszterce;Baranya;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
 Zselic;Magyarlukafa;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Mosdós;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Nagyberki;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Meződ;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
+Zselic;Meződ;Baranya;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
 Zselic;Mozsgó;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Palé;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Sántos;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
@@ -321,7 +321,7 @@ Zselic;Szágy;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://
 Zselic;Szentbalázs;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Szentlászló;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Szulimán;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
-Zselic;Tormás;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
+Zselic;Tormás;Baranya;n;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;"zeměpisný výčet Wikipedie; J. Zentai 1978, s. 547: baranyský Hegyhát; na mapě mimo skupinu"
 Zselic;Vásárosbéc;Baranya;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Zselickislak;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
 Zselic;Zselicszentpál;Somogy;j;Magyar Wikipédia, Zselic, výčet obcí (2026);https://hu.wikipedia.org/wiki/Zselic;zeměpisný výčet Wikipedie
@@ -401,7 +401,7 @@ Völgység;Izmény;Tolna;j;Magyar Wikipédia, Völgység, výčet 31 obcí (2026
 Völgység;Kárász;Baranya;o;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;Baranya: podle MNL spíš baranyai Hegyhát
 Völgység;Kisdorog;Tolna;j;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;
 Völgység;Kisvaszar;Baranya;o;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;Baranya: podle MNL spíš baranyai Hegyhát
-Völgység;Kisvejke;Tolna;j;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;
+Völgység;Kisvejke;Tolna;n;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;"J. Zentai 1978, s. 548–549: Baranyazug; na mapě mimo skupinu"
 Völgység;Köblény;Baranya;o;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;Baranya: podle MNL spíš baranyai Hegyhát
 Völgység;Lengyel;Tolna;j;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;
 Völgység;Mágocs;Baranya;o;Magyar Wikipédia, Völgység, výčet 31 obcí (2026);https://hu.wikipedia.org/wiki/V%C3%B6lgys%C3%A9g;Baranya: podle MNL spíš baranyai Hegyhát
@@ -738,7 +738,7 @@ Rétköz;Szabolcs;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, o
 Rétköz;Szabolcsveresmart;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
 Rétköz;Tiszabercel;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
 Rétköz;Tiszabezdéd;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
-Rétköz;Tiszadob;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
+Rétköz;Tiszadob;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;"I. Páll 1989, s. 205: nyíri Mezőség; na mapě mimo skupinu"
 Rétköz;Tiszakanyár;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
 Rétköz;Tiszatelek;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;
 Rétköz;Tiszarád;Szabolcs-Szatmár-Bereg;n;Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026);https://hu.wikipedia.org/wiki/Rétköz;

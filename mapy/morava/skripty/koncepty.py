@@ -24,7 +24,7 @@ def main():
                      "Opavské Slezsko": "Opavské\nSlezsko", "Horní Haná": "Horní\nHaná", "Malá Haná": "Malá\nHaná"},
               reky=[("Morava", 0.3), ("Morava", 0.75), ("Dyje", 0.5), ("Svratka", 0.4), ("Jihlava", 0.5), ("Bečva", 0.5),
                     ("Odra", 0.4), ("Opava", 0.5), ("Svitava", 0.4), ("Moravice", 0.5), ("Oslava", 0.5), ("Olšava", 0.5)],
-              km=(0, 10, 20, 30, 40))
+              km=(0, 10, 20, 30, 40), posuny={"Hřebečsko": (-3000, 4700)})
 
 
 if __name__ == "__main__":

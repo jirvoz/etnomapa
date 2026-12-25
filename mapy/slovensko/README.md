@@ -64,11 +64,11 @@ Rozhodnuto:
   skript ho čte z místní kopie publikace.
 - **Jazyk:** mapy celé slovensky (názvy, legenda, tiráž).
 
-Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem tabulky je ve sloupci `opora`):
+Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem tabulky je ve sloupci `opora`; u části řádků jen obecný odkaz na knihu z roku 2012):
 
 - Kniha z roku 2012 vymezuje regiony slovně, většinou bývalou župou. Obce na okrajích se proto řadí podle župy při sčítání 1910;
-  kde kniha vymezuje region jinak než župou, platí kniha (další bod); kde se prameny o obci rozcházejí, je v tabulce níže. Nitriansko a Trnavsko dělí Váh. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
-- Od župy se mapa záměrně liší tam, kde to říká kniha: Horehronie (gemerské obce od Polomky na východ, s. 89), Turniansko u Gemera (s. 11),
+  kde kniha vymezuje region jinak než župou, platí kniha (další bod); kde se prameny o obci rozcházejí, je v tabulce níže. Nitriansko a Trnavsko dělí převážně Váh; levobřežní obce u Piešťan jsou v Trnavsku. Zamaguří je užší území podle *Atlasu rozmanitosti Zamaguria* (s. 13).
+- Od župy se mapa záměrně liší tam, kde to říká kniha: Horehronie (gemerské obce od Polomky na východ, s. 88; Vernár s. 89), Turniansko u Gemera (s. 11),
   Nové Mesto nad Váhom, Čachtice a 16 obcí v okolí u Trenčianska (Považí a Čachtický hrad, s. 316). Obce bývalé Ostrihomské župy
   vlastní region nemají a patří k Nitriansku a Tekovu.
 - Večelkov, Studená a Slovenské Ďarmoty jsou oddělené části Novohradu: s jeho zbytkem souvisely přes území dnešního Maďarska.
@@ -76,14 +76,15 @@ Jak jsou vedené hranice v mapě A (doklad ke každé obci s vlastním řádkem 
   Horný Zemplín, jen k. ú. Suchá Šariš.
 - U mladších obcí a městských částí se při rekonstrukci používal také dnešní okres. V přepočtu sčítání na novější obce
   je [99 řádků označených x](obce_1910.md), z nich 30 leží na hranici regionů A.
-- Nejméně jistý je Žitný ostrov: kniha říká jen, že na něj Trnavský region zasahuje.
+- Nejméně jistý je Žitný ostrov: kniha ho popisuje v kapitole o Trnavsku (s. 341–345), okolí Komárna ale u Nitrianska (s. 193, 197–198).
 
 Obce, u kterých prameny nerozhodují nebo se rozcházejí:
 
 | obce | v mapě A | co říkají prameny |
 |---|---|---|
-| Bzince pod Javorinou, Hrachovište, Lubina, Vaďovce | Myjavsko | župa Nitrianska jako u Myjavy i Nového Mesta nad Váhom; kniha jmenuje jen Starou Turú (s. 175) |
+| Bzince pod Javorinou, Hrachovište, Lubina, Vaďovce | Myjavsko | župa Nitrianska jako u Myjavy i Nového Mesta nad Váhom; kniha jmenuje Starou Turou (s. 175) a kopanice staroturanské a lubinské (s. 176) |
 | Ruský Hrabovec | Horný Zemplín | župa Zemplínska, horní a dolní část nerozlišuje; kniha jmenuje sousední Ruskou Bystrou (s. 105) |
+| okolí Sobranců | Dolný Zemplín (podle soupisu z roku 2025) | kniha řadí Užskou župu k Hornímu Zemplínu (s. 105) a jmenuje u něj Remetské Hámre (s. 106) |
 | Kysak | Šariš (podle župy) | kniha ho jmenuje v kapitole o Abovu (s. 12) |
 | Horné a Stredné Plachtince, Veľká Čalomija | Hont (podle župy) | kniha odtud čerpá pro Novohrad (s. 235) |
 | Matiašovce | Zamagurie (podle *Atlasu*) | kniha odtud čerpá pro Spiš (s. 273) |

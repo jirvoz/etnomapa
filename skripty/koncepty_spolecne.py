@@ -745,10 +745,10 @@ def odsun_nazev(P, t, geom, uhel, sidla, meritko, zmensit=False):
 
 
 def nazev_regionu(P, ax, geom, text, meritko, font="Open Sans", barva="#222", max_fs=15, min_fs=5.2, natocit=True,
-                  sirka_znaku=0.66, proklad=True, zabrat=True, sidla=None, **kw):
+                  sirka_znaku=0.66, proklad=True, zabrat=True, sidla=None, posun=(0, 0), **kw):
     """Název regionu uvnitř plochy; velikost písma podle místa. Přes název se `zabrat=False` smí ostatní popisky,
     když se jim nevyhnou. Se `sidla` (tabulka sídel) se název posune tam, kde zakryje co nejméně sídel, nejradši
-    měst. Vrací text."""
+    měst; `posun` (m) k tomu přidá ruční odsunutí. Vrací text."""
     cx, cy, r = stred_regionu(geom)
     a = uhel_regionu(geom) if natocit else 0.0
     ar = math.radians(a)
@@ -769,6 +769,9 @@ def nazev_regionu(P, ax, geom, text, meritko, font="Open Sans", barva="#222", ma
     t = P.volny(x, y, txt, zabrat=False, fontsize=fs, family=font, color=barva, linespacing=1.05, **kw)
     if sidla is not None:
         a = odsun_nazev(P, t, geom, a, sidla, meritko, zmensit=zabrat)
+    if any(posun):
+        x, y = t.get_position()
+        t.set_position((x + posun[0], y + posun[1]))
     P.zaber_nazev(t, a, pevne=zabrat)
     t.set(rotation=a, rotation_mode="anchor")
     return t

@@ -51,8 +51,8 @@ Co je potřeba vědět o přesnosti:
 - Blata, Kozácko a Doudlebsko přesahují u Vařeky okraj Povltaví; tady jsou celé v něm.
 - [Jižní Čechy](jizni_cechy.md) mají 22 úprav podle krojů a soupisů vsí. Kozácko zahrnuje
   Třebiště a Budislav, Blata sousední Skalici a Záluží u Budislavě. Bílá šrafa vyznačuje
-  přechod ve Vyhnanicích, Skalici, Roudné a Klenovicích. Vyhnanice patří v mapě k Blatům
-  mezi Bechyňskou Smolčí a Svinkami, Lego tudy vede okraj kozáckého kroje. K Blatům přibyly
+  přechod ve Skalici, Roudné a Klenovicích. Vyhnanice patří v mapě ke Kozácku, protože Lego
+  tudy vede okraj kozáckého kroje. K Blatům přibyly
   také Březina u Deštné, Hodětín a tři katastry Zbudovských blat, k Doudlebsku Brloh pod Kletí.
 - [Hřebečsko](hrebecsko.md) má v Čechách 55 katastrů. K 49 dříve nezařazeným z tabulek
   přibyla Květná u Lukové z hesla Luková a pět katastrů Poličska dříve v Českém Horácku.

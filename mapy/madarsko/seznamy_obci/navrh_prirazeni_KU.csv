@@ -7,16 +7,16 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 33279,Alsószentmárton,Alsószentmárton,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,1128
 27298,Apátvarasd,Apátvarasd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsváradi,2,116
 06886,Aranyosgadány,Aranyosgadány,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,318
-05403,Babarc,Babarc,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,650
+05403,Babarc,Babarc,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,650
 09663,Babarcszőlős,Babarcszőlős,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,84
 08299,Bakonya,Bakonya,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,364
 03975,Baksa,Baksa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Sellyei,2,800
-22275,Bakóca,Bakóca,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,269
+22275,Bakóca,Bakóca,Baranya,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Hegyháti,2,269
 20464,Baranyahídvég,Baranyahídvég,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,162
-24749,Baranyajenő,Baranyajenő,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,396
+24749,Baranyajenő,Baranyajenő,Baranya,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Hegyháti,2,396
 05485,Baranyaszentgyörgy,Baranyaszentgyörgy,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,100
 15495,Basal,Basal,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,199
-19008,Belvárdgyula,Belvárdgyula,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,356
+19008,Belvárdgyula,Belvárdgyula,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,356
 31927,Beremend,Beremend,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,2072
 16461,Berkesd,Berkesd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,772
 30049,Besence,Besence,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,93
@@ -31,12 +31,12 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 32151,Bogád,Bogád,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,1040
 21892,Bogádmindszent,Bogádmindszent,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,364
 13116,Boldogasszonyfa,Boldogasszonyfa,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szigetvári,2,364
-06725,Borjád,Borjád,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,387
+06725,Borjád,Borjád,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,387
 14368,Bosta,Bosta,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,126
 13365,Botykapeterd,Botykapeterd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,318
 07603,Bánfa,Bánfa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,181
 24378,Bár,Bár,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,2,546
-33154,Bóly,Bóly,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,3,3712
+33154,Bóly,Bóly,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,3,3712
 23162,Bükkösd,Bükkösd,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szentlőrinci,2,1013
 07533,Bürüs,Bürüs,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,75
 30614,Csarnóta,Csarnóta,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,134
@@ -97,7 +97,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 23074,Horváthertelend,Horváthertelend,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szigetvári,2,48
 30836,Hosszúhetény,Hosszúhetény,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,3313
 31431,Husztót,Husztót,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,50
-27881,Hásságy,Hásságy,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,254
+27881,Hásságy,Hásságy,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,254
 33066,Ibafa,Ibafa,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szigetvári,2,171
 31936,Illocska,Illocska,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,235
 29948,Ipacsfa,Ipacsfa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,193
@@ -109,8 +109,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 03832,Keszü,Keszü,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,1377
 20552,Királyegyháza,Királyegyháza,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,809
 18908,Kisasszonyfa,Kisasszonyfa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Sellyei,2,169
-05722,Kisbeszterce,Kisbeszterce,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,65
-22868,Kisbudmér,Kisbudmér,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,68
+05722,Kisbeszterce,Kisbeszterce,Baranya,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Hegyháti,2,65
+22868,Kisbudmér,Kisbudmér,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,68
 33905,Kisdobsza,Kisdobsza,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,243
 11183,Kisdér,Kisdér,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,120
 06831,Kishajmás,Kishajmás,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,164
@@ -145,7 +145,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 06479,Lapáncsa,Lapáncsa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,159
 17604,Liget,Liget,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,355
 22974,Lippó,Lippó,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,2,464
-10038,Liptód,Liptód,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,162
+10038,Liptód,Liptód,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,162
 31389,Lothárd,Lothárd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,259
 24624,Lovászhetény,Lovászhetény,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsváradi,2,260
 33330,Lánycsók,Lánycsók,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,2,2166
@@ -168,19 +168,19 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 11402,Mecsekpölöske,Mecsekpölöske,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,370
 30492,Mekényes,Mekényes,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,228
 07737,Merenye,Merenye,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,240
-03470,Meződ,Meződ,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,121
+03470,Meződ,Meződ,Baranya,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Hegyháti,2,121
 16285,Mindszentgodisa,Mindszentgodisa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,683
 23959,Mohács,Mohács,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,3,16924
 29522,Molvány,Molvány,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,152
-16027,Monyoród,Monyoród,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,174
+16027,Monyoród,Monyoród,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,174
 29540,Mozsgó,Mozsgó,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szigetvári,2,877
 06813,Mágocs,Mágocs,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,3,2151
 33923,Mánfa,Mánfa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,741
 09450,Márfa,Márfa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,184
-14483,Máriakéménd,Máriakéménd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,554
+14483,Máriakéménd,Máriakéménd,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,554
 20659,Márok,Márok,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,373
 33756,Máza,Máza,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,1059
-03984,Nagybudmér,Nagybudmér,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,149
+03984,Nagybudmér,Nagybudmér,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,149
 18111,Nagycsány,Nagycsány,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,122
 33899,Nagydobsza,Nagydobsza,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,547
 12858,Nagyhajmás,Nagyhajmás,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,244
@@ -195,7 +195,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 26329,Nyugotszenterzsébet,Nyugotszenterzsébet,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,202
 08341,Okorvölgy,Okorvölgy,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,76
 20686,Okorág,Okorág,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,157
-18555,Olasz,Olasz,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,559
+18555,Olasz,Olasz,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,559
 21704,Old,Old,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,318
 11730,Orfű,Orfű,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,1121
 04482,Oroszló,Oroszló,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,265
@@ -215,7 +215,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 15389,Pécsdevecser,Pécsdevecser,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,88
 21096,Pécsudvard,Pécsudvard,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,756
 10825,Pécsvárad,Pécsvárad,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsváradi,3,3753
-22266,Pócsa,Pócsa,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,143
+22266,Pócsa,Pócsa,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,143
 25292,Regenye,Regenye,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,178
 24855,Romonya,Romonya,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,525
 11518,Rádfalva,Rádfalva,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Siklósi,2,186
@@ -231,13 +231,13 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 21281,Somogyviszló,Somogyviszló,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Szigetvári,2,219
 02547,Sumony,Sumony,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,372
 15079,Szabadszentkirály,Szabadszentkirály,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,698
-08475,Szajk,Szajk,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,759
+08475,Szajk,Szajk,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,759
 09007,Szalatnak,Szalatnak,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,291
 22257,Szalánta,Szalánta,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,1192
 34032,Szaporca,Szaporca,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Siklósi,2,191
 31060,Szava,Szava,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,330
 03018,Szebény,Szebény,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,2,292
-05607,Szederkény,Szederkény,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,1681
+05607,Szederkény,Szederkény,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,1681
 16984,Szellő,Szellő,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsváradi,2,109
 09308,Szemely,Szemely,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pécsi,2,464
 32009,Szentdénes,Szentdénes,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,322
@@ -265,20 +265,20 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 15635,Tarrós,Tarrós,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,90
 32072,Teklafalu,Teklafalu,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,299
 13675,Tengeri,Tengeri,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Sellyei,2,54
-22424,Tormás,Tormás,Baranya,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Hegyháti,2,232
+22424,Tormás,Tormás,Baranya,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Hegyháti,2,232
 27702,Tékes,Tékes,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,177
 32744,Tésenfa,Tésenfa,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Siklósi,2,140
 20978,Téseny,Téseny,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Sellyei,2,293
 04048,Tófű,Tófű,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Komlói,2,96
 26994,Tótszentgyörgy,Tótszentgyörgy,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szigetvári,2,123
-04136,Töttös,Töttös,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,528
+04136,Töttös,Töttös,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,528
 18582,Túrony,Túrony,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,279
 04437,Udvar,Udvar,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mohácsi,2,96
 28538,Vajszló,Vajszló,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,1534
 28529,Varga,Varga,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Hegyháti,2,77
 18519,Vejti,Vejti,Baranya,,Dél-Dunántúl,Ormánság,,,,"Ormánság: Kiss G.: Ormányság (1937), výčet cit. podle Kovács T.: A sellyei (–siklósi) KSH-térség rövid leírása (MTA Kisebbségkutató, 2005); Magyar Wikipédia, Ormánság (2026)",Sellyei,2,147
 22071,Velény,Velény,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Szentlőrinci,2,138
-19725,Versend,Versend,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bólyi,2,872
+19725,Versend,Versend,Baranya,,Dél-Dunántúl,,,,,"B. Borsos 2024 (obce bez údaje, podle sousedních okresů)",Bólyi,2,872
 28024,Villány,Villány,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,3,1963
 05209,Villánykövesd,Villánykövesd,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,202
 05892,Vokány,Vokány,Baranya,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Siklósi,2,791
@@ -537,14 +537,14 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 26055,Hőgyész,Hőgyész,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Tamási,2,2515
 04701,Iregszemcse,Iregszemcse,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Tamási,2,2395
 27711,Izmény,Izmény,Tolna,,Dél-Dunántúl,Völgység,,,,"Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)",Bonyhádi,2,432
-09326,Jágónak,Jágónak,Tolna,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Dombóvári,2,215
+09326,Jágónak,Jágónak,Tolna,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu",Dombóvári,2,215
 02033,Kakasd,Kakasd,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bonyhádi,2,1478
 23791,Kalaznó,Kalaznó,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Tamási,2,117
 23296,Kapospula,Kapospula,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Dombóvári,2,822
 18962,Kaposszekcső,Kaposszekcső,Tolna,,Dél-Dunántúl,Zselic,,,,"Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)",Dombóvári,2,1540
 17710,Kisdorog,Kisdorog,Tolna,,Dél-Dunántúl,Völgység,,,,"Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)",Bonyhádi,2,631
 06512,Kismányok,Kismányok,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Bonyhádi,2,296
-31185,Kisvejke,Kisvejke,Tolna,,Dél-Dunántúl,Völgység,,,,"Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)",Bonyhádi,2,345
+31185,Kisvejke,Kisvejke,Tolna,,Dél-Dunántúl,,,,,"bez skupiny: J. Zentai 1978, s. 548–549, ji řadí ke skupině Baranyazug, výčet Völgységu na Wikipedii je zeměpisný; region podle okresu",Bonyhádi,2,345
 22433,Kocsola,Kocsola,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Dombóvári,2,1106
 21184,Koppányszántó,Koppányszántó,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Tamási,2,284
 20507,Kurd,Kurd,Tolna,,Dél-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Dombóvári,2,982
@@ -587,7 +587,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 29656,Pat,Pat,Zala,,Dél-Dunántúl,,,,,B. Borsos 2024,Nagykanizsai,2,191
 15556,Sand,Sand,Zala,,Dél-Dunántúl,,,,,B. Borsos 2024,Nagykanizsai,2,352
 02404,Surd,Surd,Zala,,Dél-Dunántúl,,,,,B. Borsos 2024,Nagykanizsai,2,539
-27571,Kelebia,Kelebia,Bács-Kiskun,,Dél-Tiszántúl,,,,,B. Borsos 2024,Kiskunhalasi,2,2270
+27571,Kelebia,Kelebia,Bács-Kiskun,,Dél-Tiszántúl,,,,,na mapě B. Borsose 2024 Bácska és Bánság; přiřazeno sousednímu regionu,Kiskunhalasi,2,2270
 29595,Almáskamarás,Almáskamarás,Békés,,Dél-Tiszántúl,,,,,B. Borsos 2024 (převážná část okresu),Mezőkovácsházai,2,661
 18102,Battonya,Battonya,Békés,,Dél-Tiszántúl,,,,,B. Borsos 2024 (převážná část okresu),Mezőkovácsházai,3,4711
 15200,Békéscsaba,Békéscsaba,Békés,,Dél-Tiszántúl,,,,,B. Borsos 2024 (převážná část okresu),Békéscsabai,2,53433
@@ -1018,8 +1018,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 33385,Acsalag,Acsalag,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,464
 29407,Agyagosszergény,Agyagosszergény,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Kapuvári,2,922
 15042,Babót,Babót,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Kapuvári,2,1074
-28936,Bakonygyirót,Bakonygyirót,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pannonhalmi,2,159
-22062,Bakonypéterd,Bakonypéterd,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pannonhalmi,2,293
+28936,Bakonygyirót,Bakonygyirót,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,"zařazeno podle skupiny Sokoróalja, aby zůstala vcelku; na mapě B. Borsose 2024 má větší část okresu barvu Közép- és Kelet-Dunántúl",Pannonhalmi,2,159
+22062,Bakonypéterd,Bakonypéterd,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,"zařazeno podle skupiny Sokoróalja, aby zůstala vcelku; na mapě B. Borsose 2024 má větší část okresu barvu Közép- és Kelet-Dunántúl",Pannonhalmi,2,293
 06196,Barbacs,Barbacs,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,756
 10588,Beled,Beled,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Kapuvári,3,2406
 29805,Bezenye,Bezenye,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mosonmagyaróvári,2,1281
@@ -1093,7 +1093,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 07816,Kisbodak,Kisbodak,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Szigetköz,,,,"Szigetköz: Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026)",Mosonmagyaróvári,2,360
 33695,Kisfalud,Kisfalud,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Kapuvári,2,672
 24633,Koroncó,Koroncó,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Sokoróalja,,,,"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja",Győri,2,2628
-31626,Kunsziget,Kunsziget,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Szigetköz,,,,"Szigetköz: Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026)",Győri,2,1488
+31626,Kunsziget,Kunsziget,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Győri,2,1488
 34351,Károlyháza,Károlyháza,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mosonmagyaróvári,2,424
 11262,Kóny,Kóny,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,2737
 06895,Kópháza,Kópháza,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Soproni,2,2003
@@ -1104,7 +1104,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 26444,Maglóca,Maglóca,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,124
 13912,Magyarkeresztúr,Magyarkeresztúr,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,395
 06770,Markotabödöge,Markotabödöge,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,499
-27359,Mecsér,Mecsér,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mosonmagyaróvári,2,691
+27359,Mecsér,Mecsér,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Szigetköz,,,,"Szigetköz: Magyar Wikipédia, heslo Szigetköz (2026) | A. Pozsgai a G. Baranyai, Szigetközi települések területhasznosítása, s. 115",Mosonmagyaróvári,2,691
 21980,Mihályi,Mihályi,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Kapuvári,2,1043
 04783,Mosonmagyaróvár,Mosonmagyaróvár,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Mosonmagyaróvári,3,33621
 33677,Mosonszentmiklós,Mosonszentmiklós,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Győri,2,2672
@@ -1161,7 +1161,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 19266,Szil,Szil,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,1297
 03364,Szilsárkány,Szilsárkány,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Csornai,2,680
 15714,Szárföld,Szárföld,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Rábaköz,,,,"Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)",Kapuvári,2,1045
-33914,Tarjánpuszta,Tarjánpuszta,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Pannonhalmi,2,434
+33914,Tarjánpuszta,Tarjánpuszta,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,"zařazeno podle skupiny Sokoróalja, aby zůstala vcelku; na mapě B. Borsose 2024 má větší část okresu barvu Közép- és Kelet-Dunántúl",Pannonhalmi,2,434
 14261,Táp,Táp,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Sokoróalja,,,,"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja",Pannonhalmi,2,734
 21971,Tápszentmiklós,Tápszentmiklós,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,Sokoróalja,,,,"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja",Pannonhalmi,2,894
 04172,Tárnokréti,Tárnokréti,Győr-Moson-Sopron,,Kisalföld és Nyugat-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Csornai,2,167
@@ -2243,7 +2243,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 31699,Csetény,Csetény,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Zirci,2,1747
 02185,Csopak,Csopak,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Balatonfüredi,2,2053
 02936,Dudar,Dudar,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Zirci,2,1654
-29470,Döbrönte,Döbrönte,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024,Pápai,2,250
+29470,Döbrönte,Döbrönte,Veszprém,,Közép- és Kelet-Dunántúl,,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí)",Pápai,2,250
 06363,Dörgicse,Dörgicse,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Balatonfüredi,2,298
 33941,Eplény,Eplény,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Veszprémi,2,546
 10250,Farkasgyepű,Farkasgyepű,Veszprém,,Közép- és Kelet-Dunántúl,,,,,B. Borsos 2024 (převážná část okresu),Ajkai,2,403
@@ -2399,7 +2399,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 19956,Biharkeresztes,Biharkeresztes,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Berettyóújfalui,3,3918
 24828,Biharnagybajom,Biharnagybajom,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Püspökladányi,2,2299
 29887,Bihartorda,Bihartorda,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Püspökladányi,2,832
-34102,Bocskaikert,Bocskaikert,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Hajdúhadházi,2,4294
+34102,Bocskaikert,Bocskaikert,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,podle okresu; na mapě B. Borsose 2024 má obec barvu Nyírségu,Hajdúhadházi,2,4294
 14137,Bojt,Bojt,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Berettyóújfalui,2,473
 26693,Báránd,Báránd,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Püspökladányi,2,2249
 12450,Csökmő,Csökmő,Hajdú-Bihar,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Berettyóújfalui,2,1670
@@ -2479,7 +2479,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 05254,Kuncsorba,Kuncsorba,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",Nagykunság,,,,"Nagykunság: Magyar Wikipédia, heslo Nagykunság (stav 12/2026)",Törökszentmiklósi,2,509
 22567,Kunhegyes,Kunhegyes,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",Nagykunság,,,,"Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)",Kunhegyesi,3,6715
 23171,Kunmadaras,Kunmadaras,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",Nagykunság,,,,"Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)",Karcagi,2,4769
-32504,Kunszentmárton,Kunszentmárton,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",Nagykunság,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)",Kunszentmártoni,3,6994
+32504,Kunszentmárton,Kunszentmárton,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",Nagykunság,,,,"B. Borsos 2024; Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)",Kunszentmártoni,3,6994
 19813,Kétpó,Kétpó,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Mezőtúri,2,569
 30234,Mesterszállás,Mesterszállás,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Mezőtúri,2,643
 26286,Mezőhék,Mezőhék,Jász-Nagykun-Szolnok,,"Nagykunság, Hajdúság és Körösök vidéke",,,,,B. Borsos 2024 (převážná část okresu),Mezőtúri,2,297
@@ -2707,12 +2707,12 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 33729,Verőce,Verőce,Pest,,Nyugat- és Közép-Felföld,,,,,B. Borsos 2024 (převážná část okresu),Szobi,2,4121
 10737,Vámosmikola,Vámosmikola,Pest,,Nyugat- és Közép-Felföld,,,,,B. Borsos 2024 (převážná část okresu),Szobi,2,1472
 14960,Zebegény,Zebegény,Pest,,Nyugat- és Közép-Felföld,,,,,B. Borsos 2024 (převážná část okresu),Szobi,2,1286
-20482,Alsóberecki,Alsóberecki,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sátoraljaújhelyi,2,655
+20482,Alsóberecki,Alsóberecki,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sátoraljaújhelyi,2,655
 23737,Bodroghalom,Bodroghalom,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,1110
 03939,Cigánd,Cigánd,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,3,2700
 20774,Csobaj,Csobaj,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Tokaji,2,632
 07719,Dámóc,Dámóc,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,274
-08174,Felsőberecki,Felsőberecki,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sátoraljaújhelyi,2,234
+08174,Felsőberecki,Felsőberecki,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sátoraljaújhelyi,2,234
 05069,Györgytarló,Györgytarló,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sárospataki,2,466
 21218,Karcsa,Karcsa,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,1531
 30508,Karos,Karos,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,491
@@ -2720,21 +2720,21 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 11448,Kisrozvágy,Kisrozvágy,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,197
 20844,Lácacséke,Lácacséke,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,270
 33181,Nagyrozvágy,Nagyrozvágy,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,571
-21272,Prügy,Prügy,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,2354
+21272,Prügy,Prügy,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,2354
 15893,Pácin,Pácin,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,1403
 19220,Ricse,Ricse,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,1576
 09317,Révleányvár,Révleányvár,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,336
 23755,Semjén,Semjén,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,496
-03708,Taktabáj,Taktabáj,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Tokaji,2,564
-18245,Taktaharkány,Taktaharkány,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,3402
-28787,Taktakenéz,Taktakenéz,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,1057
+03708,Taktabáj,Taktabáj,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Tokaji,2,564
+18245,Taktaharkány,Taktaharkány,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Kelet-Felföld); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,3402
+28787,Taktakenéz,Taktakenéz,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Szerencsi,2,1057
 29133,Tiszacsermely,Tiszacsermely,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,395
 13976,Tiszakarád,Tiszakarád,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,2093
 19381,Tiszaladány,Tiszaladány,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Tokaji,2,592
-28398,Tiszalúc,Tiszalúc,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz",Szerencsi,2,4677
+28398,Tiszalúc,Tiszalúc,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Kelet-Felföld); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz",Szerencsi,2,4677
 30298,Tiszatardos,Tiszatardos,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Taktaköz,,,,"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)",Tokaji,2,223
 30003,Vajdácska,Vajdácska,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Sárospataki,2,1168
-05096,Viss,Viss,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug",Sárospataki,2,469
+05096,Viss,Viss,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug",Sárospataki,2,469
 15617,Zalkod,Zalkod,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug",Sárospataki,2,185
 31608,Zemplénagárd,Zemplénagárd,Borsod-Abaúj-Zemplén,,Nyírség és környéke,Bodrogköz,,,,"Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)",Cigándi,2,514
 22150,Fülöp,Fülöp,Hajdú-Bihar,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nyíradonyi,2,1558
@@ -2769,7 +2769,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 28893,Geszteréd,Geszteréd,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nagykállói,2,1568
 07676,Gyulaháza,Gyulaháza,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Kisvárdai,2,1672
 33774,Gyüre,Gyüre,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024,Vásárosnaményi,2,1162
-28945,Győröcske,Győröcske,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,122
+28945,Győröcske,Győröcske,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,122
 05801,Gávavencsellő,Gávavencsellő,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Ibrányi,2,3261
 05670,Gégény,Gégény,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Kemecsei,2,1754
 13019,Hodász,Hodász,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Mátészalkai,2,3261
@@ -2779,9 +2779,9 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 13143,Jéke,Jéke,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Kisvárdai,2,668
 19992,Kemecse,Kemecse,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Kemecsei,3,4590
 28477,Kisléta,Kisléta,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nyírbátori,2,1562
-12672,Kisvarsány,Kisvarsány,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024,Vásárosnaményi,2,984
+12672,Kisvarsány,Kisvarsány,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,"B. Borsos 2024 (hranice regionů obec půlí, čtení nejasné; přiřazeno podle okolí)",Vásárosnaményi,2,984
 09265,Kisvárda,Kisvárda,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Kisvárdai,3,14437
-27146,Komoró,Komoró,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,1099
+27146,Komoró,Komoró,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,1099
 31404,Kállósemjén,Kállósemjén,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nagykállói,2,3346
 27225,Kálmánháza,Kálmánháza,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nyíregyházi,2,1755
 02671,Kántorjánosi,Kántorjánosi,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Mátészalkai,2,1891
@@ -2853,9 +2853,9 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 33358,Terem,Terem,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nyírbátori,2,556
 24475,Timár,Timár,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nyíregyházi,2,1178
 03850,Tiszabercel,Tiszabercel,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Ibrányi,2,1763
-20172,Tiszabezdéd,Tiszabezdéd,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,1654
+20172,Tiszabezdéd,Tiszabezdéd,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,1654
 06433,Tiszadada,Tiszadada,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Tiszavasvári,2,1983
-12593,Tiszadob,Tiszadob,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Tiszavasvári,2,2491
+12593,Tiszadob,Tiszadob,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,"B. Borsos 2024; bez skupiny: I. Páll 1989, s. 205, ji řadí ke kraji nyíri Mezőség",Tiszavasvári,2,2491
 09113,Tiszaeszlár,Tiszaeszlár,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Tiszavasvári,2,2339
 08554,Tiszakanyár,Tiszakanyár,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Kisvárdai,2,1446
 23524,Tiszalök,Tiszalök,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Tiszavasvári,3,5244
@@ -2866,12 +2866,12 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 14447,Tiszatelek,Tiszatelek,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Ibrányi,2,1190
 07597,Tiszavasvári,Tiszavasvári,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Tiszavasvári,3,12114
 16957,Tornyospálca,Tornyospálca,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Kisvárdai,2,2182
-09919,Tuzsér,Tuzsér,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,3152
+09919,Tuzsér,Tuzsér,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,2,3152
 18591,Vaja,Vaja,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Mátészalkai,3,3329
 27100,Vasmegyer,Vasmegyer,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Kemecsei,2,1648
 18324,Vásárosnamény,Vásárosnamény,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024,Vásárosnaményi,3,7606
-13037,Zsurk,Zsurk,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Záhonyi,2,565
-16203,Záhony,Záhony,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,3,3564
+13037,Zsurk,Zsurk,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,podle okresu; na mapě B. Borsose 2024 má obec na samém okraji barvu Szatmár és Bereg,Záhonyi,2,565
+16203,Záhony,Záhony,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,Rétköz,,,,"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)",Záhonyi,3,3564
 10852,Érpatak,Érpatak,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Nagykállói,2,1618
 22284,Ófehértó,Ófehértó,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Baktalórántházai,2,2375
 27924,Ópályi,Ópályi,Szabolcs-Szatmár-Bereg,,Nyírség és környéke,,,,,B. Borsos 2024 (převážná část okresu),Mátészalkai,2,2920
@@ -3001,7 +3001,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,sta
 08165,Tard,Tard,Borsod-Abaúj-Zemplén,,Észak-alföldi peremvidék,Matyóföld,,,,"Matyóföld: Magyar Néprajzi Lexikon III (1980), heslo matyók | Magyar Wikipédia, heslo Matyóföld (stav 12/2026) | Magyar Néprajzi Lexikon III (1980), heslo Mezőség, 3. Borsodi Mezőség",Mezőkövesdi,2,1007
 30447,Tibolddaróc,Tibolddaróc,Borsod-Abaúj-Zemplén,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Mezőkövesdi,2,1174
 30076,Vatta,Vatta,Borsod-Abaúj-Zemplén,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Mezőkövesdi,2,818
-13578,Budapest,Budapest,Budapest,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Budapest,4,1675777
+13578,Budapest,Budapest,Budapest,,Észak-alföldi peremvidék,,,,,L. Kósa podle B. Borsose 2009 (okolí Pešti k severnímu okraji Alföldu),Budapest,4,1675777
 24554,Abasár,Abasár,Heves,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Gyöngyösi,2,2455
 23241,Adács,Adács,Heves,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Gyöngyösi,2,2513
 06345,Aldebrő,Aldebrő,Heves,,Észak-alföldi peremvidék,,,,,B. Borsos 2024 (převážná část okresu),Füzesabonyi,2,707

@@ -96,6 +96,13 @@ PRAMENY = [
      "https://revue.nulk.cz/wp-content/uploads/2021/04/r1-2002.pdf#page=10"),
     ("[Národopisný profil Novojičínska], vymezení podle J. Mňuka",
      "https://www.osoblazsko.cz/encyklopedie/objekty1.phtml?id=135331"),
+    ("M. Gehre: [Die deutschen Sprachinseln in Oesterreich] (1886, přetisk 1915), s. 35–38 – rozsah hřebečského jazykového ostrova",
+     "https://www.digitalniknihovna.cz/mzk/uuid/uuid:dfda82e3-f4bd-11df-8172-0050569d679d"),
+    ("F. Held: [Das deutsche Sprachgebiet von Mähren und Schlesien] (1888) – obce podle sčítání roku 1880",
+     "https://www.digitalniknihovna.cz/mzk/uuid/uuid:14158853-dbb8-77e3-b187-6ad8015b8c86"),
+    ("B. Dudík: [Catalog der nationalen Hausindustrie und der Volkstrachten in Mähren] (1873)",
+     "https://www.digitalniknihovna.cz/mzk/uuid/uuid:7b6ac760-711a-11e2-b9fa-005056827e52"),
+    ("K. J. Jurende (1809) a H. Schulig (1908) o rozsahu Kravařska", ""),
     ("Verein heimattreuer Kuhländler, [místopis Oderska]",
      "https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau/die-orte.php"),
     ("L. Kučerová, [Odersko po 2. světové válce v životních příbězích jeho obyvatel], s. 26–27",
@@ -160,11 +167,13 @@ Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 <li>Regiony se skládají z <strong>katastrálních území</strong>. Zařazené jsou po správních obvodech obcí s pověřeným úřadem a tam, kde hranice
 vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u každého řádku je
 <a href="{W.REPO}/blob/main/mapy/morava/seznamy_obci/pravidla_zarazeni.csv">v repozitáři</a>.</li>
-<li>Přednost mají slovní vymezení regionů a výčty obcí v Lidových tancích (NÚLK). Kde chybí, vede hranice podle přehledných map v měřítku
+<li>Přednost mají slovní vymezení regionů v Lidových tancích (NÚLK) a místa, kde byly tance zapsané. Kde chybí, vede hranice podle přehledných map v měřítku
 1 : 900 000 a menším a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
-<li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku.</li>
-<li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem
-a na obou okrajích Kravařska. J. Mňuk k němu řadil i okolí Oder a Příbora. Z. Jelínková zahrnuje Příbor
+<li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku. Chornice, Březina, Pacov, Přední
+a Zadní Arnoštov jsou v Hřebečsku, protože to byly německé obce jazykového ostrova.</li>
+<li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem,
+u Uničova a Šternberka, u Vyšních Lhot, ve Studénce a Pustějově a na obou okrajích Kravařska. Odry k němu řadí K. J. Jurende (1809)
+i R. Jeřábek, Příbor kniha Moravské Kravařsko (1898). Z. Jelínková zahrnuje Příbor
 a Štramberk do Lašska. Na Odersku se bílá šrafa kříží s tmavou šrafou nového osídlení.</li>
 <li>Slovácko je převzaté z <a href="../slovacko/">podrobné mapy</a>, kde jsou prameny zpracované po jednotlivých obcích.</li>
 <li>Rozsah Moravy a Českého Slezska odpovídá zemským hranicím do roku 1928.</li>

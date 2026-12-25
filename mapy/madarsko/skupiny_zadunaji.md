@@ -13,7 +13,7 @@ zeměpisný výčet.
 
 **Őrség.** MNL: historicko-národopisná oblast v pramenné oblasti Zaly a části údolí Kerky, mezi Vendvidékem,
 Göcsejem a Hegyhátem; historicky samosprávné „őrnagyság“ o 18 obcích, středisko Őriszentpéter. Úplný výčet
-21 dnešních obcí v Maďarsku dává Wikipedie (dalších 8 obcí leží ve slovinském Prekmurí). Rozpor: Wikipedie
+22 dnešních obcí v Maďarsku dává Wikipedie (dalších 8 obcí leží ve slovinském Prekmurí). Rozpor: Wikipedie
 upozorňuje, že se Őrség často zaměňuje s Vendvidékem; Velemér byl podle ní ve středověku převážně slovinský.
 Kercaszomor, Kerkáskápolna, Magyarszombatfa, Bajánsenye, Szatta a Velemér leží zeměpisně na Kerka-vidéku.
 Chybí jmenovitý výčet oněch 18 historických obcí.
@@ -59,7 +59,7 @@ souhrnný lidový název Vízköz (Tóköz + Szigetköz + Csilizköz).
 
 **Szigetköz.** MNL: mezi hlavním tokem Dunaje a Mosoni-Dunou, horní část (Főtáj) v Mosoni, dolní (Altáj)
 v Győrské župě. Wikipedie vyjmenovává 13 obcí horního a 11 dolního Szigetközu (Győr jen severní částí).
-Rozpory v pramenech nezjištěny.
+Pozsgai a Baranyai (s. 115–116) k němu počítají i Mecsér, Kunsziget jen před 18. stoletím; na mapě je to stejně.
 
 **Hanság.** MNL: močálovitá oblast mezi Fertő-vidékem, Rábaközem, Tóközem a Mosonskou rovinou; trvale
 nebyla osídlena, žila z ní okrajová sídla. Výčet obcí žádný pramen nedává; do CSV nezařazeno. Na mapě
@@ -102,6 +102,8 @@ Kaposvár. Obce jmenovitě neuvádí.
 **Zselic.** MNL: zalesněná pahorkatina mezi Somogyí a Baranyou, na severu údolí Kaposu, na jihu Szigetvidék;
 jmenuje Szilvásszentmárton, Patca, Zselickisfalud a Szenna. Výčet 52 obcí z Wikipedie je zeměpisný
 (zasahuje i do Tolny: Jágónak, Kaposszekcső); okrajová města Kaposvár, Szigetvár a Sásd jsou `o`.
+J. Zentai (Ethnographia 1978, s. 547) řadí Bakócu, Baranyajenő, Jágónak, Kisbeszterce, Meződ a Tormás k baranyskému Hegyhátu;
+na mapě jsou proto mimo skupinu (`n`).
 
 **Buzsák.** MNL (buzsáki hímzés): čtyři původně chorvatské a slovinské vesnice Buzsák, Tótszentpál, Varjaskér
 a Táska; Tótszentpál a Varjaskér dnes tvoří obec Somogyszentpál. Skupina je vymezena svérázným krojem.
@@ -120,7 +122,8 @@ Mágocs aj. k Völgységu; podle MNL jde spíš o baranyai Hegyhát, proto jsou 
 
 **Völgység.** MNL: tolnanská sprašová pahorkatina mezi Kaposem a Sió–Sárvízem, navazuje na baranyai Hegyhát;
 jihovýchodní okraj (Szekszárdské vrchy) se národopisně váže k Sárközu. Wikipedie vyjmenovává 31 obcí,
-z toho 17 v Baranyi. Zomba zmiňuje jen MNL (`n`). Majos je dnes částí Bonyhádu, Kovácsi částí Tevelu.
+z toho 17 v Baranyi. Zomba zmiňuje jen MNL (`n`). Kisvejke má Zentai (1978, s. 548–549) ve skupině
+Baranyazug, na mapě je proto mimo Völgység. Majos je dnes částí Bonyhádu, Kovácsi částí Tevelu.
 
 **Sárköz (tolnai).** MNL: niva mezi Szekszárdem a Bátou; dnešní obce Decs, Alsónyék, Báta, Őcsény, Sárpilis,
 jejichž katastry sahají i do Szekszárdských vrchů. Wikipedie v historickém oddílu zmiňuje Decs, Őcsény,

@@ -277,7 +277,7 @@ BODY = [
         ],
         mapy=["**Plocek 2002:** vlastní barva; patří do ní i Březnice a Bohuslavice u Zlína, Želechovice nad Dřevnicí, Polichno "
               "a Zlámanec. Sehradice a Slopné už jsou v barvě Valašska.",
-              "**Malach–Válka 2015:** vzor Luhačovického Zálesí uvnitř Slovácka má 19 katastrů (jádro od Kelníků po Slopné); "
+              "**Malach–Válka 2015:** vzor Luhačovického Zálesí uvnitř Slovácka má 20 katastrů (jádro od Kelníků po Slopné a Polichno); "
               "Bohuslavice u Zlína a Březnice jsou už Valašsko.",
               "**Jeřábek:** většina Zálesí leží mimo vybarvení, nápis „(luhačovické) Zálesí“ je v bílém.",
               "**Atlas krajiny ČR 2009:** Luhačovické Zálesí kurzívou vedle Závrší a Podřevnicka "

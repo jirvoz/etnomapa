@@ -14,8 +14,7 @@ na katastry jsou podle základních sídelních jednotek (ZSJ) v RÚIAN, ČÚZK 
 nejzápadnější obcí Kravařska. Autor to odvozuje od hranice někdejšího soudního okresu Odry.
 Tentýž spolek v [soupisu lokalit Oderska](https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau/die-orte.php)
 řadí **Lipnou** ke Kravařsku jen v širším pojetí a **Vítkov** uvádí jako sousední město.
-V mapě jsou všechny tři katastry na Jesenicku. Odry a Heřmánky mají společné pravidlo pro
-obvod Odry, Lipná je výjimkou v obvodu Hranice a Vítkov leží v jiném obvodu.
+V mapě jsou Heřmánky a Odry v Kravařsku s přechodem k Jesenicku, Lipná a Vítkov na Jesenicku.
 
 To vysvětluje, proč má význam číst jednotlivá hesla. [Spolek](https://www.kuhlaendchen.de/pages/kuhlaendchen/die-bewohner.php)
 výslovně připouští různou příslušnost okrajových sídel. Jeho [Heimatkreis Odrau](https://kuhlaendchen.de/pages/kuhlaendchen/heimatkreis-odrau.php)
@@ -67,8 +66,9 @@ je od téhož autora. Z těchto počtů nelze sestavit jmenný seznam ani je por
 s počtem dnešních obcí.
 
 - Podle [Národopisného profilu Novojičínska](https://www.osoblazsko.cz/encyklopedie/objekty1.phtml?id=135331)
-  J. Mňuk rozšířil Beckovo vymezení z roku 1854 na západě o Odry s okolím a na východě
-  o Příbor s okolím. Obě města jsou dnes v mapě mimo Kravařsko.
+  (Z. Vachová) J. Mňuk rozšířil Beckovo vymezení z roku 1854 na západě o Odry s okolím a na východě
+  o Příbor s okolím. V knize *Moravské Kravařsko* (1898) to pro Odry není. Odry jsou v mapě v Kravařsku
+  s přechodem k Jesenicku, Příbor v Lašsku s přechodem ke Kravařsku.
 - [L. Kučerová, Odersko po 2. světové válce v životních příbězích jeho obyvatel, 2016, s. 26–27](https://dspace.cuni.cz/bitstream/handle/20.500.11956/81031/120236698.pdf?isAllowed=y&sequence=1#page=27)
   shrnuje odlišná starší vymezení. J. G. Meinert měl pochybnosti i u Oder, Fulneku a Nového
   Jičína. J. Ullrich vedl oblast od Bělotína k Jistebníku a do horské části zahrnoval

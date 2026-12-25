@@ -1,6 +1,6 @@
 # Sporná území: různé názory na rozdělení Maďarska
 
-Stav k 23. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
+Stav k 25. 12. 2026. Území, na jejichž zařazení nebo rozsahu se prameny neshodnou. U každého jsou jednotlivé názory: kdo je zastává a o co se opírají. Pořadí názorů nevyjadřuje jejich váhu. První území se týkají velkých krajů, další malých krajů a skupin. Čísla hesel u Maďarského národopisného lexikonu (Magyar Néprajzi Lexikon, 1977–1982) odpovídají adresám jeho elektronického vydání. Maďarsko nemá katastry v českém smyslu, tabulky proto uvádějí obce.
 
 Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se upravují tam.
 
@@ -14,17 +14,17 @@ Soubor vytváří skript `skripty/sporne_prehled.py` ve složce mapy; texty se u
 | 4 | Palócföld a Barkóság | **Palócföld:** Pojem z literatury · Užší kraj Palóců · Širší kraj<br>**Barkóság:** Asi 50 obcí kolem Ózdu · Větev Palóců<br>**Cserhát:** Obvykle k Palócům |
 | 5 | Matyóföld, Bükkalja a Mátraalja | **Matyóové:** K Horní zemi · K okraji Alföldu<br>**Mátraalja:** Užší, místní význam · Širší význam<br>**Emőd:** Do Bükkalje · Do Borsodi Mezőség |
 | 6 | Sárköz a Mezőföld | **Sárköz:** K Zadunají · K Podunají a Alföldu<br>**Mezőföld:** Zeměpisně Alföld · Kulturně Zadunají · Kulturně blízko Alföldu |
-| 7 | Őrség, Vendvidék, Göcsej a Hetés | **Őrség:** 18 historických obcí · 21 dnešních obcí<br>**Vendvidék:** Šest obcí a části Szentgotthárdu · Širší okruh · Část slovinského jazykového území<br>**Hetés:** Čtyři obce v dnešním Maďarsku · Sedmnáct obcí · Jedenáct vsí mezi potoky Kebele a Lendva · Osmnáct vsí<br>**Göcsej:** Bez ostré hranice · 52 obcí |
-| 8 | Rábaköz a Tóköz | **Tárnokréti, Rábcakapi a Farád:** K Tóközu · K Rábaközu<br>**Rozsah Rábaközu:** Mezi Rábou, Hanságem a lesem Nagyerdő<br>**Společné jméno Vízköz:** Tóköz se Szigetközem a Csilizközem |
+| 7 | Őrség, Vendvidék, Göcsej a Hetés | **Őrség:** 18 historických obcí · 22 dnešních obcí<br>**Vendvidék:** Šest obcí a části Szentgotthárdu · Širší okruh · Část slovinského jazykového území<br>**Hetés:** Čtyři obce v dnešním Maďarsku · Sedmnáct obcí · Jedenáct vsí mezi potoky Kebele a Lendva · Osmnáct vsí<br>**Göcsej:** Bez ostré hranice · 52 obcí |
+| 8 | Rábaköz, Tóköz a Szigetköz | **Tárnokréti, Rábcakapi a Farád:** K Tóközu · K Rábaközu<br>**Rozsah Rábaközu:** Mezi Rábou, Hanságem a lesem Nagyerdő<br>**Společné jméno Vízköz:** Tóköz se Szigetközem a Csilizközem<br>**Kunsziget a Mecsér:** Szigetköz podle dnešní polohy · Kunsziget k Szigetközu dříve |
 | 9 | Ormánság | 45 reformovaných maďarských vsí · 22 až 45 obcí · 52 obcí<br>**Drávaszabolcs, Drávapalkonya a Márfa:** K Ormánságu · Mimo Ormánság |
-| 10 | Belső-Somogy, Külső-Somogy a Zselic | **Marcali:** Ke kraji Külső-Somogy (vnější) · Ke kraji Belső-Somogy (vnitřní)<br>**Zselic:** Lesnatá pahorkatina mezi župami Somogy a Baranya · 52 obcí i s městy<br>**Údolí Kaposu:** Samostatné Víz mente |
-| 11 | Völgység a baranyský Hegyhát | **Obce v severní Baranyi:** K Völgységu · K Hegyhátu<br>**Zomba:** K Völgységu · Mimo Völgység<br>**Hegyhát v Tolně:** Hegyhát tolnaský i baranyský · Hegyhát a Völgység spolu |
-| 12 | Kiskunság | Území kumánské samosprávy · Širší kraj se 42 místy<br>**Kecskemét, Nagykőrös a Cegléd:** Samostatná Tři města · Spolu s Kiskunságem |
+| 10 | Belső-Somogy, Külső-Somogy a Zselic | **Marcali:** Ke kraji Külső-Somogy (vnější) · Ke kraji Belső-Somogy (vnitřní)<br>**Zselic:** Lesnatá pahorkatina mezi župami Somogy a Baranya · 52 obcí i s městy · Východní okraj k baranyskému Hegyhátu<br>**Údolí Kaposu:** Samostatné Víz mente |
+| 11 | Völgység a baranyský Hegyhát | **Obce v severní Baranyi:** K Völgységu · K Hegyhátu<br>**Zomba:** K Völgységu · Mimo Völgység<br>**Kisvejke:** K Völgységu · Ke skupině Baranyazug<br>**Hegyhát v Tolně:** Hegyhát tolnaský i baranyský · Hegyhát a Völgység spolu |
+| 12 | Kiskunság | Území kumánské samosprávy · Širší kraj se 39 místy<br>**Kecskemét, Nagykőrös a Cegléd:** Samostatná Tři města · Spolu s Kiskunságem |
 | 13 | Kalocsai Sárköz | Od Géderlaku po Szeremle · 24 obcí<br>**Dunapataj a Uszód:** Zvláštní reformované obce |
 | 14 | Nagykunság a Tiszazug | **Nagykunság:** Šest obcí samosprávy · Širší kraj po roce 1876 · I obce na kumánských pustách<br>**Tiszazug:** Šest obcí · Dvanáct obcí |
 | 15 | Hajdúság a Hortobágy | **Hajdúság:** Šest hajduckých měst · Celá župa Hajdú (1876–1950) · I Polgár<br>**Hortobágy:** Pastviny kolem řeky<br>**Karcag a Kunmadaras:** Nagykunság, zčásti Hortobágy |
 | 16 | Tokaj-Hegyalja, Taktaköz a Bodrogköz | **Tarcal a Tokaj:** K Tokaj-Hegyalji · K Taktaközu<br>**Rozsah Tokaj-Hegyalje:** Městečka a německé osady · 27 obcí vinařské oblasti<br>**Zalkod, Kenézlő a Viss:** Zvláštní část Bodrogzug<br>**Sárospatak a Sátoraljaújhely:** K Tokaj-Hegyalji, na okraji Bodrogközu |
-| 17 | Nyírség, Rétköz, Szatmár a Bereg | **Nyírség a Rétköz:** Rétköz jako bývalá bažina · Pět obcí v obou výčtech<br>**Nyírség a Szatmár:** K Nyírségu · K Szatmáru<br>**Bereg:** Jen pravý břeh Tisy · Okres Vásárosnamény<br>**Vnitřní členění Szatmáru:** Tiszahát, Erdőhát, Szamoshát a Túrhát |
+| 17 | Nyírség, Rétköz, Szatmár a Bereg | **Nyírség a Rétköz:** Rétköz jako bývalá bažina · Pět obcí v obou výčtech · Severní okraj k Nyírségu · Tiszadob mimo Rétköz<br>**Nyírség a Szatmár:** K Nyírségu · K Szatmáru<br>**Bereg:** Jen pravý břeh Tisy · Okres Vásárosnamény<br>**Vnitřní členění Szatmáru:** Tiszahát, Erdőhát, Szamoshát a Túrhát |
 
 ## 1. Okolí Pešti a předhůří Mátry a Bükku
 
@@ -97,7 +97,7 @@ Kraj na horní Tise s Nyírségem, Szatmárem a Beregem se od zbytku Alföldu li
 
 **Středisko Alföldu**
 
-- Kósa ho i s okolím počítá k centrům velkého kraje. Borsosova linie vede přímo kolem něj.
+- Kósa ho počítá k centrům velkého kraje. Borsosova linie vede přímo kolem něj.
 
 ### Co ukazují mapy
 
@@ -138,7 +138,7 @@ Malá uherská nížina kolem Győru leží na pravém břehu Dunaje, tedy země
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Stejně je to na etnomapě.
+- **Mapa B. Borsose (2024)** má Kisalföld a západní Zadunají v jednom středním regionu, Komárom a kraj na východ od Győru už ve středním a východním Zadunají. Na etnomapě je to skoro stejně, jen osm obcí Sokoróalji má proti Borsosovi region Kisalföld.
 
 ### Po obcích
 
@@ -225,7 +225,7 @@ Pod Mátrou a Bükkem je několik malých krajů. O jejich jádru se prameny vě
 
 **K okraji Alföldu**
 
-- L. Kósa (1990, 2. vydání 1998; podle přehledu B. Borsose z roku 2009) má předhůří Mátry a Bükku v Alföldu. Maďarský národopisný lexikon je jmenuje i v popisu roviny Borsodi Mezőség.
+- L. Kósa (1990, 2. vydání 1998; podle přehledu B. Borsose z roku 2009) má předhůří Mátry a Bükku v Alföldu. Maďarský národopisný lexikon je jmenuje i v popisu roviny Borsodi Mezőség a v heslu matyók (3-1613) jim přisuzuje tradiční řád severního okraje Alföldu.
 
 ### Mátraalja
 
@@ -334,11 +334,12 @@ V jihozápadním cípu Maďarska leží těsně vedle sebe čtyři známé malé
 
 **18 historických obcí**
 
-- Maďarský národopisný lexikon (heslo 4-313) i Balassa s Ortutayem vycházejí ze staré samosprávy strážních osad.
+- Maďarský národopisný lexikon (heslo 4-313) vychází ze staré samosprávy strážních osad.
+- Balassa a Ortutay mají také 18 vsí a jejich obyvatele za potomky strážců hranic.
 
-**21 dnešních obcí**
+**22 dnešních obcí**
 
-- Maďarská Wikipedie počítá i Bajánsenye, Kercaszomor, Kerkáskápolnu, Magyarszombatfu, Szattu a Velemér, které leží zeměpisně na Kerce.
+- Maďarská Wikipedie je vyjmenovává i s obcemi v údolí Kerky; to k Őrségu počítá i lexikon. Na mapě chybí jen Nemesnép v župě Zala.
 
 ### Vendvidék
 
@@ -390,15 +391,16 @@ V jihozápadním cípu Maďarska leží těsně vedle sebe čtyři známé malé
 
 | obec | v mapě | co uvádějí prameny |
 |---|---|---|
-| Bajánsenye | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
-| Kercaszomor | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
-| Kerkáskápolna | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
-| Magyarszombatfa | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
-| Szatta | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
-| Velemér | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség; zeměpisně na Kerce |
+| Bajánsenye | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
+| Kercaszomor | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
+| Kerkáskápolna | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
+| Magyarszombatfa | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
+| Szatta | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
+| Velemér | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség v údolí Kerky |
 | Kondorfa | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség i širší Vendvidék |
 | Szalafő | Kisalföld és Nyugat-Dunántúl (Őrség) | Őrség i širší Vendvidék |
 | Szentgotthárd | Kisalföld és Nyugat-Dunántúl | k Vendvidéku jen částmi města |
+| Nemesnép | Kisalföld és Nyugat-Dunántúl | Őrség podle Wikipedie |
 | Csörötnek | Kisalföld és Nyugat-Dunántúl | širší Vendvidék |
 | Rábagyarmat | Kisalföld és Nyugat-Dunántúl | širší Vendvidék |
 | Rönök | Kisalföld és Nyugat-Dunántúl | širší Vendvidék |
@@ -414,9 +416,9 @@ V jihozápadním cípu Maďarska leží těsně vedle sebe čtyři známé malé
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích; [cleneni.md](../cleneni.md), oddíl 3.1.
 
-## 8. Rábaköz a Tóköz
+## 8. Rábaköz, Tóköz a Szigetköz
 
-Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj navazuje menší Tóköz. Tři obce na okraji uvádějí prameny v obou krajích.
+Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj navazuje menší Tóköz. Tři obce na okraji uvádějí prameny v obou krajích. U sousedního Szigetközu se posuzuje různě Kunsziget.
 
 ### Tárnokréti, Rábcakapi a Farád
 
@@ -440,6 +442,16 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 
 - Maďarský národopisný lexikon (heslo 5-1425) zaznamenává toto lidové jméno. Csilizköz leží na Slovensku.
 
+### Kunsziget a Mecsér
+
+**Szigetköz podle dnešní polohy**
+
+- Pozsgai a Baranyai (Szigetközi települések területhasznosítása, s. 115–116) počítají k Szigetközu Mecsér, Kunsziget ne: leží dnes na pravém břehu Mosonského Dunaje.
+
+**Kunsziget k Szigetközu dříve**
+
+- Podle téže studie k němu patřil před 18. stoletím.
+
 ### Co ukazují mapy
 
 - **Mapa B. Borsose (2024)** tyto malé kraje barvou neodlišuje. Na etnomapě je Rábaköz bez tří sporných obcí a Tóköz vyznačený není.
@@ -453,6 +465,8 @@ Rábaköz leží mezi Rábou a bažinami Hanságu, na severovýchodě na něj na
 | Tárnokréti | Kisalföld és Nyugat-Dunántúl | Tóköz (lexikon) i Rábaköz (Wikipedie) |
 | Csorna | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaközu |
 | Kapuvár | Kisalföld és Nyugat-Dunántúl (Rábaköz) | střediska Rábaközu |
+| Mecsér | Kisalföld és Nyugat-Dunántúl (Szigetköz) | Szigetköz (Pozsgai – Baranyai) |
+| Kunsziget | Kisalföld és Nyugat-Dunántúl | Szigetköz jen před 18. stoletím (Pozsgai – Baranyai) |
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích.
 
@@ -462,7 +476,7 @@ Ormánság v jihozápadní Baranyi patří k nejznámějším malým krajům. Vy
 
 **45 reformovaných maďarských vsí**
 
-- G. Kiss (Ormányság, 1937) je vyjmenovává; dnes jim odpovídá 42 obcí. Drávakeresztúr a Drávasztáru vylučuje kvůli jinému jazyku a kroji.
+- G. Kiss (Ormányság, 1937) je vyjmenovává; dnes jim odpovídá 42 obcí. Drávakeresztúr a Drávasztáru vylučuje kvůli jinému jazyku a kroji (podle citátu v maďarské Wikipedii).
 
 **22 až 45 obcí**
 
@@ -536,6 +550,10 @@ Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Ka
 
 - Maďarská Wikipedie vychází ze zeměpisu, proto uvádí i Kaposvár, Szigetvár a Sásd a z Tolny Jágónak a Kaposszekcső.
 
+**Východní okraj k baranyskému Hegyhátu**
+
+- J. Zentai (Ethnographia 1978, s. 547) řadí Bakócu, Baranyajenő, Jágónak, Kisbeszterce, Meződ a Tormás podle kroje a zvyků k baranyskému Hegyhátu.
+
 ### Údolí Kaposu
 
 **Samostatné Víz mente**
@@ -544,7 +562,7 @@ Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Ka
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na etnomapě je vyznačený Zselic bez tří okrajových měst.
+- **Mapa B. Borsose (2024)** má většinu Somogye i Zselic v regionu Dél-Dunántúl, severovýchod u Balatonu a Sió patří ke střednímu a východnímu Zadunají. Na etnomapě je vyznačený Zselic bez tří okrajových měst a bez šesti obcí, které J. Zentai řadí k Hegyhátu.
 
 ### Po obcích
 
@@ -562,8 +580,13 @@ Bývalá župa Somogy se dělí na vnitřní a vnější, hranicí je údolí Ka
 | Kaposvár | Dél-Dunántúl | okraj Zselicu (Wikipedie) |
 | Szigetvár | Dél-Dunántúl | okraj Zselicu (Wikipedie) |
 | Sásd | Dél-Dunántúl | okraj Zselicu (Wikipedie) |
-| Jágónak | Dél-Dunántúl (Zselic) | Zselic jen zeměpisně, župa Tolna |
 | Kaposszekcső | Dél-Dunántúl (Zselic) | Zselic jen zeměpisně, župa Tolna |
+| Jágónak | Dél-Dunántúl | Zselic jen zeměpisně, župa Tolna; Hegyhát (Zentai 1978) |
+| Bakóca | Dél-Dunántúl | Zselic (Wikipedie); Hegyhát (Zentai 1978) |
+| Baranyajenő | Dél-Dunántúl | Zselic (Wikipedie); Hegyhát (Zentai 1978) |
+| Kisbeszterce | Dél-Dunántúl | Zselic (Wikipedie); Hegyhát (Zentai 1978) |
+| Meződ | Dél-Dunántúl | Zselic (Wikipedie); Hegyhát (Zentai 1978) |
+| Tormás | Dél-Dunántúl | Zselic (Wikipedie); Hegyhát (Zentai 1978) |
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích.
 
@@ -592,6 +615,16 @@ Völgység v Tolně a Hegyhát v severní Baranyi na sebe plynule navazují. Pra
 
 - Ve výčtu maďarské Wikipedie chybí.
 
+### Kisvejke
+
+**K Völgységu**
+
+- Uvádí ji Maďarská Wikipedie.
+
+**Ke skupině Baranyazug**
+
+- Tak ji řadí J. Zentai (Ethnographia 1978, s. 548–549).
+
 ### Hegyhát v Tolně
 
 **Hegyhát tolnaský i baranyský**
@@ -604,7 +637,7 @@ Völgység v Tolně a Hegyhát v severní Baranyi na sebe plynule navazují. Pra
 
 ### Co ukazují mapy
 
-- **Tato mapa** vyznačuje jako Völgység jen dvanáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce.
+- **Tato mapa** vyznačuje jako Völgység jen jedenáct obcí v Tolně. Několik obcí v okolí Borsosova mapa nevybarvuje, protože v nich v letech 1880–1910 nemluvilo maďarsky trvale přes 20 % obyvatel; většinou šlo o německé obce.
 
 ### Po obcích
 
@@ -619,6 +652,7 @@ Völgység v Tolně a Hegyhát v severní Baranyi na sebe plynule navazují. Pra
 | Szászvár | Dél-Dunántúl | Völgység (Wikipedie); poloha na Hegyhátu |
 | Tevel | Dél-Dunántúl | Völgység jen místní částí Kovácsi (Wikipedie) |
 | Zomba | Dél-Dunántúl | Völgység jen podle lexikonu |
+| Kisvejke | Dél-Dunántúl | Völgység (Wikipedie); Baranyazug (Zentai 1978) |
 
 Podrobné prameny: [skupiny_zadunaji.md](../skupiny_zadunaji.md), oddíly o jednotlivých krajích.
 
@@ -630,7 +664,7 @@ Malá Kumánie vznikla jako samosprávný obvod Kumánů. Dnes se tím jménem �
 
 - Maďarský národopisný lexikon (heslo 3-530) jmenuje pro začátek 18. století pět větších obcí (Kiskunlacháza, Kunszentmiklós, Szabadszállás, Fülöpszállás, Kiskunhalas). Kiskunfélegyházu a Kiskundorozsmu, dnes část Szegedu, uvádí jako později osídlené z Jászságu. Rozšiřování jména na celé meziříčí označuje za nesprávné.
 
-**Širší kraj se 42 místy**
+**Širší kraj se 39 místy**
 
 - Maďarská Wikipedie přidává i Kecskemét, Kiskőrös a řadu obcí, které vznikly na někdejších pustách.
 
@@ -642,7 +676,7 @@ Malá Kumánie vznikla jako samosprávný obvod Kumánů. Dnes se tím jménem �
 
 **Spolu s Kiskunságem**
 
-- Podle Borsose (2024, s. 101) jsou dnes méně samostatná a tvoří spíš celek s Kiskunságem. Také Kósův střední kraj zahrnuje Kiskunság i Tři města.
+- Podle Borsose (2024, s. 101) jsou už méně samostatná než Szeged a Debrecín a tvoří spíš celek s Kiskunságem. Také Kósův střední kraj zahrnuje Kiskunság i Tři města.
 
 ### Co ukazují mapy
 
@@ -706,7 +740,7 @@ Okolí Kalocsy na levém břehu Dunaje proslavily výšivky a malování skupiny
 | Dunapataj | Kiskunság és Duna mente | reformovaná obec (lexikon); Sárköz (Wikipedie) |
 | Harta | Kiskunság és Duna mente | Sárköz jen podle Wikipedie |
 | Miske | Kiskunság és Duna mente | uvnitř vymezení lexikonu, jménem ve Wikipedii |
-| Érsekcsanád | Kiskunság és Duna mente | uvnitř vymezení lexikonu; k Sárközu i Balassa a Ortutay |
+| Érsekcsanád | Kiskunság és Duna mente | uvnitř vymezení lexikonu; k tolnaskému Sárközu ho připojují Balassa a Ortutay |
 
 Podrobné prameny: [skupiny_sever_a_alfold.md](../skupiny_sever_a_alfold.md), oddíly o jednotlivých krajích.
 
@@ -867,7 +901,7 @@ U Tokaje se setkávají vinařské kopce s nížinami podél Bodrogu, Takty a Ti
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** vede mezi kopci a nížinou hranici velkých regionů, Horní země a severovýchodu Alföldu. Tokaj a Tarcal na ní mají barvu severovýchodu, Taktaharkány a Tiszalúc barvu Horní země.
+- **Mapa B. Borsose (2024)** vede mezi kopci a nížinou hranici velkých regionů, Horní země a severovýchodu Alföldu. Tokaj, Tarcal i Sátoraljaújhely na ní mají barvu severovýchodu, devět z 22 obcí Bodrogközu na východě barvu kraje Szatmár és Bereg, Taktaharkány a Tiszalúc barvu Horní země.
 - **Tato mapa** nechává každý z těchto malých krajů celý v jednom regionu: Tokaj-Hegyalja v regionu Kelet-Felföld, Taktaköz a Bodrogköz v regionu Nyírség és környéke.
 
 ### Po obcích
@@ -902,6 +936,14 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 - Maďarská Wikipedie uvádí Dombrád, Kemecse, Kótaj, Nyírbogdány a Rétközberencs v Rétközu i v Nyírségu.
 
+**Severní okraj k Nyírségu**
+
+- I. Páll (1980, s. 43–44) má Anarcs, Győröcske, Tiszabezdéd a Záhony v severním Nyírségu; Wikipedie je uvádí v Rétközu.
+
+**Tiszadob mimo Rétköz**
+
+- Maďarská Wikipedie ho má v Rétközu, I. Páll (1989, s. 205) i K. Kurucz (1989, s. 7) v kraji nyíri Mezőség.
+
 ### Nyírség a Szatmár (Mérk, Vállaj, Nagyecsed)
 
 **K Nyírségu**
@@ -917,7 +959,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 **Jen pravý břeh Tisy**
 
-- Maďarský národopisný lexikon (heslo 5-649) má jen heslo Beregi Tiszahát: pravý břeh Tisy naproti szatmárskému Tiszahátu.
+- Maďarský národopisný lexikon (heslo 5-649) zná jen Beregi Tiszahát (druhý význam hesla Tiszahát): pravý břeh Tisy naproti szatmárskému Tiszahátu.
 
 **Okres Vásárosnamény**
 
@@ -931,7 +973,7 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 
 ### Co ukazují mapy
 
-- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na etnomapě, která řadí všech pět obcí uvedených v obou výčtech do Rétközu.
+- **Mapa B. Borsose (2024)** odděluje Nyírség od Szatmáru a Beregu odstínem. Větší část Vásárosnamény má v barvě Nyírségu, podle toho je zařazené i na etnomapě. Ta řadí všech pět obcí uvedených v obou výčtech do Rétközu, Tiszadob ne.
 
 ### Po obcích
 
@@ -944,6 +986,11 @@ Na severovýchodě Maďarska se kraje vymezují půdou a vodou: písčitý Nyír
 | Rétközberencs | Nyírség és környéke (Rétköz) | Rétköz i Nyírség |
 | Nagyhalász | Nyírség és környéke (Rétköz) | Rétköz (lexikon) |
 | Paszab | Nyírség és környéke (Rétköz) | Rétköz (lexikon) |
+| Anarcs | Nyírség és környéke (Rétköz) | Rétköz (Wikipedie); severní Nyírség (Páll 1980) |
+| Győröcske | Nyírség és környéke (Rétköz) | Rétköz (Wikipedie); severní Nyírség (Páll 1980) |
+| Tiszabezdéd | Nyírség és környéke (Rétköz) | Rétköz (Wikipedie); severní Nyírség (Páll 1980) |
+| Záhony | Nyírség és környéke (Rétköz) | Rétköz (Wikipedie); severní Nyírség (Páll 1980) |
+| Tiszadob | Nyírség és környéke | Rétköz (Wikipedie); nyíri Mezőség (Páll 1989, Kurucz 1989) |
 | Mérk | Szatmár és Bereg | na rozhraní Nyírségu a Szatmáru |
 | Nagyecsed | Szatmár és Bereg | na rozhraní Nyírségu a Szatmáru |
 | Vállaj | Szatmár és Bereg | na rozhraní Nyírségu a Szatmáru |

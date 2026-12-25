@@ -43,10 +43,10 @@ licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licen
 
 DELENI = [
     ("J. Vařeka (Národopisná encyklopedie, 2007)",
-     "Plochou osm oblastí: Chebsko, Chodsko, Plzeňsko, Podkrkonoší, Blata, Kozácko, Doudlebsko a České Horácko. Další jen jménem: "
+     "Plochou osm oblastí: Chebsko, Chodsko, Plzeňsko, Podkrkonoší, Blata, Kozácko, Doudlebsko a České Horácko. Další jen jménem, například: "
      "Podkrušnohoří, Podještědí, Pojizeří, Podřipsko, Polabí, Podorlicko, Podbrdsko, Podblanicko, Prácheňsko, Pošumaví."),
     ("R. Jeřábek, J. Vařeka, J. Woitsch (Atlas krajiny ČR, 2009)",
-     "Stejné pojetí pro celou republiku na jedné mapě 1 : 1 500 000."),
+     "Podobné pojetí pro celou republiku na jedné mapě 1 : 1 500 000; navíc jmenuje Hřebečsko a Jihlavsko."),
     ("Česko – národopisné oblasti (Kartografie Praha)",
      "Schematická mapa širších oblastí: Západní Čechy s Podkrušnohořím, Pošumaví, Povltaví, Kraj pražský, Posázaví, Horácko, Polabí, "
      "Pojizeří a Podkrkonoší s Podorlickem. Zbytek Čech je bez barvy."),
@@ -72,6 +72,7 @@ PRAMENY = [
     ("J. Najbert, [Češi a Němci na Poličsku ve 20. století], s. 19–22 a 54", "https://dspace.cuni.cz/handle/20.500.11956/31957"),
     ("[Národopisná encyklopedie], hesla jihočeská Blata, Kozácko a Doudlebsko",
      "https://www.eu.avcr.cz/cs/vyzkum/strategie21/narodopisna-encyklopedie/"),
+    ("L. Lišmanová: Lidová architektura středního Povltaví v muzejním kontextu (bakalářská práce, Univerzita Karlova, 2017), s. 11–13", ""),
     ("F. Lego, V. Petrů a E. Fryšová o krojích na Táborsku, Český lid IX, s. 45, 211 a 292", ""),
     ("F. Krejča a P. Luniaczek, [Lidová architektura Zbudovských blat], kap. 2–3",
      "https://www.masrozkvet.cz/e_download.php?file=data%2Feditor%2F111cs_6.pdf&original=lidova-architektura-zbudovskych-blat.pdf#page=9"),
@@ -130,12 +131,14 @@ zemskou hranici navazují.</p>"""),
 <p class="pozn">Víte o některé obci víc – kam se podle kroje, nářečí nebo zvyků hlásí?
 Napište mi na <a href="mailto:{W.KONTAKT}">{W.KONTAKT}</a>.</p>"""),
 
-        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech třináct území podrobně: názory, doklady a detailní mapy"),
+        web_sporna.oddil(SP.SU, SPORNE_UVOD, "Všech čtrnáct území podrobně: názory, doklady a detailní mapy"),
 
         ("postup", "Jak mapa vznikla", "Jak mapa vznikla", f"""<ul class="fakta">
 <li>Širší oblasti Čech vycházejí z přehledné mapy Kartografie Praha, užší oblasti uvnitř nich z mapy J. Vařeky.</li>
 <li>Obě mapy jsou v malém měřítku a přehledná je schematická. Hranice proto vedou <strong>po správních obvodech</strong> obcí s pověřeným
 úřadem, místy po obcích nebo katastrech, a proti předlohám se můžou lišit o několik kilometrů.</li>
+<li>Hranice širších oblastí jsou <strong>přibližné</strong>. Literatura málokdy říká, kam patří určitá obec, a tyto oblasti často dělí jinak:
+popisuje například Prácheňsko, Rakovnicko, Podbrdsko nebo střední Povltaví, které na mapě vlastní plochu nemají.</li>
 <li>Aby každá oblast tvořila souvislé území, doplnil jsem na okrajích Kraje pražského, Polabí a Podorlicka několik obvodů.
 Tyto úpravy uvádím v
 <a href="{W.REPO}/blob/main/mapy/cesko/seznamy_obci/pravidla_zarazeni.csv">tabulce zařazení</a>.</li>

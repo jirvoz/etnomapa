@@ -13,7 +13,7 @@ KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka
 742937;Rožnov pod Radhoštěm;Rožnov pod Radhoštěm;Vsetín;Rožnovsko;;;;
 744743;Tylovice;Rožnov pod Radhoštěm;Vsetín;Rožnovsko;;;;
 757942;Střítež nad Bečvou;Střítež nad Bečvou;Vsetín;Rožnovsko;;;;"Václavek 1898 Meziříčsko; Klvaňa 1916 Rožnovsko; muzeum v Rožnově Rožnovsko"
-776254;Valašská Bystřice;Valašská Bystřice;Vsetín;Rožnovsko;;;;
+776254;Valašská Bystřice;Valašská Bystřice;Vsetín;Rožnovsko;;;;Václavek 1898 a Valašské muzeum v přírodě 2015 Rožnovsko, Klvaňa 1916 Valašskomeziříčsko
 778958;Malé Karlovice;Velké Karlovice;Vsetín;Rožnovsko;;Karlovicko;;"Václavek 1898 Rožnovsko; Klvaňa 1916 Rožnovsko; dnes častěji Vsetínsko"
 779016;Velké Karlovice;Velké Karlovice;Vsetín;Rožnovsko;;Karlovicko;;"Václavek 1898 Rožnovsko; Klvaňa 1916 Rožnovsko; dnes častěji Vsetínsko"
 781525;Vidče;Vidče;Vsetín;Rožnovsko;;;;
@@ -136,12 +136,12 @@ KOD;NAZEV;OBEC;OKRES;region;podoblast;okrsek;prechod;poznamka
 750794;Slušovice;Slušovice;Zlín;Vizovicko;;Slušovsko;;
 768278;Trnava u Zlína;Trnava;Zlín;Vizovicko;;;;"Václavek 1898 Fryštácko; Klvaňa 1916 Vizovsko"
 772534;Ublo;Ublo;Zlín;Vizovicko;;;;
-780588;Veselá u Zlína;Veselá;Zlín;Vizovicko;;Slušovsko;Haná;Klvaňa 1916 na rozhraní Hvozdenska a Vizovska
+780588;Veselá u Zlína;Veselá;Zlín;Vizovicko;;Slušovsko;;Klvaňa 1916 na rozhraní Hvozdenska a Vizovska
 653918;Chrastěšov;Vizovice;Zlín;Vizovicko;;;;
 783196;Vizovice;Vizovice;Zlín;Vizovicko;;;;
 787167;Všemina;Všemina;Zlín;Vizovicko;;Slušovsko;;
-789739;Raková;Zádveřice-Raková;Zlín;Vizovicko;;Slušovsko;Haná;
-789747;Zádveřice;Zádveřice-Raková;Zlín;Vizovicko;;Zádveřicko;Haná;
+789739;Raková;Zádveřice-Raková;Zlín;Vizovicko;;Slušovsko;;
+789747;Zádveřice;Zádveřice-Raková;Zlín;Vizovicko;;Zádveřicko;Slovácko;
 632741;Držková;Držková;Zlín;Fryštácko;;Hvozdensko;;
 635341;Dolní Ves;Fryšták;Zlín;Fryštácko;;;Haná;
 635359;Fryšták;Fryšták;Zlín;Fryštácko;;;Haná;

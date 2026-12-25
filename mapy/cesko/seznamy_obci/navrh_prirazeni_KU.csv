@@ -62,20 +62,20 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 640778,Holasice,Holasice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
 645664,Hostěnice,Hostěnice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 648833,Hrušovany u Brna,Hrušovany u Brna,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
-660272,Jinačovice,Jinačovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
+660272,Jinačovice,Jinačovice,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
 661091,Jiříkovice,Jiříkovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 663000,Kanice,Kanice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 667471,Kobylnice u Brna,Kobylnice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 671282,Kovalovice,Kovalovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 677655,Kuřim,Kuřim,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
 679682,Ledce u Židlochovic,Ledce,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
-679895,Lelekovice,Lelekovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
+679895,Lelekovice,Lelekovice,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
 697931,Modřice,Modřice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 641847,Horákov,Mokrá-Horákov,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 698199,Mokrá u Brna,Mokrá-Horákov,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 698504,Moravany u Brna,Moravany,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 698890,Moravské Bránice,Moravské Bránice,Brno-venkov,Morava,Brněnsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Ivančice,1.0
-699055,Moravské Knínice,Moravské Knínice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
+699055,Moravské Knínice,Moravské Knínice,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
 699985,Moutnice,Moutnice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
 692786,Mělčany u Ivančic,Mělčany,Brno-venkov,Morava,Brněnsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Ivančice,1.0
 693090,Měnín,Měnín,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
@@ -102,7 +102,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 738921,Rajhrad,Rajhrad,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
 738956,Rajhradice,Rajhradice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
 740004,Rebešovice,Rebešovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
-742236,Rozdrojovice,Rozdrojovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
+742236,Rozdrojovice,Rozdrojovice,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
 747815,Silůvky,Silůvky,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 747840,Sivice,Sivice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 752142,Sobotovice,Sobotovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
@@ -119,8 +119,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 784567,Vojkovice u Židlochovic,Vojkovice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Židlochovice,1.0
 785407,Vranov u Brna,Vranov,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 773905,Újezd u Brna,Újezd u Brna,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
-618764,Čebín,Čebín,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
-621226,Česká,Česká,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK),Kuřim,1.0
+618764,Čebín,Čebín,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
+621226,Česká,Česká,Brno-venkov,Morava,Brněnsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Kuřim,1.0
 745448,Řícmanice,Řícmanice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 601381,Bedřichovice,Šlapanice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
 762792,Šlapanice u Brna,Šlapanice,Brno-venkov,Morava,Brněnsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Šlapanice,1.0
@@ -215,7 +215,6 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 669091,Konice,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
 624390,Křemenec,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
 614823,Ladín,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
-705047,Nová Dědina u Konice,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
 743615,Runářov,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
 624381,Čunín,Konice,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
 684597,Hrochov,Lipová,Prostějov,Morava,Drahansko,,,,,přehledné mapy a Lidové tance (NÚLK),Konice,1.0
@@ -459,7 +458,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 772411,Týneček,Olomouc,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 710571,Černovír,Olomouc,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 710946,Řepčín,Olomouc,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
-722855,Pňovice,Pňovice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Litovel,1.0
+722855,Pňovice,Pňovice,Olomouc,Morava,Haná,,,,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Litovel,1.0
 734110,Přáslavice u Olomouce,Přáslavice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 735990,Hynkov,Příkazy,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 736007,Příkazy,Příkazy,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
@@ -472,7 +471,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 684848,Lípy,Slatinice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 749818,Slatinice na Hané,Slatinice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 750018,Slavětín u Litovle,Slavětín,Olomouc,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Litovel,1.0
-796611,Strukov,Strukov,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Šternberk,1.0
+796611,Strukov,Strukov,Olomouc,Morava,Haná,,,,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Šternberk,1.0
 701416,Střeň,Střeň,Olomouc,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Litovel,1.0
 759279,Suchonice,Suchonice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
 760315,Svésedlice,Svésedlice,Olomouc,Morava,Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Olomouc,1.0
@@ -525,6 +524,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 655716,Ivaň na Hané,Ivaň,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Prostějov,1.0
 666122,Klenovice na Hané,Klenovice na Hané,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Prostějov,1.0
 666564,Klopotovice,Klopotovice,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Prostějov,1.0
+705047,Nová Dědina u Konice,Konice,Prostějov,Morava,Haná,,,,,R. Malach a M. Válka 2015; ze všech stran ji obklopuje Haná,Konice,1.0
 670154,Kostelec na Hané,Kostelec na Hané,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Prostějov,1.0
 671291,Koválovice u Tištína,Koválovice-Osíčany,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Němčice nad Hanou,1.0
 671304,Osíčany,Koválovice-Osíčany,Prostějov,Morava,Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Němčice nad Hanou,1.0
@@ -878,75 +878,81 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 774782,Úsov-město,Úsov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 774791,Úsov-Židovská obec,Úsov,Šumperk,Morava,Horní Haná,,,,,přehledné mapy a Lidové tance (NÚLK),Mohelnice,1.0
 600857,Banín,Banín,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-608041,Borušov,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-608050,Prklišov,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-608068,Svojanov u Borušova,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+608041,Borušov,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+608050,Prklišov,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+608068,Svojanov u Borušova,Borušov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 609927,Brněnec,Brněnec,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-698776,Chrastová Lhota,Brněnec,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-698784,Moravská Chrastová,Brněnec,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+698776,Chrastová Lhota,Brněnec,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+698784,Moravská Chrastová,Brněnec,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 601683,Bělá nad Svitavou,Bělá nad Svitavou,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-614726,Březová nad Svitavou,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-614742,Moravská Dlouhá,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-614751,Muzlov,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+614076,Březina u Moravské Třebové,Březina,Svitavy,Morava,Hřebečsko,,,,,"F. Held 1888, německá obec jazykového ostrova",Jevíčko,1.0
+614084,Šnekov,Březina,Svitavy,Morava,Hřebečsko,,,,,"F. Held 1888, německá obec jazykového ostrova",Jevíčko,1.0
+614726,Březová nad Svitavou,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+614742,Moravská Dlouhá,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+614751,Muzlov,Březová nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 614769,Zářečí nad Svitavou,Březová nad Svitavou,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, heslo Zářečí (Hinterwasser) a J. Najbert 2011, s. 54",Svitavy,1.0
 614734,Česká Dlouhá,Březová nad Svitavou,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,0.99
 651877,Chmelík,Chmelík,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Litomyšlsko",Litomyšl,1.0
-626431,Dlouhá Loučka,Dlouhá Loučka,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+652725,Chornice,Chornice,Svitavy,Morava,Hřebečsko,,,,,"M. Gehre 1886, s. 35–37; F. Held 1888, německá obec jazykového ostrova",Jevíčko,1.0
+626431,Dlouhá Loučka,Dlouhá Loučka,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 626031,Dětřichov u Svitav,Dětřichov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-626074,Dětřichov u Moravské Třebové,Dětřichov u Moravské Třebové,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-636231,Gruna,Gruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-636258,Žipotín,Gruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-647233,Hradec nad Svitavou,Hradec nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+626074,Dětřichov u Moravské Třebové,Dětřichov u Moravské Třebové,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+636231,Gruna,Gruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+636258,Žipotín,Gruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+647233,Hradec nad Svitavou,Hradec nad Svitavou,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 656950,Janov u Litomyšle,Janov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Litomyšlsko",Litomyšl,1.0
-657255,Janůvky,Janůvky,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-657867,Javorník u Svitav,Javorník,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+657255,Janůvky,Janůvky,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+657867,Javorník u Svitav,Javorník,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 658081,Jedlová u Poličky,Jedlová,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, též J. Najbert 2011, s. 19–20",Polička,1.0
-662801,Moravská Kamenná Horka,Kamenná Horka,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+789551,Zadní Arnoštov,Jevíčko,Svitavy,Morava,Hřebečsko,,,,,"M. Gehre 1886, s. 35–37; F. Held 1888, německá obec jazykového ostrova",Jevíčko,1.0
+662801,Moravská Kamenná Horka,Kamenná Horka,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 662798,Česká Kamenná Horka,Kamenná Horka,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
 663247,Karle,Karle,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
 663255,Ostrý Kámen,Karle,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,0.99
 667595,Koclířov,Koclířov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-669636,Koruna,Koruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+669636,Koruna,Koruna,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 694169,Kukle,Kukle,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-677141,Kunčina,Kunčina,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-705641,Nová Ves u Moravské Třebové,Kunčina,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-678279,Květná,Květná,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, též J. Najbert 2011, s. 19–20",Polička,1.0
-675873,Křenov,Křenov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+677141,Kunčina,Kunčina,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+705641,Nová Ves u Moravské Třebové,Kunčina,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+678279,Květná,Květná,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, jazyková hranice u J. Najberta 2011, s. 20",Polička,1.0
+675873,Křenov,Křenov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 679259,Lavičné,Lavičné,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-683868,Linhartice,Linhartice,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-690945,Malíkov,Malíkov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+683868,Linhartice,Linhartice,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+690945,Malíkov,Malíkov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 694177,Mikuleč,Mikuleč,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-696927,Mladějov na Moravě,Mladějov na Moravě,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-607991,Boršov u Moravské Třebové,Moravská Třebová,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-698806,Moravská Třebová,Moravská Třebová,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+696927,Mladějov na Moravě,Mladějov na Moravě,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+607991,Boršov u Moravské Třebové,Moravská Třebová,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+698806,Moravská Třebová,Moravská Třebová,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+717274,Pacov u Moravské Třebové,Městečko Trnávka,Svitavy,Morava,Hřebečsko,,,,,"F. Held 1888, německá obec jazykového ostrova",Moravská Třebová,1.0
+734357,Přední Arnoštov,Městečko Trnávka,Svitavy,Morava,Hřebečsko,,,,,"M. Gehre 1886, s. 35–37; F. Held 1888, německá obec jazykového ostrova",Moravská Třebová,1.0
 711454,Opatov v Čechách,Opatov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
 711501,Opatovec,Opatovec,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,1.0
-724661,Horní Hynčina,Pohledy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-724670,Pohledy,Pohledy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+724661,Horní Hynčina,Pohledy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+724670,Pohledy,Pohledy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 697907,Modřec,Polička,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, též J. Najbert 2011, s. 19–20",Polička,1.0
 725552,Pomezí,Pomezí,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, též J. Najbert 2011, s. 19–20",Polička,1.0
 737852,Radiměř,Radiměř,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Svitavsko",Svitavy,0.54
-737976,Radkov u Moravské Třebové,Radkov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-742473,Rozstání u Moravské Třebové,Rozstání,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-743330,Dolní Rudná,Rudná,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-743348,Horní Rudná,Rudná,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-744093,Rychnov na Moravě,Rychnov na Moravě,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-748242,Sklené u Svitav,Sklené,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-754463,Petrušov,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-754471,Radišov,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-754480,Staré Město u Moravské Třebové,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+737976,Radkov u Moravské Třebové,Radkov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+742473,Rozstání u Moravské Třebové,Rozstání,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+743330,Dolní Rudná,Rudná,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+743348,Horní Rudná,Rudná,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+744093,Rychnov na Moravě,Rychnov na Moravě,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+748242,Sklené u Svitav,Sklené,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+754463,Petrušov,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+754471,Radišov,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+754480,Staré Město u Moravské Třebové,Staré Město,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 755320,Stašov,Stašov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Poličsko, též J. Najbert 2011, s. 19–20",Polička,1.0
 756041,Strakov,Strakov,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Litomyšlsko",Litomyšl,1.0
-760994,Moravský Lačnov,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-760951,Svitavy-město,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-760960,Svitavy-předměstí,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-761001,Čtyřicet Lánů,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-769355,Třebařov,Třebařov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
-779989,Vendolí,Vendolí,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-775541,Útěchov u Moravské Třebové,Útěchov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravská Třebová,1.0
+760994,Moravský Lačnov,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+760951,Svitavy-město,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+760960,Svitavy-předměstí,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+761001,Čtyřicet Lánů,Svitavy,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+769355,Třebařov,Třebařov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
+779989,Vendolí,Vendolí,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+775541,Útěchov u Moravské Třebové,Útěchov,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Moravská Třebová,1.0
 624004,Čistá u Litomyšle,Čistá,Svitavy,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Litomyšlsko",Litomyšl,1.0
-796280,Horákova Lhota,Želivsko,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
-796298,Želivsko,Želivsko,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Svitavy,1.0
+796280,Horákova Lhota,Želivsko,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
+796298,Želivsko,Želivsko,Svitavy,Morava,Hřebečsko,,,,,přehledné mapy,Svitavy,1.0
 600113,Albrechtice u Lanškrouna,Albrechtice,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 600377,Anenská Studánka,Anenská Studánka,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 600385,Helvíkov,Anenská Studánka,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
@@ -955,22 +961,22 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 642771,Horní Dobrouč,Dolní Dobrouč,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Ústeckoorlicko",Ústí nad Orlicí,1.0
 656577,Jakubovice,Dolní Čermná,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 644480,Horní Třešňovec,Horní Třešňovec,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
-673200,Krasíkov,Krasíkov,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Lanškroun,1.0
+673200,Krasíkov,Krasíkov,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy,Lanškroun,1.0
 679020,Dolní Třešňovec,Lanškroun,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 678929,Lanškroun,Lanškroun,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 629553,Dolní Libchavy,Libchavy,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Ústeckoorlicko",Ústí nad Orlicí,1.0
 643327,Horní Libchavy,Libchavy,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Ústeckoorlicko",Ústí nad Orlicí,1.0
 643335,Prostřední Libchavy,Libchavy,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Ústeckoorlicko",Ústí nad Orlicí,1.0
-688053,Lubník,Lubník,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Lanškroun,0.99
+688053,Lubník,Lubník,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy,Lanškroun,0.99
 689017,Květná u Lukové,Luková,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko, heslo Luková",Lanškroun,1.0
 689025,Luková,Luková,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 715999,Ostrov u Lanškrouna,Ostrov,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 743500,Rudoltice u Lanškrouna,Rudoltice,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 743984,Rybník u České Třebové,Rybník,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Českotřebovsko",Česká Třebová,1.0
 747157,Semanín,Semanín,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Českotřebovsko",Česká Třebová,1.0
-756636,Strážná,Strážná,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Lanškroun,1.0
+756636,Strážná,Strážná,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy,Lanškroun,1.0
 746223,Sázava u Lanškrouna,Sázava,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
-765180,Tatenice,Tatenice,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy a Lidové tance (NÚLK),Lanškroun,1.0
+765180,Tatenice,Tatenice,Ústí nad Orlicí,Morava,Hřebečsko,,,,,přehledné mapy,Lanškroun,1.0
 624691,Trpík,Trpík,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Lanškrounsko",Lanškroun,1.0
 770469,Třebovice,Třebovice,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Českotřebovsko",Česká Třebová,1.0
 666815,Dolní Houžovec,Ústí nad Orlicí,Ústí nad Orlicí,Čechy,Hřebečsko,,,,,"Místopis Hřebečska, Ústeckoorlicko",Ústí nad Orlicí,1.0
@@ -1006,20 +1012,20 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 718475,Svinov u Pavlova,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
 780651,Vacetín,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
 718483,Zavadilka,Pavlov,Šumperk,Morava,Hřebečsko,,,,,"Místopis Hřebečska, Mohelnicko a Der Schönhengstgau, Hohenstadt",Mohelnice,1.0
-602825,Bernartice u Javorníka,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-602833,Buková u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-602841,Horní Heřmanice u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-604011,Bílá Voda u Javorníka,Bílá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-604020,Kamenička u Bílé Vody,Bílá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
+602825,Bernartice u Javorníka,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+602833,Buková u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+602841,Horní Heřmanice u Bernartic,Bernartice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+604011,Bílá Voda u Javorníka,Bílá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+604020,Kamenička u Bílé Vody,Bílá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
 646857,Hradec u Jeseníka,Hradec-Nová Ves,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
 646865,Nová Ves u Jeseníka,Hradec-Nová Ves,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
-604666,Bílý Potok,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-604674,Horní Hoštice,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-657921,Javorník-město,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-657956,Javorník-ves,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-657948,Travná u Javorníka,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-657964,Zálesí u Javorníka,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-667404,Kobylá nad Vidnavkou,Kobylá nad Vidnavkou,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
+604666,Bílý Potok,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+604674,Horní Hoštice,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+657921,Javorník-město,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+657956,Javorník-ves,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+657948,Travná u Javorníka,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+657964,Zálesí u Javorníka,Javorník,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+667404,Kobylá nad Vidnavkou,Kobylá nad Vidnavkou,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
 684660,Dolní Lipová,Lipová-lázně,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
 684651,Horní Lipová,Lipová-lázně,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
 694401,Kolnovice,Mikulovice,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zlaté Hory,1.0
@@ -1027,48 +1033,48 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 694428,Široký Brod,Mikulovice,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zlaté Hory,1.0
 720691,Písečná u Jeseníka,Písečná,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
 720704,Studený Zejf,Písečná,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
-748447,Dolní Skorošice,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-748471,Horní Skorošice,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-748421,Petrovice u Skorošic,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-753696,Dolní Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-753670,Nová Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-753688,Stará Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
+748447,Dolní Skorošice,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+748471,Horní Skorošice,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+748421,Petrovice u Skorošic,Skorošice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+753696,Dolní Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+753670,Nová Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+753688,Stará Červená Voda,Stará Červená Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
 759571,Supíkovice,Supíkovice,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
-772721,Dolní Fořt,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-772704,Nové Vilémovice,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-772712,Uhelná,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-778451,Fojtova Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-778460,Hukovice u Velké Kraše,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-778478,Malá Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-778486,Velká Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
+772721,Dolní Fořt,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+772704,Nové Vilémovice,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+772712,Uhelná,Uhelná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+778451,Fojtova Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+778460,Hukovice u Velké Kraše,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+778478,Malá Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+778486,Velká Kraš,Velká Kraš,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
 779075,Velké Kunětice,Velké Kunětice,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
-781711,Vidnava,Vidnava,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-783790,Dolní Les,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-783811,Vlčice u Javorníka,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-783820,Vojtovice,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-776904,Vápenná,Vápenná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-619949,Rokliny,Černá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-619922,Černá Voda,Černá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
+781711,Vidnava,Vidnava,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+783790,Dolní Les,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+783811,Vlčice u Javorníka,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+783820,Vojtovice,Vlčice,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+776904,Vápenná,Vápenná,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+619949,Rokliny,Černá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+619922,Černá Voda,Černá Voda,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
 621901,Česká Ves,Česká Ves,Jeseník,České Slezsko,Javornicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jeseník,1.0
-748455,Tomíkovice,Žulová,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-797804,Žulová,Žulová,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy a Lidové tance (NÚLK),Javorník,1.0
-760412,Andělská Hora ve Slezsku,Andělská Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-613169,Bruntál-město,Bruntál,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-663280,Karlovec,Bruntál,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-604054,Bílčice,Bílčice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-689939,Májůvka,Bílčice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-616508,Býkov,Býkov-Láryšov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-614980,Albrechtice u Rýmařova,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-614998,Břidličná,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-615005,Vajglov,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-626490,Dlouhá Stráň,Dlouhá Stráň,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-629804,Dolní Moravice,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-629812,Horní Moravice,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-629821,Nová Ves u Rýmařova,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-633879,Dvorce u Bruntálu,Dvorce,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-633887,Rejchartice,Dvorce,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-626066,Dětřichov nad Bystřicí,Dětřichov nad Bystřicí,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-672211,Krahulčí,Dětřichov nad Bystřicí,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
+748455,Tomíkovice,Žulová,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+797804,Žulová,Žulová,Jeseník,České Slezsko,Javornicko,,,,,přehledné mapy,Javorník,1.0
+760412,Andělská Hora ve Slezsku,Andělská Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+613169,Bruntál-město,Bruntál,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+663280,Karlovec,Bruntál,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+604054,Bílčice,Bílčice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+689939,Májůvka,Bílčice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+616508,Býkov,Býkov-Láryšov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+614980,Albrechtice u Rýmařova,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+614998,Břidličná,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+615005,Vajglov,Břidličná,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+626490,Dlouhá Stráň,Dlouhá Stráň,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+629804,Dolní Moravice,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+629812,Horní Moravice,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+629821,Nová Ves u Rýmařova,Dolní Moravice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+633879,Dvorce u Bruntálu,Dvorce,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+633887,Rejchartice,Dvorce,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+626066,Dětřichov nad Bystřicí,Dětřichov nad Bystřicí,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+672211,Krahulčí,Dětřichov nad Bystřicí,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
 638722,Heřmanovice,Heřmanovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
 640841,Dlouhá Ves,Holčovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
 640859,Hejnov,Holčovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
@@ -1076,198 +1082,197 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 640875,Jelení u Holčovic,Holčovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
 640883,Komora,Holčovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
 640891,Spálené,Holčovice,Bruntál,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Město Albrechtice,1.0
-642355,Horní Benešov,Horní Benešov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Horní Benešov,1.0
-643530,Dobřečov,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-643548,Horní Město,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-740179,Rešov,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-748170,Skály u Rýmařova,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-643556,Stříbrné Hory,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-644714,Horní Životice,Horní Životice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Horní Benešov,1.0
-661082,Jiříkov u Rýmařova,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-667111,Kněžpole,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-752657,Křížov u Sovince,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-752665,Sovinec,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-765333,Těchanov,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-663301,Karlova Studánka,Karlova Studánka,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-663409,Adamov u Karlovic,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-663387,Karlovice ve Slezsku,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-663417,Nové Purkartice,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-674036,Krasov,Krasov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-676357,Křišťanovice,Křišťanovice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-680010,Leskovec nad Moravicí,Leskovec nad Moravicí,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-680028,Slezská Harta,Leskovec nad Moravicí,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-633674,Dubnice,Lichnov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-683752,Lichnov u Bruntálu,Lichnov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-686662,Lomnice u Rýmařova,Lomnice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-686671,Tylov,Lomnice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-786055,Ludvíkov pod Pradědem,Ludvíkov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-690228,Karlov pod Pradědem,Malá Morávka,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-690236,Malá Morávka,Malá Morávka,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-690350,Malá Štáhle,Malá Štáhle,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-693731,Mezina,Mezina,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-695173,Jelení u Bruntálu,Milotice nad Opavou,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-695181,Milotice nad Opavou,Milotice nad Opavou,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-613304,Moravský Kočov,Moravskoslezský Kočov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-613291,Slezský Kočov,Moravskoslezský Kočov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-663298,Nová Pláň,Nová Pláň,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-706183,Nové Heřminovy,Nové Heřminovy,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-613231,Oborná,Oborná,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-739987,Razová,Razová,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-741841,Roudno,Roudno,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-743356,Nová Rudná,Rudná pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-743372,Stará Rudná,Rudná pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-744751,Ryžoviště,Ryžoviště,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744573,Edrovice,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744603,Jamartice,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744581,Janovice u Rýmařova,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744590,Janušov,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744611,Ondřejov u Rýmařova,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744468,Rýmařov,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-744620,Stránské,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-753912,Stará Ves u Rýmařova,Stará Ves,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-753921,Žďárský Potok,Stará Ves,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-754307,Staré Heřminovy,Staré Heřminovy,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Horní Benešov,1.0
-613321,Malá Véska,Staré Město,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-613312,Staré Město u Bruntálu,Staré Město,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-761133,Svobodné Heřmanice,Svobodné Heřmanice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Horní Benešov,1.0
-760421,Dětřichovice,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-743364,Podlesí pod Pradědem,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-760447,Stará Voda v Jeseníkách,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-760455,Suchá Rudná,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-760463,Světlá ve Slezsku,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-695513,Mirotínek,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-743208,Ruda u Rýmařova,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-772011,Tvrdkov,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-776637,Valšov,Valšov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-615013,Velká Štáhle,Velká Štáhle,Bruntál,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Rýmařov,1.0
-786063,Mnichov pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-786080,Vrbno pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-786098,Železná pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-776017,Dolní Václavov,Václavov u Bruntálu,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-776025,Horní Václavov,Václavov u Bruntálu,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Bruntál,1.0
-791199,Loučky u Zátoru,Zátor,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-791202,Zátor,Zátor,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-775711,Úvalno,Úvalno,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-618306,Čaková,Čaková,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Krnov,1.0
-762652,Markvartice u Široké Nivy,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-762636,Skrbovice,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-762644,Široká Niva,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vrbno pod Pradědem,1.0
-601756,Adolfovice,Bělá pod Pradědem,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-601772,Domašov u Jeseníka,Bělá pod Pradědem,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-658880,Bukovice u Jeseníka,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-658723,Jeseník,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-658928,Seč u Jeseníka,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-716219,Ostružná,Ostružná,Jeseník,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-716227,Petříkov u Branné,Ostružná,Jeseník,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Jeseník,1.0
-793132,Dolní Údolí,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-793141,Horní Údolí,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-793159,Ondřejovice v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-793167,Rejvíz,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-793191,Zlaté Hory v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Zlaté Hory,1.0
-688118,Luboměř,Luboměř,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-656526,Klokočůvek,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-752754,Spálov,Spálov,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Odry,1.0
-600661,Babice u Šternberka,Babice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-626449,Dolní Dlouhá Loučka,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-626457,Horní Dlouhá Loučka,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-626465,Křivá,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-626473,Plinkout,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-630811,Domašov nad Bystřicí,Domašov nad Bystřicí,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-630829,Domašov u Šternberka,Domašov u Šternberka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-639524,Hlubočky,Hlubočky,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Hlubočky,1.0
-648591,Hrubá Voda,Hlubočky,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Hlubočky,1.0
-726109,Posluchov,Hlubočky,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Hlubočky,1.0
-650536,Hlásnice u Šternberka,Hlásnice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-643378,Horní Loděnice,Horní Loděnice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-643386,Nové Dvorce,Horní Loděnice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-647900,Hraničné Petrovice,Hraničné Petrovice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-650099,Arnoltice u Huzové,Huzová,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-650102,Huzová,Huzová,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-650111,Veveří u Huzové,Huzová,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-661406,Jívová,Jívová,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-696960,Komárov u Mladějovic,Komárov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-930512,Dřemovice u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-930521,Předměstí u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-990191,Rudoltovice,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-930571,Varhošť u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-990256,Velká Střelná,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-990078,Čermná u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,Lidové tance (NÚLK) a přehledné mapy,Vojenský újezd Libavá,1.0
-766739,Lipina u Šternberka,Lipina,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-766747,Stachov u Šternberka,Lipina,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-696978,Mladějovice u Šternberka,Mladějovice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-699080,Moravský Beroun,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-699098,Nové Valteřice,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-699101,Ondrášov,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-699110,Sedm Dvorů,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-699071,Čabová,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
+642355,Horní Benešov,Horní Benešov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Horní Benešov,1.0
+643530,Dobřečov,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+643548,Horní Město,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+740179,Rešov,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+748170,Skály u Rýmařova,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+643556,Stříbrné Hory,Horní Město,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+644714,Horní Životice,Horní Životice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Horní Benešov,1.0
+661082,Jiříkov u Rýmařova,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+667111,Kněžpole,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+752657,Křížov u Sovince,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+752665,Sovinec,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+765333,Těchanov,Jiříkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+663301,Karlova Studánka,Karlova Studánka,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+663409,Adamov u Karlovic,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+663387,Karlovice ve Slezsku,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+663417,Nové Purkartice,Karlovice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+674036,Krasov,Krasov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+676357,Křišťanovice,Křišťanovice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+680010,Leskovec nad Moravicí,Leskovec nad Moravicí,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+680028,Slezská Harta,Leskovec nad Moravicí,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+633674,Dubnice,Lichnov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+683752,Lichnov u Bruntálu,Lichnov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+686662,Lomnice u Rýmařova,Lomnice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+686671,Tylov,Lomnice,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+786055,Ludvíkov pod Pradědem,Ludvíkov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+690228,Karlov pod Pradědem,Malá Morávka,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+690236,Malá Morávka,Malá Morávka,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+690350,Malá Štáhle,Malá Štáhle,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+693731,Mezina,Mezina,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+695173,Jelení u Bruntálu,Milotice nad Opavou,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+695181,Milotice nad Opavou,Milotice nad Opavou,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+613304,Moravský Kočov,Moravskoslezský Kočov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+613291,Slezský Kočov,Moravskoslezský Kočov,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+663298,Nová Pláň,Nová Pláň,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+706183,Nové Heřminovy,Nové Heřminovy,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+613231,Oborná,Oborná,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+739987,Razová,Razová,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+741841,Roudno,Roudno,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+743356,Nová Rudná,Rudná pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+743372,Stará Rudná,Rudná pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+744751,Ryžoviště,Ryžoviště,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744573,Edrovice,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744603,Jamartice,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744581,Janovice u Rýmařova,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744590,Janušov,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744611,Ondřejov u Rýmařova,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744468,Rýmařov,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+744620,Stránské,Rýmařov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+753912,Stará Ves u Rýmařova,Stará Ves,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+753921,Žďárský Potok,Stará Ves,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+754307,Staré Heřminovy,Staré Heřminovy,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Horní Benešov,1.0
+613321,Malá Véska,Staré Město,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+613312,Staré Město u Bruntálu,Staré Město,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+761133,Svobodné Heřmanice,Svobodné Heřmanice,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Horní Benešov,1.0
+760421,Dětřichovice,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+743364,Podlesí pod Pradědem,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+760447,Stará Voda v Jeseníkách,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+760455,Suchá Rudná,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+760463,Světlá ve Slezsku,Světlá Hora,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+695513,Mirotínek,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+743208,Ruda u Rýmařova,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+772011,Tvrdkov,Tvrdkov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+776637,Valšov,Valšov,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+615013,Velká Štáhle,Velká Štáhle,Bruntál,Morava,Jesenicko,,,,,přehledné mapy,Rýmařov,1.0
+786063,Mnichov pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+786080,Vrbno pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+786098,Železná pod Pradědem,Vrbno pod Pradědem,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+776017,Dolní Václavov,Václavov u Bruntálu,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+776025,Horní Václavov,Václavov u Bruntálu,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Bruntál,1.0
+791199,Loučky u Zátoru,Zátor,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+791202,Zátor,Zátor,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+775711,Úvalno,Úvalno,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+618306,Čaková,Čaková,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Krnov,1.0
+762652,Markvartice u Široké Nivy,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+762636,Skrbovice,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+762644,Široká Niva,Široká Niva,Bruntál,České Slezsko,Jesenicko,,,,,přehledné mapy,Vrbno pod Pradědem,1.0
+601756,Adolfovice,Bělá pod Pradědem,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+601772,Domašov u Jeseníka,Bělá pod Pradědem,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+658880,Bukovice u Jeseníka,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+658723,Jeseník,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+658928,Seč u Jeseníka,Jeseník,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+716219,Ostružná,Ostružná,Jeseník,Morava,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+716227,Petříkov u Branné,Ostružná,Jeseník,Morava,Jesenicko,,,,,přehledné mapy,Jeseník,1.0
+793132,Dolní Údolí,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Zlaté Hory,1.0
+793141,Horní Údolí,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Zlaté Hory,1.0
+793159,Ondřejovice v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Zlaté Hory,1.0
+793167,Rejvíz,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Zlaté Hory,1.0
+793191,Zlaté Hory v Jeseníkách,Zlaté Hory,Jeseník,České Slezsko,Jesenicko,,,,,přehledné mapy,Zlaté Hory,1.0
+688118,Luboměř,Luboměř,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy,Odry,1.0
+656526,Klokočůvek,Odry,Nový Jičín,České Slezsko,Jesenicko,,,,,přehledné mapy,Odry,1.0
+752754,Spálov,Spálov,Nový Jičín,Morava,Jesenicko,,,,,přehledné mapy,Odry,1.0
+600661,Babice u Šternberka,Babice,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; krajní osada Hanáků u B. Dudíka 1873, s. 4",Šternberk,1.0
+626449,Dolní Dlouhá Loučka,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+626457,Horní Dlouhá Loučka,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+626465,Křivá,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+626473,Plinkout,Dlouhá Loučka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+630811,Domašov nad Bystřicí,Domašov nad Bystřicí,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+630829,Domašov u Šternberka,Domašov u Šternberka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+639524,Hlubočky,Hlubočky,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Hlubočky,1.0
+648591,Hrubá Voda,Hlubočky,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Hlubočky,1.0
+726109,Posluchov,Hlubočky,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Hlubočky,1.0
+650536,Hlásnice u Šternberka,Hlásnice,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+643378,Horní Loděnice,Horní Loděnice,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+643386,Nové Dvorce,Horní Loděnice,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+647900,Hraničné Petrovice,Hraničné Petrovice,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+650099,Arnoltice u Huzové,Huzová,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+650102,Huzová,Huzová,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+650111,Veveří u Huzové,Huzová,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+661406,Jívová,Jívová,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+696960,Komárov u Mladějovic,Komárov,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+930512,Dřemovice u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+930521,Předměstí u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+990191,Rudoltovice,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+930571,Varhošť u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+990256,Velká Střelná,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+990078,Čermná u Města Libavá,Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Vojenský újezd Libavá,1.0
+766739,Lipina u Šternberka,Lipina,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+766747,Stachov u Šternberka,Lipina,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+696978,Mladějovice u Šternberka,Mladějovice,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+699080,Moravský Beroun,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+699098,Nové Valteřice,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+699101,Ondrášov,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+699110,Sedm Dvorů,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+699071,Čabová,Moravský Beroun,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
 700151,Mrsklesy na Moravě,Mrsklesy,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Olomouc,1.0
-718157,Mutkov,Mutkov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-693421,Město Libavá,Město Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-930539,Město Libavá I,Město Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-930547,Město Libavá II,Město Libavá,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-704776,Norberčany,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-706035,Nová Véska,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-753785,Stará Libavá,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-704784,Trhavice,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Moravský Beroun,1.0
-705063,Nová Hradečná,Nová Hradečná,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-718149,Karlov u Paseky,Paseka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-718165,Paseka u Šternberka,Paseka,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-757454,Benkov u Střelic,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-774596,Brníčko,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-630225,Dolní Sukolom,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-740136,Dětřichov,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-644412,Horní Sukolom,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-644421,Nová Dědina u Uničova,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-740144,Renoty,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-757462,Střelice u Litovle,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-774502,Uničov,Uničov,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-773751,Újezd u Uničova,Újezd,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
-696986,Řídeč,Řídeč,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-650544,Chabičov,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-624551,Dalov,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-600679,Krakořice,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-763578,Lhota u Šternberka,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-766755,Těšíkov,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-763527,Šternberk,Šternberk,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šternberk,1.0
-795852,Želechovice u Uničova,Želechovice,Olomouc,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Uničov,1.0
+718157,Mutkov,Mutkov,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+693421,Město Libavá,Město Libavá,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+930539,Město Libavá I,Město Libavá,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+930547,Město Libavá II,Město Libavá,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+704776,Norberčany,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+706035,Nová Véska,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+753785,Stará Libavá,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+704784,Trhavice,Norberčany,Olomouc,Morava,Jesenicko,,,,,přehledné mapy,Moravský Beroun,1.0
+705063,Nová Hradečná,Nová Hradečná,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+718149,Karlov u Paseky,Paseka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+718165,Paseka u Šternberka,Paseka,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+757454,Benkov u Střelic,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+774596,Brníčko,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+630225,Dolní Sukolom,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+740136,Dětřichov,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+644412,Horní Sukolom,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+644421,Nová Dědina u Uničova,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+740144,Renoty,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+757462,Střelice u Litovle,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+774502,Uničov,Uničov,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; Uničovsko jako okraj Hané v Lidových tancích (NÚLK), mez Hané u K. J. Jurendeho 1815",Uničov,1.0
+773751,Újezd u Uničova,Újezd,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; k okraji Hané počítají Uničovsko Lidové tance (NÚLK), Haná, s. 12",Uničov,1.0
+696986,Řídeč,Řídeč,Olomouc,Morava,Jesenicko,,,,,"přehledné mapy; přes Šternberk vedou mez Hané Lidové tance (NÚLK), Haná, s. 3–4",Šternberk,1.0
+650544,Chabičov,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+624551,Dalov,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+600679,Krakořice,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+763578,Lhota u Šternberka,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+766755,Těšíkov,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+763527,Šternberk,Šternberk,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; mez Hané u K. J. Jurendeho 1815 a A. V. Šembery 1864, s. 46",Šternberk,1.0
+795852,Želechovice u Uničova,Želechovice,Olomouc,Morava,Jesenicko,,,Haná,,"přehledné mapy; krajní osada Hanáků u B. Dudíka 1873, s. 4, a F. Bartoše 1895, s. 64",Uničov,1.0
 609714,Bratříkovice,Bratříkovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 613100,Brumovice u Opavy,Brumovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 613142,Skrochovice,Brumovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 613151,Úblo,Brumovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
-615501,Budišov nad Budišovkou,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-615510,Guntramovice,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-615544,Lesy,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-798371,Nové Oldřůvky,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,0.95
-930555,Nové Oldřůvky I,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-723916,Podlesí nad Odrou,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-754625,Staré Oldřůvky,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
+615501,Budišov nad Budišovkou,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+615510,Guntramovice,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+615544,Lesy,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+798371,Nové Oldřůvky,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,0.95
+930555,Nové Oldřůvky I,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+723916,Podlesí nad Odrou,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+754625,Staré Oldřůvky,Budišov nad Budišovkou,Opava,Morava,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
 606189,Bohdanovice,Jakartovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 625876,Deštné,Jakartovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 645036,Hořejší Kunčice,Jakartovice,Opava,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 656488,Jakartovice,Jakartovice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 645044,Kerhartice u Budišova nad Budišovkou,Jakartovice,Opava,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 645052,Medlice u Budišova nad Budišovkou,Jakartovice,Opava,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
-675431,Kružberk,Kružberk,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-675440,Staré Lublice,Kružberk,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-692778,Melč,Melč,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-698601,Moravice,Moravice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-706388,Nové Lublice,Nové Lublice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-738018,Radkov u Vítkova,Radkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
+675431,Kružberk,Kružberk,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+675440,Staré Lublice,Kružberk,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+692778,Melč,Melč,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+698601,Moravice,Moravice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+706388,Nové Lublice,Nové Lublice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+738018,Radkov u Vítkova,Radkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
 752479,Sosnová,Sosnová,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
-675458,Staré Těchanovice,Staré Těchanovice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-615536,Svatoňovice,Svatoňovice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
+675458,Staré Těchanovice,Staré Těchanovice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+615536,Svatoňovice,Svatoňovice,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
 670782,Košetice ve Slezsku,Velké Heraltice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 690490,Malé Heraltice,Velké Heraltice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 745863,Sádek u Opavy,Velké Heraltice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 764817,Tábor ve Slezsku,Velké Heraltice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
 778770,Velké Heraltice,Velké Heraltice,Opava,České Slezsko,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Opava,1.0
-930563,Hadinka,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,0.99
-781134,Jelenice,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-783081,Klokočov u Vítkova,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-706809,Lhotka u Vítkova,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-706817,Nové Těchanovice,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-782998,Vítkov,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
-619761,Čermná ve Slezsku,Čermná ve Slezsku,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Vítkov,1.0
+930563,Hadinka,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,0.99
+783081,Klokočov u Vítkova,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+706809,Lhotka u Vítkova,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+706817,Nové Těchanovice,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+782998,Vítkov,Vítkov,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
+619761,Čermná ve Slezsku,Čermná ve Slezsku,Opava,České Slezsko,Jesenicko,,,,,přehledné mapy,Vítkov,1.0
 660345,Jindřichov u Hranic,Jindřichov,Přerov,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 920681,Luboměř u Potštátu,Luboměř pod Strážnou,Přerov,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 711179,Boňkov u Hranic,Olšovec,Přerov,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
@@ -1282,9 +1287,9 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 737755,Radíkov u Hranic,Radíkov,Přerov,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 757969,Střítež nad Ludinou,Střítež nad Ludinou,Přerov,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 609447,Branná u Šumperka,Branná,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
-646521,Hrabišín,Hrabišín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-646407,Hraběšice,Hraběšice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-646415,Krásné u Šumperka,Hraběšice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
+646521,Hrabišín,Hrabišín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+646407,Hraběšice,Hraběšice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+646415,Krásné u Šumperka,Hraběšice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
 660353,Habartice u Jindřichova,Jindřichov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 706361,Labe,Jindřichov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 706370,Nové Losiny,Jindřichov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
@@ -1293,26 +1298,26 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 660396,Pusté Žibřidovice,Jindřichov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 798355,Sklená,Jindřichov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 662780,Kamenná,Kamenná,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
-682837,Dolní Libina,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-682845,Horní Libina,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-682853,Obědné,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-687065,Filipová,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-687081,Kociánov,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-687073,Kouty nad Desnou,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-687090,Přemyslov,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-687103,Rejhotice,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-697010,Mladoňov u Oskavy,Nový Malín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-707813,Nový Malín,Nový Malín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-713121,Bedřichov u Oskavy,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-713139,Mostkov,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-798193,Nemrlov,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-713147,Oskava,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-713155,Třemešek,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-697028,Václavov u Oskavy,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-752045,Klepáčov,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-752053,Rudoltice u Sobotína,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-752061,Sobotín,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
-780235,Vernířovice u Sobotína,Vernířovice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy a Lidové tance (NÚLK),Šumperk,1.0
+682837,Dolní Libina,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+682845,Horní Libina,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+682853,Obědné,Libina,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+687065,Filipová,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+687081,Kociánov,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+687073,Kouty nad Desnou,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+687090,Přemyslov,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+687103,Rejhotice,Loučná nad Desnou,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+697010,Mladoňov u Oskavy,Nový Malín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+707813,Nový Malín,Nový Malín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+713121,Bedřichov u Oskavy,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+713139,Mostkov,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+798193,Nemrlov,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+713147,Oskava,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+713155,Třemešek,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+697028,Václavov u Oskavy,Oskava,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+752045,Klepáčov,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+752053,Rudoltice u Sobotína,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+752061,Sobotín,Sobotín,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
+780235,Vernířovice u Sobotína,Vernířovice,Šumperk,Morava,Jesenicko,,,,,přehledné mapy; k severní Hané počítají Šumpersko Lidové tance (NÚLK),Šumperk,1.0
 781819,Vikantice,Vikantice,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 781801,Šléglov,Šléglov,Šumperk,Morava,Jesenicko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hanušovice,1.0
 615820,Bukovany u Týnce nad Sázavou,Bukovany,Benešov,Čechy,Kraj pražský,,,,,přehledná mapa Kartografie Praha,Týnec nad Sázavou,1.0
@@ -1913,31 +1918,31 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 600971,Bartošovice,Bartošovice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 649279,Hukovice,Bartošovice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 602850,Bernartice nad Odrou,Bernartice nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-609731,Bravantice,Bravantice,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bílovec,1.0
-604402,Bílov,Bílov,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bílovec,1.0
-784125,Dolejší Kunčice,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-625558,Děrné,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-635448,Fulnek,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-635456,Jerlochovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-659002,Jestřabí u Fulneku,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-660132,Jílovec,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-688801,Lukavec u Bílovce,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-784133,Moravské Vlkovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-676977,Pohořílky u Kujav,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-784141,Slezské Vlkovice,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-753246,Stachovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
-638544,Heřmanice u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-638552,Véska u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+609731,Bravantice,Bravantice,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; k opavským zápisům řadí Bílovecko Lidové tance (NÚLK)",Bílovec,1.0
+604402,Bílov,Bílov,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; k opavským zápisům řadí Bílovecko Lidové tance (NÚLK)",Bílovec,1.0
+784125,Dolejší Kunčice,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+625558,Děrné,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+635448,Fulnek,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+635456,Jerlochovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+659002,Jestřabí u Fulneku,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+660132,Jílovec,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+688801,Lukavec u Bílovce,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+784133,Moravské Vlkovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+676977,Pohořílky u Kujav,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+784141,Slezské Vlkovice,Fulnek,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+753246,Stachovice,Fulnek,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
+638544,Heřmanice u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
+638552,Véska u Oder,Heřmanice u Oder,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
 656500,Heřmánky nad Odrou,Heřmánky,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Verein heimattreuer Kuhländler, Klein-Hermsdorf, západní mez podle soudního okresu Odry",Odry,1.0
 638790,Hladké Životice,Hladké Životice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-656518,Jakubčovice nad Odrou,Jakubčovice nad Odrou,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
+656518,Jakubčovice nad Odrou,Jakubčovice nad Odrou,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"místopis Heimatkreis Odrau (kuhlaendchen.de); ke Kravařsku ji nepočítá H. Schulig 1908, s. 334",Odry,1.0
 604968,Blahutovice,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 658944,Hrabětice nad Odrou,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 649562,Hůrka,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 658952,Jeseník nad Odrou,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 725544,Polouvsí,Jeseník nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-661236,Jistebník,Jistebník,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bílovec,1.0
-676969,Kujavy,Kujavy,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bílovec,1.0
+661236,Jistebník,Jistebník,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; k opavským zápisům řadí Bílovecko Lidové tance (NÚLK)",Bílovec,1.0
+676969,Kujavy,Kujavy,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; k opavským zápisům řadí Bílovecko Lidové tance (NÚLK)",Bílovec,1.0
 677281,Kunín,Kunín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 682683,Libhošť,Libhošť,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 691534,Mankovice,Mankovice,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Odry,1.0
@@ -1950,14 +1955,14 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 707414,Nový Jičín-město,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 756130,Straník,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 707511,Žilina u Nového Jičína,Nový Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-626872,Dobešov,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-662682,Kamenka,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-656534,Loučky nad Odrou,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-709085,Odry,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"R. Jeřábek 2002, s. 8–11 a Mňukovo širší vymezení, u Meinerta sporné",Odry,1.0
-724815,Pohoř,Odry,Nový Jičín,Morava,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-767786,Tošovice,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-709158,Veselí u Oder,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"Mňukovo širší vymezení kolem Oder, výběr vsí podle místopisu Heimatkreis Odrau",Odry,1.0
-736902,Pustějov,Pustějov,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Studénka,0.99
+626872,Dobešov,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
+662682,Kamenka,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
+656534,Loučky nad Odrou,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"místopis Heimatkreis Odrau (kuhlaendchen.de); ke Kravařsku ji nepočítá H. Schulig 1908, s. 334",Odry,1.0
+709085,Odry,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"R. Jeřábek 2002, s. 10; K. J. Jurende 1809; H. Schulig 1908; u Meinerta sporné, u Becka 1854 chybí",Odry,1.0
+724815,Pohoř,Odry,Nový Jičín,Morava,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
+767786,Tošovice,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,"místopis Heimatkreis Odrau (kuhlaendchen.de); ke Kravařsku ji nepočítá H. Schulig 1908, s. 334",Odry,1.0
+709158,Veselí u Oder,Odry,Nový Jičín,České Slezsko,Kravařsko,,,Jesenicko,,místopis Heimatkreis Odrau (kuhlaendchen.de),Odry,1.0
+736902,Pustějov,Pustějov,Nový Jičín,České Slezsko,Kravařsko,,,Opavské Slezsko,,"přehledné mapy; opavská lidová kultura podle Lidových tanců (NÚLK), Slezsko",Studénka,0.99
 743828,Rybí,Rybí,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 747009,Sedlnice,Sedlnice,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 748561,Skotnice,Skotnice,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Příbor,1.0
@@ -1970,15 +1975,15 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 754854,Starojická Lhota,Starý Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 755036,Starý Jičín,Starý Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 755044,Vlčnov u Starého Jičína,Starý Jičín,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-758442,Butovice,Studénka,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Studénka,1.0
-600318,Nová Horka,Studénka,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Studénka,1.0
-758396,Studénka nad Odrou,Studénka,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Studénka,1.0
+758442,Butovice,Studénka,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; opavskou kulturu ve Studénce a Pustějově uvádějí Lidové tance (NÚLK)",Studénka,1.0
+600318,Nová Horka,Studénka,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; opavskou kulturu ve Studénce a Pustějově uvádějí Lidové tance (NÚLK)",Studénka,1.0
+758396,Studénka nad Odrou,Studénka,Nový Jičín,České Slezsko,Kravařsko,,,Opavské Slezsko,,"H. Schulig 1908, s. 335; opavská lidová kultura podle Lidových tanců (NÚLK), Slezsko",Studénka,1.0
 666190,Kletné,Suchdol nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 759163,Suchdol nad Odrou,Suchdol nad Odrou,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
-778664,Velké Albrechtice,Velké Albrechtice,Nový Jičín,České Slezsko,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bílovec,1.0
+778664,Velké Albrechtice,Velké Albrechtice,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy; H. Schulig 1908, s. 335; k opavským zápisům řadí Bílovecko Lidové tance (NÚLK)",Bílovec,1.0
 785792,Hynčice u Vražného,Vražné,Nový Jičín,České Slezsko,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Odry,1.0
 785768,Vražné u Oder,Vražné,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Odry,1.0
-786535,Vrchy,Vrchy,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Fulnek,1.0
+786535,Vrchy,Vrchy,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy,Fulnek,1.0
 707546,Šenov u Nového Jičína,Šenov u Nového Jičína,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
 796409,Ženklava,Ženklava,Nový Jičín,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Kopřivnice,1.0
 797375,Životice u Nového Jičína,Životice u Nového Jičína,Nový Jičín,Morava,Kravařsko,,,,,přehledné mapy a Lidové tance (NÚLK),Nový Jičín,1.0
@@ -1987,58 +1992,58 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 688304,Lučice na Moravě,Bělotín,Přerov,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 702676,Nejdek u Hranic,Bělotín,Přerov,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
 725536,Polom u Hranic,Polom,Přerov,Morava,Kravařsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Hranice,1.0
-606618,Bohušov,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-630021,Dolní Povelice,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-606626,Karlov u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-606642,Kašnice u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-606651,Nová Ves u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
+606618,Bohušov,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+630021,Dolní Povelice,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+606626,Karlov u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+606642,Kašnice u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+606651,Nová Ves u Bohušova,Bohušov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
 609480,Brantice,Brantice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 609498,Radim u Brantic,Brantice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
-626147,Dívčí Hrad,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-626155,Sádek u Dívčího Hradu,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-626163,Životice u Dívčího Hradu,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-639249,Hlinka,Hlinka,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
+626147,Dívčí Hrad,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+626155,Sádek u Dívčího Hradu,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+626163,Životice u Dívčího Hradu,Dívčí Hrad,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+639249,Hlinka,Hlinka,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
 646091,Hošťálkovy,Hošťálkovy,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 646105,Křížová ve Slezsku,Hošťálkovy,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 646113,Staré Purkartice,Hošťálkovy,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 646121,Vraclávek,Hošťálkovy,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
-656976,Janov u Krnova,Janov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-660329,Arnultovice u Jindřichova,Jindřichov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-660337,Jindřichov ve Slezsku,Jindřichov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
+656976,Janov u Krnova,Janov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+660329,Arnultovice u Jindřichova,Jindřichov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+660337,Jindřichov ve Slezsku,Jindřichov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
 674737,Krnov-Horní Předměstí,Krnov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 674770,Krásné Loučky,Krnov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
 674630,Opavské Předměstí,Krnov,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Krnov,1.0
-684805,Bučávka,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-643858,Horní Povelice,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-684813,Liptaň,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-693375,Burkvíz,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-650374,Dlouhá Voda,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-650382,Hynčice u Krnova,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-683876,Linhartovy,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-693391,Město Albrechtice,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-683884,Opavice,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-693405,Piskořov,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-650391,Valštejn,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-650404,Ztracená Voda,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-693383,Česká Ves u Města Albrechtic,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-713295,Osoblaha,Osoblaha,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-713317,Studnice u Osoblahy,Osoblaha,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,0.99
-656984,Petrovice ve Slezsku,Petrovice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-648558,Hrozová,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-692328,Matějovice,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-743682,Rusín,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-713309,Slezské Pavlovice,Slezské Pavlovice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750514,Koberno,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750549,Městys Rudoltice,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750557,Nový Les,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750565,Pelhřimovy,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750522,Ves Rudoltice,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-750531,Víno,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Osoblaha,1.0
-770639,Rudíkovy,Třemešná,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-770647,Třemešná,Třemešná,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-787990,Bartultovice,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-788007,Pitárné,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
-788015,Vysoká ve Slezsku,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy a Lidové tance (NÚLK),Město Albrechtice,1.0
+684805,Bučávka,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+643858,Horní Povelice,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+684813,Liptaň,Liptaň,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+693375,Burkvíz,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+650374,Dlouhá Voda,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+650382,Hynčice u Krnova,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+683876,Linhartovy,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+693391,Město Albrechtice,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+683884,Opavice,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+693405,Piskořov,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+650391,Valštejn,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+650404,Ztracená Voda,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+693383,Česká Ves u Města Albrechtic,Město Albrechtice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+713295,Osoblaha,Osoblaha,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+713317,Studnice u Osoblahy,Osoblaha,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,0.99
+656984,Petrovice ve Slezsku,Petrovice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+648558,Hrozová,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+692328,Matějovice,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+743682,Rusín,Rusín,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+713309,Slezské Pavlovice,Slezské Pavlovice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750514,Koberno,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750549,Městys Rudoltice,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750557,Nový Les,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750565,Pelhřimovy,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750522,Ves Rudoltice,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+750531,Víno,Slezské Rudoltice,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Osoblaha,1.0
+770639,Rudíkovy,Třemešná,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+770647,Třemešná,Třemešná,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+787990,Bartultovice,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+788007,Pitárné,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
+788015,Vysoká ve Slezsku,Vysoká,Bruntál,České Slezsko,Krnovsko – Osoblažsko,,,,,přehledné mapy,Město Albrechtice,1.0
 601063,Baška,Baška,Frýdek-Místek,České Slezsko,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
 601080,Hodoňovice,Baška,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,0.88
 601098,Kunčičky u Bašky,Baška,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
@@ -2062,14 +2067,14 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 671771,Kozlovice,Kozlovice,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 671789,Měrkovice,Kozlovice,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 674508,Krmelín,Krmelín,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
-673391,Krásná pod Lysou Horou,Krásná,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+673391,Krásná pod Lysou Horou,Krásná,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
 677094,Kunčice pod Ondřejníkem,Kunčice pod Ondřejníkem,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frýdlant nad Ostravicí,1.0
 681407,Lhotka u Frýdku-Místku,Lhotka,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,"Lidové tance IX, valašsko-lašské pomezí A.8 a A.21–23",Frýdek-Místek,1.0
 690783,Malenovice,Malenovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 693545,Metylovice,Metylovice,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 698679,Morávka,Morávka,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
-704903,Nižní Lhoty,Nižní Lhoty,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
-704911,Nošovice,Nošovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+704903,Nižní Lhoty,Nižní Lhoty,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
+704911,Nošovice,Nošovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
 715671,Ostravice 1,Ostravice,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 715646,Staré Hamry 2,Ostravice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 700606,Myslík,Palkovice,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
@@ -2079,16 +2084,16 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 733059,Pražmo,Pražmo,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 734055,Pržno,Pržno,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,0.93
 736465,Pstruží,Pstruží,Frýdek-Místek,Morava,Lašsko,,,Valašsko,,"Lidové tance IX, valašsko-lašské pomezí A.15",Frýdlant nad Ostravicí,1.0
-739502,Raškovice,Raškovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+739502,Raškovice,Raškovice,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
 746983,Sedliště ve Slezsku,Sedliště,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
 754277,Ostravice 2,Staré Hamry,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
 754285,Staré Hamry 1,Staré Hamry,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
-754498,Staré Město u Frýdku-Místku,Staré Město,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+754498,Staré Město u Frýdku-Místku,Staré Město,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
 755290,Staříč,Staříč,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
 760676,Sviadnov,Sviadnov,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
-788929,Vyšní Lhoty,Vyšní Lhoty,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+788929,Vyšní Lhoty,Vyšní Lhoty,Frýdek-Místek,České Slezsko,Lašsko,,,Těšínské Slezsko,,"poloha uvnitř hranice Lašska podle Lidových tanců (NÚLK), Lašsko, s. 4; tanec zapsaný v obci je ve svazku Slezsko, s. 76, v oddílu Těšínsko",Frýdek-Místek,1.0
 619116,Čeladná,Čeladná,Frýdek-Místek,Morava,Lašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Frýdlant nad Ostravicí,1.0
-745197,Řepiště,Řepiště,Frýdek-Místek,České Slezsko,Lašsko,,,,,Lidové tance (NÚLK),Frýdek-Místek,1.0
+745197,Řepiště,Řepiště,Frýdek-Místek,České Slezsko,Lašsko,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frýdek-Místek,1.0
 794139,Žabeň,Žabeň,Frýdek-Místek,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Frýdek-Místek,1.0
 600300,Albrechtičky,Albrechtičky,Nový Jičín,Morava,Lašsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Studénka,1.0
 664481,Kateřinice,Kateřinice,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
@@ -2097,7 +2102,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 697664,Mniší,Kopřivnice,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Kopřivnice,1.0
 783901,Vlčovice,Kopřivnice,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Kopřivnice,1.0
 687987,Větřkovice u Lubiny,Kopřivnice,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Kopřivnice,1.0
-683787,Lichnov u Nového Jičína,Lichnov,Nový Jičín,Morava,Lašsko,,,Valašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
+683787,Lichnov u Nového Jičína,Lichnov,Nový Jičín,Morava,Lašsko,,,Valašsko,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frenštát pod Radhoštěm,1.0
 720518,Harty,Petřvald,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
 720500,Petřvald u Nového Jičína,Petřvald,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
 720526,Petřvaldík,Petřvald,Nový Jičín,Morava,Lašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Příbor,1.0
@@ -2135,13 +2140,13 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 608483,Mladkov u Boskovic,Boskovice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
 785598,Vratíkov,Boskovice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
 617661,Cetkovice,Cetkovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
-654281,Chrudichromy,Chrudichromy,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
-625761,Deštná,Deštná,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
-625809,Rumberk,Deštná,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
-625779,Horní Smržov,Horní Smržov,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
-655899,Jabloňany,Jabloňany,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+654281,Chrudichromy,Chrudichromy,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
+625761,Deštná,Deštná,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Letovice,1.0
+625809,Rumberk,Deštná,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Letovice,1.0
+625779,Horní Smržov,Horní Smržov,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Letovice,1.0
+655899,Jabloňany,Jabloňany,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 667145,Knínice u Boskovic,Knínice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
-674389,Krhov,Krhov,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+674389,Krhov,Krhov,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 651575,Babolky,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
 748625,Bahna,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
 651583,Chlum u Letovic,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
@@ -2162,19 +2167,19 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 680745,Třebětín u Letovic,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
 680753,Zboněk,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
 789232,Zábludov,Letovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
-681148,Lhota Rapotina,Lhota Rapotina,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+681148,Lhota Rapotina,Lhota Rapotina,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 690244,Malá Roudka,Malá Roudka,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
 690252,Skočova Lhota,Malá Roudka,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
-694045,Míchov u Boskovic,Míchov,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
-708640,Obora u Boskovic,Obora,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+694045,Míchov u Boskovic,Míchov,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Letovice,1.0
+708640,Obora u Boskovic,Obora,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 717525,Pamětice na Moravě,Pamětice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Letovice,1.0
 625795,Roubanina,Roubanina,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Letovice,1.0
-746401,Sebranice u Boskovic,Sebranice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
-747998,Skalice nad Svitavou,Skalice nad Svitavou,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
-748650,Skrchov,Skrchov,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Letovice,1.0
+746401,Sebranice u Boskovic,Sebranice,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
+747998,Skalice nad Svitavou,Skalice nad Svitavou,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
+748650,Skrchov,Skrchov,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Letovice,1.0
 758736,Sudice u Boskovic,Sudice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
-760935,Sasina,Svitávka,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
-760943,Svitávka,Svitávka,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+760935,Sasina,Svitávka,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
+760943,Svitávka,Svitávka,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 762172,Světlá u Šebetova,Světlá,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
 773336,Uhřice u Boskovic,Uhřice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
 776823,Drválovice,Vanovice,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
@@ -2185,7 +2190,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 759902,Svárov u Velkých Opatovic,Velké Opatovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
 778605,Velká Roudka,Velké Opatovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
 779237,Velké Opatovice,Velké Opatovice,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
-784249,Voděrady u Kunštátu,Voděrady,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK),Boskovice,1.0
+784249,Voděrady u Kunštátu,Voděrady,Blansko,Morava,Malá Haná,,,,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Boskovice,1.0
 777285,Vážany u Boskovic,Vážany,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Boskovice,1.0
 782530,Vísky u Letovic,Vísky,Blansko,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Letovice,1.0
 774774,Úsobrno,Úsobrno,Blansko,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Velké Opatovice,1.0
@@ -2197,29 +2202,23 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 601799,Bělá u Jevíčka,Bělá u Jevíčka,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 601802,Malonín,Bělá u Jevíčka,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 601811,Smolná u Jevíčka,Bělá u Jevíčka,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
-614076,Březina u Moravské Třebové,Březina,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
-614084,Šnekov,Březina,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 614181,Březinky,Březinky,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
-652725,Chornice,Chornice,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 637254,Hartinkov,Hartinkov,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 657484,Jaroměřice,Jaroměřice,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 659321,Jevíčko-město,Jevíčko,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 659339,Jevíčko-předměstí,Jevíčko,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
-789551,Zadní Arnoštov,Jevíčko,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 606073,Bohdalov u Městečka Trnávky,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 679437,Lázy,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 693359,Mezihoří u Městečka Trnávky,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 693341,Městečko Trnávka,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
-717274,Pacov u Moravské Třebové,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 720381,Petrůvka u Městečka Trnávky,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 718793,Pěčíkov,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
-734357,Přední Arnoštov,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 753874,Stará Roveň,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 693367,Stará Trnávka,Městečko Trnávka,Svitavy,Morava,Malá Haná,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravská Třebová,1.0
 749664,Březinka,Slatina,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 749672,Slatina u Jevíčka,Slatina,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
-785458,Vranová,Vranová Lhota,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Moravská Třebová,1.0
-785466,Vranová Lhota,Vranová Lhota,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Moravská Třebová,1.0
+785458,Vranová,Vranová Lhota,Svitavy,Morava,Malá Haná,,,,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Moravská Třebová,1.0
+785466,Vranová Lhota,Vranová Lhota,Svitavy,Morava,Malá Haná,,,,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Moravská Třebová,1.0
 785750,Vrážné,Vrážné,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 787981,Vysoká u Jevíčka,Vysoká,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
 782521,Víska u Jevíčka,Víska u Jevíčka,Svitavy,Morava,Malá Haná,,,,,Lidové tance (NÚLK) a přehledné mapy,Jevíčko,1.0
@@ -2869,6 +2868,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 766780,Těškovice,Těškovice,Opava,České Slezsko,Opavské Slezsko,,,,,přehledné mapy a Lidové tance (NÚLK),Opava,1.0
 773166,Uhlířov,Uhlířov,Opava,České Slezsko,Opavské Slezsko,,,,,přehledné mapy a Lidové tance (NÚLK),Opava,1.0
 786624,Vršovice u Opavy,Vršovice,Opava,České Slezsko,Opavské Slezsko,,,,,přehledné mapy a Lidové tance (NÚLK),Opava,1.0
+781134,Jelenice,Vítkov,Opava,České Slezsko,Opavské Slezsko,,,,,R. Malach a M. Válka 2015; poloha uvnitř Opavska,Vítkov,1.0
 781142,Nové Vrbno,Větřkovice,Opava,Morava,Opavské Slezsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Vítkov,0.99
 781151,Větřkovice u Vítkova,Větřkovice,Opava,České Slezsko,Opavské Slezsko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Vítkov,1.0
 684074,Lipina u Opavy,Štáblovice,Opava,České Slezsko,Opavské Slezsko,,,,,přehledné mapy a Lidové tance (NÚLK),Opava,1.0
@@ -4243,77 +4243,77 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 633518,Radejčín,Řehlovice,Ústí nad Labem,Čechy,Podkrušnohoří,,,,,přehledná mapa Kartografie Praha,Ústí nad Labem,1.0
 753181,Stadice,Řehlovice,Ústí nad Labem,Čechy,Podkrušnohoří,,,,,přehledná mapa Kartografie Praha,Ústí nad Labem,1.0
 745031,Řehlovice,Řehlovice,Ústí nad Labem,Čechy,Podkrušnohoří,,,,,přehledná mapa Kartografie Praha,Ústí nad Labem,1.0
-609374,Branišovice,Branišovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-618152,Cvrčovice u Pohořelic,Cvrčovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-655708,Ivaň,Ivaň,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
+609374,Branišovice,Branišovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+618152,Cvrčovice u Pohořelic,Cvrčovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+655708,Ivaň,Ivaň,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
 677582,Kupařovice,Kupařovice,Brno-venkov,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Ivančice,1.0
-686344,Loděnice u Moravského Krumlova,Loděnice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-690872,Malešovice,Malešovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
+686344,Loděnice u Moravského Krumlova,Loděnice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+690872,Malešovice,Malešovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
 692590,Medlov,Medlov,Brno-venkov,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Židlochovice,1.0
-709077,Odrovice,Odrovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-700401,Mušov,Pasohlávky,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-718220,Pasohlávky,Pasohlávky,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-705667,Nová Ves u Pohořelic,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-724866,Pohořelice nad Jihlavou,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-751090,Smolín,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-735311,Přibice,Přibice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-768553,Troskotovice,Troskotovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-783307,Vlasatice,Vlasatice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-785512,Vranovice nad Svratkou,Vranovice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-764248,Šumice,Šumice,Brno-venkov,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Pohořelice,1.0
-601209,Bavory,Bavory,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-612642,Brod nad Dyjí,Brod nad Dyjí,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-613908,Březí u Mikulova,Březí,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-627259,Dobré Pole,Dobré Pole,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-628964,Dolní Dunajovice,Dolní Dunajovice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-630331,Dolní Věstonice,Dolní Věstonice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-632520,Drnholec,Drnholec,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-644579,Horní Věstonice,Horní Věstonice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-659363,Jevišovka,Jevišovka,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-666149,Klentnice,Klentnice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-694193,Mikulov na Moravě,Mikulov,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-695211,Milovice u Mikulova,Milovice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-706973,Novosedly na Moravě,Novosedly,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-707864,Nový Přerov,Nový Přerov,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-718394,Pavlov u Dolních Věstonic,Pavlov,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-719242,Perná,Perná,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-726729,Pouzdřany,Pouzdřany,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Hustopeče,1.0
-736325,Nové Mlýny,Přítluky,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Břeclav,1.0
-746789,Sedlec u Mikulova,Sedlec,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Mikulov,1.0
-754871,Starovice,Starovice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Hustopeče,1.0
-755893,Strachotín,Strachotín,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Hustopeče,1.0
-772810,Uherčice u Hustopečí,Uherčice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Hustopeče,1.0
-779229,Velké Němčice,Velké Němčice,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Hustopeče,1.0
-790346,Zaječí,Zaječí,Břeclav,Morava,Podyjí,,,,,Lidové tance (NÚLK) a přehledné mapy,Břeclav,1.0
+709077,Odrovice,Odrovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+700401,Mušov,Pasohlávky,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+718220,Pasohlávky,Pasohlávky,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+705667,Nová Ves u Pohořelic,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+724866,Pohořelice nad Jihlavou,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+751090,Smolín,Pohořelice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+735311,Přibice,Přibice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+768553,Troskotovice,Troskotovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+783307,Vlasatice,Vlasatice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+785512,Vranovice nad Svratkou,Vranovice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+764248,Šumice,Šumice,Brno-venkov,Morava,Podyjí,,,,,přehledné mapy,Pohořelice,1.0
+601209,Bavory,Bavory,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+612642,Brod nad Dyjí,Brod nad Dyjí,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+613908,Březí u Mikulova,Březí,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+627259,Dobré Pole,Dobré Pole,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+628964,Dolní Dunajovice,Dolní Dunajovice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+630331,Dolní Věstonice,Dolní Věstonice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+632520,Drnholec,Drnholec,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+644579,Horní Věstonice,Horní Věstonice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+659363,Jevišovka,Jevišovka,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+666149,Klentnice,Klentnice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+694193,Mikulov na Moravě,Mikulov,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+695211,Milovice u Mikulova,Milovice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+706973,Novosedly na Moravě,Novosedly,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+707864,Nový Přerov,Nový Přerov,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+718394,Pavlov u Dolních Věstonic,Pavlov,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+719242,Perná,Perná,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+726729,Pouzdřany,Pouzdřany,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Hustopeče,1.0
+736325,Nové Mlýny,Přítluky,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Břeclav,1.0
+746789,Sedlec u Mikulova,Sedlec,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Mikulov,1.0
+754871,Starovice,Starovice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Hustopeče,1.0
+755893,Strachotín,Strachotín,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Hustopeče,1.0
+772810,Uherčice u Hustopečí,Uherčice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Hustopeče,1.0
+779229,Velké Němčice,Velké Němčice,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Hustopeče,1.0
+790346,Zaječí,Zaječí,Břeclav,Morava,Podyjí,,,,,přehledné mapy,Břeclav,1.0
 617865,Cizkrajov,Cizkrajov,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 617873,Dolní Bolíkov,Cizkrajov,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 617881,Holešice u Cizkrajova,Cizkrajov,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 617890,Mutná,Cizkrajov,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
-655074,Bělčovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-655082,Chvalkovice u Dešné,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-625680,Dančovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-625698,Dešná u Dačic,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-639532,Hluboká u Dačic,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-625701,Plačovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-739278,Rancířov,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
+655074,Bělčovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+655082,Chvalkovice u Dešné,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+625680,Dančovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+625698,Dešná u Dačic,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+639532,Hluboká u Dačic,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+625701,Plačovice,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+739278,Rancířov,Dešná,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
 718718,Lidéřovice,Peč,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 718726,Peč,Peč,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 718734,Urbaneč,Peč,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
-655023,Chvaletín,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-691704,Marketa,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-691712,Modletice,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-720712,Nové Sady u Písečného,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-720721,Písečné u Slavonic,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-749974,Slavětín u Slavonic,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-655031,Václavov u Chvaletína,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-798827,Dolní Bolíkov-Rubašov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-750336,Kadolec u Slavonic,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-798525,Léštnice,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,0.99
-750344,Maříž,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-750352,Mutišov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-750361,Slavonice,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-753459,Stálkov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
-750379,Vlastkovec,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
+655023,Chvaletín,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+691704,Marketa,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+691712,Modletice,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+720712,Nové Sady u Písečného,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+720721,Písečné u Slavonic,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+749974,Slavětín u Slavonic,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+655031,Václavov u Chvaletína,Písečné,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+798827,Dolní Bolíkov-Rubašov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+750336,Kadolec u Slavonic,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+798525,Léštnice,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,0.99
+750344,Maříž,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+750352,Mutišov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+750361,Slavonice,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+753459,Stálkov,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
+750379,Vlastkovec,Slavonice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
 706116,Nové Dvory,Staré Hobzí,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 754315,Nové Hobzí,Staré Hobzí,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 754323,Staré Hobzí,Staré Hobzí,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
@@ -4326,102 +4326,102 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 692301,Matějovec,Český Rudolec,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 623130,Stoječín,Český Rudolec,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
 623105,Český Rudolec,Český Rudolec,Jindřichův Hradec,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Dačice,1.0
-655091,Županovice u Dešné,Županovice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Slavonice,1.0
+655091,Županovice u Dešné,Županovice,Jindřichův Hradec,Morava,Podyjí,,,,,přehledné mapy,Slavonice,1.0
 600814,Bačkovice,Bačkovice,Třebíč,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jemnice,1.0
 693031,Lovčovice,Lovčovice,Třebíč,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Jemnice,1.0
-600881,Bantice,Bantice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-603791,Bezkov,Bezkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-607657,Borotice nad Jevišovkou,Borotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-608882,Božice,Božice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-608904,České Křídlovice,Božice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-604861,Bítov,Bítov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-614921,Břežany u Znojma,Břežany,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-655287,Chvalovice,Chvalovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-624675,Damnice,Damnice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-628123,Dobšice u Znojma,Dobšice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-628492,Dolenice,Dolenice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-634174,Dyje,Dyje,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-634140,Dyjákovice,Dyjákovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-634166,Dyjákovičky,Dyjákovičky,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-638056,Havraníky,Havraníky,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-638781,Hevlín,Hevlín,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-640000,Hnanice,Hnanice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-640395,Hodonice,Hodonice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-642614,Horní Břečkov,Horní Břečkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-642606,Čížov,Horní Břečkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-645681,Chlupice,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-645672,Hostěradice na Moravě,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-645699,Míšovice,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-646431,Hrabětice,Hrabětice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-648809,Hrušovany nad Jevišovkou,Hrušovany nad Jevišovkou,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-647349,Hrádek u Znojma,Hrádek,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-657531,Jaroslavice,Jaroslavice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-661058,Jiřice u Miroslavi,Jiřice u Miroslavi,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
+600881,Bantice,Bantice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+603791,Bezkov,Bezkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+607657,Borotice nad Jevišovkou,Borotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+608882,Božice,Božice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+608904,České Křídlovice,Božice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+604861,Bítov,Bítov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+614921,Břežany u Znojma,Břežany,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+655287,Chvalovice,Chvalovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+624675,Damnice,Damnice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+628123,Dobšice u Znojma,Dobšice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+628492,Dolenice,Dolenice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+634174,Dyje,Dyje,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+634140,Dyjákovice,Dyjákovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+634166,Dyjákovičky,Dyjákovičky,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+638056,Havraníky,Havraníky,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+638781,Hevlín,Hevlín,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+640000,Hnanice,Hnanice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+640395,Hodonice,Hodonice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+642614,Horní Břečkov,Horní Břečkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+642606,Čížov,Horní Břečkov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+645681,Chlupice,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+645672,Hostěradice na Moravě,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+645699,Míšovice,Hostěradice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+646431,Hrabětice,Hrabětice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+648809,Hrušovany nad Jevišovkou,Hrušovany nad Jevišovkou,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+647349,Hrádek u Znojma,Hrádek,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+657531,Jaroslavice,Jaroslavice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+661058,Jiřice u Miroslavi,Jiřice u Miroslavi,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
 661961,Kadov,Kadov,Znojmo,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravský Krumlov,1.0
-669539,Korolupy,Korolupy,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-674419,Krhovice,Krhovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
+669539,Korolupy,Korolupy,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+674419,Krhovice,Krhovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
 676888,Kubšice,Kubšice,Znojmo,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravský Krumlov,1.0
-776734,Křídlůvky,Křídlůvky,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-678899,Lančov,Lančov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-679861,Lechovice,Lechovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-680176,Lesná u Znojma,Lesná,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-685356,Litobratřice,Litobratřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-688045,Lubnice,Lubnice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-688991,Lukov nad Dyjí,Lukov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-689718,Mackovice,Mackovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-694908,Milíčovice,Milíčovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-695378,Miroslav,Miroslav,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-701661,Našiměřice,Našiměřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-707988,Nový Šaldorf,Nový Šaldorf-Sedlešovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-707996,Sedlešovice,Nový Šaldorf-Sedlešovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
+776734,Křídlůvky,Křídlůvky,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+678899,Lančov,Lančov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+679861,Lechovice,Lechovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+680176,Lesná u Znojma,Lesná,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+685356,Litobratřice,Litobratřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+688045,Lubnice,Lubnice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+688991,Lukov nad Dyjí,Lukov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+689718,Mackovice,Mackovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+694908,Milíčovice,Milíčovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+695378,Miroslav,Miroslav,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+701661,Našiměřice,Našiměřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+707988,Nový Šaldorf,Nový Šaldorf-Sedlešovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+707996,Sedlešovice,Nový Šaldorf-Sedlešovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
 709930,Olbramovice u Moravského Krumlova,Olbramovice,Znojmo,Morava,Podyjí,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Moravský Krumlov,1.0
-710121,Oleksovice,Oleksovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-711373,Onšov na Moravě,Onšov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-713201,Oslnovice,Oslnovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-723789,Podhradí nad Dyjí,Podhradí nad Dyjí,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-724114,Podmolí,Podmolí,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-724122,Podmyče,Podmyče,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-732991,Pravice,Pravice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-733466,Prosiměřice,Prosiměřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-726966,Práče,Práče,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-750778,Oleksovičky,Slup,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-750786,Slup,Slup,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-755109,Jazovice,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-755117,Nový Petřín,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-755125,Starý Petřín,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-755648,Stošíkovice na Louce,Stošíkovice na Louce,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-755877,Micmanice,Strachotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-755885,Strachotice,Strachotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-753475,Stálky,Stálky,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-759228,Suchohrdly u Znojma,Suchohrdly,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-759210,Suchohrdly u Miroslavi,Suchohrdly u Miroslavi,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-765121,Tasovice nad Dyjí,Tasovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-768421,Trnové Pole,Trnové Pole,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Miroslav,1.0
-766691,Těšetice u Znojma,Těšetice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-785571,Mešovice,Uherčice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-772836,Uherčice u Znojma,Uherčice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-776742,Valtrovice,Valtrovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-634158,Velký Karlov,Velký Karlov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-642622,Vracovice u Horního Břečkova,Vracovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-785415,Vranov nad Dyjí,Vranov nad Dyjí,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-785580,Vratěnín,Vratěnín,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-798835,Ječmeniště,Vrbovec,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-786128,Vrbovec,Vrbovec,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-625540,Derflice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-669113,Konice u Znojma,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-700100,Mramotice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-701025,Načeratice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-708615,Oblekovice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-669121,Popice u Znojma,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-736121,Přímětice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-793426,Znojmo-Hradiště,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-793574,Znojmo-Louka,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-793418,Znojmo-město,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-619019,Čejkovice u Znojma,Čejkovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-761907,Šafov,Šafov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
-762016,Šanov nad Jevišovkou,Šanov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Hrušovany nad Jevišovkou,1.0
-762075,Šatov,Šatov,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Znojmo,1.0
-763870,Štítary na Moravě,Štítary,Znojmo,Morava,Podyjí,,,,,přehledné mapy a Lidové tance (NÚLK),Vranov nad Dyjí,1.0
+710121,Oleksovice,Oleksovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+711373,Onšov na Moravě,Onšov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+713201,Oslnovice,Oslnovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+723789,Podhradí nad Dyjí,Podhradí nad Dyjí,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+724114,Podmolí,Podmolí,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+724122,Podmyče,Podmyče,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+732991,Pravice,Pravice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+733466,Prosiměřice,Prosiměřice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+726966,Práče,Práče,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+750778,Oleksovičky,Slup,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+750786,Slup,Slup,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+755109,Jazovice,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+755117,Nový Petřín,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+755125,Starý Petřín,Starý Petřín,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+755648,Stošíkovice na Louce,Stošíkovice na Louce,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+755877,Micmanice,Strachotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+755885,Strachotice,Strachotice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+753475,Stálky,Stálky,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+759228,Suchohrdly u Znojma,Suchohrdly,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+759210,Suchohrdly u Miroslavi,Suchohrdly u Miroslavi,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+765121,Tasovice nad Dyjí,Tasovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+768421,Trnové Pole,Trnové Pole,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Miroslav,1.0
+766691,Těšetice u Znojma,Těšetice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+785571,Mešovice,Uherčice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+772836,Uherčice u Znojma,Uherčice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+776742,Valtrovice,Valtrovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+634158,Velký Karlov,Velký Karlov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+642622,Vracovice u Horního Břečkova,Vracovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+785415,Vranov nad Dyjí,Vranov nad Dyjí,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+785580,Vratěnín,Vratěnín,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+798835,Ječmeniště,Vrbovec,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+786128,Vrbovec,Vrbovec,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+625540,Derflice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+669113,Konice u Znojma,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+700100,Mramotice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+701025,Načeratice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+708615,Oblekovice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+669121,Popice u Znojma,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+736121,Přímětice,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+793426,Znojmo-Hradiště,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+793574,Znojmo-Louka,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+793418,Znojmo-město,Znojmo,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+619019,Čejkovice u Znojma,Čejkovice,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+761907,Šafov,Šafov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
+762016,Šanov nad Jevišovkou,Šanov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Hrušovany nad Jevišovkou,1.0
+762075,Šatov,Šatov,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Znojmo,1.0
+763870,Štítary na Moravě,Štítary,Znojmo,Morava,Podyjí,,,,,přehledné mapy,Vranov nad Dyjí,1.0
 658413,Jenišovice u Jablonce nad Nisou,Jenišovice,Jablonec nad Nisou,Čechy,Pojizeří,,,,,přehledná mapa Kartografie Praha,Turnov,1.0
 658430,Odolenovice u Jenišovic,Jenišovice,Jablonec nad Nisou,Čechy,Pojizeří,,,,,přehledná mapa Kartografie Praha,Turnov,1.0
 700347,Mukařov u Jablonce nad Nisou,Malá Skála,Jablonec nad Nisou,Čechy,Pojizeří,,,,,přehledná mapa Kartografie Praha,Turnov,1.0
@@ -5992,7 +5992,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 739588,Haškovcova Lhota,Haškovcova Lhota,Tábor,Čechy,Povltaví,,,,,přehledná mapa Kartografie Praha,Bechyně,1.0
 624888,Debrník,Hlavatce,Tábor,Čechy,Povltaví,Blata,,,,přehledná mapa Kartografie Praha; J. Vařeka 2007,Soběslav,1.0
 638935,Hlavatce,Hlavatce,Tábor,Čechy,Povltaví,Kozácko,,,,"F. Lego, V. Petrů a E. Fryšová, Český lid IX, s. 45, 211 a 292",Soběslav,1.0
-638943,Vyhnanice,Hlavatce,Tábor,Čechy,Povltaví,Blata,,Kozácko,,"F. Lego, Český lid IX, s. 45, kozácký okraj mezi blatskou Smolčí a Svinkami",Soběslav,1.0
+638943,Vyhnanice,Hlavatce,Tábor,Čechy,Povltaví,Kozácko,,,,"F. Lego, Český lid IX, s. 45, kozácký okraj mezi blatskou Smolčí a Svinkami",Soběslav,1.0
 640387,Hodonice u Bechyně,Hodonice,Tábor,Čechy,Povltaví,,,,,přehledná mapa Kartografie Praha,Bechyně,1.0
 605174,Blatec u Hodětína,Hodětín,Tábor,Čechy,Povltaví,,,,,přehledná mapa Kartografie Praha,Bechyně,1.0
 640263,Hodětín,Hodětín,Tábor,Čechy,Povltaví,Blata,,,,"Národopisná encyklopedie, jihočeská Blata, jedna z jedenácti hlavních vsí",Bechyně,1.0
@@ -7849,13 +7849,13 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 723797,Podhradní Lhota,Podhradní Lhota,Kroměříž,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bystřice pod Hostýnem,1.0
 739006,Rajnochovice,Rajnochovice,Kroměříž,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bystřice pod Hostýnem,1.0
 743666,Rusava,Rusava,Kroměříž,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Bystřice pod Hostýnem,1.0
-607444,Bordovice,Bordovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
+607444,Bordovice,Bordovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,"poloha podle vymezení v Lidových tancích (NÚLK), obec nejmenovaná",Frenštát pod Radhoštěm,1.0
 634719,Frenštát pod Radhoštěm,Frenštát pod Radhoštěm,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
 640620,Hodslavice,Hodslavice,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK) a přehledné mapy,Nový Jičín,1.0
-645613,Hostašovice,Hostašovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK) a přehledné mapy,Nový Jičín,1.0
-699331,Mořkov,Mořkov,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK) a přehledné mapy,Nový Jičín,1.0
+645613,Hostašovice,Hostašovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Nový Jičín,1.0
+699331,Mořkov,Mořkov,Nový Jičín,Morava,Valašsko,,,Lašsko,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Nový Jičín,1.0
 768499,Trojanovice,Trojanovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
-780367,Veřovice,Veřovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,Lidové tance (NÚLK),Frenštát pod Radhoštěm,1.0
+780367,Veřovice,Veřovice,Nový Jičín,Morava,Valašsko,,,Lašsko,,mez Lašska podle Lidových tanců (NÚLK),Frenštát pod Radhoštěm,1.0
 609404,Branky,Branky,Vsetín,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Valašské Meziříčí,1.0
 617156,Bystřička I,Bystřička,Vsetín,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Vsetín,1.0
 617148,Bystřička II,Bystřička,Vsetín,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Vsetín,1.0
@@ -8023,7 +8023,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 763934,Popov nad Vláří,Štítná nad Vláří-Popov,Zlín,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Brumov-Bylnice,1.0
 763942,Štítná nad Vláří,Štítná nad Vláří-Popov,Zlín,Morava,Valašsko,,,,,přehledné mapy a Lidové tance (NÚLK),Brumov-Bylnice,1.0
 795909,Želechovice nad Dřevnicí,Želechovice nad Dřevnicí,Zlín,Morava,Valašsko,,,,,Lidové tance (NÚLK) a přehledné mapy,Zlín,1.0
-605450,Blazice,Blazice,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
+605450,Blazice,Blazice,Kroměříž,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Bystřice pod Hostýnem,1.0
 617113,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
 604046,Bílavsko,Bystřice pod Hostýnem,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
 639419,Hlinsko pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
@@ -8031,25 +8031,25 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 752584,Sovadina,Bystřice pod Hostýnem,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
 683256,Libosváry u Bystřice pod Hostýnem,Loukov,Kroměříž,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Bystřice pod Hostýnem,1.0
 687251,Loukov u Bystřice pod Hostýnem,Loukov,Kroměříž,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Bystřice pod Hostýnem,1.0
-700126,Mrlínek,Mrlínek,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
+700126,Mrlínek,Mrlínek,Kroměříž,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Bystřice pod Hostýnem,1.0
 713074,Osíčko,Osíčko,Kroměříž,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Bystřice pod Hostýnem,1.0
 713082,Příkazy u Osíčka,Osíčko,Kroměříž,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Bystřice pod Hostýnem,1.0
-783137,Vítonice u Bystřice pod Hostýnem,Vítonice,Kroměříž,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Bystřice pod Hostýnem,1.0
+783137,Vítonice u Bystřice pod Hostýnem,Vítonice,Kroměříž,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Bystřice pod Hostýnem,1.0
 603830,Bezuchov,Bezuchov,Přerov,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Přerov,1.0
-606596,Bohuslávky,Bohuslávky,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
+606596,Bohuslávky,Bohuslávky,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Lipník nad Bečvou,1.0
 617202,Býškovice,Býškovice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 629863,Dolní Nětčice,Dolní Nětčice,Přerov,Morava,Záhoří,,,,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 766712,Dolní Těšice,Dolní Těšice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
-630322,Dolní Újezd u Lipníka nad Bečvou,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
-753483,Skoky u Staměřic,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
-753491,Staměřice,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
+630322,Dolní Újezd u Lipníka nad Bečvou,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Lipník nad Bečvou,1.0
+753483,Skoky u Staměřic,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Lipník nad Bečvou,1.0
+753491,Staměřice,Dolní Újezd,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Lipník nad Bečvou,1.0
 633020,Dřevohostice,Dřevohostice,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
 639401,Hlinsko,Hlinsko,Přerov,Morava,Záhoří,,,,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 643611,Horní Nětčice,Horní Nětčice,Přerov,Morava,Záhoří,,,,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 766721,Horní Těšice,Horní Těšice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 644544,Horní Újezd,Horní Újezd,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 646598,Hrabůvka u Hranic,Hrabůvka,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
-646695,Hradčany na Moravě,Hradčany,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
+646695,Hradčany na Moravě,Hradčany,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Přerov,1.0
 631949,Drahotuše,Hranice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 647683,Hranice,Hranice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 778176,Lhotka u Hranic,Hranice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
@@ -8072,7 +8072,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 706141,Nové Dvory nad Bečvou,Lipník nad Bečvou,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 723711,Podhoří na Moravě,Lipník nad Bečvou,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 768316,Trnávka u Lipníka nad Bečvou,Lipník nad Bečvou,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
-684635,Lipová u Přerova,Lipová,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
+684635,Lipová u Přerova,Lipová,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Přerov,1.0
 690937,Malhotice,Malhotice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 694592,Milenov,Milenov,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 695165,Milotice nad Bečvou,Milotice nad Bečvou,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
@@ -8081,8 +8081,8 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 713015,Osek nad Bečvou,Osek nad Bečvou,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 718106,Paršovice,Paršovice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 733946,Provodovice,Provodovice,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
-738026,Radkova Lhota,Radkova Lhota,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
-738051,Radkovy,Radkovy,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
+738026,Radkova Lhota,Radkova Lhota,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Přerov,1.0
+738051,Radkovy,Radkovy,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Přerov,1.0
 738638,Radotín u Lipníka nad Bečvou,Radotín,Přerov,Morava,Záhoří,,,,,Lidové tance (NÚLK) a přehledné mapy,Lipník nad Bečvou,1.0
 739057,Rakov u Hranic,Rakov,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 741957,Rouské,Rouské,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
@@ -8097,7 +8097,7 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 774839,Ústí,Ústí,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 639958,Hluzov,Černotín,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 620483,Černotín,Černotín,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
-762679,Šišma,Šišma,Přerov,Morava,Záhoří,,,Haná,,Lidové tance (NÚLK) a přehledné mapy,Přerov,1.0
+762679,Šišma,Šišma,Přerov,Morava,Záhoří,,,Haná,,přehledné mapy a poloha podle vymezení v Lidových tancích (NÚLK),Přerov,1.0
 762954,Špičky,Špičky,Přerov,Morava,Záhoří,,,,,přehledné mapy a Lidové tance (NÚLK),Hranice,1.0
 794279,Žákovice,Žákovice,Přerov,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Přerov,1.0
 652776,Choryně,Choryně,Vsetín,Morava,Záhoří,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Valašské Meziříčí,1.0
@@ -12989,13 +12989,13 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 762709,Škrdlovice,Škrdlovice,Žďár nad Sázavou,Čechy,České Horácko,,,,,přehledná mapa Kartografie Praha; J. Vařeka 2007,Žďár nad Sázavou,1.0
 725528,Stržanov,Žďár nad Sázavou,Žďár nad Sázavou,Čechy,České Horácko,,,,,přehledná mapa Kartografie Praha; J. Vařeka 2007,Žďár nad Sázavou,1.0
 617903,Cotkytle,Cotkytle,Ústí nad Orlicí,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Lanškroun,1.0
-629791,Velká Morava,Dolní Morava,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620751,Bílá Voda,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620807,Mlýnice u Červené Vody,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620815,Mlýnický Dvůr,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620823,Moravský Karlov,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620769,Červená Voda,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
-620831,Šanov u Červené Vody,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Králíky,1.0
+629791,Velká Morava,Dolní Morava,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620751,Bílá Voda,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620807,Mlýnice u Červené Vody,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620815,Mlýnický Dvůr,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620823,Moravský Karlov,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620769,Červená Voda,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
+620831,Šanov u Červené Vody,Červená Voda,Ústí nad Orlicí,Morava,Šumpersko,,,,,přehledné mapy,Králíky,1.0
 605816,Bludov,Bludov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 606227,Dolní Bohdíkov,Bohdíkov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 606243,Komňátka,Bohdíkov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
@@ -13009,26 +13009,26 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 654221,Chromeč,Chromeč,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 630209,Dolní Studénky,Dolní Studénky,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 632619,Drozdov,Drozdov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
-637203,Hanušovice,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-637211,Hynčice nad Moravou,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-637220,Potůčník,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-788368,Vysoké Žibřidovice,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-788376,Žleb,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
+637203,Hanušovice,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+637211,Hynčice nad Moravou,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+637220,Potůčník,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+788368,Vysoké Žibřidovice,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+788376,Žleb,Hanušovice,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
 644391,Horní Studénky,Horní Studénky,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
 656585,Jakubovice u Šumperka,Jakubovice,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 656861,Janoušov,Janoušov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 658073,Jedlí,Jedlí,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
-669377,Kopřivná,Kopřivná,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-669385,Lužná u Hanušovic,Kopřivná,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-723924,Křivá Voda,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690155,Malá Morava,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-723932,Podlesí-město,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690163,Sklené u Malé Moravy,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690171,Vlaské,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690180,Vojtíškov,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690198,Vysoká u Malé Moravy,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690201,Vysoký Potok,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-690210,Zlatý Potok,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
+669377,Kopřivná,Kopřivná,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+669385,Lužná u Hanušovic,Kopřivná,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+723924,Křivá Voda,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690155,Malá Morava,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+723932,Podlesí-město,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690163,Sklené u Malé Moravy,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690171,Vlaské,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690180,Vojtíškov,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690198,Vysoká u Malé Moravy,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690201,Vysoký Potok,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+690210,Zlatý Potok,Malá Morava,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
 665606,Klášterec,Olšany,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 711098,Olšany nad Moravou,Olšany,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 719790,Petrov nad Desnou,Petrov nad Desnou,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
@@ -13045,14 +13045,14 @@ KOD,NAZEV,OBEC,OKRES,zeme,region,podoblast,okrsek,prechod,sporne,duvod,OBVOD,zem
 600962,Radomilov,Ruda nad Moravou,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 743224,Ruda nad Moravou,Ruda nad Moravou,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 763225,Štědrákova Lhota,Ruda nad Moravou,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
-653934,Chrastice,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-653926,Hynčice pod Sušinou,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-677086,Kunčice pod Králickým Sněžníkem,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-754510,Malé Vrbno,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-757756,Nová Seninka,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-754528,Staré Město pod Králickým Sněžníkem,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-757764,Stříbrnice,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
-754544,Velké Vrbno,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy a Lidové tance (NÚLK),Hanušovice,1.0
+653934,Chrastice,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+653926,Hynčice pod Sušinou,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+677086,Kunčice pod Králickým Sněžníkem,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+754510,Malé Vrbno,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+757756,Nová Seninka,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+754528,Staré Město pod Králickým Sněžníkem,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+757764,Stříbrnice,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
+754544,Velké Vrbno,Staré Město,Šumperk,Morava,Šumpersko,,,,,přehledné mapy,Hanušovice,1.0
 758779,Sudkov,Sudkov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0
 760285,Svébohov,Svébohov,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Zábřeh,1.0
 616028,Bukovice u Velkých Losin,Velké Losiny,Šumperk,Morava,Šumpersko,,,,,"přehledné mapy (Malach–Válka 2015, Jeřábek 2007), okraj orientačně",Šumperk,1.0

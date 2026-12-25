@@ -50,7 +50,7 @@ CESKY = {"Dunántúl": "Zadunají", "Felföld": "Horní země", "Alföld": "Velk
          "Északkelet-Alföld": "severovýchod Alföldu, přechod k Sedmihradsku a Podkarpatí"}
 
 POPIS_REGIONU = {
-    "Kisalföld és Nyugat-Dunántúl": "Malá uherská nížina u Győru a západ Zadunají v župách Vas a Zala, až po hranici se Slovinskem "
+    "Kisalföld és Nyugat-Dunántúl": "Malá uherská nížina u Győru a západ Zadunají v župách Vas, Zala a na západě župy Veszprém, až po hranici se Slovinskem "
                                     "a Rakouskem.",
     "Közép- és Kelet-Dunántúl": "Bakoňský les a severní břeh Balatonu, Vértes, Gerecse a Pilis u Dunajského ohbí, Mezőföld mezi Balatonem "
                                 "a Dunajem.",
@@ -62,7 +62,7 @@ POPIS_REGIONU = {
     "Jászság és Közép-Tisza mente": "Jászság kolem Jászberény a střední Potisí kolem Szolnoku, s okolím Ceglédu.",
     "Kiskunság és Duna mente": "Kiskunság mezi Dunajem a Tisou s Kecskemétem a dunajská niva od ostrova Csepel po Kalocsu a tolnai Sárköz.",
     "Nagykunság, Hajdúság és Körösök vidéke": "Nagykunság, Hajdúság s Debrecínem a Hortobágy, na jihu Sárrét a povodí Körösů.",
-    "Dél-Tiszántúl": "Jih Zátiszí mezi Tisou, Marošem a Körösy: okolí Szegedu, Hódmezővásárhely, Békés a Csanád.",
+    "Dél-Tiszántúl": "Jih Zátiszí mezi Tisou, Marošem a Körösy a okolí Szegedu na obou březích Tisy, Hódmezővásárhely, Békés a Csanád.",
     "Nyírség és környéke": "Písčitá vyvýšenina Nyírség s Nyíregyházou a nížiny kolem ní: Rétköz, Bodrogköz a Taktaköz.",
     "Szatmár és Bereg": "Horní Potisí na obou březích řeky: maďarské části bývalých žup Szatmár a Bereg.",
 }
@@ -71,7 +71,7 @@ DELENI = [
     ("I. Balassa, Gy. Ortutay: Magyar néprajz (1979)",
      "Čtyři velké oblasti maďarsky mluvícího území: Zadunají, Horní země (Felföld), Alföld a Sedmihradsko; uvnitř nich národopisné "
      "skupiny, kraje a jazykové ostrovy."),
-    ("L. Kósa (1975, 1990)",
+    ("L. Kósa (1990, 2. vydání 1998; podle B. Borsose 2009)",
      "Velké kraje Alföld, Zadunají, Horní země a Sedmihradsko, 26 středních a 90 malých krajů na celém maďarském jazykovém území; "
      "okolí Pešti a předhůří Mátry a Bükku počítá k okraji Alföldu."),
     ("B. Borsos: Národní atlas Maďarska (2024)",
@@ -98,6 +98,10 @@ PRAMENY = [
      "(MTA Kisebbségkutató Intézet 2005)", "https://kisebbsegkutato.tk.hu/uploads/files/archive/394.pdf"),
     ("F. Gönczi (1914) a Z. Lendvai Kepe (2007) o rozsahu Hetése, citovaní podle prezentace [Hetés bemutatkozik] (2015)",
      "https://termeszetvedelem.hu/_user/browser/File/Taj/Tajdij_2015/Hetes_bemutatkozik_Bedo_Andrea_Horvath_Ferenc%20(Hetes).pdf"),
+    ("J. Zentai: Baranya megye magyar néprajzi csoportjai (Ethnographia 89, 1978), s. 547–549 – baranyský Hegyhát a Baranyazug", ""),
+    ("A. Pozsgai, G. Baranyai: [Szigetközi települések területhasznosítása a 18–19. században], s. 115–116",
+     "https://ojs.elte.hu/tft/article/download/3332/3060/6080"),
+    ("I. Páll (JAMÉ 21–23, 1980, s. 43–44, a Néprajz a magyar múzeumokban, 1989, s. 205) – severní Nyírség a Rétköz", ""),
     ("Závěrečná zpráva grantu [OTKA T 042789] (2008) – shrnutí kapitoly o kulturních regionech ze svazku Magyar Néprajz I.1",
      "https://real.mtak.hu/794/"),
     ("[Magyar Wikipédia] – soupisy obcí krajů Őrség, Göcsej, Rábaköz, Szigetköz, Kemenesalja, Zselic, Völgység, Jászság, Rétköz, "
@@ -161,10 +165,11 @@ Tabulka s pramenem u každého řádku je <a href="{PRAVIDLA}">v repozitáři</a
 Chorvatů, Srbů nebo Slovinců patří k regionu, ve kterém leží; národopisné regiony jsou podle maďarské literatury společné
 více národům.</li>
 <li><strong>Budapešť</strong> leží na styku tří velkých oblastí. Na mapě patří k okraji Alföldu pod Mátrou, kam L. Kósa řadí okolí Pešti.</li>
-<li>Region Érmellék a Szilágyság, kterým přechodná oblast pokračuje k Sedmihradsku, leží téměř celý v Rumunsku; několik obcí
-u hranice patří na mapě k sousednímu regionu.</li>
+<li>Region Érmellék a Szilágyság, kterým přechodná oblast pokračuje k Sedmihradsku, leží téměř celý v Rumunsku; jedna obec
+u hranice (Ömböly) patří na mapě k sousednímu regionu.</li>
 <li><strong>Skupiny a malé kraje</strong> (tenká čárkovaná čára) jsou vyznačené jen tam, kde prameny vyjmenovávají obce. Kde je obec ve dvou
-soupisech, patří na mapě k jednomu z nich. Jiné známé skupiny, například Palóci nebo Barkó,
+soupisech, patří na mapě k jednomu z nich. Výčty pro Göcsej, Sokoróalju, Zselic
+a Völgység jsou zeměpisné, nevycházejí z kroje ani zvyků. Jiné známé skupiny, například Palóci nebo Barkó,
 na mapě nejsou, protože úplný soupis jejich obcí v použitých pramenech chybí.</li>
 </ul>"""),
 

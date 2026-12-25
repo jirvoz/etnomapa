@@ -62,6 +62,10 @@ Rozhodnuto:
 - **Lašsko na východě:** přes Ostravici až k Frýdku, Sedlištím, Dobré, Pražmu a Morávce; Těšínské Slezsko začíná
   východně od nich.
 - **Záhoří:** samostatný region s tímto krátkým jménem; okraj u Lipníku, Dřevohostic a Bystřice pod Hostýnem přechodný k Hané.
+- **Hřebečsko:** i německé obce Chornice, Březina, Pacov, Přední a Zadní Arnoštov mezi Jevíčkem a Moravskou Třebovou
+  (M. Gehre 1886, F. Held 1888).
+- **Uničov, Šternberk, Babice a Želechovice:** Jesenicko s přechodem k Hané (B. Dudík 1873, A. V. Šembera 1864, K. J. Jurende 1815).
+- **Vyšní Lhoty, Studénka a Pustějov:** přechod k Těšínsku a k Opavsku podle Lidových tanců.
 - **Podhorácko:** včetně Třebíčska, Moravskobudějovicka, Hrotovicka a Náměšťska; hranice s Horáckem přibližně přes Velké
   Meziříčí a západně od Třebíče a Moravských Budějovic.
 
@@ -75,7 +79,8 @@ Na Drahansku prameny samostatně popisují šest vsí [brodeckého jazykového o
 Počet se mění podle období, zejména kvůli jazykovému vývoji v Labuticích.
 
 [Kravařsko, Lašsko a Valašsko](kravarsko_a_lassko.md) se překrývají v popisech Příborska,
-Štramberska a Frenštátska. Na západě mapa vychází z širšího Mňukova vymezení kolem Oder.
+Štramberska a Frenštátska. Na západě mapa bere Odry podle Jurendeho (1809), Schuliga (1908)
+a Jeřábka (2002) a okolní vsi podle místopisu Oderska.
 Jedenáct katastrů až po Heřmánky přechází z Jesenicka do Kravařska s přechodnou šrafou.
 Výběr podle místopisu Oderska je přibližný, správní příslušnost sama národopisnou hranici neurčuje.
 Lipná a Vítkov zůstávají na Jesenicku. Na východě se šrafa v Příboře a Štramberku vztahuje
@@ -86,8 +91,7 @@ ke Kravařsku, ve Lhotce a Pstruží k Valašsku podle tanečních dokladů z po
 Soupisy obcí po celých regionech zatím jsou jen pro Slovácko. Pro ostatní hledat nejdřív tyto tituly:
 
 - J. Štika: *Etnografický region Moravské Valašsko* (Ostrava 1973);
-- pro Kravařsko jmenné soupisy k Beckovu vymezení z roku 1854 a k rozšíření u J. Mňuka
-  v publikaci *Moravské Kravařsko* (1898);
+- pro Kravařsko pramen k rozšíření Beckova vymezení (1854) u J. Mňuka; v publikaci *Moravské Kravařsko* (1898) není;
 - O. Pisch: studie o hanáckém kroji a jeho druzích (1909) s mapou okrsků, uložená v Moravském zemském muzeu;
 - *Lidová kultura. Národopisná encyklopedie Čech, Moravy a Slezska* (2007), hesla jednotlivých oblastí;
 - R. Jeřábek v *Lidové kultuře na Moravě* (2000), s. 9–29 (`literatura/nulk_digitalni_knihovna/`).

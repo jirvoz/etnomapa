@@ -66,7 +66,7 @@ POPIS_REGIONU = {
     "Brumovsko": "Údolí Brumovky a Vláry až ke slovenské hranici. Nedašov, Nedašova Lhota a Návojná tvoří Závrší s vlastním krojem. "
                  "Patří sem i Vlachovsko.",
     "Újezdsko": "Újezd, Vysoké Pole, Drnovice, Loučka a Haluzice; M. Václavek mu říká Záhorsko.",
-    "Vizovicko": "Horní povodí Dřevnice a Lutoninky s Vizovicemi a Slušovicemi. Zádveřice, Raková a Veselá jsou na přechodu k Hané.",
+    "Vizovicko": "Horní povodí Dřevnice a Lutoninky s Vizovicemi a Slušovicemi. Zádveřice, Raková a Veselá leží na okraji Valašska; Zádveřice jsou přechodné ke Slovácku.",
     "Fryštácko": "Bývalé lukovské panství na jihozápadním okraji Hostýnských vrchů a k němu Rusava. Okolí Fryštáku a Lukova je přechodné k Hané.",
     "Zlínsko": "Zlín a vesnice při dolní Dřevnici, na západě Malenovsko. Styk Valašska, Hané a Slovácka, celé šrafou.",
     "Slavičínsko": "Slavičín a okolí na jihozápadním okraji. Kroj měl valašské i slovácké prvky; celé je přechodné ke Slovácku.",
@@ -77,7 +77,7 @@ STREDISKA = {"Podhoří": "Chvalčov, Branky (obce)", "Údolí Senice": "Lidečk
 DELENI = [
     ("M. Václavek (Adresář a popis Valašska, 1898)",
      "Třináct podoblastí s výčty obcí: Brumovsko, Klobucko, Údolí Senice, Vsacko, Vyzovsko, Záhorsko, Slušovsko, Fryštácko, Meziříčsko, "
-     "Rožnovsko, Frenštátsko, Kelecko a Jicko (Starojicko s Hustopečskem). Zlín ani Slavičínsko nemá."),
+     "Rožnovsko, Frenštátsko, Kelecko a Jicko (Starojicko s Hustopečskem a Hodslavskem). Zlín ani Slavičínsko nemá."),
     ("J. Klvaňa (Soupis krojů valašských na Moravě, 1916)",
      "Osmnáct krojových okrsků od Hranicka po Brumovsko, včetně Zlínska a Malenovska. A. Kubeša k nim roku 1947 přidal Frenštátsko, Štrambersko, "
      "Příborsko a Bystřicko."),
@@ -86,7 +86,7 @@ DELENI = [
     ("Z. Jelínková (Lidové tance, NÚLK 1994)",
      "Severní, střední a jižní Valašsko podle tanců a hudby."),
     ("A. Jeřábková (Národopisná encyklopedie, 2007)",
-     "Severní a jižní typ valašského kroje a mezi nimi smíšený typ na Vizovicku a Zlínsku."),
+     "Severní a jižní typ valašského kroje a na jihozápadě smíšený typ na Vizovicku a Zlínsku."),
     ("Valašské muzeum v přírodě (Uchováno budoucím generacím, 2015)",
      "Rožnovsko, Vsetínsko, Valašskomeziříčsko, Senicko, přilehlé Kelečsko a valašské enklávy v Chřibech."),
     ("K. Kuča (Krojové oblasti České republiky, 2021)",
@@ -94,8 +94,8 @@ DELENI = [
 ]
 
 ZAJIMAVOSTI = [
-    "Roku 1815 psal K. J. Jurende o Valaších u pramenů Bečvy, u Rožnova a Meziříčí. Obyvatelům kolem Vsetína, Klobouk a Brumova říkal "
-    "<strong>Zálesáci</strong>.",
+    "Roku 1815 psal K. J. Jurende o Valaších u pramenů Bečvy, u Rožnova a Meziříčí. Valachy kolem Vsetína, Klobouk a Brumova nazýval "
+    "<strong>Zálesáky</strong>.",
     "<strong>Valašské muzeum v přírodě</strong> v Rožnově pod Radhoštěm bylo založeno roku 1925 a je národní kulturní památkou. Patří k němu "
     "i Libušín a Maměnka na Pustevnách.",
     "<strong>Rusava</strong> má v pramenech zvláštní postavení: J. Štika ji pokládá za nejzápadnější obec jádra, Valašské muzeum v přírodě "
@@ -108,7 +108,7 @@ ZAJIMAVOSTI = [
     "dřevěný toleranční kostel z roku 1783.",
     "Část pramenů uvádí <strong>valašské enklávy</strong> i v Chřibech mimo souvislé Valašsko, například Halenkovice, Žlutava, Jankovice a Košíky. "
     "Osídlení tam v 17. století vzniklo za hraběte z Rottalu.",
-    "Pojem <strong>Podřevnicko</strong> pro okolí Zlína a Vizovic zavedl J. Žíla-Lipjan až po roce 1920.",
+    "Pojem <strong>Podřevnicko</strong> pro okolí Zlína a Vizovic zavedl J. Žíla-Lipjan, podle R. Jeřábka po roce 1920, podle A. Prudké počátkem 30. let.",
 ]
 
 _KFBZ = "https://www.digitalniknihovna.cz/kfbz/uuid/uuid:"
@@ -148,7 +148,7 @@ PRAMENY = [
      "https://www.lidovakultura.cz/wp-content/uploads/2019/08/Lassko.pdf"),
     ("O. Floriánová a kol.: [Lidové stavby známé neznámé – Zlínsko] (Slovácké muzeum 2009)",
      "https://www.slovackemuzeum.cz/cardfiles/card-slovackemuzeum/card-4265/files/lidove-stavby-zname-nezname-zlinsko.pdf"),
-    ("O. Šerý, P. Šimáček: [Vnímání hranic obyvatelstvem regionů s rozdílnou kontinuitou osídlení] (Geografie 118, 2013)",
+    ("M. Šerý, P. Šimáček: [Vnímání hranic obyvatelstvem regionů s rozdílnou kontinuitou socio-historického vývoje jako dílčí aspekt jejich regionální identity] (Geografie 118, 2013)",
      "https://geografie.cz/media/pdf/geo_2013118040392.pdf"),
     ("E. Románková (ed.): Uchováno budoucím generacím (Valašské muzeum v přírodě 2015)", ""),
     ("Š. Hýblová: [Regionální identita přechodné oblasti na příkladu Slavičínska] (diplomová práce, UP Olomouc 2020)", "https://theses.cz/id/6oe928/"),

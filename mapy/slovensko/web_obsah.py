@@ -44,7 +44,7 @@ OKRAJ = "1 : 1 080 000"
 UVOD = f"""<p class="lead">Dvě mapy regionů Slovenska – od Záhoria přes Liptov a Horehronie po Šariš a Zemplín – volně
 ke stažení pro každého, kdo si je chce vytisknout jako plakát nebo je použít v dalších materiálech. Texty na mapách jsou slovensky.</p>
 <p class="uvod">Mapa A ukazuje tradiční etnografické regiony první poloviny 20. století, jak je popisuje národopisná literatura.
-Mapa B ukazuje kulturní regiony, ke kterým se obce hlásí dnes. Rozdíly mezi mapami popisuji v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
+Mapa B ukazuje dnešní kulturní regiony, do kterých obce řadí soupis z roku 2025. Rozdíly mezi mapami popisuji v oddílu <a href="#srovnani">Srovnání</a>. Kdo chce
 Slovensko rozdělit jinak, najde v <a href="{W.REPO}">repozitáři projektu</a> skripty i návod (soubor
 <a href="{W.REPO}/blob/main/AGENTS.md">AGENTS.md</a>).</p>
 <p class="pozn">Mapy jsou kreslené z otevřených dat ZBGIS®, OpenStreetMap a Copernicus. Smíte je šířit a upravovat, i komerčně, pod
@@ -53,11 +53,11 @@ licencí CC BY 4.0 (uveďte zdroj); podrobně v oddílu <a href="#licence">Licen
 # stručné vymezení tradičních regionů podle knihy z roku 2012
 VYMEZENI = {
     "Abov": "Severní část bývalé Abovské župy v Košické kotlině; jižní část je v Maďarsku.",
-    "Dolný Zemplín": "Jih bývalé Zemplínské župy, Východoslovenská nížina.",
-    "Gemer": "Bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a Turňou.",
+    "Dolný Zemplín": "Jih bývalé Zemplínské župy, Východoslovenská nížina a okolí Sobranců z bývalé Užské župy.",
+    "Gemer": "Bývalá Gemersko-malohontská župa bez horehronských obcí, s Malohontem a západním okrajem Turnianska.",
     "Hont": "Bývalá Hontianská župa od Štiavnických vrchů po Ipeľ a dolní Hron.",
     "Horehronie": "Horní tok Hronu mezi Nízkými Tatrami a Slovenským rudohořím; části bývalé Zvolenské a Gemersko-malohontské župy.",
-    "Horný Zemplín": "Sever bývalé Zemplínské a Užské župy, povodí Laborce a Cirochy.",
+    "Horný Zemplín": "Sever bývalé Zemplínské župy, povodí Laborce a Cirochy.",
     "Liptov": "Bývalá Liptovská župa v Liptovské kotlině.",
     "Malokarpatsko": "Vinařské obce pod Malými Karpaty od Devínské Nové Vsi po Horné Orešany, s Bratislavou.",
     "Myjavsko": "Myjavská pahorkatina a podhůří Bílých Karpat, kraj kopanic.",
@@ -65,14 +65,14 @@ VYMEZENI = {
     "Novohrad": "Severní část bývalé Novohradské župy; jižní část je v Maďarsku.",
     "Orava": "Bývalá Oravská župa v povodí řeky Oravy.",
     "Spiš": "Bývalá Spišská župa mezi Vysokými Tatrami, Levočskými vrchy a Braniskem.",
-    "Tekov": "Bývalá Tekovská župa od Kremnických vrchů po dolní Hron.",
+    "Tekov": "Území kolem bývalé Tekovské župy od Kremnických vrchů po dolní Hron.",
     "Trenčiansko": "Střední Váh mezi Bílými Karpaty a Javorníky na jedné straně a Považským Inovcem a Strážovskými vrchy na druhé.",
     "Trnavsko": "Trnavská pahorkatina a Podunajská nížina; zasahuje na Žitný ostrov.",
     "Turiec": "Turčianská kotlina mezi Malou a Velkou Fatrou, bývalá Turčianská župa.",
     "Zamagurie": "Obce na sever od Spišské Magury k Dunajci, část bývalé Spišské župy.",
     "Zvolensko": "Bývalá Zvolenská župa bez horehronských obcí.",
     "Záhorie": "Mezi Malými Karpaty a řekou Moravou.",
-    "Šariš": "Bývalá Šarišská župa mezi Spišem a Horným Zemplínem.",
+    "Šariš": "Území kolem bývalé Šarišské župy mezi Spišem a Horným Zemplínem.",
     "Žilinsko a Kysuce": "Žilinská kotlina a povodí Kysuce, sever bývalé Trenčianské župy.",
 }
 
@@ -103,6 +103,9 @@ PRAMENY = [
     ("[Kroj ako inšpirácia] – piešťanský kroj", "https://www.cestakroja.sk/wp-content/uploads/2026/03/Kniha-KROJ-AKO-INSPIRACIA.pdf#page=26"),
     ("J. Liszka: maďarský národopisný lexikon, heslo [Csilizköz]", "https://adatbank.sk/lexikon/csilizkoz/"),
     ("Studie o stravě [Podpoľania]", "https://regionalnyproduktpodpolanie.sk/wp-content/uploads/2018/12/studia-final.pdf#page=10"),
+    ("E. Jóna: Novohradské nárečia (2009), s. 18, 64 a 73 – Podkriváň, Opatovská Nová Ves", ""),
+    ("V. Nosáľová: Ľudový odev v Gemeri (Slovenský národopis 15, 1967), s. 217; S. Kovačevičová o vztazích na Spiši (tamtéž 24, 1976), s. 253; "
+     "Pátková o oděvu trnavského okolí (tamtéž 2, 1954), s. 94", ""),
     ("Obecní kroniky, rozvojové programy a další doklady ke sporným územím: [prameny v repozitáři projektu]",
      f"{W.REPO}/blob/main/mapy/slovensko/pomezi.md"),
     ("M. Benža: [Regionalizácia Slovenska] (Kontexty 2/2011) – přehled starších členění", "https://kmkt.sk/kontexty/regionalizacia-slovenska/"),
@@ -153,7 +156,8 @@ obvod Valaškovce nemá v soupisu z roku 2025 žádný region, na mapě B je pro
 
         ("postup", "Jak mapy vznikly", "Jak mapy vznikly", f"""<ul class="fakta">
 <li><strong>Mapa A, regiony:</strong> vymezuje je kniha Kulinárna kultúra regiónov Slovenska, a to slovně: bývalou župou, pohořími,
-řekami a u některých i jmenovanými obcemi.</li>
+řekami a u některých i jmenovanými obcemi. Hranice proto stojí hlavně na této knize a na župách při sčítání 1910. Pro většinu
+jednotlivých obcí jiný doklad nemám.</li>
 <li><strong>Mapa A, zařazení obcí:</strong> vychází z okresů. Na okrajích jsem obce zařadil podle župy při sčítání 1910. Kde kniha vymezuje
 region jinak než župou, platí kniha (například Horehronie nebo okolí Nového Mesta nad Váhom). Zamagurie je podle Atlasu rozmanitosti Zamaguria.
 U několika obcí se prameny rozcházejí, jejich přehled je v <a href="{W.REPO}/blob/main/mapy/slovensko/README.md">podkladech mapy</a>.

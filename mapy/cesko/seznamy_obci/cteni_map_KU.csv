@@ -7,6 +7,7 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 600521,Aš,Aš,Cheb,mimo vybarvení,1.0
 600857,Banín,Banín,Svitavy,mimo vybarvení,1.0
 601683,Bělá nad Svitavou,Bělá nad Svitavou,Svitavy,mimo vybarvení,1.0
+602191,Benešov u Prahy,Benešov,Benešov,mimo vybarvení,1.0
 603210,Besednice,Besednice,Český Krumlov,Doudlebsko,0.97
 604208,Bílina,Bílina,Teplice,mimo vybarvení,1.0
 605735,Blovice,Blovice,Plzeň-jih,Plzeňsko,1.0
@@ -16,6 +17,7 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 609927,Brněnec,Brněnec,Svitavy,mimo vybarvení,1.0
 609960,Podzámčí,Kdyně,Domažlice,Chodsko,1.0
 614050,Březina u Deštné,Březina,Jindřichův Hradec,mimo vybarvení,0.94
+614271,Březnice,Březnice,Příbram,mimo vybarvení,1.0
 615421,Budislav,Budislav,Tábor,mimo vybarvení,0.78
 617474,Cerekvice nad Bystřicí,Cerekvice nad Bystřicí,Jičín,mimo vybarvení,1.0
 617725,Zámezí,Železnice,Jičín,mimo vybarvení,1.0
@@ -30,6 +32,7 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 626082,Díly,Díly,Domažlice,Chodsko,1.0
 626180,Dívčice,Dívčice,České Budějovice,Blata,
 626210,Mydlovary u Dívčic,Mydlovary,České Budějovice,Blata,0.84
+627968,Dobříš,Dobříš,Příbram,mimo vybarvení,1.0
 630586,Domanín u Třeboně,Domanín,Jindřichův Hradec,mimo vybarvení,0.52
 631400,Doudleby,Doudleby,České Budějovice,Doudlebsko,1.0
 632112,Draženov,Draženov,Domažlice,Chodsko,0.91
@@ -113,14 +116,17 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 692573,Medlešice,Chrudim,Chrudim,mimo vybarvení,1.0
 693791,Mezná u Soběslavi,Mezná,Tábor,Blata,1.0
 694665,Miletín,Miletín,Jičín,mimo vybarvení,1.0
+694673,Milevsko,Milevsko,Písek,mimo vybarvení,1.0
 697907,Modřec,Polička,Svitavy,mimo vybarvení,1.0
 699357,Most I,Most,Most,hornický revír (šrafa),
 700070,Mrákov,Mrákov,Domažlice,Chodsko,1.0
 700690,Myslkovice,Myslkovice,Tábor,mimo vybarvení,0.5
+701157,Živohošť,Křečovice,Benešov,mimo vybarvení,1.0
 701637,Nasavrky,Nasavrky,Chrudim,mimo vybarvení,1.0
 702471,Nechanice,Nechanice,Hradec Králové,mimo vybarvení,1.0
 702625,Nejdek,Nejdek,Karlovy Vary,mimo vybarvení,1.0
 703940,Netolice,Netolice,Prachatice,mimo vybarvení,1.0
+704288,Neveklov,Neveklov,Benešov,mimo vybarvení,1.0
 705128,Nová Paka,Nová Paka,Jičín,Podkrkonoší,0.87
 705730,Krabonoš,Nová Ves nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
 705756,Nová Ves nad Lužnicí,Nová Ves nad Lužnicí,Jindřichův Hradec,mimo vybarvení,1.0
@@ -133,6 +139,7 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 718203,Paseky nad Jizerou,Paseky nad Jizerou,Semily,mimo vybarvení,0.99
 718629,Pec,Pec,Domažlice,mimo vybarvení,0.99
 718912,Pelhřimov,Pelhřimov,Pelhřimov,mimo vybarvení,0.65
+719889,Petrovice u Sedlčan,Petrovice,Příbram,mimo vybarvení,1.0
 721107,Pašice,Pištín,České Budějovice,Blata,0.63
 721115,Pištín,Pištín,České Budějovice,Blata,
 721336,Planá nad Lužnicí,Planá nad Lužnicí,Tábor,Kozácko,1.0
@@ -146,6 +153,7 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 726168,Postřekov,Postřekov,Domažlice,Chodsko,0.57
 732800,Prachovice,Prachovice,Chrudim,mimo vybarvení,1.0
 734560,Přelouč,Přelouč,Pardubice,mimo vybarvení,1.0
+735426,Příbram,Příbram,Příbram,mimo vybarvení,1.0
 736392,Psárov,Psárov,Tábor,mimo vybarvení,0.54
 736406,Tříklasovice,Psárov,Tábor,Kozácko,0.85
 737887,Libějice,Libějice,Tábor,Kozácko,0.92
@@ -160,11 +168,13 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 743984,Rybník u České Třebové,Rybník,Ústí nad Orlicí,mimo vybarvení,1.0
 744361,Rychnov u Nových Hradů,Horní Stropnice,České Budějovice,mimo vybarvení,1.0
 746461,Seč,Seč,Chrudim,mimo vybarvení,1.0
+746533,Sedlčany,Sedlčany,Příbram,mimo vybarvení,1.0
 746681,Hlavatce u Českých Budějovic,Hlavatce,České Budějovice,mimo vybarvení,1.0
 746703,Malé Chrášťany,Sedlec,České Budějovice,mimo vybarvení,1.0
 746711,Plástovice,Sedlec,České Budějovice,mimo vybarvení,0.66
 746720,Sedlec u Českých Budějovic,Sedlec,České Budějovice,mimo vybarvení,1.0
 746738,Vlhlavy,Sedlec,České Budějovice,mimo vybarvení,1.0
+746827,Sedlec u Votic,Sedlec-Prčice,Příbram,mimo vybarvení,1.0
 747157,Semanín,Semanín,Ústí nad Orlicí,mimo vybarvení,1.0
 747891,Skalice nad Lužnicí,Skalice,Tábor,Kozácko,0.55
 748102,Skalná,Skalná,Cheb,Chebsko,0.96
@@ -198,11 +208,13 @@ KOD,NAZEV,OBEC,OKRES,Vareka,Vareka_podil
 774651,Úpice,Úpice,Trutnov,mimo vybarvení,0.65
 774871,Ústí nad Labem,Ústí nad Labem,Ústí nad Labem,hornický revír (šrafa),
 777579,Vejprty,Vejprty,Chomutov,mimo vybarvení,1.0
+778796,Velké Heřmanice,Heřmaničky,Benešov,mimo vybarvení,1.0
 780430,Vesce u Soběslavi,Vesce,Tábor,Blata,1.0
 783404,Svinky,Vlastiboř,Tábor,Blata,0.98
 783412,Vlastiboř u Soběslavi,Vlastiboř,Tábor,Blata,1.0
 783421,Záluží u Vlastiboře,Vlastiboř,Tábor,Blata,1.0
 785008,Vortová,Vortová,Chrudim,České Horácko,1.0
+785041,Votice,Votice,Benešov,mimo vybarvení,1.0
 785105,Vrábče,Vrábče,České Budějovice,Doudlebsko,1.0
 786721,Vřesová,Vřesová,Sokolov,Chebsko,1.0
 787370,Všeruby u Plzně,Všeruby,Plzeň-sever,Plzeňsko,1.0

@@ -15,13 +15,13 @@ obvod;Berettyóújfalui;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Bor
 obvod;Bicskei;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Bonyhádi;;Dél-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Budakeszi;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
-obvod;Budapest;;Észak-alföldi peremvidék;;;B. Borsos 2024 (převážná část okresu)
+obvod;Budapest;;Észak-alföldi peremvidék;;;L. Kósa podle B. Borsose 2009 (okolí Pešti k severnímu okraji Alföldu)
 obvod;Bácsalmási;;Kiskunság és Duna mente;;;B. Borsos 2024 (převážná část okresu)
 obvod;Bátonyterenyei;;Nyugat- és Közép-Felföld;;;B. Borsos 2024 (převážná část okresu)
 obvod;Békéscsabai;;Dél-Tiszántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Békési;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
 obvod;Bélapátfalvai;;Nyugat- és Közép-Felföld;;;B. Borsos 2024 (převážná část okresu)
-obvod;Bólyi;;Dél-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
+obvod;Bólyi;;Dél-Dunántúl;;;B. Borsos 2024 (obce bez údaje, podle sousedních okresů)
 obvod;Ceglédi;;Jászság és Közép-Tisza mente;;;B. Borsos 2024 (převážná část okresu)
 obvod;Celldömölki;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Cigándi;;Nyírség és környéke;;;B. Borsos 2024 (převážná část okresu)
@@ -53,7 +53,7 @@ obvod;Gárdonyi;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná č
 obvod;Gödöllői;;Észak-alföldi peremvidék;;;B. Borsos 2024 (převážná část okresu)
 obvod;Gönci;;Kelet-Felföld;;;B. Borsos 2024 (převážná část okresu)
 obvod;Hajdúböszörményi;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
-obvod;Hajdúhadházi;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
+obvod;Hajdúhadházi;;Nagykunság, Hajdúság és Körösök vidéke;;;"zařazeno podle skupiny Hajdúság, aby zůstala vcelku; na mapě B. Borsose 2024 má okres barvu Nyírségu"
 obvod;Hajdúnánási;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
 obvod;Hajdúszoboszlói;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
 obvod;Hatvani;;Észak-alföldi peremvidék;;;B. Borsos 2024 (převážná část okresu)
@@ -113,7 +113,7 @@ obvod;Nyíregyházi;;Nyírség és környéke;;;B. Borsos 2024 (převážná č�
 obvod;Orosházi;;Dél-Tiszántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Oroszlányi;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Paksi;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
-obvod;Pannonhalmi;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
+obvod;Pannonhalmi;;Kisalföld és Nyugat-Dunántúl;;;"zařazeno podle skupiny Sokoróalja, aby zůstala vcelku; na mapě B. Borsose 2024 má větší část okresu barvu Közép- és Kelet-Dunántúl"
 obvod;Pilisvörösvári;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Putnoki;;Kelet-Felföld;;;B. Borsos 2024 (převážná část okresu)
 obvod;Pápai;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
@@ -161,7 +161,7 @@ obvod;Tiszafüredi;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2
 obvod;Tiszakécskei;;Jászság és Közép-Tisza mente;;;B. Borsos 2024 (převážná část okresu)
 obvod;Tiszavasvári;;Nyírség és környéke;;;B. Borsos 2024 (převážná část okresu)
 obvod;Tiszaújvárosi;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
-obvod;Tokaji;;Kelet-Felföld;;;B. Borsos 2024 (převážná část okresu)
+obvod;Tokaji;;Kelet-Felföld;;;"zařazeno podle skupiny Tokaj-Hegyalja, aby zůstala vcelku; na mapě B. Borsose 2024 má větší část okresu barvu Nyírségu"
 obvod;Tolnai;;Kiskunság és Duna mente;;;B. Borsos 2024 (převážná část okresu)
 obvod;Téti;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024 (převážná část okresu)
 obvod;Törökszentmiklósi;;Nagykunság, Hajdúság és Körösök vidéke;;;B. Borsos 2024 (převážná část okresu)
@@ -183,7 +183,7 @@ obec;Bonyhádvarasd;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, 
 obec;Györe;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
 obec;Izmény;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
 obec;Kisdorog;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
-obec;Kisvejke;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
+obec;Kisvejke;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 548–549, ji řadí ke skupině Baranyazug, výčet Völgységu na Wikipedii je zeměpisný; region podle okresu"
 obec;Lengyel;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
 obec;Mucsfa;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
 obec;Nagymányok;;Dél-Dunántúl;Völgység;;Völgység: Magyar Wikipédia, Völgység, výčet 31 obcí (2026)
@@ -258,7 +258,7 @@ obec;Szilsárkány;;Kisalföld és Nyugat-Dunántúl;Rábaköz;;Rábaköz: Magya
 obec;Vág;;Kisalföld és Nyugat-Dunántúl;Rábaköz;;Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)
 obec;Zsebeháza;;Kisalföld és Nyugat-Dunántúl;Rábaköz;;Rábaköz: Magyar Wikipédia, Rábaköz, oddíl Rábaköz települései (2026)
 obec;Hajdúsámson;;Nyírség és környéke;;;B. Borsos 2024
-obec;Jágónak;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
+obec;Jágónak;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
 obec;Kaposszekcső;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
 obec;Bátor;;Nyugat- és Közép-Felföld;;;B. Borsos 2024
 obec;Egerbocs;;Nyugat- és Közép-Felföld;;;B. Borsos 2024
@@ -288,7 +288,7 @@ obec;Ikrény;;Kisalföld és Nyugat-Dunántúl;Rábaköz;;Rábaköz: Magyar Wiki
 obec;Kajárpéc;;Kisalföld és Nyugat-Dunántúl;Sokoróalja;;"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja"
 obec;Kisbajcs;;Kisalföld és Nyugat-Dunántúl;Szigetköz;;Szigetköz: Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026)
 obec;Koroncó;;Kisalföld és Nyugat-Dunántúl;Sokoróalja;;"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja"
-obec;Kunsziget;;Kisalföld és Nyugat-Dunántúl;Szigetköz;;Szigetköz: Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026)
+obec;Mecsér;;Kisalföld és Nyugat-Dunántúl;Szigetköz;;Szigetköz: Magyar Wikipédia, heslo Szigetköz (2026) | A. Pozsgai a G. Baranyai, Szigetközi települések területhasznosítása, s. 115
 obec;Mezőörs;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
 obec;Nagybajcs;;Kisalföld és Nyugat-Dunántúl;Szigetköz;;Szigetköz: Magyar Wikipédia, Szigetköz, výčet obcí Felső/Alsó Szigetköz (2026)
 obec;Nagyszentjános;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
@@ -307,15 +307,15 @@ obec;Hajdúhadház;;Nagykunság, Hajdúság és Körösök vidéke;Hajdúság;;H
 obec;Téglás;;Nyírség és környéke;;;B. Borsos 2024
 obec;Hajdúnánás;;Nagykunság, Hajdúság és Körösök vidéke;Hajdúság;;Hajdúság: Magyar Néprajzi Lexikon II (1979), heslo Hajdúság | Magyar Wikipédia, heslo Hajdúság (stav 12/2026)
 obec;Hajdúszoboszló;;Nagykunság, Hajdúság és Körösök vidéke;Hajdúság;;Hajdúság: Magyar Néprajzi Lexikon II (1979), heslo Hajdúság | Magyar Wikipédia, heslo Hajdúság (stav 12/2026)
-obec;Bakóca;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
-obec;Baranyajenő;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
+obec;Bakóca;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
+obec;Baranyajenő;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
 obec;Baranyaszentgyörgy;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
 obec;Gödre;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
-obec;Kisbeszterce;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
-obec;Meződ;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
+obec;Kisbeszterce;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
+obec;Meződ;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
 obec;Palé;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
 obec;Szágy;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
-obec;Tormás;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
+obec;Tormás;;Dél-Dunántúl;;;"bez skupiny: J. Zentai 1978, s. 547, ji řadí k baranyskému Hegyhátu, výčet Zselicu na Wikipedii je zeměpisný; region podle okresu"
 obec;Kisköre;;Jászság és Közép-Tisza mente;;;B. Borsos 2024
 obec;Kömlő;;Jászság és Közép-Tisza mente;;;B. Borsos 2024
 obec;Pély;;Jászság és Közép-Tisza mente;;;B. Borsos 2024
@@ -403,7 +403,7 @@ obec;Kék;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo
 obec;Nyírbogdány;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
 obec;Tiszarád;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
 obec;Vasmegyer;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
-obec;Kelebia;;Dél-Tiszántúl;;;B. Borsos 2024
+obec;Kelebia;;Dél-Tiszántúl;;;"na mapě B. Borsose 2024 Bácska és Bánság; přiřazeno sousednímu regionu"
 obec;Ajak;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
 obec;Anarcs;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
 obec;Dombrád;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Néprajzi Lexikon IV (1981), heslo Rétköz | Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
@@ -418,7 +418,7 @@ obec;Tiszakanyár;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédi
 obec;Újdombrád;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
 obec;Kunhegyes;;Nagykunság, Hajdúság és Körösök vidéke;Nagykunság;;Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)
 obec;Csépa;;Jászság és Közép-Tisza mente;Tiszazug;;Tiszazug: Magyar Néprajzi Lexikon V (1982), heslo Tiszazug | Magyar Wikipédia, heslo Tiszazug (stav 12/2026)
-obec;Kunszentmárton;;Nagykunság, Hajdúság és Körösök vidéke;Nagykunság;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)"
+obec;Kunszentmárton;;Nagykunság, Hajdúság és Körösök vidéke;Nagykunság;;"B. Borsos 2024; Nagykunság: Magyar Néprajzi Lexikon III (1980), heslo Nagykunság | Magyar Wikipédia, heslo Nagykunság (stav 12/2026)"
 obec;Szelevény;;Jászság és Közép-Tisza mente;Tiszazug;;Tiszazug: Magyar Néprajzi Lexikon V (1982), heslo Tiszazug | Magyar Wikipédia, heslo Tiszazug (stav 12/2026)
 obec;Tiszainoka;;Jászság és Közép-Tisza mente;Tiszazug;;Tiszazug: Magyar Néprajzi Lexikon V (1982), heslo Tiszazug | Magyar Wikipédia, heslo Tiszazug (stav 12/2026)
 obec;Tiszakürt;;Jászság és Közép-Tisza mente;Tiszazug;;Tiszazug: Magyar Néprajzi Lexikon V (1982), heslo Tiszazug | Magyar Wikipédia, heslo Tiszazug (stav 12/2026)
@@ -564,7 +564,7 @@ obec;Bakonyjákó;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
 obec;Bakonykoppány;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (obec bez údaje, podle sousedních obcí)
 obec;Bakonyszücs;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (obec bez údaje, podle sousedních obcí)
 obec;Bakonytamási;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
-obec;Döbrönte;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
+obec;Döbrönte;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024 (obec bez údaje, podle sousedních obcí)
 obec;Egyházaskesző;;Kisalföld és Nyugat-Dunántúl;Kemenesalja;;Kemenesalja: Magyar Wikipédia, Kemenesalja, oddíl Kemenesalja települései (2026)
 obec;Gic;;Kisalföld és Nyugat-Dunántúl;Sokoróalja;;"Sokoróalja: Magyar Wikipédia, Sokorói-dombság, výčet obcí (2026); MNL heslo Sokoróalja"
 obec;Homokbödöge;;Közép- és Kelet-Dunántúl;;;B. Borsos 2024
@@ -652,12 +652,12 @@ obec;Legyesbénye;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipé
 obec;Mezőzombor;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Monok;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Mád;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
-obec;Prügy;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
+obec;Prügy;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
 obec;Rátka;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Szerencs;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
-obec;Taktaharkány;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
-obec;Taktakenéz;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
-obec;Tiszalúc;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz"
+obec;Taktaharkány;;Nyírség és környéke;Taktaköz;;"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Kelet-Felföld); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz | Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
+obec;Taktakenéz;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
+obec;Tiszalúc;;Nyírség és környéke;Taktaköz;;"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Kelet-Felföld); Taktaköz: Magyar Néprajzi Lexikon V (1982), heslo Taktaköz"
 obec;Tállya;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Almamellék;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
 obec;Boldogasszonyfa;;Dél-Dunántúl;Zselic;;Zselic: Magyar Wikipédia, Zselic, výčet obcí (2026)
@@ -686,16 +686,16 @@ obec;Sárazsadány;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikip�
 obec;Sárospatak;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Tolcsva;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Vajdácska;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)"
-obec;Viss;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug"
+obec;Viss;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug"
 obec;Vámosújfalu;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Zalkod;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026) | Magyar Néprajzi Lexikon I (1977), heslo Bodrogzug"
 obec;Gérce;;Kisalföld és Nyugat-Dunántúl;Kemenesalja;;Kemenesalja: Magyar Wikipédia, Kemenesalja, oddíl Kemenesalja települései (2026)
 obec;Sitke;;Kisalföld és Nyugat-Dunántúl;Kemenesalja;;Kemenesalja: Magyar Wikipédia, Kemenesalja, oddíl Kemenesalja települései (2026)
 obec;Vásárosmiske;;Kisalföld és Nyugat-Dunántúl;Kemenesalja;;Kemenesalja: Magyar Wikipédia, Kemenesalja, oddíl Kemenesalja települései (2026)
-obec;Alsóberecki;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)"
+obec;Alsóberecki;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024; Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)"
 obec;Alsóregmec;;Kelet-Felföld;Hegyköz;;Hegyköz: Magyar Wikipédia, heslo Hegyköz, oddíl Települései (stav 12/2026)
 obec;Bózsva;;Kelet-Felföld;Hegyköz;;Hegyköz: Magyar Wikipédia, heslo Hegyköz, oddíl Települései (stav 12/2026)
-obec;Felsőberecki;;Nyírség és környéke;Bodrogköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)"
+obec;Felsőberecki;;Nyírség és környéke;Bodrogköz;;"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Bodrogköz: Magyar Wikipédia, heslo Bodrogköz, Alsó-Bodrogköz (stav 12/2026)"
 obec;Felsőregmec;;Kelet-Felföld;Hegyköz;;Hegyköz: Magyar Wikipédia, heslo Hegyköz, oddíl Települései (stav 12/2026)
 obec;Filkeháza;;Kelet-Felföld;Hegyköz;;Hegyköz: Magyar Wikipédia, heslo Hegyköz, oddíl Települései (stav 12/2026)
 obec;Füzér;;Kelet-Felföld;Hegyköz;;Hegyköz: Magyar Wikipédia, heslo Hegyköz, oddíl Települései (stav 12/2026)
@@ -742,7 +742,7 @@ obec;Lesencetomaj;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024
 obec;Nemesvita;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024
 obec;Uzsa;;Kisalföld és Nyugat-Dunántúl;;;B. Borsos 2024
 obec;Tiszaug;;Jászság és Közép-Tisza mente;Tiszazug;;Tiszazug: Magyar Néprajzi Lexikon V (1982), heslo Tiszazug | Magyar Wikipédia, heslo Tiszazug (stav 12/2026)
-obec;Tiszadob;;Nyírség és környéke;Rétköz;;Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)
+obec;Tiszadob;;Nyírség és környéke;;;"B. Borsos 2024; bez skupiny: I. Páll 1989, s. 205, ji řadí ke kraji nyíri Mezőség"
 obec;Girincs;;Kelet-Felföld;;;B. Borsos 2024
 obec;Hejőkeresztúr;;Észak-alföldi peremvidék;;;B. Borsos 2024
 obec;Hejőszalonta;;Észak-alföldi peremvidék;;;B. Borsos 2024
@@ -755,7 +755,7 @@ obec;Csobaj;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Mag
 obec;Erdőbénye;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Szegi;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Szegilong;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
-obec;Taktabáj;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
+obec;Taktabáj;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
 obec;Tarcal;;Kelet-Felföld;Tokaj-Hegyalja;;Tokaj-Hegyalja: Magyar Néprajzi Lexikon II (1979), heslo Hegyalja, 6. Tokaj-Hegyalja | Magyar Wikipédia, heslo Tokaji borvidék (vymezení podle termékleírás OEM Tokaj) (stav 12/2026)
 obec;Tiszaladány;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
 obec;Tiszatardos;;Nyírség és környéke;Taktaköz;;"B. Borsos 2024; Taktaköz: Magyar Wikipédia, heslo Taktaköz (stav 12/2026)"
@@ -776,7 +776,7 @@ obec;Aranyosapáti;;Nyírség és környéke;;;B. Borsos 2024
 obec;Gemzse;;Nyírség és környéke;;;B. Borsos 2024
 obec;Gyüre;;Nyírség és környéke;;;B. Borsos 2024
 obec;Ilk;;Nyírség és környéke;;;B. Borsos 2024
-obec;Kisvarsány;;Nyírség és környéke;;;B. Borsos 2024
+obec;Kisvarsány;;Nyírség és környéke;;;"B. Borsos 2024 (hranice regionů obec půlí, čtení nejasné; přiřazeno podle okolí)"
 obec;Nagyvarsány;;Nyírség és környéke;;;B. Borsos 2024
 obec;Nyírmada;;Nyírség és környéke;;;B. Borsos 2024
 obec;Pusztadobos;;Nyírség és környéke;;;B. Borsos 2024
@@ -812,8 +812,10 @@ obec;Sárhida;;Kisalföld és Nyugat-Dunántúl;Göcsej;;Göcsej: Magyar Wikipé
 obec;Tófej;;Kisalföld és Nyugat-Dunántúl;Göcsej;;Göcsej: Magyar Wikipédia, Göcsej, oddíl Népesség (2026)
 obec;Zalatárnok;;Kisalföld és Nyugat-Dunántúl;Göcsej;;Göcsej: Magyar Wikipédia, Göcsej, oddíl Népesség (2026)
 obec;Benk;;Szatmár és Bereg;;;B. Borsos 2024
-obec;Győröcske;;Nyírség és környéke;Rétköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
-obec;Komoró;;Nyírség és környéke;Rétköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
-obec;Tiszabezdéd;;Nyírség és környéke;Rétköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
-obec;Tuzsér;;Nyírség és környéke;Rétköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
-obec;Záhony;;Nyírség és környéke;Rétköz;;"B. Borsos 2024 (obec bez údaje, podle sousedních obcí); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Győröcske;;Nyírség és környéke;Rétköz;;"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Komoró;;Nyírség és környéke;Rétköz;;"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Tiszabezdéd;;Nyírség és környéke;Rétköz;;"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Tuzsér;;Nyírség és környéke;Rétköz;;"B. Borsos 2024; Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Záhony;;Nyírség és környéke;Rétköz;;"zařazeno se skupinou, aby zůstala vcelku (na mapě B. Borsose 2024 má obec barvu Szatmár és Bereg); Rétköz: Magyar Wikipédia, heslo Rétköz, oddíl Rétköz települései (stav 12/2026)"
+obec;Zsurk;;Nyírség és környéke;;;"podle okresu; na mapě B. Borsose 2024 má obec na samém okraji barvu Szatmár és Bereg"
+obec;Bocskaikert;;Nagykunság, Hajdúság és Körösök vidéke;;;"podle okresu; na mapě B. Borsose 2024 má obec barvu Nyírségu"

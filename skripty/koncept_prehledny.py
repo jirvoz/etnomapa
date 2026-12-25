@@ -17,12 +17,12 @@ FONT, KURZIVA = "Open Sans", "Noto Serif"
 
 def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroje, legenda, vysvetlivky=(), nazvy=None,
               mesto_od=10000, reky=(), sloupcu=6, popis_meritka="při tisku na A3", km=(0, 10, 20, 40, 60), pata=44, panel=0,
-              okolni_mesto_od=60000, velke=None):
+              okolni_mesto_od=60000, velke=None, posuny=None):
     """Nakreslí mapu do koncepty/<soubor>. `stred` je v metrech místního TM, `legenda` seznam regionů, `vysvetlivky` dvojice
     (značka, text) se značkou „srafa“, „prechod“, „podoblast“ nebo „prazdne“, `nazvy` jiné podoby názvů do mapy (zalomení),
     `reky` dvojice (jméno, podíl délky toku), `mesto_od` a `okolni_mesto_od` nejmenší počet obyvatel popsaného sídla na mapě
     a mimo ni. Legenda je v pásu pod mapou vysokém `pata` mm, nebo v pravém panelu širokém `panel` mm. `velke` = {velký region:
-    [regiony]}: hranice velkých regionů se kreslí výrazněji."""
+    [regiony]}: hranice velkých regionů se kreslí výrazněji. `posuny` = {region: (x, y)}: ruční odsunutí názvu v metrech."""
     mapa, nazvy = D["mapa"], nazvy or {}
     W, H = A3
     fig = plt.figure(figsize=(mm(W), mm(H)))
@@ -72,7 +72,8 @@ def prehledna(D, soubor, stred, meritko, barvy, titul, podtitul, poznamka, zdroj
     for r, g in reg.items():
         if r != NEZARAZENO:
             nazev_regionu(P, ax, g, nazvy.get(r, r).upper(), meritko, font=FONT, barva=ztmav(barvy[r], 0.34), max_fs=15,
-                          min_fs=5.6, zabrat=False, weight="extra bold", alpha=0.85, zorder=7, sidla=s, path_effects=HALO("white", 1.8, 0.6))
+                          min_fs=5.6, zabrat=False, weight="extra bold", alpha=0.85, zorder=7, sidla=s, posun=(posuny or {}).get(r, (0, 0)),
+                          path_effects=HALO("white", 1.8, 0.6))
 
     def polozka_podoblasti(r):
         """Kurzivní jméno podoblasti co nejblíž středu její plochy, kde je volno."""

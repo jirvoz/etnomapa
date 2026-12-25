@@ -4,6 +4,7 @@
 # Nejsou to údaje autorů mapy; licence projektu se na tyto sloupce nevztahuje.
 KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 600041,Adamov,Adamov,Blansko,Posvitaví,1.0
+600661,Babice u Šternberka,Babice,Olomouc,Jesenicko,1.0
 602361,Benešov u Boskovic,Benešov,Blansko,Drahansko,0.99
 604861,Bítov,Bítov,Znojmo,Podyjí,0.49
 605018,Blansko,Blansko,Blansko,Posvitaví,1.0
@@ -15,6 +16,8 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 612707,Brodek u Konice,Brodek u Konice,Prostějov,Drahansko,0.93
 612715,Dešná,Brodek u Konice,Prostějov,Drahansko,0.8
 612723,Lhota u Konice,Brodek u Konice,Prostějov,Drahansko,0.92
+614076,Březina u Moravské Třebové,Březina,Svitavy,Malá Haná,0.47
+614084,Šnekov,Březina,Svitavy,Malá Haná,0.47
 615161,Bučovice,Bučovice,Vyškov,Haná,1.0
 617113,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Kroměříž,"Kelečsko, Pobečví a Záhoří",0.53
 617865,Cizkrajov,Cizkrajov,Jindřichův Hradec,Podyjí,1.0
@@ -46,6 +49,7 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 648469,Hrotovice,Hrotovice,Třebíč,Podhorácko,1.0
 649864,Hustopeče u Brna,Hustopeče,Břeclav,Podyjí,0.8
 651788,Chlumec u Dačic,Dačice,Jindřichův Hradec,Horácko,1.0
+652725,Chornice,Chornice,Svitavy,Malá Haná,0.92
 655724,Ivančice,Ivančice,Brno-venkov,Podhorácko,0.91
 656305,Jablunkov,Jablunkov,Frýdek-Místek,Těšínské Slezsko,1.0
 656500,Heřmánky nad Odrou,Heřmánky,Nový Jičín,Jesenicko,0.88
@@ -81,6 +85,7 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 686883,Loštice,Loštice,Šumperk,Horní Haná,1.0
 693341,Městečko Trnávka,Městečko Trnávka,Svitavy,Hřebečsko,0.67
 694193,Mikulov na Moravě,Mikulov,Břeclav,Podyjí,1.0
+696854,Mladeč,Mladeč,Olomouc,Horní Haná,0.96
 698032,Mohelnice,Mohelnice,Šumperk,Horní Haná,0.58
 698679,Morávka,Morávka,Frýdek-Místek,Těšínské Slezsko,1.0
 698903,Moravské Budějovice,Moravské Budějovice,Třebíč,Podhorácko,1.0
@@ -99,6 +104,7 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 710504,Olomouc-město,Olomouc,Olomouc,Haná,0.99
 713180,Oslavany,Oslavany,Brno-venkov,Podhorácko,1.0
 716731,Otrokovice,Otrokovice,Zlín,Haná,0.8
+717274,Pacov u Moravské Třebové,Městečko Trnávka,Svitavy,Hřebečsko,0.62
 718467,Pavlov u Loštic,Pavlov,Šumperk,Horní Haná,1.0
 718475,Svinov u Pavlova,Pavlov,Šumperk,Horní Haná,0.72
 718483,Zavadilka,Pavlov,Šumperk,Horní Haná,1.0
@@ -113,6 +119,7 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 733491,Prostějov,Prostějov,Prostějov,Haná,1.0
 733822,Protivanov,Protivanov,Prostějov,Drahansko,1.0
 733938,Provodov na Moravě,Provodov,Zlín,Slovácko,0.93
+734357,Přední Arnoštov,Městečko Trnávka,Svitavy,Malá Haná,0.52
 734713,Přerov,Přerov,Přerov,Haná,1.0
 735329,Příbor,Příbor,Nový Jičín,Lašsko,0.8
 736121,Přímětice,Znojmo,Znojmo,Podhorácko,1.0
@@ -134,6 +141,7 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 752754,Spálov,Spálov,Nový Jičín,Jesenicko,0.99
 754323,Staré Hobzí,Staré Hobzí,Jindřichův Hradec,Podyjí,0.99
 755036,Starý Jičín,Starý Jičín,Nový Jičín,Kravařsko,1.0
+757462,Střelice u Litovle,Uničov,Olomouc,Horní Haná,1.0
 758396,Studénka nad Odrou,Studénka,Nový Jičín,Kravařsko,0.93
 759112,Labutice,Suchdol,Prostějov,Drahansko,0.87
 763527,Šternberk,Šternberk,Olomouc,Jesenicko,0.96
@@ -160,7 +168,9 @@ KOD,NAZEV,OBEC,OKRES,MalachValka2015,MalachValka2015_podil
 788571,Vyškov,Vyškov,Vyškov,Haná,0.99
 788929,Vyšní Lhoty,Vyšní Lhoty,Frýdek-Místek,Těšínské Slezsko,1.0
 789429,Zábřeh na Moravě,Zábřeh,Šumperk,Horní Haná,0.84
+789551,Zadní Arnoštov,Jevíčko,Svitavy,Malá Haná,0.72
 793418,Znojmo-město,Znojmo,Znojmo,Podyjí,0.62
+795852,Želechovice u Uničova,Želechovice,Olomouc,Jesenicko,0.59
 795909,Želechovice nad Dřevnicí,Želechovice nad Dřevnicí,Zlín,Valašsko,0.91
 796409,Ženklava,Ženklava,Nový Jičín,Kravařsko,0.82
 796701,Židlochovice,Židlochovice,Brno-venkov,Slovácko,0.49
