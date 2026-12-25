@@ -35,8 +35,8 @@ Po změně zařazení: `mapy/valassko/skripty/navrh_regionu.py`, `skripty/pripra
 ## 3. Jak je mapa udělaná
 
 - **Rozsah** je převzatý z mapy `morava`, aby se obě mapy nelišily. Okraje, které prameny řadí i jinam, jsou v přechodné šrafě: Frenštátsko
-  a Hodslavsko k Lašsku, Lešensko ke Kravařsku, Podhoří k Záhoří, Fryštácko, Zádveřice, Raková a Veselá k Hané, Zlínsko k Hané
-  a Slovácku, Slavičínsko ke Slovácku.
+  a Hodslavsko k Lašsku, Lešensko ke Kravařsku, Podhoří k Záhoří, Fryštácko k Hané, Zlínsko k Hané
+  a Slovácku, Zádveřice a Slavičínsko ke Slovácku.
 - **Podoblasti** vycházejí z Václavkových, Klvaňových a muzejních výčtů. Jména: Václavkovo Vsacko je na mapě Vsetínsko, Klobucko Valašskokloboucko, Záhorsko
   Újezdsko (aby se nepletlo se Záhořím), Slušovsko je součástí Vizovicka. Podhoří je jméno z Klvani pro obce kolem Branek a Loučky,
   tady rozšířené až po Chvalčov.

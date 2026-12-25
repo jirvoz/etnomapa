@@ -1010,10 +1010,10 @@ Strojové čtení map je orientační; číslo v závorce je podíl barvy, pokud
 | Zašová | Zašová | Rožnovsko | Meziříčsko | Rožnovsko | Valašsko | Rožnovsko (Klvaňa, Valašské muzeum 2015) |
 | Střítež nad Bečvou | Střítež nad Bečvou | Rožnovsko | Meziříčsko | Rožnovsko | Valašsko | Rožnovsko (Klvaňa, Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914) |
 | Veselá u Valašského Meziříčí | Zašová | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914) |
-| Brňov | Valašské Meziříčí | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj nosila z nich jen Malá Lhota (Domluvil 1914) |
-| Malá Bystřice | Malá Bystřice | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj nosila z nich jen Malá Lhota (Domluvil 1914) |
-| Malá Lhota u Valašského Meziříčí | Velká Lhota | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj nosila z nich jen Malá Lhota (Domluvil 1914) |
-| Velká Lhota u Valašského Meziříčí | Velká Lhota | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj nosila z nich jen Malá Lhota (Domluvil 1914) |
+| Brňov | Valašské Meziříčí | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914) |
+| Malá Bystřice | Malá Bystřice | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914) |
+| Malá Lhota u Valašského Meziříčí | Velká Lhota | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914) |
+| Velká Lhota u Valašského Meziříčí | Velká Lhota | Valašskomeziříčsko | Meziříčsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914) |
 | Valašská Bystřice | Valašská Bystřice | Rožnovsko | Rožnovsko | Valašskomeziříčsko | Valašsko | Rožnovsko (Valašské muzeum 2015) |
 | Leskovec | Leskovec | Údolí Senice | Vsacko | Vsacko – údolí Senice | Valašsko | Senicko (Valašské muzeum 2015) |
 | Pozděchov | Pozděchov | Údolí Senice | Vyzovsko | Vsacko – údolí Senice | Valašsko | Senicko (Valašské muzeum 2015) |

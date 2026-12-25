@@ -244,7 +244,7 @@ BODY = [
               "Radimovice, Planou, Doubí, Třebiště a Želeč."]),
             ("Přes Roudnou, Brandlín a Budislav k Psárovu",
              ["V. Petrů (s. 211), rodák z Klenovic, vychází z vlastních vzpomínek. Od Roudné vede hranici na západ přes Třebiště a Želeč "
-              "k Hlavatcům, na východ přes Doubí, Brandlín, Mirovice (polohu se nepodařilo určit), Dvorce a Budislav k Tříklasovicím a Psárovu."]),
+              "k Hlavatcům, na východ přes Doubí, Brandlín, Mirovice (poloha není jistá), Dvorce a Budislav k Tříklasovicím a Psárovu."]),
             ("Podle dochovaných oděvů, i uvnitř jedné obce",
              ["E. Fryšová (s. 292) našla ve Skalici kroj blatský a na osmi samotách severně od ní kozácký. Kozáckou stranu dokládá "
               "i v Hlavatcích, Želči, Doubí a Krátošicích."]),

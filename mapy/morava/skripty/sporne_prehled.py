@@ -181,7 +181,7 @@ BODY = [
                   "J. Pešta (Plošný průzkum lidové architektury, NPÚ 2014, s. 74) spojuje horský typ staveb na Šumpersku s Rýmařovskem a Potštátskem."])]),
             ("Uničov a Šternberk", [
                 ("Na okraji Hané",
-                 ["B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice a Střelice.",
+                 ["B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice, Střelice a Mladeč.",
                   "Svazek Haná (NÚLK, s. 12) počítá k okraji Hané Uničovsko."]),
                 ("Mimo Hanou", ["Na mapě Malacha a Války (2015) patří obě města k Jesenicku."])]),
             ("Vyškovsko", [
@@ -221,7 +221,7 @@ BODY = [
               "Národopisná encyklopedie (s. 242) počítá k Horní Hané i okolí Mohelnice."])]),
             ("Vsi mezi Jevíčkem a Moravskou Třebovou (Chornice, Březina, Pacov, Přední a Zadní Arnoštov)", [
                 ("K Hřebečsku",
-                 ["M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Chornice a Zadní Arnoštov a počítá je i Přední "
+                 ["M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Šnekov (dnes část Březiny), Chornice a Zadní Arnoštov a počítá je i Přední "
                   "Arnoštov k čistě německým obcím.",
                   "F. Held (1888) má podle sčítání z roku 1880 v Březině, Pacově a obou Arnoštovech 95 až 100 % Němců."]),
                 ("K Malé Hané",

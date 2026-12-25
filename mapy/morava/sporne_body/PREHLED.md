@@ -255,7 +255,7 @@ Jméno Haná v pramenech znamená území velmi různé velikosti: od okrsku ji�
 
 **Na okraji Hané**
 
-- B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice a Střelice.
+- B. Dudík (1873) jmenuje mezi krajními osadami Hanáků Babice, Želechovice, Střelice a Mladeč.
 - Svazek Haná (NÚLK, s. 12) počítá k okraji Hané Uničovsko.
 
 **Mimo Hanou**
@@ -325,7 +325,7 @@ Hřebečsko bylo do poválečného vysídlení německý jazykový ostrov kolem 
 
 **K Hřebečsku**
 
-- M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Chornice a Zadní Arnoštov a počítá je i Přední Arnoštov k čistě německým obcím.
+- M. Gehre (1886, přetisk 1915, s. 35–37) vede obrys jazykového ostrova přes Šnekov (dnes část Březiny), Chornice a Zadní Arnoštov a počítá je i Přední Arnoštov k čistě německým obcím.
 - F. Held (1888) má podle sčítání z roku 1880 v Březině, Pacově a obou Arnoštovech 95 až 100 % Němců.
 
 **K Malé Hané**

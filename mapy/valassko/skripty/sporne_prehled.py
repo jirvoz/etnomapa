@@ -669,7 +669,7 @@ BODY = [
             (["k:Zašová"], "Rožnovsko (Klvaňa, Valašské muzeum 2015)"),
             (["k:Střítež nad Bečvou"], "Rožnovsko (Klvaňa, Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914)"),
             (["k:Veselá u Valašského Meziříčí"], "Rožnovsko (Valašské muzeum 2015); nářečím se kloní k Rožnovsku (Domluvil 1914)"),
-            (["k:Brňov", "Velká Lhota", "k:Malá Bystřice"], "Rožnovsko (Valašské muzeum 2015); rožnovský kroj nosila z nich jen Malá Lhota (Domluvil 1914)"),
+            (["k:Brňov", "Velká Lhota", "k:Malá Bystřice"], "Rožnovsko (Valašské muzeum 2015); rožnovský kroj v těchto obcích nosila jen Malá Lhota (Domluvil 1914)"),
             (["k:Valašská Bystřice"], "Rožnovsko (Valašské muzeum 2015)"),
             (["k:Leskovec", "k:Valašská Polanka", "k:Prlov", "k:Pozděchov"], "Senicko (Valašské muzeum 2015)"),
             (["k:Lačnov"], "Údolí Senice (Václavek, Klvaňa); v Senicku Valašského muzea chybí"),

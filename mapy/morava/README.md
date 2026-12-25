@@ -70,7 +70,7 @@ Rozhodnuto:
   Meziříčí a západně od Třebíče a Moravských Budějovic.
 
 Okraje regionů se dají dál zpřesňovat. Řádky pravidel, které se opírají jen o přehledné mapy v měřítku 1 : 900 000 a menším, mají ve
-sloupci `opora` poznámku „okraj orientačně“; jde hlavně o Podyjí, Jesenicko, Šumpersko, Kravařsko, hranici Horácka
+sloupci `opora` „přehledné mapy“, u jednotlivých obcí i poznámku „okraj orientačně“; jde hlavně o Podyjí, Jesenicko, Šumpersko, Kravařsko, hranici Horácka
 s Podhoráckem a okraje Drahanska.
 
 Na hranici Horní Hané a Hřebečska se oba místopisné soupisy shodují na pěti sídlech v obcích Líšnice a Pavlov.

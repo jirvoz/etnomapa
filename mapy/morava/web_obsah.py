@@ -170,7 +170,7 @@ vede jinudy, po jednotlivých obcích nebo katastrech. Tabulka s pramenem u kaž
 <li>Přednost mají slovní vymezení regionů v Lidových tancích (NÚLK) a místa, kde byly tance zapsané. Kde chybí, vede hranice podle přehledných map v měřítku
 1 : 900 000 a menším a je proto jen orientační: hlavně u Podyjí, Jesenicka, Šumperska, Kravařska, Drahanska a mezi Horáckem a Podhoráckem.</li>
 <li>Na Mohelnicku uvádějí oba místopisy Hřebečska Líšnici, Vyšehorky, Svinov, Vacetín a Zavadilku. Chornice, Březina, Pacov, Přední
-a Zadní Arnoštov jsou v Hřebečsku, protože to byly německé obce jazykového ostrova.</li>
+a Zadní Arnoštov jsou v Hřebečsku podle M. Gehreho (1886) a F. Helda (1888), kteří je popisují jako německé obce jazykového ostrova.</li>
 <li><strong>Bílá šrafa</strong> vyznačuje přechodná pásma mezi Záhořím a Hanou, mezi Valašskem a Lašskem,
 u Uničova a Šternberka, u Vyšních Lhot, ve Studénce a Pustějově a na obou okrajích Kravařska. Odry k němu řadí K. J. Jurende (1809)
 i R. Jeřábek, Příbor kniha Moravské Kravařsko (1898). Z. Jelínková zahrnuje Příbor
